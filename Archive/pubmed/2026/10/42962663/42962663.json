@@ -1,0 +1,114 @@
+{
+  "identity": {
+    "pmid": "42962663",
+    "doi": "10.1016/j.str.2026.10.003",
+    "title": "ERIS2: A deep-learning platform for predicting mutation-induced protein stability changes."
+  },
+  "content": {
+    "abstract": "Accurately predicting changes in protein thermodynamic stability upon mutation is a fundamental challenge in protein engineering and therapeutics. Deep learning has improved prediction, but many models remain limited by small, imbalanced training data and poor generalization across mutation types. Here, we present ERIS2, an attention-convolutional deep learning framework that integrates contextual sequence embeddings with atomistic and residue-level structural features from experimental protein structures to predict mutation-induced stability changes. Trained on large-scale experimental measurements combined with curated ProTherm data, a 5-fold ERIS2 ensemble achieved Pearson correlation coefficients of 0.69 on S461, 0.51 on S669, and 0.60 on S96, three blind-test datasets sequence-disjoint from all training configurations, and showed negligible anti-symmetry bias on Ssym forward and reverse pairs. ERIS2 is freely available as a structure-based web server without registration, providing a robust framework for protein stability prediction and advancing computational tools for protein engineering and therapeutic design.",
+    "keywords": [
+      "ESM2",
+      "attention",
+      "deep learning",
+      "mutation effects",
+      "point mutations",
+      "protein language model",
+      "protein stability",
+      "structural features",
+      "web server",
+      "DeltaDeltaG prediction"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ekambaram, Srinivasan",
+        "Kundu, Debarshi",
+        "Ghosh, Swaroop",
+        "Dokholyan, Nikolay V"
+      ],
+      "short_names": [
+        "Ekambaram S",
+        "Kundu D",
+        "Ghosh S",
+        "Dokholyan NV"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Neurology, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA.",
+        "Department of Computer Science and Engineering, Penn State University, University Park, PA 16802, USA.",
+        "School of Electrical Engineering and Computer Science, Penn State University, University Park, PA 16802, USA. Electronic address: szg212@psu.edu.",
+        "Department of Neurology, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA; Department of Neuroscience, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA; Department of Biomedical Engineering, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA; Department of Pharmacology, University of Virginia, School of Medicine, Charlottesville, VA, USA; Department of Microbiology, Immunology, and Cancer Biology, University of Virginia, School of Medicine, Charlottesville, VA, USA. Electronic address: dokh@virginia.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ekambaram, Srinivasan",
+        "short_name": "Ekambaram S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA."
+        ]
+      },
+      {
+        "full_name": "Kundu, Debarshi",
+        "short_name": "Kundu D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, Penn State University, University Park, PA 16802, USA."
+        ]
+      },
+      {
+        "full_name": "Ghosh, Swaroop",
+        "short_name": "Ghosh S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Electrical Engineering and Computer Science, Penn State University, University Park, PA 16802, USA. Electronic address: szg212@psu.edu."
+        ]
+      },
+      {
+        "full_name": "Dokholyan, Nikolay V",
+        "short_name": "Dokholyan NV",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Neurology, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA; Department of Neuroscience, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA; Department of Biomedical Engineering, University of Virginia, School of Medicine, Charlottesville, VA 22903, USA; Department of Pharmacology, University of Virginia, School of Medicine, Charlottesville, VA, USA; Department of Microbiology, Immunology, and Cancer Biology, University of Virginia, School of Medicine, Charlottesville, VA, USA. Electronic address: dokh@virginia.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Structure (London, England : 1993)"
+    ],
+    "journal_abbrev": [
+      "Structure"
+    ],
+    "pub_date": "2026 Oct 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 23:29",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42962663"
+    ],
+    "review": [
+      "42962663"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

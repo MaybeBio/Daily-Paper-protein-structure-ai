@@ -1,0 +1,165 @@
+{
+  "identity": {
+    "pmid": "42929559",
+    "doi": "10.1021/acs.jcim.6c02521",
+    "title": "Mapping Functional Transitions across Protein Homologues from a Single Simulation: Application of gEDES-HM to Adenylate Kinases."
+  },
+  "content": {
+    "abstract": "Proteins fluctuate across different conformational states, which constitute a dynamic ensemble that regulates their interaction networks and functions. Predicting the conformational landscape remains a computational challenge, and even more difficult is capturing the link between state distributions and specific functions within protein homologues. Here, we present gEDES-HM (generalized Ensemble Docking with Enhanced sampling of pocket Shape-Homology Modeling), a scalable computational protocol enabling us to remap conformational ensembles obtained from enhanced sampling simulations of a single protein to its homologous family members, removing the need to perform individual simulations for all of them and thus speeding up the whole process by orders of magnitude. Specifically, we exploit our recent gEDES protocol to bias through metadynamics simulations the shape and volume of the binding site(s) of a reference protein. Next, a number of maximally diverse conformations of the protein are extracted from a multistep cluster analysis and used together as a multitemplate library for comparative modeling of the conformational ensemble of each homologue in the pool. This enables the functional conformational ensemble of one protein to be transferred to its homologues and used, for example, in restrained ensemble docking. We validated the protocol on 22 homologues of the E. coli adenylate kinase (hereafter, ADK), corresponding to 26 protein-ligand complexes and spanning 31% to 99% sequence identity to the reference. Our protocol retrieves a bound-like conformation of the protein binding site (corresponding to experimental substrate/inhibitor-bound states) for almost all targets, which allows reproducing native-like binding modes for 92% of the investigated complexes in ensemble docking calculations. Validated so far within a single family, gEDES-HM could provide a practical route to generate binding-competent structural libraries for homologues lacking experimental structures suitable for downstream structure-based modeling.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Adenylate Kinase/chemistry/metabolism",
+      "Protein Conformation",
+      "Binding Sites",
+      "*Molecular Docking Simulation",
+      "*Molecular Dynamics Simulation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kurt, Han",
+        "Athar, Mohd",
+        "Basciu, Andrea",
+        "Reys, Victor",
+        "Bonvin, Alexandre M J J",
+        "Vargiu, Attilio V"
+      ],
+      "short_names": [
+        "Kurt H",
+        "Athar M",
+        "Basciu A",
+        "Reys V",
+        "Bonvin AMJJ",
+        "Vargiu AV"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4052-2228",
+        "ORCID: 0000-0001-7369-1322",
+        "ORCID: 0000-0003-4013-8867"
+      ],
+      "affiliations": [
+        "Physics Department, University of Cagliari, Cittadella Universitaria, Monserrato, CagliariI-09042, Italy.",
+        "Physics Department, University of Cagliari, Cittadella Universitaria, Monserrato, CagliariI-09042, Italy.",
+        "WAY4WARD, via Ruggero Bonghi 11/B, Roma00184, Italy.",
+        "Bijvoet Centre for Biomolecular Research, Faculty of Science - Chemistry, Utrecht University, Padualaan 8, Utrecht3584 CH, The Netherlands.",
+        "Bijvoet Centre for Biomolecular Research, Faculty of Science - Chemistry, Utrecht University, Padualaan 8, Utrecht3584 CH, The Netherlands.",
+        "Physics Department, University of Cagliari, Cittadella Universitaria, Monserrato, CagliariI-09042, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kurt, Han",
+        "short_name": "Kurt H",
+        "identifiers": [
+          "0000-0003-4052-2228"
+        ],
+        "affiliations": [
+          "Physics Department, University of Cagliari, Cittadella Universitaria, Monserrato, CagliariI-09042, Italy."
+        ]
+      },
+      {
+        "full_name": "Athar, Mohd",
+        "short_name": "Athar M",
+        "identifiers": [],
+        "affiliations": [
+          "Physics Department, University of Cagliari, Cittadella Universitaria, Monserrato, CagliariI-09042, Italy."
+        ]
+      },
+      {
+        "full_name": "Basciu, Andrea",
+        "short_name": "Basciu A",
+        "identifiers": [],
+        "affiliations": [
+          "WAY4WARD, via Ruggero Bonghi 11/B, Roma00184, Italy."
+        ]
+      },
+      {
+        "full_name": "Reys, Victor",
+        "short_name": "Reys V",
+        "identifiers": [],
+        "affiliations": [
+          "Bijvoet Centre for Biomolecular Research, Faculty of Science - Chemistry, Utrecht University, Padualaan 8, Utrecht3584 CH, The Netherlands."
+        ]
+      },
+      {
+        "full_name": "Bonvin, Alexandre M J J",
+        "short_name": "Bonvin AMJJ",
+        "identifiers": [
+          "0000-0001-7369-1322"
+        ],
+        "affiliations": [
+          "Bijvoet Centre for Biomolecular Research, Faculty of Science - Chemistry, Utrecht University, Padualaan 8, Utrecht3584 CH, The Netherlands."
+        ]
+      },
+      {
+        "full_name": "Vargiu, Attilio V",
+        "short_name": "Vargiu AV",
+        "identifiers": [
+          "0000-0003-4013-8867"
+        ],
+        "affiliations": [
+          "Physics Department, University of Cagliari, Cittadella Universitaria, Monserrato, CagliariI-09042, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/26 11:29",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42929559"
+    ],
+    "review": [
+      "42929559"
+    ],
+    "pmc": [
+      "13715475"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42929559/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-162",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02521",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

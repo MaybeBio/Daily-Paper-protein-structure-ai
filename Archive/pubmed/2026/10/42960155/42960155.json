@@ -1,0 +1,260 @@
+{
+  "identity": {
+    "pmid": "42960155",
+    "doi": "10.1016/j.omtn.2026.103133",
+    "title": "Aptamers without SELEX: De novo design from protein structure in hours."
+  },
+  "content": {
+    "abstract": "Systematic evolution of ligands by exponential enrichment (SELEX)-based aptamer discovery can be constrained by target availability, selection biases, and optimization requirements. We introduce Xelari, a modular pipeline for de novo DNA and RNA aptamer design from protein structures without target-specific SELEX data or retraining. Xelari combines algorithmic modules with surrogate models trained on physical or structural references. InNA reproduced nucleotide-amino-acid interaction energies with RMSE of 0.19 kcal/mol across 483,735 reference pairs. AliNA achieved a mean F1 of 0.757 on 339 PDB-derived RNA evaluation sequences. Edgar correlated with experimental folding energies but did not reproduce their absolute scale, supporting its use as a ranking heuristic. Under the reported calibration, ValentiNA showed MAE of 0.931 kcal/mol and Spearman rho of 0.795 across 32 retrospective records associated with 27 structural templates; this analysis does not establish family-independent validation. Prospectively, three DNA aptamers designed against Treponema pallidum protein structures showed cell-associated binding in a treponeme assay (apparent K(D), 0.91-2.57 muM). A fourth DNA aptamer served as a capture reagent in a serum-based hybrid aptamer-antibody assay for Tau441. These applications support feasibility without establishing intended-target engagement in the cellular assay or a general success rate, positioning structure-based design as a complement to experimental selection.",
+    "keywords": [
+      "MT: Special Issue: Innovations in Aptamer Technology",
+      "SELEX-free",
+      "aptamer",
+      "binding affinity prediction",
+      "binding site prediction",
+      "de novodesign",
+      "folding free energy",
+      "machine learning",
+      "nucleic acid secondary structure prediction",
+      "nucleic acid-protein interaction",
+      "structure-based design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Dolgusheva, Vladislava A",
+        "Leibin, Iosif V",
+        "Kudryashova, Natalia O",
+        "Mukanov, Artem R",
+        "Kuznetsov, Ivan I",
+        "Manasyan, Artem L",
+        "Pavlyuk, Gleb A",
+        "Mishkorez, Ivan V",
+        "Keremet, Anna M",
+        "Podlesnyi, Pavel R",
+        "Kalinkin, Alexey N",
+        "Avdeev, Kirill S",
+        "Kuznetsov, Maxim D",
+        "Parfenov, Nikita O",
+        "Gromov, Stanislav M",
+        "Ufaev, Dmitry",
+        "Nasaev, Shamsudin S"
+      ],
+      "short_names": [
+        "Dolgusheva VA",
+        "Leibin IV",
+        "Kudryashova NO",
+        "Mukanov AR",
+        "Kuznetsov II",
+        "Manasyan AL",
+        "Pavlyuk GA",
+        "Mishkorez IV",
+        "Keremet AM",
+        "Podlesnyi PR",
+        "Kalinkin AN",
+        "Avdeev KS",
+        "Kuznetsov MD",
+        "Parfenov NO",
+        "Gromov SM",
+        "Ufaev D",
+        "Nasaev SS"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Mad Devs LLC, 103 Ibraimova str., Bishkek 720011, Kyrgyzstan.",
+        "Mad Devs LLC, 103 Ibraimova str., Bishkek 720011, Kyrgyzstan.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA.",
+        "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Dolgusheva, Vladislava A",
+        "short_name": "Dolgusheva VA",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Leibin, Iosif V",
+        "short_name": "Leibin IV",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Kudryashova, Natalia O",
+        "short_name": "Kudryashova NO",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Mukanov, Artem R",
+        "short_name": "Mukanov AR",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Kuznetsov, Ivan I",
+        "short_name": "Kuznetsov II",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Manasyan, Artem L",
+        "short_name": "Manasyan AL",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Pavlyuk, Gleb A",
+        "short_name": "Pavlyuk GA",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Mishkorez, Ivan V",
+        "short_name": "Mishkorez IV",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Keremet, Anna M",
+        "short_name": "Keremet AM",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Podlesnyi, Pavel R",
+        "short_name": "Podlesnyi PR",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Kalinkin, Alexey N",
+        "short_name": "Kalinkin AN",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Avdeev, Kirill S",
+        "short_name": "Avdeev KS",
+        "identifiers": [],
+        "affiliations": [
+          "Mad Devs LLC, 103 Ibraimova str., Bishkek 720011, Kyrgyzstan."
+        ]
+      },
+      {
+        "full_name": "Kuznetsov, Maxim D",
+        "short_name": "Kuznetsov MD",
+        "identifiers": [],
+        "affiliations": [
+          "Mad Devs LLC, 103 Ibraimova str., Bishkek 720011, Kyrgyzstan."
+        ]
+      },
+      {
+        "full_name": "Parfenov, Nikita O",
+        "short_name": "Parfenov NO",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Gromov, Stanislav M",
+        "short_name": "Gromov SM",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Ufaev, Dmitry",
+        "short_name": "Ufaev D",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      },
+      {
+        "full_name": "Nasaev, Shamsudin S",
+        "short_name": "Nasaev SS",
+        "identifiers": [],
+        "affiliations": [
+          "Xelari Inc., 8 The Green B, Dover, DE 19901, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular therapy. Nucleic acids"
+    ],
+    "journal_abbrev": [
+      "Mol Ther Nucleic Acids"
+    ],
+    "pub_date": "2026 Dec 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 11:41",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42960155"
+    ],
+    "review": [
+      "42960155"
+    ],
+    "pmc": [
+      "13718419"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

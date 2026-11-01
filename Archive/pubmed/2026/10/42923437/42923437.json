@@ -1,0 +1,111 @@
+{
+  "identity": {
+    "pmid": "42923437",
+    "doi": "10.3389/fbinf.2026.1914731",
+    "title": "Context-dependent protein structure prediction analysis and complex stoichiometry inference with MultimerMapper."
+  },
+  "content": {
+    "abstract": "Advances in artificial intelligence (AI) have transformed the field of structural biology, notably with the accuracy level reached by AlphaFold in the prediction of protein structures. While cloud implementations have broadened access to these methods, there is still a lack of non-AI tools to systematically interpret and analyze the resulting data, especially under varying modeling contexts. Here, we present MultimerMapper, a pipeline and software suite designed to generate, extract, integrate, analyze, and visualize the behavior of multimeric systems in ensembles of overlapping protein structure predictions. It utilizes statistics, graph theory, and novel algorithms to interpret how protein-protein interfaces and protein conformations behave across different modeling contexts, under the premise that they vary depending on the components introduced into the predictions. Starting from a list of input sequences, a stoichiometric space exploration algorithm guides users in the generation of highly informative structure prediction ensembles. Through interactive visualizations, MultimerMapper highlights higher-order subassemblies, infers stoichiometries, and identifies alternative interaction modes and conformational changes statistically associated with the presence or absence of specific protein partners. MultimerMapper offers a new perspective on the dynamic nature of predicted protein complex structures, supporting researchers in the exploration of functional mechanisms and assembly paths.",
+    "keywords": [
+      "AlphaFold",
+      "MultimerMapper",
+      "complex stoichiometry",
+      "conformational change",
+      "interaction dynamics",
+      "protein-protein interaction",
+      "structure prediction",
+      "trypanosomatids"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Rodriguez Araya, Elvio",
+        "Serra, Esteban"
+      ],
+      "short_names": [
+        "Rodriguez Araya E",
+        "Serra E"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Instituto de Biologia Molecular y Celular de Rosario, Consejo Nacional de Investigaciones Cientificas y Tecnicas (CONICET), Rosario, Argentina.",
+        "Facultad de Ciencias Bioquimicas y Farmaceuticas, Universidad Nacional de Rosario (UNR), Rosario, Argentina.",
+        "Instituto de Biologia Molecular y Celular de Rosario, Consejo Nacional de Investigaciones Cientificas y Tecnicas (CONICET), Rosario, Argentina.",
+        "Facultad de Ciencias Bioquimicas y Farmaceuticas, Universidad Nacional de Rosario (UNR), Rosario, Argentina."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Rodríguez Araya, Elvio",
+        "short_name": "Rodríguez Araya E",
+        "identifiers": [],
+        "affiliations": [
+          "Instituto de Biología Molecular y Celular de Rosario, Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Rosario, Argentina.",
+          "Facultad de Ciencias Bioquímicas y Farmacéuticas, Universidad Nacional de Rosario (UNR), Rosario, Argentina."
+        ]
+      },
+      {
+        "full_name": "Serra, Esteban",
+        "short_name": "Serra E",
+        "identifiers": [],
+        "affiliations": [
+          "Instituto de Biología Molecular y Celular de Rosario, Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Rosario, Argentina.",
+          "Facultad de Ciencias Bioquímicas y Farmacéuticas, Universidad Nacional de Rosario (UNR), Rosario, Argentina."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Front Bioinform"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/25 03:36",
+    "fetched_at": "2026-11-01 08:42:18"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42923437"
+    ],
+    "review": [
+      "42923437"
+    ],
+    "pmc": [
+      "13688643"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42923437/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fbinf.2026.1914731",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

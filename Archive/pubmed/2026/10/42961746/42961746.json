@@ -1,0 +1,143 @@
+{
+  "identity": {
+    "pmid": "42961746",
+    "doi": "10.1007/978-1-0716-5583-2_12",
+    "title": "Meta-Scoring Approach to Curate Synthetic RNA 3D Structures."
+  },
+  "content": {
+    "abstract": "The structural diversity of RNA is central to molecular medicine, RNA-targeted drug discovery, and synthetic biology, where engineered RNA molecules are increasingly used in therapeutic, regulatory, and nanotechnology applications. While the rapid development of deep learning methods has heightened the demand for large, diverse structural datasets, high-quality RNA data remain scarce compared to protein datasets. Synthetic RNA structure datasets can help address this gap by enabling large-scale exploration of conformational space; however, their practical utility depends on careful curation and validation to ensure reliability. Here, we present a pipeline, RNA-SyntHub, for systematically constructing curated synthetic RNA datasets. The workflow integrates data from multiple structure-generation approaches with a meta-scoring function to identify low-quality models and select high-confidence candidates. As a proof of concept, we applied this method to a dataset of 447,402 synthetic RNA structures predicted by RFDiffusion, obtaining a curated subset of approximately 16,000 structures, further complemented with predictions from Boltz-1 and RNAComposer. This study provides both a methodological framework for generating and curating large collections of synthetic RNA 3D models under explicitly stated assumptions and a concrete dataset that supports methodological development, exploratory analyses, decoy-based applications, and selected deep learning workflows in RNA design, synthetic biology, and nanotechnology.",
+    "keywords": [
+      "RNA augmented dataset",
+      "RNA structure prediction",
+      "Scoring function",
+      "Structure quality assessment",
+      "Synthetic RNA data"
+    ],
+    "mesh_terms": [
+      "*RNA/chemistry/chemical synthesis/genetics",
+      "*Nucleic Acid Conformation",
+      "*Synthetic Biology/methods",
+      "Models, Molecular",
+      "*Computational Biology/methods",
+      "Software",
+      "Biocuration"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bernard, Clement",
+        "Justyna, Marek",
+        "Postic, Guillaume",
+        "Antczak, Maciej",
+        "Tahi, Fariza",
+        "Szachniuk, Marta"
+      ],
+      "short_names": [
+        "Bernard C",
+        "Justyna M",
+        "Postic G",
+        "Antczak M",
+        "Tahi F",
+        "Szachniuk M"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Universite Evry Paris-Saclay, IBISC, Evry, France.",
+        "Institute of Computing Science, Poznan University of Technology, Poznan, Poland.",
+        "Universite Evry Paris-Saclay, IBISC, Evry, France.",
+        "Institute of Computing Science, Poznan University of Technology, Poznan, Poland.",
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland.",
+        "Universite Evry Paris-Saclay, IBISC, Evry, France. fariza.tahi@univ-evry.fr.",
+        "Institute of Computing Science, Poznan University of Technology, Poznan, Poland. marta.szachniuk@cs.put.poznan.pl.",
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland. marta.szachniuk@cs.put.poznan.pl."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bernard, Clement",
+        "short_name": "Bernard C",
+        "identifiers": [],
+        "affiliations": [
+          "Université Evry Paris-Saclay, IBISC, Evry, France."
+        ]
+      },
+      {
+        "full_name": "Justyna, Marek",
+        "short_name": "Justyna M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Computing Science, Poznan University of Technology, Poznan, Poland."
+        ]
+      },
+      {
+        "full_name": "Postic, Guillaume",
+        "short_name": "Postic G",
+        "identifiers": [],
+        "affiliations": [
+          "Université Evry Paris-Saclay, IBISC, Evry, France."
+        ]
+      },
+      {
+        "full_name": "Antczak, Maciej",
+        "short_name": "Antczak M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Computing Science, Poznan University of Technology, Poznan, Poland.",
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland."
+        ]
+      },
+      {
+        "full_name": "Tahi, Fariza",
+        "short_name": "Tahi F",
+        "identifiers": [],
+        "affiliations": [
+          "Université Evry Paris-Saclay, IBISC, Evry, France. fariza.tahi@univ-evry.fr."
+        ]
+      },
+      {
+        "full_name": "Szachniuk, Marta",
+        "short_name": "Szachniuk M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Computing Science, Poznan University of Technology, Poznan, Poland. marta.szachniuk@cs.put.poznan.pl.",
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland. marta.szachniuk@cs.put.poznan.pl."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Methods in molecular biology (Clifton, N.J.)"
+    ],
+    "journal_abbrev": [
+      "Methods Mol Biol"
+    ],
+    "pub_date": "2027",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 17:43",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42961746"
+    ],
+    "review": [
+      "42961746"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

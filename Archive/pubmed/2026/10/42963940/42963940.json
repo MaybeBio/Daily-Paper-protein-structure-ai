@@ -1,0 +1,193 @@
+{
+  "identity": {
+    "pmid": "42963940",
+    "doi": "10.1093/nar/gkag1097",
+    "title": "MultiTargetDB: a comprehensive database of multitarget ligands for polypharmacology research and drug discovery."
+  },
+  "content": {
+    "abstract": "Multitarget drug discovery has gained considerable traction in recent years, particularly for the treatment of complex diseases. Despite the growing demand for dedicated, well-curated resources to advance polypharmacology research and rational multitarget drug discovery, such resources remain severely limited. Here, we present MultiTargetDB, a database of multitarget ligands integrated with comprehensive biological annotations and measurement-level provenance. At the small molecule level, MultiTargetDB integrates chemical structures (including molecular scaffolds), their drug development stages, and target information, whereas at the target level, MultiTargetDB incorporates protein domains and families, functional associations, and pathway-disease annotations. The current release contains 173 977 multitarget molecules, 6496 protein targets, and 474 749 standardized quantitative bioactivity records, complemented by 46 234 high-confidence protein functional associations, 370 pathways from the Kyoto Encyclopedia of Genes and Genomes (KEGG), and 2493 diseases. MultiTargetDB supports multitarget ligand retrieval, target-combination analysis, quantitative activity profiling, inspection of source-level evidence, and biological interpretation of molecule-target-pathway-disease relationships, with a natural-language query assistant facilitating flexible database exploration. The integrated quantitative, pharmacological and biological data further provide a basis for drug-repurposing exploration, computational modeling, and machine-learning applications. MultiTargetDB v1.0 is freely accessible at https://multitargetdb.inflygent.com/.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pan, Jinmei",
+        "Lin, Haoyu",
+        "Zhu, Jintao",
+        "Xie, Weixin",
+        "Li, Yu",
+        "Xie, Jin",
+        "Zhang, Shuaipeng",
+        "Hong, Liangli",
+        "Lai, Luhua",
+        "Pei, Jianfeng",
+        "Dong, Geng"
+      ],
+      "short_names": [
+        "Pan J",
+        "Lin H",
+        "Zhu J",
+        "Xie W",
+        "Li Y",
+        "Xie J",
+        "Zhang S",
+        "Hong L",
+        "Lai L",
+        "Pei J",
+        "Dong G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8343-7587",
+        "ORCID: 0000-0002-8482-1185"
+      ],
+      "affiliations": [
+        "Department of Pathology, The First Affiliated Hospital of Shantou University Medical College, Shantou 515041, China.",
+        "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+        "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+        "Interdisciplinary Institute for Medical Engineering, Fuzhou University, Fuzhou 350108, China.",
+        "Inflygent Pharmaceutical AI Co., Ltd, Beijing 100012, China.",
+        "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+        "Inflygent Pharmaceutical AI Co., Ltd, Beijing 100012, China.",
+        "Department of Pathology, The First Affiliated Hospital of Shantou University Medical College, Shantou 515041, China.",
+        "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+        "Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+        "Peking University Chengdu Academy for Advanced Interdisciplinary Biotechnologies, Chengdu, Sichuan 610213, China.",
+        "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+        "Department of Pathology, The First Affiliated Hospital of Shantou University Medical College, Shantou 515041, China.",
+        "Sirio Pharma Co., Ltd, Shantou 515041, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pan, Jinmei",
+        "short_name": "Pan J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Shantou University Medical College, Shantou 515041, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Haoyu",
+        "short_name": "Lin H",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Jintao",
+        "short_name": "Zhu J",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Weixin",
+        "short_name": "Xie W",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Institute for Medical Engineering, Fuzhou University, Fuzhou 350108, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yu",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Inflygent Pharmaceutical AI Co., Ltd, Beijing 100012, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Jin",
+        "short_name": "Xie J",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Shuaipeng",
+        "short_name": "Zhang S",
+        "identifiers": [],
+        "affiliations": [
+          "Inflygent Pharmaceutical AI Co., Ltd, Beijing 100012, China."
+        ]
+      },
+      {
+        "full_name": "Hong, Liangli",
+        "short_name": "Hong L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Shantou University Medical College, Shantou 515041, China."
+        ]
+      },
+      {
+        "full_name": "Lai, Luhua",
+        "short_name": "Lai L",
+        "identifiers": [
+          "0000-0002-8343-7587"
+        ],
+        "affiliations": [
+          "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+          "Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China.",
+          "Peking University Chengdu Academy for Advanced Interdisciplinary Biotechnologies, Chengdu, Sichuan 610213, China."
+        ]
+      },
+      {
+        "full_name": "Pei, Jianfeng",
+        "short_name": "Pei J",
+        "identifiers": [
+          "0000-0002-8482-1185"
+        ],
+        "affiliations": [
+          "Center for Quantitative Biology, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, China."
+        ]
+      },
+      {
+        "full_name": "Dong, Geng",
+        "short_name": "Dong G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, The First Affiliated Hospital of Shantou University Medical College, Shantou 515041, China.",
+          "Sirio Pharma Co., Ltd, Shantou 515041, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Oct 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/31 05:32",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42963940"
+    ],
+    "review": [
+      "42963940"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

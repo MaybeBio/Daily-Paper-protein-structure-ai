@@ -1,0 +1,107 @@
+{
+  "identity": {
+    "pmid": "42921870",
+    "doi": "10.1002/prot.70192",
+    "title": "Geometric Intuition Enables Resource-Efficient Screening for beta-Barrel-Like Folds in Viral Structural Dark Matter."
+  },
+  "content": {
+    "abstract": "Predicted protein structures now enable fold discovery beyond the reach of sequence homology, but scalable and interpretable methods remain limited. We present Cooper-Beta, a resource-efficient, chain-resolved framework for detecting beta-barrel-like folds from strand connectivity. Cooper-Beta converts DSSP-assigned physical beta-strands into an adjacency graph and evaluates four measurements using calibrated direct rules or logistic regression. On a grouped held-out benchmark of 466 positive and 1063 negative chains, the direct classifier achieved 87.77% recall and 97.65% specificity, while the learned classifier reached 94.42% recall and 97.08% specificity. A separate evaluation of 114 manually classified CATH Class II non-barrels yielded specificities of 95.61% and 92.98%, respectively. Both classifiers retained prediction-flip rates below 3% through 1.0 A Gaussian Calpha perturbation, with stronger learned-model sensitivity at higher noise. Screening 351 242 structures from the Big Fantastic Virus Database yielded 5803 joint-positive candidates; sequential Swiss-Prot and UniRef50 searches identified 1568 sequence-available candidates without a passing Swiss-Prot or UniRef50 match. Cooper-Beta provides an interpretable route from predicted structural repositories to beta-barrel-like candidates for experimental follow-up.",
+    "keywords": [
+      "alphafold structures",
+      "big fantastic virus database (BFVD)",
+      "geometry-first screening",
+      "outer-membrane proteins (OMPs)",
+      "viral structural dark matter",
+      "beta-Barrel fold"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhong, Shuyu",
+        "Jiang, Yuying"
+      ],
+      "short_names": [
+        "Zhong S",
+        "Jiang Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-6218-1271",
+        "ORCID: 0009-0003-7932-9625"
+      ],
+      "affiliations": [
+        "Bielefeld University, Bielefeld, Germany.",
+        "Vrije Universiteit Amsterdam, Amsterdam, the Netherlands.",
+        "University of Amsterdam, Amsterdam, the Netherlands.",
+        "Karlsruhe Institute of Technology, Karlsruhe, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhong, Shuyu",
+        "short_name": "Zhong S",
+        "identifiers": [
+          "0009-0000-6218-1271"
+        ],
+        "affiliations": [
+          "Bielefeld University, Bielefeld, Germany.",
+          "Vrije Universiteit Amsterdam, Amsterdam, the Netherlands.",
+          "University of Amsterdam, Amsterdam, the Netherlands."
+        ]
+      },
+      {
+        "full_name": "Jiang, Yuying",
+        "short_name": "Jiang Y",
+        "identifiers": [
+          "0009-0003-7932-9625"
+        ],
+        "affiliations": [
+          "Karlsruhe Institute of Technology, Karlsruhe, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proteins"
+    ],
+    "journal_abbrev": [
+      "Proteins"
+    ],
+    "pub_date": "2026 Oct 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/25 03:36",
+    "fetched_at": "2026-11-01 08:42:18"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42921870"
+    ],
+    "review": [
+      "42921870"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/prot.70192",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

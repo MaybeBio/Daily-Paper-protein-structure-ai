@@ -1,0 +1,119 @@
+{
+  "identity": {
+    "pmid": "42939699",
+    "doi": "10.3390/biom16101445",
+    "title": "Artificial Intelligence for Therapeutic Peptide Discovery and Development."
+  },
+  "content": {
+    "abstract": "Therapeutic peptides combine biological specificity with chemical versatility, and artificial intelligence (AI) now contributes to their identification, design, and optimisation. Peptide discovery, however, cannot be reduced to generating amino-acid sequences: therapeutic performance also depends on chemistry, conformation, assay context, stability, delivery, safety, manufacturability, and in vivo exposure. This critical review examines AI use across the major peptide classes: receptor agonists, protein-protein interaction inhibitors, oncology and tumour-targeting peptides, antimicrobial and phenotype-driven peptides, delivery peptides, vaccine epitopes, self-assembling materials, and chemically constrained macrocycles. It compares sequence-based, chemical, graph, structure-aware, and multimodal representations across predictive, generative, and experimentally integrated workflows. Coverage spans recent general protein foundation, prediction, and design systems (ProtGPT2, ESM-2/ESM3, ProGen/ProGen2, ProteinMPNN, RFdiffusion, and AlphaFold 3) and peptide-focused methods (RFpeptides, PepFlow, and PepGLAD). Particular attention is given to benchmark integrity, the limits of structure prediction for short and non-canonical molecules, and the gap between retrospective and prospective evidence. To make claims comparable, the review adapts established reporting, validation, and readiness concepts into a peptide-specific, two-dimensional Peptide-AI Evidence Grid that separates methodological rigour (M0-M3) from translational depth (T0-T3), applies it to representative studies, and provides a checklist extending DOME, TRIPOD + AI, and FAIR guidance with the chemistry- and assay-specific items peptide work requires.",
+    "keywords": [
+      "active learning",
+      "artificial intelligence",
+      "benchmark integrity",
+      "generative models",
+      "molecular representation",
+      "non-canonical amino acids",
+      "peptide design",
+      "protein language models",
+      "therapeutic peptides",
+      "translational validation"
+    ],
+    "mesh_terms": [
+      "*Artificial Intelligence",
+      "Humans",
+      "*Peptides/chemistry/therapeutic use/pharmacology",
+      "*Drug Discovery/methods",
+      "Animals",
+      "Generative Artificial Intelligence",
+      "Prediction Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ventura, Salvador"
+      ],
+      "short_names": [
+        "Ventura S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9652-6351"
+      ],
+      "affiliations": [
+        "Institut de Biotecnologia i de Biomedicina, Departament de Bioquimica i Biologia Molecular, Universitat Autonoma de Barcelona, Cerdanyola del Valles, 08193 Barcelona, Spain."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ventura, Salvador",
+        "short_name": "Ventura S",
+        "identifiers": [
+          "0000-0002-9652-6351"
+        ],
+        "affiliations": [
+          "Institut de Biotecnologia i de Biomedicina, Departament de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Cerdanyola del Vallès, 08193 Barcelona, Spain."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomolecules"
+    ],
+    "journal_abbrev": [
+      "Biomolecules"
+    ],
+    "pub_date": "2026 Oct 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:32",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42939699"
+    ],
+    "review": [
+      "42939699"
+    ],
+    "pmc": [
+      "13702101"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=biom16101445",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42939699/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

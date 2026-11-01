@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "pmid": "42929558",
+    "doi": "10.1021/acs.jcim.6c01771",
+    "title": "GroScore: Automated Scoring of Protein-Protein Interactions Using Bidirectional Steered Molecular Dynamics."
+  },
+  "content": {
+    "abstract": "GroScore is an open-source Python toolkit that automates the scoring of protein-protein structures using bidirectional steered molecular dynamics (SMD) simulations with explicit solvent. Building on a previously published unidirectional pulling approach, the current version introduces bidirectional pulling (unbinding and rebinding), interface cutout for reduced computational cost, support for three force fields (AMBER19SB, CHARMM36m, GROMOS 54A8), and automated handling of small molecules and noncanonical amino acids (using OpenFF), structural ions, and crystal waters. GroScore integrates with GROMACS and SLURM for high-performance computing and is validated on protein-protein affinity benchmarks, showing significant correlation between computed scores and experimental binding affinities across all tested force fields. The software is freely available at https://github.com/jwperthold/GroScore under the MIT License.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Proteins/chemistry/metabolism",
+      "Protein Binding",
+      "*Software",
+      "Automation",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Perthold, Jan Walther",
+        "Petrov, Drazen",
+        "Oostenbrink, Chris"
+      ],
+      "short_names": [
+        "Perthold JW",
+        "Petrov D",
+        "Oostenbrink C"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8575-0278",
+        "ORCID: 0000-0001-6221-7369",
+        "ORCID: 0000-0002-4232-2556"
+      ],
+      "affiliations": [
+        "Independent Researcher, Vienna1130, Austria.",
+        "Institute for Molecular Modeling and Simulation, Department of Natural Sciences and Sustainable Resources, BOKU University, Muthgasse 18, Vienna1190, Austria.",
+        "Institute for Molecular Modeling and Simulation, Department of Natural Sciences and Sustainable Resources, BOKU University, Muthgasse 18, Vienna1190, Austria.",
+        "Christian Doppler Laboratory for Molecular Informatics in the Biosciences, BOKU University, Muthgasse 18, Vienna1190, Austria."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Perthold, Jan Walther",
+        "short_name": "Perthold JW",
+        "identifiers": [
+          "0000-0002-8575-0278"
+        ],
+        "affiliations": [
+          "Independent Researcher, Vienna1130, Austria."
+        ]
+      },
+      {
+        "full_name": "Petrov, Dražen",
+        "short_name": "Petrov D",
+        "identifiers": [
+          "0000-0001-6221-7369"
+        ],
+        "affiliations": [
+          "Institute for Molecular Modeling and Simulation, Department of Natural Sciences and Sustainable Resources, BOKU University, Muthgasse 18, Vienna1190, Austria."
+        ]
+      },
+      {
+        "full_name": "Oostenbrink, Chris",
+        "short_name": "Oostenbrink C",
+        "identifiers": [
+          "0000-0002-4232-2556"
+        ],
+        "affiliations": [
+          "Institute for Molecular Modeling and Simulation, Department of Natural Sciences and Sustainable Resources, BOKU University, Muthgasse 18, Vienna1190, Austria.",
+          "Christian Doppler Laboratory for Molecular Informatics in the Biosciences, BOKU University, Muthgasse 18, Vienna1190, Austria."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/26 11:29",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42929558"
+    ],
+    "review": [
+      "42929558"
+    ],
+    "pmc": [
+      "13715378"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42929558/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c01771",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

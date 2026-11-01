@@ -1,0 +1,110 @@
+{
+  "identity": {
+    "pmid": "42961152",
+    "doi": "10.1063/5.0350663",
+    "title": "TRAILS-MD: Mapping complex conformational landscapes and transition pathways via lightweight lineage-aware adaptive sampling."
+  },
+  "content": {
+    "abstract": "Molecular dynamics (MD) simulations are fundamentally limited by the timescale gap between rapid atomic fluctuations and slow, activated conformational transitions. While adaptive sampling accelerates the exploration of metastable states, conventional implementations often obscure the dynamical connectivity between discovered basins, confusing broad configurational coverage with the sampling of physically viable transition pathways. Here, we present a lightweight, engine-agnostic adaptive sampling framework (TRAILS-MD) that iteratively launches short trajectory ensembles across either fixed or on-the-fly machine-learned (ML) collective-variable (CV) spaces. A defining feature of our approach is explicit trajectory lineage preservation, which allows for the rigorous reconstruction of connected pathways from highly parallelized, disjointed exploration stages. We demonstrate the efficacy of this framework across a hierarchy of molecular challenges: overcoming low-dimensional barriers in peptide isomerization, navigating entropic bottlenecks in protein folding (Trp-cage and WW domain), mapping transient exit tunnels during ligand unbinding (HSP90), and exploring large conformational changes in adenylate kinase. Finally, we show how lineage-aware exploratory ensembles can seamlessly seed unbiased production trajectories for the construction of Markov state models (MSMs). By bridging the gap between deep-learning-driven coordinate discovery and strict parent-child trajectory tracking, this framework democratizes advanced data-driven sampling for routine computational biophysics workflows.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "Protein Conformation",
+      "Adenylate Kinase/chemistry/metabolism",
+      "HSP90 Heat-Shock Proteins/chemistry/metabolism",
+      "Markov Chains",
+      "Protein Folding",
+      "Peptides/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Maity, Dibyendu",
+        "Majumdar, Rupak",
+        "Chakrabarty, Suman"
+      ],
+      "short_names": [
+        "Maity D",
+        "Majumdar R",
+        "Chakrabarty S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6266-0923",
+        "ORCID: 0000-0003-2136-0542",
+        "ORCID: 0000-0002-9461-0015"
+      ],
+      "affiliations": [
+        "Department of Chemical and Biological Sciences, S. N. Bose National Centre for Basic Sciences, Kolkata, India.",
+        "Max Planck Institute for Software Systems, Kaiserslautern, Germany.",
+        "Department of Chemical and Biological Sciences, S. N. Bose National Centre for Basic Sciences, Kolkata, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Maity, Dibyendu",
+        "short_name": "Maity D",
+        "identifiers": [
+          "0000-0002-6266-0923"
+        ],
+        "affiliations": [
+          "Department of Chemical and Biological Sciences, S. N. Bose National Centre for Basic Sciences, Kolkata, India."
+        ]
+      },
+      {
+        "full_name": "Majumdar, Rupak",
+        "short_name": "Majumdar R",
+        "identifiers": [
+          "0000-0003-2136-0542"
+        ],
+        "affiliations": [
+          "Max Planck Institute for Software Systems, Kaiserslautern, Germany."
+        ]
+      },
+      {
+        "full_name": "Chakrabarty, Suman",
+        "short_name": "Chakrabarty S",
+        "identifiers": [
+          "0000-0002-9461-0015"
+        ],
+        "affiliations": [
+          "Department of Chemical and Biological Sciences, S. N. Bose National Centre for Basic Sciences, Kolkata, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of chemical physics"
+    ],
+    "journal_abbrev": [
+      "J Chem Phys"
+    ],
+    "pub_date": "2026 Oct 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 11:41",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42961152"
+    ],
+    "review": [
+      "42961152"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "identity": {
+    "pmid": "42955676",
+    "doi": "10.1007/978-1-0716-5567-2_9",
+    "title": "Pseudoknots: Based RRI Detection Using Machine Learning Models."
+  },
+  "content": {
+    "abstract": "RNA-RNA interactions (RRIs) are fundamental to diverse cellular processes, including gene regulation, RNA splicing, editing, and translation. These interactions, whether intra- or inter-molecular, contribute to RNA functionality and cellular regulatory networks. A major structural component influencing RRIs is the presence of pseudoknots-non-nested base-pairing interactions that are critical to the function of ribozymes, viral RNAs, telomerase, and ribosomal RNA. Despite their biological importance, pseudoknots are frequently excluded from computational models due to the increased complexity they introduce to RNA secondary structure prediction and interaction detection. Traditional dynamic programming algorithms are limited to pseudoknot-free models, resulting in many RNA-RNA interaction prediction tools simplifying or ignoring pseudoknots altogether. This oversimplification can compromise the accuracy of predictions, particularly in scenarios where pseudoknotted structures are essential for biological function. Recent advancements in machine learning (ML) and deep learning offer new potential to model such complex RNA features. By leveraging large-scale sequence and structural data, ML models can implicitly learn interaction patterns associated with pseudoknotted regions, offering improved predictive power over thermodynamics-based methods alone. This chapter explores how pseudoknot-aware modeling can be integrated into ML-based RRI detection pipelines. We discuss the biological relevance of pseudoknots, computational challenges in modeling them, and the strategies for designing and extracting features that capture pseudoknot structures. We also survey current ML approaches, including classical and deep learning models, and examine how they incorporate structural information. Case studies are presented to demonstrate practical applications, followed by a review of benchmarking methods, datasets, and performance evaluation strategies. By combining biologically informed structure prediction with advanced ML techniques, this chapter outlines a framework for improving the fidelity of RRI detection in the presence of pseudoknots.",
+    "keywords": [
+      "Computational biology",
+      "Feature engineering",
+      "Machine learning",
+      "Pseudoknots",
+      "RNA accessibility",
+      "RNA secondary structure",
+      "RNA thermodynamics",
+      "RNA-RNA interactions (RRIs)",
+      "RRI databases"
+    ],
+    "mesh_terms": [
+      "*Machine Learning",
+      "*RNA/chemistry/metabolism/genetics",
+      "*Nucleic Acid Conformation",
+      "*Computational Biology/methods",
+      "Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Joel, W",
+        "Varadarajan, Swetha"
+      ],
+      "short_names": [
+        "Joel W",
+        "Varadarajan S"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-1029-1424"
+      ],
+      "affiliations": [
+        "Department of Computer Science, SASTRA University, Thanjavur, Tirumalaisamudram, India. joelwalice@gmail.com.",
+        "Department of Computer Science, SASTRA University, Thanjavur, Tirumalaisamudram, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Joel, W",
+        "short_name": "Joel W",
+        "identifiers": [
+          "0009-0005-1029-1424"
+        ],
+        "affiliations": [
+          "Department of Computer Science, SASTRA University, Thanjavur, Tirumalaisamudram, India. joelwalice@gmail.com."
+        ]
+      },
+      {
+        "full_name": "Varadarajan, Swetha",
+        "short_name": "Varadarajan S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, SASTRA University, Thanjavur, Tirumalaisamudram, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Methods in molecular biology (Clifton, N.J.)"
+    ],
+    "journal_abbrev": [
+      "Methods Mol Biol"
+    ],
+    "pub_date": "2027",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/29 17:36",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42955676"
+    ],
+    "review": [
+      "42955676"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1007/978-1-0716-5567-2_9",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "identity": {
+    "pmid": "42922519",
+    "doi": "10.64898/2026.09.02.748987",
+    "title": "De novo design of ligand binding proteins using large language models alone."
+  },
+  "content": {
+    "abstract": "Protein design has rapidly advanced with the advent of sequence- and structure-based machine learning models. However, reasoned design, which applies physicochemical principles and rules derived from sequence-structure-function relationships, has not seen the same benefits from generative machine learning models. Here, we test the ability of common large language models (LLMs; e.g. Claude, ChatGPT, and Gemini) to consider design principles to generate de novo proteins that bind metals and lipophilic small molecules without copying existing sequences. Common LLMs alone are able to 1) generate protein sequences to adopt a desired fold and bind the target ligand and 2) explain the principles that motivate the design choices. Following structure prediction and filtering, we selected a small set of designs (6 to 12 designs per query) for experimental validation, affording metal binders in one round of LLM-based design (25% hit rate) and perfluorooctanoic acid binders in two rounds (25% hit rate in the second round of design). Importantly, the LLMs produce detailed justification to accompany the de novo designed sequences, providing a conceptual framework on which designs can be evaluated. While the successful designs have some deviations from the prompted parameters and LLM-articulated design rationale, these campaigns provide a case study that highlights the utility of LLMs in making protein design more comprehensible and accessible to users without sophisticated design expertise.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kim, Nam Hyeong",
+        "Hatstat, A Katherine",
+        "Jo, Hyunil",
+        "Wu, Yibing",
+        "DeGrado, William F"
+      ],
+      "short_names": [
+        "Kim NH",
+        "Hatstat AK",
+        "Jo H",
+        "Wu Y",
+        "DeGrado WF"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8231-1838",
+        "ORCID: 0000-0002-4863-0779",
+        "ORCID: 0000-0003-4745-263X"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Kim, Nam Hyeong",
+        "short_name": "Kim NH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hatstat, A Katherine",
+        "short_name": "Hatstat AK",
+        "identifiers": [
+          "0000-0001-8231-1838"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Jo, Hyunil",
+        "short_name": "Jo H",
+        "identifiers": [
+          "0000-0002-4863-0779"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wu, Yibing",
+        "short_name": "Wu Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "DeGrado, William F",
+        "short_name": "DeGrado WF",
+        "identifiers": [
+          "0000-0003-4745-263X"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Sep 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/25 03:36",
+    "fetched_at": "2026-11-01 08:42:18"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42922519"
+    ],
+    "review": [
+      "42922519"
+    ],
+    "pmc": [
+      "13684519"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42922519/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.09.02.748987",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

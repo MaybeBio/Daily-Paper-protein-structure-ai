@@ -1,0 +1,137 @@
+{
+  "identity": {
+    "pmid": "42955644",
+    "doi": "10.1007/978-1-0716-5687-7_21",
+    "title": "Using the Function Prediction Server and Queryome for Functional Protein Design."
+  },
+  "content": {
+    "abstract": "Accurate computational prediction of protein function is critical for guiding the functional design of proteins in the post-genomic era. The gap between the number of protein sequences deposited in databases and those with experimentally validated functional annotations continues to widen, making automated function prediction tools indispensable for researchers. In this chapter, we describe a suite of complementary computational tools for protein function prediction and literature-based functional analysis. We cover four sequence-based Gene Ontology (GO) term prediction methods available through the Protein Function Prediction web server: PFP, ESG (Extended Similarity Group), Phylo-PFP, and Domain-PFP. Each method leverages distinct algorithmic strategies, from mining distantly related sequences with PSI-BLAST to recursive multilevel sequence searches, phylogenetic distance-based reranking, and function-aware domain embeddings. We also describe Queryome, a multi-agent deep research system that performs evidence-grounded synthesis across 28.3 million PubMed abstracts, which can be used to contextualize and validate function predictions with primary literature evidence. We provide step-by-step protocols for using these tools, interpreting results, and integrating predictions into a workflow for the functional design of proteins. The Protein function prediction server is available at www.kiharalab.org/pfp and Queryome is available as a desktop application at www.queryome.app.",
+    "keywords": [
+      "Artificial intelligence",
+      "Function prediction",
+      "Gene ontology",
+      "Literature synthesis",
+      "Multi-agent system",
+      "Protein design",
+      "Protein engineering",
+      "PubMed",
+      "Queryome",
+      "Sequence annotation"
+    ],
+    "mesh_terms": [
+      "*Proteins/chemistry/genetics/metabolism",
+      "*Computational Biology/methods",
+      "*Software",
+      "Databases, Protein",
+      "Prediction Algorithms",
+      "Algorithms",
+      "Internet",
+      "Gene Ontology",
+      "Data Mining"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Punuru, Pranav",
+        "Giri, Swagarika",
+        "Kihara, Daisuke"
+      ],
+      "short_names": [
+        "Punuru P",
+        "Giri S",
+        "Kihara D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biological Sciences, Purdue University, West Lafayette, IN, 47907, USA.",
+        "Department of Computer Science, Purdue University, West Lafayette, IN, 47907, USA.",
+        "Department of Biological Sciences, Purdue University, West Lafayette, IN, 47907, USA. dkihara@purdue.edu.",
+        "Department of Computer Science, Purdue University, West Lafayette, IN, 47907, USA. dkihara@purdue.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Punuru, Pranav",
+        "short_name": "Punuru P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Purdue University, West Lafayette, IN, 47907, USA."
+        ]
+      },
+      {
+        "full_name": "Giri, Swagarika",
+        "short_name": "Giri S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Purdue University, West Lafayette, IN, 47907, USA."
+        ]
+      },
+      {
+        "full_name": "Kihara, Daisuke",
+        "short_name": "Kihara D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Purdue University, West Lafayette, IN, 47907, USA. dkihara@purdue.edu.",
+          "Department of Computer Science, Purdue University, West Lafayette, IN, 47907, USA. dkihara@purdue.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Methods in molecular biology (Clifton, N.J.)"
+    ],
+    "journal_abbrev": [
+      "Methods Mol Biol"
+    ],
+    "pub_date": "2027",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/29 17:36",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42955644"
+    ],
+    "review": [
+      "42955644"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1007/978-1-0716-5687-7_21",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD48-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

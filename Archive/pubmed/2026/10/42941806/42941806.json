@@ -1,0 +1,148 @@
+{
+  "identity": {
+    "pmid": "42941806",
+    "doi": "10.3390/ijms27209032",
+    "title": "From Prediction to Generation: Artificial Intelligence Reconstructing the Paradigm of Protein Glycosylation Research."
+  },
+  "content": {
+    "abstract": "Among post-translational modifications, protein glycosylation is distinguished by its abundance and structural intricacy. Unlike protein biosynthesis, glycan assembly follows no template; it reflects glycosyltransferase/glycosidase competition, sugar-donor availability, and organelle-enforced compartmentalization, yielding heterogeneous glycoforms that confer functional versatility but complicate analysis. Three bottlenecks persist: stereochemical control in chemical glycosylation, ambiguous assignment of occupancy sites, and reproducing native conformations of fully glycosylated proteins. Adopting the \"glycan language\" framework, we survey how AI addresses each, emphasizing the systems on which it has been tested. In synthesis planning, GlycoPredictor uncovered anomeric-selectivity rules such as the anti-nitrile and C2-azido alpha-directing effects, while Bayesian optimization discovered lithium-salt-directed stereoselective glycosylation; for site identification, ESM-2 with AlphaFold2-derived structural features improves N- and O-glycosite prediction, and DeepGlycanSite maps carbohydrate-binding interfaces. For structure and dynamics, AlphaFold3 and multimodal cryo-electron microscopy (cryo-EM), hydrogen-deuterium exchange mass spectrometry, and molecular dynamics (MD) modeling move glycoproteins toward conformational ensembles, as in the AI-assisted dissection of the MCTS1-JAK2-IFN-gamma axis. In glycomics, deep learning resolves intact glycopeptides and de novo glycan topology and has defined Fc N-glycan signatures of immunoglobulin G in autoimmune and malignant disease. Because glycan language models link sequence and structure to function, they are becoming clinically actionable: they prioritize candidate variants in congenital disorders of glycosylation and stratify immune disorders and tumors by aberrant glycosylation. Remaining obstacles include scarce structure-linked datasets, encoding of branched topologies, multimodal fusion, and interpretability.",
+    "keywords": [
+      "artificial intelligence",
+      "glycan language",
+      "glycoengineering",
+      "glycoprotein structure",
+      "glycosite prediction",
+      "protein glycosylation",
+      "protein language model"
+    ],
+    "mesh_terms": [
+      "Glycosylation",
+      "*Artificial Intelligence",
+      "*Protein Processing, Post-Translational",
+      "Humans",
+      "*Glycoproteins/chemistry/metabolism",
+      "Protein Conformation",
+      "Polysaccharides/chemistry/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhu, Junhong",
+        "Huang, Shuang",
+        "Zhang, Nannan"
+      ],
+      "short_names": [
+        "Zhu J",
+        "Huang S",
+        "Zhang N"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-0945-1489"
+      ],
+      "affiliations": [
+        "Center for Medical Genetics, West China Second University Hospital, Sichuan University, Chengdu 610041, China.",
+        "Key Laboratory of Birth Defects and Related Diseases of Women and Children, Sichuan University, Ministry of Education, Chengdu 610041, China.",
+        "West China School of Basic Medical Sciences and Forensic Medicine, Sichuan University, Chengdu 610041, China.",
+        "Center for Medical Genetics, West China Second University Hospital, Sichuan University, Chengdu 610041, China.",
+        "Key Laboratory of Birth Defects and Related Diseases of Women and Children, Sichuan University, Ministry of Education, Chengdu 610041, China.",
+        "Key Laboratory of Birth Defects and Related Diseases of Women and Children, Sichuan University, Ministry of Education, Chengdu 610041, China.",
+        "National Center for Birth Defect Monitoring, West China Second University Hospital, Sichuan University, Chengdu 610041, China.",
+        "State Key Laboratory of Biotherapy, Collaborative Innovation Center of Biotherapy, Sichuan University, Chengdu 610041, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhu, Junhong",
+        "short_name": "Zhu J",
+        "identifiers": [
+          "0009-0004-0945-1489"
+        ],
+        "affiliations": [
+          "Center for Medical Genetics, West China Second University Hospital, Sichuan University, Chengdu 610041, China.",
+          "Key Laboratory of Birth Defects and Related Diseases of Women and Children, Sichuan University, Ministry of Education, Chengdu 610041, China.",
+          "West China School of Basic Medical Sciences and Forensic Medicine, Sichuan University, Chengdu 610041, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Shuang",
+        "short_name": "Huang S",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Medical Genetics, West China Second University Hospital, Sichuan University, Chengdu 610041, China.",
+          "Key Laboratory of Birth Defects and Related Diseases of Women and Children, Sichuan University, Ministry of Education, Chengdu 610041, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Nannan",
+        "short_name": "Zhang N",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Birth Defects and Related Diseases of Women and Children, Sichuan University, Ministry of Education, Chengdu 610041, China.",
+          "National Center for Birth Defect Monitoring, West China Second University Hospital, Sichuan University, Chengdu 610041, China.",
+          "State Key Laboratory of Biotherapy, Collaborative Innovation Center of Biotherapy, Sichuan University, Chengdu 610041, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Oct 12",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:32",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42941806"
+    ],
+    "review": [
+      "42941806"
+    ],
+    "pmc": [
+      "13705451"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms27209032",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42941806/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1252",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

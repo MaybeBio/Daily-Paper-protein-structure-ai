@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "pmid": "42926560",
+    "doi": "10.64898/2026.10.05.756861",
+    "title": "Frustration Quenching and Network Topology of the Energy Landscape as Primary Determinants of Protein-Ligand Binding Pose Prediction by Deep Learning Models."
+  },
+  "content": {
+    "abstract": "Deep learning co-folding and docking models accurately predict ligand binding poses at orthosteric sites yet systematically underperform at allosteric pockets. Here, we demonstrate that this accuracy gap reflects a fundamental biophysical property of local energy landscape topology-specifically, the magnitude of frustration quenching upon ligand binding-rather than an intrinsic algorithmic defect. By evaluating leading co-folding and docking paradigms across curated benchmarks and large-scale uncurated datasets, we show that AI prediction success strongly tracks frustration quenching-the degree to which ligand binding relieves local energetic strain to form a steep energy funnel. Topologically, frustration-weighted residue interaction networks reveal that orthosteric pockets act as high-betweenness communication hubs embedded within contiguous, minimally frustrated pathways. In contrast, allosteric sites reside in low-betweenness peripheral regions with fragmented frustration profiles, presenting flatter, entropy-dominated landscapes that challenge structure prediction algorithms. Comparing generative diffusion with single-shot regression demonstrates that multi-pose sampling capacity is required to cross energy barriers and discover the frustration funnel, whereas joint receptor- ligand coordinate co-adaptation governs local optimization within the funnel. Collectively, this study reframes the allosteric \"blind spot\" as a quantitative property of energy landscape architecture rather than a defect of any specific predictive framework. We demonstrate that frustration quenching magnitude and structural network centrality serve as physical descriptors that define the intrinsic limits of AI performance, reframing AI accuracy from a benchmark metric into a physics-grounded quantitative reporter of macromolecular binding landscape architecture.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Turano, Lucas",
+        "Foley, Brandon",
+        "Dennis, Ryan",
+        "Gatlin, Will",
+        "Verkhivker, Gennady M"
+      ],
+      "short_names": [
+        "Turano L",
+        "Foley B",
+        "Dennis R",
+        "Gatlin W",
+        "Verkhivker GM"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4507-4471"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Turano, Lucas",
+        "short_name": "Turano L",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Foley, Brandon",
+        "short_name": "Foley B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dennis, Ryan",
+        "short_name": "Dennis R",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Gatlin, Will",
+        "short_name": "Gatlin W",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Verkhivker, Gennady M",
+        "short_name": "Verkhivker GM",
+        "identifiers": [
+          "0000-0002-4507-4471"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Oct 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/25 05:37",
+    "fetched_at": "2026-11-01 08:42:18"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42926560"
+    ],
+    "review": [
+      "42926560"
+    ],
+    "pmc": [
+      "13692284"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42926560/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.10.05.756861",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.27.762208",
+  "title": "An Interactive Bidirectional De Novo Protein Design System",
+  "doi": "10.64898/2026.10.27.762208",
+  "abstract": "We present a lightweight, interactive server that combines two generative models, a structure-aware graph neural network (GNN) for de novo sequence design and an ESMFold-based structure predictor, into a single bidirectional design loop. The tool requires no software installation beyond a web browser, and it visualizes and quantifies both directions of the sequence-structure mapping between predicted sequences and structures. Through the same interface, an included user-accessible Kabsch alignment tool superimposes a predicted structure onto the target backbone. It reports the resulting root mean square deviation directly in the interface. Rather than a new model, this paper contributes the tool itself: an accessible, flexible, and openly sourced codebase that lowers the barrier to using and analyzing a model. This interactive server can also be used to validate design hypotheses interactively and reused by other researchers with their own checkpoints. While slightly more challenging, the codebase includes a section for users to add their own model structures while still using the interactive server code. This paper describes the system’s architecture, interface, and intended workflow, and discusses its role as an open-source tool. All data and models used in this paper are derived from our previous companion papers [3, 4].",
+  "authors": [
+    "Chance Gammill",
+    "Lakshman Tamil"
+  ],
+  "published_date": "2026-10-28",
+  "updated_date": "2026-10-29T03:30:11Z",
+  "journal": "bioRxiv",
+  "category": "Genetics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.27.762208",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.27.762208.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Genetics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Genetics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            31
+          ]
+        ],
+        "date-time": "2026-10-31T10:31:25Z",
+        "timestamp": 1793442685954,
+        "version": "4.5.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ]
+      },
+      "group-title": "Genetics",
+      "reference-count": 15,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                28
+              ]
+            ],
+            "date-time": "2026-10-28T00:00:00Z",
+            "timestamp": 1793145600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Eugene McDermott Graduate Fellowship",
+          "award": [
+            "202204"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "202204"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>We present a lightweight, interactive server that combines two generative models, a structure-aware graph neural network (GNN) for de novo sequence design and an ESMFold-based structure predictor, into a single bidirectional design loop. The tool requires no software installation beyond a web browser, and it visualizes and quantifies both directions of the sequence-structure mapping between predicted sequences and structures. Through the same interface, an included user-accessible Kabsch alignment tool superimposes a predicted structure onto the target backbone. It reports the resulting root mean square deviation directly in the interface. Rather than a new model, this paper contributes the tool itself: an accessible, flexible, and openly sourced codebase that lowers the barrier to using and analyzing a model. This interactive server can also be used to validate design hypotheses interactively and reused by other researchers with their own checkpoints. While slightly more challenging, the codebase includes a section for users to add their own model structures while still using the interactive server code. This paper describes the system’s architecture, interface, and intended workflow, and discusses its role as an open-source tool. All data and models used in this paper are derived from our previous companion papers [3, 4].</jats:p>",
+      "DOI": "10.64898/2026.10.27.762208",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            29
+          ]
+        ],
+        "date-time": "2026-10-29T03:30:11Z",
+        "timestamp": 1793244611000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "An Interactive Bidirectional De Novo Protein Design System"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0002-6037-7371",
+          "authenticated-orcid": false,
+          "given": "Chance",
+          "family": "Gammill",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biomedical Engineering, University of Texas at Dallas, United States of America"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4523-9376",
+          "authenticated-orcid": false,
+          "given": "Lakshman",
+          "family": "Tamil",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Electrical and Computer Engineering University of Texas at Dallas, United States of America"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "issue": "1",
+          "key": "2026103102450534000_2026.10.27.762208v1.1",
+          "first-page": "2352013242",
+          "article-title": "The Protein Data Bank",
+          "volume": "28",
+          "year": "2000",
+          "journal-title": "Nucleic Acids Research"
+        },
+        {
+          "issue": "6615",
+          "key": "2026103102450534000_2026.10.27.762208v1.2",
+          "first-page": "49201356",
+          "article-title": "Robust deep learning-based protein sequence design using ProteinMPNN",
+          "volume": "378",
+          "year": "2022",
+          "journal-title": "Science"
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.3",
+          "doi-asserted-by": "crossref",
+          "unstructured": "C. Gammill and L. Tamil . De novo Protein Generating Model via Structure-Aware Graph Neural Networks. Manuscript submitted for publication, 2026.",
+          "DOI": "10.64898/2026.10.27.762190"
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.4",
+          "doi-asserted-by": "crossref",
+          "unstructured": "C. Gammill and L. Tamil . Iterative Refinement for Structural Optimization of De Novo Protein Sequences. Manuscript submitted for publication, 2026.",
+          "DOI": "10.64898/2026.10.27.762198"
+        },
+        {
+          "issue": "7873",
+          "key": "2026103102450534000_2026.10.27.762208v1.5",
+          "first-page": "5832013589",
+          "article-title": "Highly accurate protein structure prediction with AlphaFold",
+          "volume": "596",
+          "year": "2021",
+          "journal-title": "Nature"
+        },
+        {
+          "issue": "5",
+          "key": "2026103102450534000_2026.10.27.762208v1.6",
+          "first-page": "9222013923",
+          "article-title": "A solution for the best rotation to relate two sets of vectors",
+          "volume": "32",
+          "year": "1976",
+          "journal-title": "Acta Crystal-lographica Section A"
+        },
+        {
+          "issue": "2",
+          "key": "2026103102450534000_2026.10.27.762208v1.7",
+          "first-page": "2082013210",
+          "article-title": "On the orthogonal transformation used for structural comparisons",
+          "volume": "45",
+          "year": "1989",
+          "journal-title": "Acta Crystallographica Section A"
+        },
+        {
+          "issue": "6637",
+          "key": "2026103102450534000_2026.10.27.762208v1.8",
+          "first-page": "112320131130",
+          "article-title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+          "volume": "379",
+          "year": "2023",
+          "journal-title": "Science"
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.9",
+          "unstructured": "Pallets Projects. Flask: A Python micro web framework. https://flask.palletsprojects.com."
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.10",
+          "unstructured": "A. Paszke , S. Gross , F. Massa , A. Lerer , J. Bradbury , G. Chanan , et al. PyTorch: An imperative style, high-performance deep learning library. Advances in Neural Information Processing Systems (NeurIPS), 32, 2019."
+        },
+        {
+          "issue": "1",
+          "key": "2026103102450534000_2026.10.27.762208v1.11",
+          "first-page": "70201382",
+          "article-title": "UCSF ChimeraX: Structure visualization for researchers, educators, and developers",
+          "volume": "30",
+          "year": "2021",
+          "journal-title": "Protein Science"
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2016239118"
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.13",
+          "unstructured": "Schrödinger, LLC. The PyMOL Molecular Graphics System, Version 2.x. https://pymol.org."
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.14",
+          "unstructured": "Three.js contributors. Three.js: JavaScript 3D library. https://threejs.org."
+        },
+        {
+          "key": "2026103102450534000_2026.10.27.762208v1.15",
+          "doi-asserted-by": "crossref",
+          "unstructured": "T. Wolf , L. Debut , V. Sanh , J. Chaumond , C. Delangue , A. Moi , et al. Transformers: State-of-the-art natural language processing. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations, pages38201345, 2020.",
+          "DOI": "10.18653/v1/2020.emnlp-demos.6"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.10.27.762208",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            31
+          ]
+        ],
+        "date-time": "2026-10-31T09:45:14Z",
+        "timestamp": 1793439914000
+      },
+      "score": 53.796253,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.10.27.762208"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ]
+      },
+      "references-count": 15,
+      "URL": "https://doi.org/10.64898/2026.10.27.762208",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

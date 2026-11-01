@@ -1,0 +1,140 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.28.762643",
+  "title": "Efficient biological design via genomic in-context learning",
+  "doi": "10.64898/2026.10.28.762643",
+  "abstract": "In-context learning (ICL), the ability to perform new tasks from a few examples supplied in a prompt, is a defining emergent capability of large language models. Here, we show that ICL emerges in the genome language model Evo 2 and enables biological design. With as few as four examples in the prompt and no additional training, Evo 2 generates realistic metal-binding proteins, de novo antibodies, protein-RNA systems, and entire bacteriophage genomes. For ΦX174-like bacteriophage design, ICL surpasses previously fine-tuned models on computational measures of design quality and diversity. Beyond ΦX174, conditioning the model with different phage prompts enables us to efficiently design MS2 and M13 genomes in silico without fine-tuning. Iteratively updating the prompt with newly generated phage genomes, which we refer to as genomic chain-of-thought, further improves the diversity of designs while maintaining quality metrics. Paired with an inference engine that accelerates generation up to 35-fold and extends practicable context to a megabase, these results establish ICL as a versatile and efficient paradigm for biological sequence design.",
+  "authors": [
+    "Brixi G",
+    "Hao YA",
+    "Nori D",
+    "Merchant A",
+    "Widatalla T",
+    "King S",
+    "Shalvarjian K",
+    "Park D",
+    "Hie B"
+  ],
+  "published_date": "2026-10-29",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762643",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762643.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1353369",
+    "raw_record": {
+      "id": "PPR1353369",
+      "source": "PPR",
+      "doi": "10.64898/2026.10.28.762643",
+      "title": "Efficient biological design via genomic in-context learning",
+      "authorString": "Brixi G, Hao YA, Nori D, Merchant A, Widatalla T, King S, Shalvarjian K, Park D, Hie B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Brixi G",
+            "lastName": "Brixi",
+            "firstName": "Garyk",
+            "initials": "G"
+          },
+          {
+            "fullName": "Hao YA",
+            "lastName": "Hao",
+            "firstName": "Yukun Alex",
+            "initials": "YA"
+          },
+          {
+            "fullName": "Nori D",
+            "lastName": "Nori",
+            "firstName": "Divya",
+            "initials": "D"
+          },
+          {
+            "fullName": "Merchant A",
+            "lastName": "Merchant",
+            "firstName": "Aditi",
+            "initials": "A"
+          },
+          {
+            "fullName": "Widatalla T",
+            "lastName": "Widatalla",
+            "firstName": "Talal",
+            "initials": "T"
+          },
+          {
+            "fullName": "King S",
+            "lastName": "King",
+            "firstName": "Samuel",
+            "initials": "S"
+          },
+          {
+            "fullName": "Shalvarjian K",
+            "lastName": "Shalvarjian",
+            "firstName": "Katie",
+            "initials": "K"
+          },
+          {
+            "fullName": "Park D",
+            "lastName": "Park",
+            "firstName": "Dan",
+            "initials": "D"
+          },
+          {
+            "fullName": "Hie B",
+            "lastName": "Hie",
+            "firstName": "Brian",
+            "initials": "B"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "In-context learning (ICL), the ability to perform new tasks from a few examples supplied in a prompt, is a defining emergent capability of large language models. Here, we show that ICL emerges in the genome language model Evo 2 and enables biological design. With as few as four examples in the prompt and no additional training, Evo 2 generates realistic metal-binding proteins, de novo antibodies, protein-RNA systems, and entire bacteriophage genomes. For ΦX174-like bacteriophage design, ICL surpasses previously fine-tuned models on computational measures of design quality and diversity. Beyond ΦX174, conditioning the model with different phage prompts enables us to efficiently design MS2 and M13 genomes in silico without fine-tuning. Iteratively updating the prompt with newly generated phage genomes, which we refer to as genomic chain-of-thought, further improves the diversity of designs while maintaining quality metrics. Paired with an inference engine that accelerates generation up to 35-fold and extends practicable context to a megabase, these results establish ICL as a versatile and efficient paradigm for biological sequence design.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.10.28.762643"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-30",
+      "firstPublicationDate": "2026-10-29",
+      "firstIndexDate": "2026-10-30",
+      "hasEvaluations": "N"
+    }
+  }
+}

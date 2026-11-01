@@ -1,0 +1,123 @@
+{
+  "identity": {
+    "pmid": "42961747",
+    "doi": "10.1007/978-1-0716-5583-2_13",
+    "title": "RNA Tertiary Structure Prediction and Analysis Using NuFold and the NuFold Database."
+  },
+  "content": {
+    "abstract": "Accurate prediction of RNA tertiary structure is critical for understanding the functions of diverse non-coding RNAs, yet experimental structure determination remains challenging and resource intensive. Inspired by advances in deep learning for protein structure prediction, NuFold was developed as an end-to-end framework that predicts all-atom RNA tertiary structures directly from sequence. NuFold integrates evolutionary information from multiple sequence alignments and predicted secondary structure features to construct 3D coordinates of RNA. To maximize accessibility, NuFold is available as open-source software, supported by a Google Colab notebook for browser-based prediction and NuFold DB, a large-scale repository of precomputed RNA structures. This chapter provides a practical guide to using these resources, enabling researchers to generate and interpret RNA structural models without extensive computational resources, and thereby facilitating structural and functional studies in RNA biology.",
+    "keywords": [
+      "AlphaFold2",
+      "Deep learning",
+      "Google Colab notebook",
+      "Multiple sequence alignment",
+      "NuFold",
+      "NuFold DB",
+      "Open-source software",
+      "RNA secondary structure",
+      "RNA structure prediction",
+      "pLDDT confidence score"
+    ],
+    "mesh_terms": [
+      "*Software",
+      "*RNA/chemistry/genetics",
+      "*Nucleic Acid Conformation",
+      "*Computational Biology/methods",
+      "Models, Molecular",
+      "Sequence Alignment"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Boyuan",
+        "Kagaya, Yuki",
+        "Platt, David",
+        "Kihara, Daisuke"
+      ],
+      "short_names": [
+        "Liu B",
+        "Kagaya Y",
+        "Platt D",
+        "Kihara D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Computer Science, Purdue University, West Lafayette, IN, USA.",
+        "Department of Biological Sciences, Purdue University, West Lafayette, IN, USA.",
+        "Department of Chemical and Biological Engineering, University of Colorado, Boulder, CO, USA.",
+        "Department of Computer Science, Purdue University, West Lafayette, IN, USA. dkihara@purdue.edu.",
+        "Department of Biological Sciences, Purdue University, West Lafayette, IN, USA. dkihara@purdue.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Boyuan",
+        "short_name": "Liu B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Purdue University, West Lafayette, IN, USA."
+        ]
+      },
+      {
+        "full_name": "Kagaya, Yuki",
+        "short_name": "Kagaya Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Purdue University, West Lafayette, IN, USA."
+        ]
+      },
+      {
+        "full_name": "Platt, David",
+        "short_name": "Platt D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biological Engineering, University of Colorado, Boulder, CO, USA."
+        ]
+      },
+      {
+        "full_name": "Kihara, Daisuke",
+        "short_name": "Kihara D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Purdue University, West Lafayette, IN, USA. dkihara@purdue.edu.",
+          "Department of Biological Sciences, Purdue University, West Lafayette, IN, USA. dkihara@purdue.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Methods in molecular biology (Clifton, N.J.)"
+    ],
+    "journal_abbrev": [
+      "Methods Mol Biol"
+    ],
+    "pub_date": "2027",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 17:43",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42961747"
+    ],
+    "review": [
+      "42961747"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

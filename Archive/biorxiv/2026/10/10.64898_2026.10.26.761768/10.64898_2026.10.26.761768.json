@@ -1,0 +1,140 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.26.761768",
+  "title": "PHENOMS: Open-Source Software for Rust-Accelerated Hydrogen-Bond Analysis in Molecular Dynamics Simulations",
+  "doi": "10.64898/2026.10.26.761768",
+  "abstract": "Hydrogen-deuterium exchange mass spectrometry (HDX-MS) provides powerful insight into protein structure and dynamics, but interpretation of protection patterns at atomic resolution often requires complementary computational modeling. We present PHENOMS, an open-source Python package that integrates molecular dynamics trajectories with HDX-MS data to analyze backbone hydrogen-bond networks by tracking how individual hydrogen bonds and residue-residue contacts form, break, and reorganize throughout the simulations. This residue-level analysis can reveal local structural changes that may be missed by conventional global trajectory metrics. PHENOMS employs a multithreaded, Rust-accelerated computational engine that achieved an average 16-fold speedup (up to 100-fold) over widely used Python-based MD analysis packages in our benchmarks, while retaining individual hydrogen-bond resolution in every trajectory frame. We demonstrate PHENOMS through multiple retrospective case studies using published and in-house datasets, showing that it can recapitulate HDX-MS protection patterns, identify key residues that drive coordinated structural changes, and benchmark the computational efficiency of the approach. With automated quality-control workflows, PHENOMS provides a framework for integrating hydrogen-bond analysis with HDX-MS data or serves as a standalone, high-throughput tool for analyzing MD trajectories for broader applications in protein engineering, drug discovery, and structural biology.",
+  "authors": [
+    "Novy B",
+    "Lin S",
+    "Dey R",
+    "Temple B",
+    "Hajicek N",
+    "Petrotchenko EV",
+    "Borchers CH",
+    "Sondek J",
+    "Popov KI"
+  ],
+  "published_date": "2026-10-30",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761768",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761768.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1354124",
+    "raw_record": {
+      "id": "PPR1354124",
+      "source": "PPR",
+      "doi": "10.64898/2026.10.26.761768",
+      "title": "PHENOMS: Open-Source Software for Rust-Accelerated Hydrogen-Bond Analysis in Molecular Dynamics Simulations",
+      "authorString": "Novy B, Lin S, Dey R, Temple B, Hajicek N, Petrotchenko EV, Borchers CH, Sondek J, Popov KI.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Novy B",
+            "lastName": "Novy",
+            "firstName": "Brandon",
+            "initials": "B"
+          },
+          {
+            "fullName": "Lin S",
+            "lastName": "Lin",
+            "firstName": "Shu-Hang",
+            "initials": "S"
+          },
+          {
+            "fullName": "Dey R",
+            "lastName": "Dey",
+            "firstName": "Rishabh",
+            "initials": "R"
+          },
+          {
+            "fullName": "Temple B",
+            "lastName": "Temple",
+            "firstName": "Brenda",
+            "initials": "B"
+          },
+          {
+            "fullName": "Hajicek N",
+            "lastName": "Hajicek",
+            "firstName": "Nicole",
+            "initials": "N"
+          },
+          {
+            "fullName": "Petrotchenko EV",
+            "lastName": "Petrotchenko",
+            "firstName": "Evgeniy",
+            "initials": "EV"
+          },
+          {
+            "fullName": "Borchers CH",
+            "lastName": "Borchers",
+            "firstName": "Christoph",
+            "initials": "CH"
+          },
+          {
+            "fullName": "Sondek J",
+            "lastName": "Sondek",
+            "firstName": "John",
+            "initials": "J"
+          },
+          {
+            "fullName": "Popov KI",
+            "lastName": "Popov",
+            "firstName": "Konstantin",
+            "initials": "KI"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Hydrogen-deuterium exchange mass spectrometry (HDX-MS) provides powerful insight into protein structure and dynamics, but interpretation of protection patterns at atomic resolution often requires complementary computational modeling. We present PHENOMS, an open-source Python package that integrates molecular dynamics trajectories with HDX-MS data to analyze backbone hydrogen-bond networks by tracking how individual hydrogen bonds and residue-residue contacts form, break, and reorganize throughout the simulations. This residue-level analysis can reveal local structural changes that may be missed by conventional global trajectory metrics. PHENOMS employs a multithreaded, Rust-accelerated computational engine that achieved an average 16-fold speedup (up to 100-fold) over widely used Python-based MD analysis packages in our benchmarks, while retaining individual hydrogen-bond resolution in every trajectory frame. We demonstrate PHENOMS through multiple retrospective case studies using published and in-house datasets, showing that it can recapitulate HDX-MS protection patterns, identify key residues that drive coordinated structural changes, and benchmark the computational efficiency of the approach. With automated quality-control workflows, PHENOMS provides a framework for integrating hydrogen-bond analysis with HDX-MS data or serves as a standalone, high-throughput tool for analyzing MD trajectories for broader applications in protein engineering, drug discovery, and structural biology.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.10.26.761768"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-31",
+      "firstPublicationDate": "2026-10-30",
+      "firstIndexDate": "2026-10-31",
+      "hasEvaluations": "N"
+    }
+  }
+}

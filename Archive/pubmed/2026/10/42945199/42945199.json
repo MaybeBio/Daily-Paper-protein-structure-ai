@@ -1,0 +1,206 @@
+{
+  "identity": {
+    "pmid": "42945199",
+    "doi": "10.1371/journal.pcbi.1014879",
+    "title": "Evolutionary and dynamic constraints converge on a conserved coupling sector in thermally adapted GH1 beta-glucosidases."
+  },
+  "content": {
+    "abstract": "How protein sequences evolve to maintain functional conformational dynamics under thermal stress remains an important question in molecular evolution. Thermophilic enzymes are often considered to achieve stability primarily through enhanced structural rigidity, yet thermal adaptation may also involve the preservation or reorganization of correlated motions across the protein scaffold. Here, we compared three glycoside hydrolase family 1 beta-glucosidases-BsBgl1A, 9UPT, and LQBG8-that share a conserved (beta/alpha)8 TIM-barrel fold but display distinct optimal temperatures of approximately 45, 65, and 70  degrees C, respectively. By integrating comparative structural analysis, three independent 1 mus molecular dynamics simulations at 300, 325, and 350 K, neural relational inference of residue-level dynamic coupling, and family-level coevolutionary analysis, we identified distinct dynamic strategies associated with their thermal phenotypes. All three enzymes retained their global compactness and principal secondary-structure framework across the simulated temperatures, indicating that differences in RMSD and residue flexibility did not reflect large-scale unfolding. BsBgl1A showed the strongest temperature sensitivity, with increased structural deviation and residue mobility at 350 K. Its inferred interaction network exhibited a non-monotonic response, characterized by pronounced overcoupling at 325 K followed by reduced connectivity at 350 K. In contrast, 9UPT maintained relatively restrained residue dynamics and a highly reproducible coupling topology across temperatures. LQBG8 combined substantial local conformational flexibility with persistent long-range coupling and retained the highest directed network density at 350 K. Across the three enzymes, the betaalpha5-betaalpha7 region repeatedly emerged as a shared structural and dynamic center. Coevolutionary couplings were also enriched in TIM-barrel-associated regions that spatially converged on this sector. These findings indicate that thermal adaptation in GH1 beta-glucosidases is not adequately explained by uniform structural rigidification. Instead, enzymes with the same conserved fold may adopt distinct organizations of correlated motion, while greater thermal adaptation is associated with the persistence or reorganization of a betaalpha5-betaalpha7-centered dynamic coupling pattern under elevated temperature. The correspondence between dynamic coupling and coevolutionary enrichment is consistent with long-term evolutionary constraint on this structural sector, although it does not establish direct selection on the network as an independent functional unit. Our results therefore provide a testable framework in which thermostability reflects a balance among local stabilization, regional flexibility, and the resilience of higher-order dynamic organization.",
+    "keywords": [],
+    "mesh_terms": [
+      "Molecular Dynamics Simulation",
+      "*Evolution, Molecular",
+      "*beta-Glucosidase/chemistry/genetics/metabolism",
+      "Protein Conformation",
+      "Temperature",
+      "Enzyme Stability",
+      "*Cellulases/chemistry/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zheng, Li-Ting",
+        "Li, Yi",
+        "He, Xian",
+        "Yang, Lian-Tao",
+        "Zhao, De-Rui",
+        "Liu, Meng-Ting",
+        "Sang, Peng",
+        "Yang, Li-Quan"
+      ],
+      "short_names": [
+        "Zheng LT",
+        "Li Y",
+        "He X",
+        "Yang LT",
+        "Zhao DR",
+        "Liu MT",
+        "Sang P",
+        "Yang LQ"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-3867-5156"
+      ],
+      "affiliations": [
+        "College of Pharmacy, Dali University, Dali, China.",
+        "College of Agriculture and Biological Science, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+        "College of Mathematics and Computer Science, Dali University, Dali, China.",
+        "College of Agriculture and Biological Science, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+        "College of Mathematics and Computer Science, Dali University, Dali, China.",
+        "College of Agriculture and Biological Science, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+        "College of Pharmacy, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+        "College of Agriculture and Biological Science, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+        "College of Agriculture and Biological Science, Dali University, Dali, China.",
+        "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+        "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zheng, Li-Ting",
+        "short_name": "Zheng LT",
+        "identifiers": [
+          "0009-0001-3867-5156"
+        ],
+        "affiliations": [
+          "College of Pharmacy, Dali University, Dali, China.",
+          "College of Agriculture and Biological Science, Dali University, Dali, China.",
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yi",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China.",
+          "College of Mathematics and Computer Science, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "He, Xian",
+        "short_name": "He X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Agriculture and Biological Science, Dali University, Dali, China.",
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Lian-Tao",
+        "short_name": "Yang LT",
+        "identifiers": [],
+        "affiliations": [
+          "College of Mathematics and Computer Science, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, De-Rui",
+        "short_name": "Zhao DR",
+        "identifiers": [],
+        "affiliations": [
+          "College of Agriculture and Biological Science, Dali University, Dali, China.",
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Meng-Ting",
+        "short_name": "Liu MT",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmacy, Dali University, Dali, China.",
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "Sang, Peng",
+        "short_name": "Sang P",
+        "identifiers": [],
+        "affiliations": [
+          "College of Agriculture and Biological Science, Dali University, Dali, China.",
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Li-Quan",
+        "short_name": "Yang LQ",
+        "identifiers": [],
+        "affiliations": [
+          "College of Agriculture and Biological Science, Dali University, Dali, China.",
+          "Key Laboratory of Bioinformatics and Computational Biology, Department of Education of Yunnan Province, Dali University, Dali, China.",
+          "Co-Innovation Center for Cangshan Mountain and Erhai Lake Integrated Protection and Green Development of Yunnan Province, Dali University, Dali, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Oct",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 17:30",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42945199"
+    ],
+    "review": [
+      "42945199"
+    ],
+    "pmc": [
+      "13712516"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014879",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42945199/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

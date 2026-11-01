@@ -1,0 +1,151 @@
+{
+  "identity": {
+    "pmid": "42957427",
+    "doi": "10.1080/19420862.2026.2753234",
+    "title": "SprintX: mitigating data scarcity in antibody design via synthetic structural prior knowledge dataset."
+  },
+  "content": {
+    "abstract": "Structure-based artificial intelligence (AI)-driven antibody design is increasingly important for therapeutic development, yet progress has been hindered by the scarcity of high-quality antibody-antigen complex structures for model training. To alleviate this bottleneck, we introduce SprintX (Structural Prior for Antibody-Antigen CompleXes), a large-scale AlphaFold3-derived synthetic dataset designed to provide structural prior knowledge for antibody-antigen modeling. Unlike conventional docking-based synthesis pipelines, SprintX uses AlphaFold3 to generate antigen-conditioned candidate complex-structure predictions from sampled antibody sequences paired with selected antigens, without imposing predefined binding-site or pose constraints. Candidate structures were ranked to select one representative structure per antibody-antigen pair before terminal trimming and multistage quality control. To improve reliability and learning stability, we applied a multi-stage quality-control pipeline integrating global confidence metrics, stereochemical validation, and interface-level contact analysis. SprintX recapitulated key geometric characteristics and physicochemical regularities of experimentally resolved antibody-antigen complexes while filtering out structurally unstable or implausible synthetic outputs. Across downstream tasks including antibody generation, computational binding-affinity prediction, and binding-interface prediction, models pretrained with SprintX showed meaningful improvements in structural plausibility and competitive performance on computational binding-affinity and binding-interface prediction benchmarks. These results support SprintX not as a substitute for experimentally resolved complexes, but as a complementary source of structural prior knowledge for structure-aware antibody modeling. Finally, we release SprintX as an openly accessible resource to facilitate data-efficient learning for AI-driven antibody design.",
+    "keywords": [
+      "Synthetic structural dataset",
+      "antibody-antigen complexes",
+      "dataset for structure-based generative models",
+      "interface annotations",
+      "structural prior data"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Artificial Intelligence",
+      "*Antigen-Antibody Complex/chemistry/immunology",
+      "*Antibodies/chemistry",
+      "*Drug Design"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Heo, Ryong",
+        "Lee, Dahyeon",
+        "Jung, Jaeho",
+        "Kim, Byung Ju",
+        "Park, Chihyun"
+      ],
+      "short_names": [
+        "Heo R",
+        "Lee D",
+        "Jung J",
+        "Kim BJ",
+        "Park C"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-8891-9068",
+        "ORCID: 0009-0002-1041-7232",
+        "ORCID: 0009-0006-6539-7979",
+        "ORCID: 0000-0003-4995-2312"
+      ],
+      "affiliations": [
+        "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea.",
+        "UBLBio Corporation, Suwon, Republic of Korea.",
+        "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea.",
+        "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea.",
+        "UBLBio Corporation, Suwon, Republic of Korea.",
+        "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea.",
+        "Department of Computer Science and Engineering, Kangwon National University, Chuncheon, Republic of Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Heo, Ryong",
+        "short_name": "Heo R",
+        "identifiers": [
+          "0009-0008-8891-9068"
+        ],
+        "affiliations": [
+          "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea.",
+          "UBLBio Corporation, Suwon, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Lee, Dahyeon",
+        "short_name": "Lee D",
+        "identifiers": [
+          "0009-0002-1041-7232"
+        ],
+        "affiliations": [
+          "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Jung, Jaeho",
+        "short_name": "Jung J",
+        "identifiers": [
+          "0009-0006-6539-7979"
+        ],
+        "affiliations": [
+          "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Kim, Byung Ju",
+        "short_name": "Kim BJ",
+        "identifiers": [],
+        "affiliations": [
+          "UBLBio Corporation, Suwon, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Park, Chihyun",
+        "short_name": "Park C",
+        "identifiers": [
+          "0000-0003-4995-2312"
+        ],
+        "affiliations": [
+          "Department of Data Science, Kangwon National University, Chuncheon, Republic of Korea.",
+          "Department of Computer Science and Engineering, Kangwon National University, Chuncheon, Republic of Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "mAbs"
+    ],
+    "journal_abbrev": [
+      "MAbs"
+    ],
+    "pub_date": "2026 Dec 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/29 23:28",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42957427"
+    ],
+    "review": [
+      "42957427"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.tandfonline.com/doi/10.1080/19420862.2026.2753234?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.29.762748",
+  "title": "Protein co-scientist aided simulations of the structural and functional impact of O-GlcNAc Transferase TPR domain deletions and amino acid substitutions associated with X-Linked Intellectual Disability",
+  "doi": "10.64898/2026.10.29.762748",
+  "abstract": "O-GlcNAc transferase (OGT) is an essential glycosyltransferase that regulates cellular processes through the addition of O-linked β-N-acetyglucosamine (O-GlcNAc) to target proteins. Substrate recognition and protein-protein interactions are mediated by the tetratricopeptide repeat (TPR) domain, yet the contributions of individual TPR repeats to structural stability and function remain poorly understood. Here, we employed an integrated computational framework combining an AI protein co-scientist, Speak to a Protein, which incorporates Boltz-2 for structure prediction and rDock for ligand binding evaluation, with external tools including AlphaFold3 for more advanced structure prediction and the HDOCK server for protein-protein docking. This framework was used to investigate how deletions of TPR domains and disease-associated amino acid substitutions within the TPR domain affect OGT structure and function. Five synthetic truncation OGT isoforms, thirteen single-TPR deletion variants, and five X-linked intellectual disability (XLID)-associated amino acid substitutions were modeled and aligned to wild-type OGT for comparison. Structural perturbations were quantified using backbone root mean square deviation (RMSD), while functional effects were assessed through docking analyses with UDP-GlcNAc, Host Cell Factor 1 (HCF1), and Tet methylcytosine dioxygenase 1 (TET1). Variation in TPR length altered global protein structure and induced long-range conformational changes within the catalytic domain despite no sequence modifications in that region. Single TPR deletions showed that individual repeats contribute unequally to structural stability, with deletions in mid‑to‑late TPR domains producing the largest structural disruptions. Disease-associated amino acid substitutions also generated conformational changes and reduced predicted ligand binding, consistent with known reductions in enzymatic activity in XLID. Protein-protein docking analyses demonstrated substrate-specific effects, as domain deletion and amino acid substitution variants of OGT had different interactions with TET1 and HCF1. Collectively, these findings identify the TPR domain as a regulatory domain that governs structure, ligand recognition, and protein interactions. More broadly, this work demonstrates how the integration of a protein co-scientist with protein structure modeling tools can be used to predict the structural and functional consequences of domain deletions or natural amino acid variants.",
+  "authors": [
+    "Barth S",
+    "Bechard A",
+    "Kraft A",
+    "Yip C",
+    "Aboagye C",
+    "Fehl C",
+    "Siwo GH"
+  ],
+  "published_date": "2026-10-30",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.29.762748",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.29.762748.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1354267",
+    "raw_record": {
+      "id": "PPR1354267",
+      "source": "PPR",
+      "doi": "10.64898/2026.10.29.762748",
+      "title": "Protein co-scientist aided simulations of the structural and functional impact of O-GlcNAc Transferase TPR domain deletions and amino acid substitutions associated with X-Linked Intellectual Disability",
+      "authorString": "Barth S, Bechard A, Kraft A, Yip C, Aboagye C, Fehl C, Siwo GH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Barth S",
+            "lastName": "Barth",
+            "firstName": "Sonja",
+            "initials": "S"
+          },
+          {
+            "fullName": "Bechard A",
+            "lastName": "Bechard",
+            "firstName": "Allison",
+            "initials": "A"
+          },
+          {
+            "fullName": "Kraft A",
+            "lastName": "Kraft",
+            "firstName": "Amelia",
+            "initials": "A"
+          },
+          {
+            "fullName": "Yip C",
+            "lastName": "Yip",
+            "firstName": "Chakkai",
+            "initials": "C"
+          },
+          {
+            "fullName": "Aboagye C",
+            "lastName": "Aboagye",
+            "firstName": "Caleb",
+            "initials": "C"
+          },
+          {
+            "fullName": "Fehl C",
+            "lastName": "Fehl",
+            "firstName": "Charlie",
+            "initials": "C"
+          },
+          {
+            "fullName": "Siwo GH",
+            "lastName": "Siwo",
+            "firstName": "Geoffrey Henry",
+            "initials": "GH"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "O-GlcNAc transferase (OGT) is an essential glycosyltransferase that regulates cellular processes through the addition of O-linked β-N-acetyglucosamine (O-GlcNAc) to target proteins. Substrate recognition and protein-protein interactions are mediated by the tetratricopeptide repeat (TPR) domain, yet the contributions of individual TPR repeats to structural stability and function remain poorly understood. Here, we employed an integrated computational framework combining an AI protein co-scientist, Speak to a Protein, which incorporates Boltz-2 for structure prediction and rDock for ligand binding evaluation, with external tools including AlphaFold3 for more advanced structure prediction and the HDOCK server for protein-protein docking. This framework was used to investigate how deletions of TPR domains and disease-associated amino acid substitutions within the TPR domain affect OGT structure and function. Five synthetic truncation OGT isoforms, thirteen single-TPR deletion variants, and five X-linked intellectual disability (XLID)-associated amino acid substitutions were modeled and aligned to wild-type OGT for comparison. Structural perturbations were quantified using backbone root mean square deviation (RMSD), while functional effects were assessed through docking analyses with UDP-GlcNAc, Host Cell Factor 1 (HCF1), and Tet methylcytosine dioxygenase 1 (TET1). Variation in TPR length altered global protein structure and induced long-range conformational changes within the catalytic domain despite no sequence modifications in that region. Single TPR deletions showed that individual repeats contribute unequally to structural stability, with deletions in mid‑to‑late TPR domains producing the largest structural disruptions. Disease-associated amino acid substitutions also generated conformational changes and reduced predicted ligand binding, consistent with known reductions in enzymatic activity in XLID. Protein-protein docking analyses demonstrated substrate-specific effects, as domain deletion and amino acid substitution variants of OGT had different interactions with TET1 and HCF1. Collectively, these findings identify the TPR domain as a regulatory domain that governs structure, ligand recognition, and protein interactions. More broadly, this work demonstrates how the integration of a protein co-scientist with protein structure modeling tools can be used to predict the structural and functional consequences of domain deletions or natural amino acid variants.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.10.29.762748"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-31",
+      "firstPublicationDate": "2026-10-30",
+      "firstIndexDate": "2026-10-31",
+      "hasEvaluations": "N"
+    }
+  }
+}

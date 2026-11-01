@@ -1,0 +1,568 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.20.760553",
+  "title": "Building from the ground up: augmentation strategies to improve protein language model performance on protein sets",
+  "doi": "10.64898/2026.10.20.760553",
+  "abstract": "An important underlying requirement for deep learning models is the availability of large datasets, however, in sciences such as chemistry and biology, generating experimental data of sufficient size represents a significant bottleneck. In this work, we probed the extent and nature of limited input data, characterize how several protein language models (pLMs) learned on suboptimal datasets, and investigated augmentation approaches to improve predictive model performance. We found that narrowing the distribution of protein-protein complexes in a limited dataset permits an order-ofmagnitude decrease in training dataset size, if a model is only expected to generalize to in-distribution data. Similar results were found in active learning (AL), where both inand out-of-distribution Matthews Correlation Coefficient (MCC) showed a small but consistent increase upon augmentation of the training set with complexes produced by ESM-3, a generative pLM.",
+  "authors": [
+    "Emily Stump",
+    "Hayden Dennison",
+    "Pietro Strobbia",
+    "George Stan",
+    "Ruxandra I. Dima"
+  ],
+  "published_date": "2026-10-25",
+  "updated_date": "2026-10-26T03:55:11Z",
+  "journal": "bioRxiv",
+  "category": "Biophysics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.20.760553",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.20.760553.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Biophysics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Biophysics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ],
+        "date-time": "2026-10-28T17:37:38Z",
+        "timestamp": 1793209058311,
+        "version": "4.5.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            25
+          ]
+        ]
+      },
+      "group-title": "Biophysics",
+      "reference-count": 39,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                25
+              ]
+            ],
+            "date-time": "2026-10-25T00:00:00Z",
+            "timestamp": 1792886400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "U.S. National Science Foundation",
+          "award": [
+            "MCB-2527485"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MCB-2527485"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/021nxhr62",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "U.S. National Science Foundation",
+          "award": [
+            "MCB-2136816"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MCB-2136816"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/021nxhr62",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "award": [
+            "R01EB035594"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01EB035594"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01cwqze88",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            25
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>An important underlying requirement for deep learning models is the availability of large datasets, however, in sciences such as chemistry and biology, generating experimental data of sufficient size represents a significant bottleneck. In this work, we probed the extent and nature of limited input data, characterize how several protein language models (pLMs) learned on suboptimal datasets, and investigated augmentation approaches to improve predictive model performance. We found that narrowing the distribution of protein-protein complexes in a limited dataset permits an order-ofmagnitude decrease in training dataset size, if a model is only expected to generalize to in-distribution data. Similar results were found in active learning (AL), where both inand out-of-distribution Matthews Correlation Coefficient (MCC) showed a small but consistent increase upon augmentation of the training set with complexes produced by ESM-3, a generative pLM.</jats:p>",
+      "DOI": "10.64898/2026.10.20.760553",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            26
+          ]
+        ],
+        "date-time": "2026-10-26T03:55:11Z",
+        "timestamp": 1792986911000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Building from the ground up: augmentation strategies to improve protein language model performance on protein sets"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Emily",
+          "family": "Stump",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Chemistry, University of Cincinnati, 45221 Cincinnati, Ohio, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hayden",
+          "family": "Dennison",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemistry, University of Cincinnati, 45221 Cincinnati, Ohio, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pietro",
+          "family": "Strobbia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemistry, University of Cincinnati, 45221 Cincinnati, Ohio, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1880-4173",
+          "authenticated-orcid": false,
+          "given": "George",
+          "family": "Stan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemistry, University of Cincinnati, 45221 Cincinnati, Ohio, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6105-7287",
+          "authenticated-orcid": false,
+          "given": "Ruxandra I.",
+          "family": "Dima",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemistry, University of Cincinnati, 45221 Cincinnati, Ohio, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.1",
+          "unstructured": "Kaplan, J. ; McCandlish, S. ; Henighan, T. ; Brown, T. B. ; Chess, B. ; Child, R. ; Gray, S. ; Radford, A. ; Wu, J. ; Amodei, D . Scaling laws for neural language models. arXiv preprint arXiv:2001.083612020,"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.2",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Devlin, J. ; Chang, M.-W. ; Lee, K. ; Toutanova, K . Bert: Pre-training of deep bidirectional transformers for language understanding. Proceedings of the 2019 conference of the North American chapter of the association for computational linguistics: human language technologies, volume 1 (long and short papers). 2019; pp 4171–4186.",
+          "DOI": "10.18653/v1/N19-1423"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1039/c7sc02664a"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.4",
+          "unstructured": "Vaswani, A. ; Shazeer, N. ; Parmar, N. ; Uszkoreit, J. ; Jones, L. ; Gomez, A. N. ; Kaiser, L. ; Polosukhin, I. Attention is all you need. NeurIPS 2017, 30."
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.5",
+          "first-page": "1",
+          "article-title": "A survey of deep active learning",
+          "volume": "54",
+          "year": "2021",
+          "journal-title": "ACM computing surveys (CSUR"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.6",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Xia, Y. ; Mukherjee, S. ; Xie, Z. ; Wu, J. ; Li, X. ; Aponte, R. ; Lyu, H. ; Barrow, J. ; Chen, H. ; Dernoncourt, F .; others From selection to generation: A survey of llmbased active learning. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025; pp 14552–14569.",
+          "DOI": "10.18653/v1/2025.acl-long.708"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.7",
+          "doi-asserted-by": "crossref",
+          "first-page": "2366",
+          "DOI": "10.1039/D6DD00081A",
+          "article-title": "A critical examination of active learning workflows in materials science",
+          "volume": "5",
+          "year": "2026",
+          "journal-title": "Digit Discov"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.8",
+          "doi-asserted-by": "crossref",
+          "first-page": "13681",
+          "DOI": "10.1021/acs.chemrev.4c00572",
+          "article-title": "; others Data generation for machine learning interatomic potentials and beyond",
+          "volume": "124",
+          "year": "2024",
+          "journal-title": "Chem. Rev"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.9",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Smith, J. S. ; Nebgen, B. ; Lubbers, N. ; Isayev, O. ; Roitberg, A. E . Less is more: Sampling chemical space with active learning. J. Chem. Phys. 2018, 148 .",
+          "DOI": "10.1063/1.5023802"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.10",
+          "doi-asserted-by": "crossref",
+          "unstructured": "An, Y. ; Webb, M. A. ; Jacobs, W. M . Active learning of the thermodynamics-dynamics trade-off in protein condensates. Sci. Adv. 2024, 10, eadj2448.",
+          "DOI": "10.1126/sciadv.adj2448"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jpcb.3c04843"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.12",
+          "doi-asserted-by": "crossref",
+          "first-page": "5302",
+          "DOI": "10.1039/D0SC05610C",
+          "article-title": "Automatic discovery of photoisomerization mechanisms with nanosecond machine learning photodynamics simulations",
+          "volume": "12",
+          "year": "2021",
+          "journal-title": "Chem. Sci"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.13",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Chawla, N. V. ; Bowyer, K. W. ; Hall, L. O. ; Kegelmeyer, W. P. SMOTE: Synthetic Minority Over-sampling Technique. JAIR 2002, 16.",
+          "DOI": "10.1613/jair.953"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.14",
+          "doi-asserted-by": "crossref",
+          "unstructured": "He, H. ; Bai, Y. ; Garcia, E. A. ; Li, S. ADASYN: Adaptive synthetic sampling approach for imbalanced learning. 2008 IEEE International Joint Conference on Neural Networks (IEEE World Congress on Computational Intelligence). 2008; pp 1322–1328.",
+          "DOI": "10.1109/IJCNN.2008.4633969"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/S41586-021-03819-2"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ads0018"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.17",
+          "doi-asserted-by": "crossref",
+          "first-page": "134615",
+          "DOI": "10.1109/ACCESS.2025.3589503",
+          "article-title": "Synthetic Data Generation Using Large Language Models: Advances in Text and Code",
+          "volume": "13",
+          "year": "2025",
+          "journal-title": "IEEE Access"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.18",
+          "unstructured": "Li, Y. ; Bonatti, R. ; Abdali, S. ; Wagle, J. ; Koishida, K. Data Generation Using Large Language Models for Text Classification: An Empirical Case Study. 2024; https://arxiv.org/abs/2407.12813."
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.19",
+          "doi-asserted-by": "crossref",
+          "first-page": "509",
+          "DOI": "10.1038/s41597-023-02409-3",
+          "article-title": "DIPS-Plus: The enhanced database of interacting protein structures for interface prediction",
+          "volume": "10",
+          "year": "2023",
+          "journal-title": "Sci. Data"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.20",
+          "doi-asserted-by": "crossref",
+          "first-page": "5125",
+          "DOI": "10.1021/acs.jcim.6c00218",
+          "article-title": "Relating model performance to embedding distributions in molecular machine learning",
+          "volume": "66",
+          "year": "2026",
+          "journal-title": "J. Chem. Inf. Model"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.21",
+          "first-page": "2825",
+          "article-title": "Scikit-learn: Machine learning in Python",
+          "volume": "12",
+          "year": "2011",
+          "journal-title": "JMLR"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-020-2649-2"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.23",
+          "first-page": "1",
+          "article-title": "pandas: a foundational Python library for data analysis and statistics",
+          "volume": "14",
+          "year": "2011",
+          "journal-title": "Python for high performance and scientific computing"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.24",
+          "unstructured": "Paszke, A. ; Gross, S. ; Massa, F. ; Lerer, A. ; Bradbury, J. ; Chanan, G. ; Killeen, T. ; Lin, Z. ; Gimelshein, N. ; Antiga, L. ; others Pytorch: An imperative style, highperformance deep learning library. NeurIPS 2019, 32."
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-019-0686-2"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.26",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Liu, Y. ; Yuan, H. ; Cai, L. ; Ji, S . Deep learning of high-order interactions for protein interface prediction. Proceedings of the 26th ACM SIGKDD international conference on knowledge discovery & data mining. 2020; pp 679–687.",
+          "DOI": "10.1145/3394486.3403110"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.27",
+          "first-page": "1123",
+          "volume": "379",
+          "year": "2023",
+          "journal-title": "Evolutionary-scale prediction of atomic-level protein structure with a language model. Science"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-022-01432-w"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.29",
+          "first-page": "7112",
+          "article-title": "ProtTrans: toward understanding the language of life through self-supervised learning",
+          "volume": "44",
+          "year": "2021",
+          "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.30",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Wolf, T. ; Debut, L. ; Sanh, V. ; Chaumond, J. ; Delangue, C. ; Moi, A. ; Cistac, P. ; Rault, T. ; Louf, R. ; Funtowicz, M .; others Huggingface’s transformers: State-of-the-art natural language processing. arXiv preprint arXiv:1910.03771 2019,",
+          "DOI": "10.18653/v1/2020.emnlp-demos.6"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.31",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Akiba, T. ; Sano, S. ; Yanase, T. ; Ohta, T. ; Koyama, M . Optuna: A next-generation hyperparameter optimization framework. Proceedings of the 25th ACM SIGKDD international conference on knowledge discovery & data mining. 2019; pp 2623–2631.",
+          "DOI": "10.1145/3292500.3330701"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.32",
+          "doi-asserted-by": "crossref",
+          "first-page": "023005",
+          "DOI": "10.1103/PRXLife.3.023005",
+          "article-title": "Assessing the Similarity of Real Matrices with Arbitrary Shape",
+          "volume": "3",
+          "year": "2025",
+          "journal-title": "PRX Life"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.33",
+          "unstructured": "Kornblith, S. ; Norouzi, M. ; Lee, H. ; Hinton, G . Similarity of Neural Network Representations Revisited. Proceedings of the 36th International Conference on Machine Learning. 2019; pp 3519–3529."
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.34",
+          "doi-asserted-by": "crossref",
+          "first-page": "13680",
+          "DOI": "10.3390/ijms252413680",
+          "article-title": "What Can Be Learned by Knowing Only the Amino Acid Composition of Proteins?",
+          "volume": "25",
+          "year": "2024",
+          "journal-title": "Int. J. Mol. Sci."
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.20264"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.36",
+          "unstructured": "Candido, S. et al. Language Modeling Materializes a World Model of Protein Biology. 2026; https://biohub.ai/papers/esm_protein.pdf."
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.37",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Endo, Y. ; Kaneko, H . Ranking-Based Surrogate Modeling for Bayesian Optimization under Small-Data Conditions. J. Chem. Inf. Model. 2026,",
+          "DOI": "10.1021/acs.jcim.6c02115"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.38",
+          "first-page": "148",
+          "article-title": "Taking the human out of the loop: A review of Bayesian optimization",
+          "volume": "104",
+          "year": "2015",
+          "journal-title": "Proceedings of the IEEE"
+        },
+        {
+          "key": "2026102810300860000_2026.10.20.760553v1.39",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Hou, C. ; Liu, D. ; Zafar, A. ; Shen, Y . Understanding language model scaling for protein fitness prediction. Nat. Comput. Sci. 2026, 1–11.",
+          "DOI": "10.1101/2025.04.25.650688"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.10.20.760553",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ],
+        "date-time": "2026-10-28T17:30:42Z",
+        "timestamp": 1793208642000
+      },
+      "score": 52.025677,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.10.20.760553"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            25
+          ]
+        ]
+      },
+      "references-count": 39,
+      "URL": "https://doi.org/10.64898/2026.10.20.760553",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            25
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

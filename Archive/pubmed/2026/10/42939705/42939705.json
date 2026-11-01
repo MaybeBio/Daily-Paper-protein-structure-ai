@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "pmid": "42939705",
+    "doi": "10.3390/biom16101451",
+    "title": "In Silico Structural Dynamics and Downstream Bioprocess of Recombinant Human SUMO-IL-33."
+  },
+  "content": {
+    "abstract": "Interleukin-33 (IL-33) is a therapeutic target in inflammatory diseases, yet inhibitor screening is hindered by high commercial protein costs. While expressing IL-33 as a SUMO fusion protein overcomes yield limitations in Escherichia coli, whether this intact chimera can directly serve as a screening surrogate remains unresolved. Here, we combined in silico simulations with empirical bioprocess optimization to establish a high-yield pipeline for native human IL-33 production. AI-based structure predictions (AlphaFold and RoseTTAFold) revealed distinct inter-domain dynamics mediated by a flexible linker. Molecular dynamics simulations of the compact RoseTTAFold model suggested potential steric occlusion near receptor-binding interfaces, whereas AlphaFold models exhibited extended conformations, highlighting model-dependent variations that warrant further structural verification. To restore accessibility, tag cleavage was optimized using 1.0% (mol/mol) SUMO protease at 4  degrees C for 1 h, achieving near-complete digestion. Sandwich ELISA demonstrated an 87.6% molar epitope recognition recovery for cleaved IL-33 versus only 12.0% for the intact fusion, providing empirical evidence of substantial functional epitope masking by the SUMO tag. Two-step IMAC purification yielded ~19% mass recovery (~32.6% molar recovery). These findings demonstrate that tag removal is operationally essential for IL-33 functional availability in screening applications.",
+    "keywords": [
+      "3D structure",
+      "IL-33",
+      "SUMO-IL-33",
+      "receptor"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Interleukin-33/chemistry/genetics/metabolism/biosynthesis",
+      "Molecular Dynamics Simulation",
+      "*Recombinant Fusion Proteins/chemistry/genetics/metabolism",
+      "*SUMO-1 Protein/chemistry/genetics/metabolism",
+      "Escherichia coli/genetics/metabolism",
+      "Recombinant Proteins/chemistry",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Nguyen, Kim-Hung",
+        "Mai, Tan Thanh",
+        "Lam, Thua-Phong",
+        "Pham, Long-Hung Dinh",
+        "Do, Hoang-Han",
+        "Quach, Minh-Thanh",
+        "Thai, Khac-Minh",
+        "Le, Minh-Quan",
+        "Nguyen, Quoc-Thai"
+      ],
+      "short_names": [
+        "Nguyen KH",
+        "Mai TT",
+        "Lam TP",
+        "Pham LD",
+        "Do HH",
+        "Quach MT",
+        "Thai KM",
+        "Le MQ",
+        "Nguyen QT"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7313-9853",
+        "ORCID: 0000-0002-8149-9952",
+        "ORCID: 0000-0002-4081-9593",
+        "ORCID: 0000-0002-5279-9614",
+        "ORCID: 0000-0002-4571-7246",
+        "ORCID: 0000-0001-6315-2974"
+      ],
+      "affiliations": [
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "Department of Cell and Molecular Biology, Uppsala University, 75124 Uppsala, Sweden.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "Department of Chemistry, Imperial College London, London SW7 2AZ, UK.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "University of Health Sciences, Vietnam National University Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "Research Center for Discovery and Development of Healthcare Products, Vietnam National University Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+        "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Nguyen, Kim-Hung",
+        "short_name": "Nguyen KH",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Mai, Tan Thanh",
+        "short_name": "Mai TT",
+        "identifiers": [
+          "0000-0001-7313-9853"
+        ],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Lam, Thua-Phong",
+        "short_name": "Lam TP",
+        "identifiers": [
+          "0000-0002-8149-9952"
+        ],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+          "Department of Cell and Molecular Biology, Uppsala University, 75124 Uppsala, Sweden."
+        ]
+      },
+      {
+        "full_name": "Pham, Long-Hung Dinh",
+        "short_name": "Pham LD",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+          "Department of Chemistry, Imperial College London, London SW7 2AZ, UK."
+        ]
+      },
+      {
+        "full_name": "Do, Hoang-Han",
+        "short_name": "Do HH",
+        "identifiers": [
+          "0000-0002-4081-9593"
+        ],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Quach, Minh-Thanh",
+        "short_name": "Quach MT",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Thai, Khac-Minh",
+        "short_name": "Thai KM",
+        "identifiers": [
+          "0000-0002-5279-9614"
+        ],
+        "affiliations": [
+          "University of Health Sciences, Vietnam National University Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam.",
+          "Research Center for Discovery and Development of Healthcare Products, Vietnam National University Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Le, Minh-Quan",
+        "short_name": "Le MQ",
+        "identifiers": [
+          "0000-0002-4571-7246"
+        ],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      },
+      {
+        "full_name": "Nguyen, Quoc-Thai",
+        "short_name": "Nguyen QT",
+        "identifiers": [
+          "0000-0001-6315-2974"
+        ],
+        "affiliations": [
+          "School of Pharmacy, University of Medicine and Pharmacy at Ho Chi Minh City, Ho Chi Minh City 700000, Vietnam."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomolecules"
+    ],
+    "journal_abbrev": [
+      "Biomolecules"
+    ],
+    "pub_date": "2026 Oct 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:32",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42939705"
+    ],
+    "review": [
+      "42939705"
+    ],
+    "pmc": [
+      "13702225"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=biom16101451",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42939705/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.26.761958",
+  "title": "Simulating protein evolution with programmable fitness objectives derived from modern protein models",
+  "doi": "10.64898/2026.10.26.761958",
+  "abstract": "Simulation of protein sequence evolution provides a controlled way to test whether specified evolutionary mechanisms can generate the patterns observed in natural proteins. However, classical simulation largely relies on fixed substitution rules, whereas existing fitness-based simulations often define fitness using a single proxy and thus do not sufficiently capture the complex nature of constraints imposed by selection. Here, we simulate protein evolution through amino acid substitutions under programmable fitness objectives derived from individual or combined protein models, including protein language models, inverse folding models, physics-based energy functions, and alignment-based statistical models. Evaluation of simulations revealed that different fitness proxies impose distinct trade-offs between evolutionary realism and molecular plausibility, motivating the use of combined objectives to redistribute selective pressure across complementary constraints. We then show that programmable fitness objectives can encode mechanism-specific biological contexts. Incorporating oligomeric structural context recovered interface-specific evolutionary constraints in homodimeric proteins, while multi-conformation objectives better reproduced natural sequence variation in metamorphic proteins and provided interpretable estimates of how alternative native folds contribute to evolutionary constraint. Finally, we explore a differentiable extension of this framework, in which structural objectives are backpropagated through AlphaFold2 to guide sequence evolution. Under this formulation, evolved sequences showed favorable shifts in several molecular properties relative to those from discrete, stepwise mutation-selection simulations while retaining key evolutionary signatures.",
+  "authors": [
+    "Qiu K",
+    "Lupas AN",
+    "Dunin-Horkawicz S"
+  ],
+  "published_date": "2026-10-28",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761958",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.761958.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1352330",
+    "raw_record": {
+      "id": "PPR1352330",
+      "source": "PPR",
+      "doi": "10.64898/2026.10.26.761958",
+      "title": "Simulating protein evolution with programmable fitness objectives derived from modern protein models",
+      "authorString": "Qiu K, Lupas AN, Dunin-Horkawicz S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Qiu K",
+            "lastName": "Qiu",
+            "firstName": "Kaiyu",
+            "initials": "K"
+          },
+          {
+            "fullName": "Lupas AN",
+            "lastName": "Lupas",
+            "firstName": "Andrei",
+            "initials": "AN"
+          },
+          {
+            "fullName": "Dunin-Horkawicz S",
+            "lastName": "Dunin-Horkawicz",
+            "firstName": "Stanislaw",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4581-1558"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4581-1558"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Simulation of protein sequence evolution provides a controlled way to test whether specified evolutionary mechanisms can generate the patterns observed in natural proteins. However, classical simulation largely relies on fixed substitution rules, whereas existing fitness-based simulations often define fitness using a single proxy and thus do not sufficiently capture the complex nature of constraints imposed by selection. Here, we simulate protein evolution through amino acid substitutions under programmable fitness objectives derived from individual or combined protein models, including protein language models, inverse folding models, physics-based energy functions, and alignment-based statistical models. Evaluation of simulations revealed that different fitness proxies impose distinct trade-offs between evolutionary realism and molecular plausibility, motivating the use of combined objectives to redistribute selective pressure across complementary constraints. We then show that programmable fitness objectives can encode mechanism-specific biological contexts. Incorporating oligomeric structural context recovered interface-specific evolutionary constraints in homodimeric proteins, while multi-conformation objectives better reproduced natural sequence variation in metamorphic proteins and provided interpretable estimates of how alternative native folds contribute to evolutionary constraint. Finally, we explore a differentiable extension of this framework, in which structural objectives are backpropagated through AlphaFold2 to guide sequence evolution. Under this formulation, evolved sequences showed favorable shifts in several molecular properties relative to those from discrete, stepwise mutation-selection simulations while retaining key evolutionary signatures.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.10.26.761958"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-29",
+      "firstPublicationDate": "2026-10-28",
+      "firstIndexDate": "2026-10-29",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.26.760299",
+  "title": "Predicting conformational changes induced by biomolecular interactions",
+  "doi": "10.64898/2026.10.26.760299",
+  "abstract": "Biomolecular interactions trigger structural changes of protein complexes essential for cellular signaling, regulation, and drug action. Modern co-folding models can now generate detailed structures of multi-component complexes directly from sequence. However, recent evaluations reveal that they frequently fail to capture specific conformational states induced by a ligand or partner. Here, we show that explicitly modeling the structural transition from an unbound to a bound state, rather than generating the bound complex alone, better resolves these interaction-induced states. Our generative learning framework, K-Fold, transforms independently predicted unbound component priors into an assembled complex through an ultrafast diffusion bridge, operating entirely without multiple sequence alignments. By eliminating co-evolutionary dependencies, K-Fold accurately recovers non-coevolved interfaces in antibody-antigen and targeted-degrader complexes, as well as ligand-directed regulatory states in GPCRs and kinases. Furthermore, by coupling this diffusion bridge with diverse monomeric equilibrium ensembles, K-Fold provides a computationally tractable foundation for sampling complex multi-state landscapes without retraining. These results demonstrate that formulating molecular assembly as an explicit structural transition moves structure prediction beyond static geometries toward capturing biomolecular dynamics.",
+  "authors": [
+    "Bae Y",
+    "Baek J",
+    "Choi E",
+    "Choi JH",
+    "Han H",
+    "Jang H",
+    "Jeon W",
+    "Jo J",
+    "Kim D",
+    "Kim H",
+    "Kim JH",
+    "Kim JH",
+    "Kim S",
+    "Kim T",
+    "Kim Y",
+    "Lee J",
+    "Lee J",
+    "Moon S",
+    "Park M",
+    "Samuel C",
+    "Seo H",
+    "Seo J",
+    "Seo S",
+    "Shin M",
+    "Shin Y",
+    "Zhung W",
+    "Ahn S",
+    "Han D",
+    "Hwang SJ",
+    "Kim HM",
+    "Kim WY",
+    "Lee GR",
+    "Oh B"
+  ],
+  "published_date": "2026-10-28",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.760299",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.26.760299.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1352261",
+    "raw_record": {
+      "id": "PPR1352261",
+      "source": "PPR",
+      "doi": "10.64898/2026.10.26.760299",
+      "title": "Predicting conformational changes induced by biomolecular interactions",
+      "authorString": "Bae Y, Baek J, Choi E, Choi JH, Han H, Jang H, Jeon W, Jo J, Kim D, Kim H, Kim JH, Kim JH, Kim S, Kim T, Kim Y, Lee J, Lee J, Moon S, Park M, Samuel C, Seo H, Seo J, Seo S, Shin M, Shin Y, Zhung W, Ahn S, Han D, Hwang SJ, Kim HM, Kim WY, Lee GR, Oh B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bae Y",
+            "lastName": "Bae",
+            "firstName": "Yeongnam",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Baek J",
+            "lastName": "Baek",
+            "firstName": "Jinheon",
+            "initials": "J"
+          },
+          {
+            "fullName": "Choi E",
+            "lastName": "Choi",
+            "firstName": "Eugene",
+            "initials": "E"
+          },
+          {
+            "fullName": "Choi JH",
+            "lastName": "Choi",
+            "firstName": "Jeong Hun",
+            "initials": "JH"
+          },
+          {
+            "fullName": "Han H",
+            "lastName": "Han",
+            "firstName": "Hyeongyu",
+            "initials": "H"
+          },
+          {
+            "fullName": "Jang H",
+            "lastName": "Jang",
+            "firstName": "Hyosoon",
+            "initials": "H"
+          },
+          {
+            "fullName": "Jeon W",
+            "lastName": "Jeon",
+            "firstName": "Woosung",
+            "initials": "W"
+          },
+          {
+            "fullName": "Jo J",
+            "lastName": "Jo",
+            "firstName": "Jaehyeong",
+            "initials": "J"
+          },
+          {
+            "fullName": "Kim D",
+            "lastName": "Kim",
+            "firstName": "Dongki",
+            "initials": "D"
+          },
+          {
+            "fullName": "Kim H",
+            "lastName": "Kim",
+            "firstName": "Hyeongwoo",
+            "initials": "H"
+          },
+          {
+            "fullName": "Kim JH",
+            "lastName": "Kim",
+            "firstName": "Jun Hyeong",
+            "initials": "JH"
+          },
+          {
+            "fullName": "Kim JH",
+            "lastName": "Kim",
+            "firstName": "Jun Hyeong",
+            "initials": "JH"
+          },
+          {
+            "fullName": "Kim S",
+            "lastName": "Kim",
+            "firstName": "Shinwoo",
+            "initials": "S"
+          },
+          {
+            "fullName": "Kim T",
+            "lastName": "Kim",
+            "firstName": "Taewon",
+            "initials": "T"
+          },
+          {
+            "fullName": "Kim Y",
+            "lastName": "Kim",
+            "firstName": "Youngchan",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Lee J",
+            "lastName": "Lee",
+            "firstName": "Joongwon",
+            "initials": "J"
+          },
+          {
+            "fullName": "Lee J",
+            "lastName": "Lee",
+            "firstName": "Junyup",
+            "initials": "J"
+          },
+          {
+            "fullName": "Moon S",
+            "lastName": "Moon",
+            "firstName": "Seokhyun",
+            "initials": "S"
+          },
+          {
+            "fullName": "Park M",
+            "lastName": "Park",
+            "firstName": "Minha",
+            "initials": "M"
+          },
+          {
+            "fullName": "Samuel C",
+            "lastName": "Samuel",
+            "firstName": "Calvin",
+            "initials": "C"
+          },
+          {
+            "fullName": "Seo H",
+            "lastName": "Seo",
+            "firstName": "Hyunjin",
+            "initials": "H"
+          },
+          {
+            "fullName": "Seo J",
+            "lastName": "Seo",
+            "firstName": "Jisu",
+            "initials": "J"
+          },
+          {
+            "fullName": "Seo S",
+            "lastName": "Seo",
+            "firstName": "Seonghwan",
+            "initials": "S"
+          },
+          {
+            "fullName": "Shin M",
+            "lastName": "Shin",
+            "firstName": "Mingyeong",
+            "initials": "M"
+          },
+          {
+            "fullName": "Shin Y",
+            "lastName": "Shin",
+            "firstName": "Yunsu",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Zhung W",
+            "lastName": "Zhung",
+            "firstName": "Wonho",
+            "initials": "W"
+          },
+          {
+            "fullName": "Ahn S",
+            "lastName": "Ahn",
+            "firstName": "Sungsoo",
+            "initials": "S"
+          },
+          {
+            "fullName": "Han D",
+            "lastName": "Han",
+            "firstName": "Dongsu",
+            "initials": "D"
+          },
+          {
+            "fullName": "Hwang SJ",
+            "lastName": "Hwang",
+            "firstName": "Sung Ju",
+            "initials": "SJ"
+          },
+          {
+            "fullName": "Kim HM",
+            "lastName": "Kim",
+            "firstName": "Ho Min",
+            "initials": "HM"
+          },
+          {
+            "fullName": "Kim WY",
+            "lastName": "Kim",
+            "firstName": "Woo Youn",
+            "initials": "WY"
+          },
+          {
+            "fullName": "Lee GR",
+            "lastName": "Lee",
+            "firstName": "Gyu Rie",
+            "initials": "GR"
+          },
+          {
+            "fullName": "Oh B",
+            "lastName": "Oh",
+            "firstName": "Byung-Ha",
+            "initials": "B"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Biomolecular interactions trigger structural changes of protein complexes essential for cellular signaling, regulation, and drug action. Modern co-folding models can now generate detailed structures of multi-component complexes directly from sequence. However, recent evaluations reveal that they frequently fail to capture specific conformational states induced by a ligand or partner. Here, we show that explicitly modeling the structural transition from an unbound to a bound state, rather than generating the bound complex alone, better resolves these interaction-induced states. Our generative learning framework, K-Fold, transforms independently predicted unbound component priors into an assembled complex through an ultrafast diffusion bridge, operating entirely without multiple sequence alignments. By eliminating co-evolutionary dependencies, K-Fold accurately recovers non-coevolved interfaces in antibody-antigen and targeted-degrader complexes, as well as ligand-directed regulatory states in GPCRs and kinases. Furthermore, by coupling this diffusion bridge with diverse monomeric equilibrium ensembles, K-Fold provides a computationally tractable foundation for sampling complex multi-state landscapes without retraining. These results demonstrate that formulating molecular assembly as an explicit structural transition moves structure prediction beyond static geometries toward capturing biomolecular dynamics.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.10.26.760299"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-29",
+      "firstPublicationDate": "2026-10-28",
+      "firstIndexDate": "2026-10-29",
+      "hasEvaluations": "N"
+    }
+  }
+}

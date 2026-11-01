@@ -1,0 +1,247 @@
+{
+  "identity": {
+    "pmid": "42938392",
+    "doi": "10.3390/genes17101276",
+    "title": "AI-Assisted WES Variant Interpretation in Neurodevelopmental Disorders: A Narrative Review of Existing Tools."
+  },
+  "content": {
+    "abstract": "Background/Objectives: Neurodevelopmental disorders (NDDs) comprise a heterogeneous group of conditions characterized by alterations in brain development and function, frequently associated with complex genetic architectures. The widespread implementation of next-generation sequencing, particularly whole-exome sequencing (WES), has substantially increased the identification of potentially disease-associated variants, shifting the major challenge from variant detection to their interpretation and prioritization. This review examines the emerging contribution of artificial intelligence (AI) to WES variant interpretation in NDDs, with particular emphasis on AI-assisted variant prioritization and protein structural modelling. Methods: We reviewed conventional computational and emerging AI-driven approaches applicable to different stages of WES interpretation, including variant pathogenicity and functional-effect prediction, evolutionary conservation, splicing assessment, phenotype-informed prioritization, and protein structure prediction. Their methodological principles, applications, and major limitations were critically examined within the context of neurodevelopmental genomics. Results: AI and machine-learning approaches increasingly integrate genomic, phenotypic, functional, and structural information, supporting phenotype-aware candidate prioritization and molecular contextualization of selected variants. However, computational outputs are affected by model-specific limitations and should not be considered independent evidence of pathogenicity. Their added value depends primarily on the complementarity and biological relevance of the information provided, rather than on predictor concordance alone. Conclusions: This narrative review highlights that AI-assisted WES interpretation should prioritize complementary, mechanism-relevant evidence over computational concordance. AI-assisted tools should therefore be selected according to variant class and disease mechanism and integrated with independent clinical, genetic, and functional evidence.",
+    "keywords": [
+      "artificial intelligence",
+      "neurodevelopmental disorders",
+      "pathogenicity prediction",
+      "protein structure prediction",
+      "variant interpretation",
+      "variant prioritization",
+      "whole-exome sequencing"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Neurodevelopmental Disorders/genetics/diagnosis",
+      "*Artificial Intelligence",
+      "*Exome Sequencing/methods"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Treccarichi, Simone",
+        "Vinci, Mirella",
+        "Musumeci, Antonino",
+        "Galati Rando, Rosanna",
+        "Fallea, Antonio",
+        "Brancato, Desiree",
+        "Bruno, Francesca",
+        "Federico, Concetta",
+        "Saccone, Salvatore",
+        "Elia, Maurizio",
+        "Cali, Francesco"
+      ],
+      "short_names": [
+        "Treccarichi S",
+        "Vinci M",
+        "Musumeci A",
+        "Galati Rando R",
+        "Fallea A",
+        "Brancato D",
+        "Bruno F",
+        "Federico C",
+        "Saccone S",
+        "Elia M",
+        "Cali F"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5631-9991",
+        "ORCID: 0000-0003-3026-8510",
+        "ORCID: 0000-0002-8999-3365",
+        "ORCID: 0000-0002-3759-9841",
+        "ORCID: 0000-0002-1927-9465",
+        "ORCID: 0009-0003-2513-1349",
+        "ORCID: 0000-0003-2704-0013",
+        "ORCID: 0000-0001-7568-5823",
+        "ORCID: 0000-0002-0414-1359",
+        "ORCID: 0000-0001-8667-8223"
+      ],
+      "affiliations": [
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Department of Biological, Geological and Environmental Sciences, University of Catania, 95124 Catania, Italy.",
+        "Department Medicine and Surgery, Kore University of Enna, 94100 Enna, Italy.",
+        "Department of Biological, Geological and Environmental Sciences, University of Catania, 95124 Catania, Italy.",
+        "Department of Biological, Geological and Environmental Sciences, University of Catania, 95124 Catania, Italy.",
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Department Medicine and Surgery, Kore University of Enna, 94100 Enna, Italy.",
+        "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+        "Department Medicine and Surgery, Kore University of Enna, 94100 Enna, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Treccarichi, Simone",
+        "short_name": "Treccarichi S",
+        "identifiers": [
+          "0000-0001-5631-9991"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy."
+        ]
+      },
+      {
+        "full_name": "Vinci, Mirella",
+        "short_name": "Vinci M",
+        "identifiers": [
+          "0000-0003-3026-8510"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy."
+        ]
+      },
+      {
+        "full_name": "Musumeci, Antonino",
+        "short_name": "Musumeci A",
+        "identifiers": [
+          "0000-0002-8999-3365"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy."
+        ]
+      },
+      {
+        "full_name": "Galati Rando, Rosanna",
+        "short_name": "Galati Rando R",
+        "identifiers": [
+          "0000-0002-3759-9841"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy."
+        ]
+      },
+      {
+        "full_name": "Fallea, Antonio",
+        "short_name": "Fallea A",
+        "identifiers": [
+          "0000-0002-1927-9465"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy."
+        ]
+      },
+      {
+        "full_name": "Brancato, Desiree",
+        "short_name": "Brancato D",
+        "identifiers": [
+          "0009-0003-2513-1349"
+        ],
+        "affiliations": [
+          "Department of Biological, Geological and Environmental Sciences, University of Catania, 95124 Catania, Italy."
+        ]
+      },
+      {
+        "full_name": "Bruno, Francesca",
+        "short_name": "Bruno F",
+        "identifiers": [
+          "0000-0003-2704-0013"
+        ],
+        "affiliations": [
+          "Department Medicine and Surgery, Kore University of Enna, 94100 Enna, Italy."
+        ]
+      },
+      {
+        "full_name": "Federico, Concetta",
+        "short_name": "Federico C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological, Geological and Environmental Sciences, University of Catania, 95124 Catania, Italy."
+        ]
+      },
+      {
+        "full_name": "Saccone, Salvatore",
+        "short_name": "Saccone S",
+        "identifiers": [
+          "0000-0001-7568-5823"
+        ],
+        "affiliations": [
+          "Department of Biological, Geological and Environmental Sciences, University of Catania, 95124 Catania, Italy."
+        ]
+      },
+      {
+        "full_name": "Elia, Maurizio",
+        "short_name": "Elia M",
+        "identifiers": [
+          "0000-0002-0414-1359"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+          "Department Medicine and Surgery, Kore University of Enna, 94100 Enna, Italy."
+        ]
+      },
+      {
+        "full_name": "Cali, Francesco",
+        "short_name": "Cali F",
+        "identifiers": [
+          "0000-0001-8667-8223"
+        ],
+        "affiliations": [
+          "Oasi Research Institute-IRCCS, 94018 Troina, Italy.",
+          "Department Medicine and Surgery, Kore University of Enna, 94100 Enna, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genes"
+    ],
+    "journal_abbrev": [
+      "Genes (Basel)"
+    ],
+    "pub_date": "2026 Oct 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:31",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42938392"
+    ],
+    "review": [
+      "42938392"
+    ],
+    "pmc": [
+      "13704639"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=genes17101276",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42938392/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.10.25.761654",
+  "title": "A structural screen for candidate polyphosphate binding surfaces in human membrane associated proteins",
+  "doi": "10.64898/2026.10.25.761654",
+  "abstract": "Inorganic polyphosphate (polyP) can alter protein function through noncovalent binding, yet its partners among human membrane associated proteins remain poorly characterized. PolyP is recognized through two modes: a structure-based mode driven by charge complementarity with sites assembled by protein folding, and a more recently defined sequence-based mode at histidine and lysine rich tracts. The sequence determinant is well defined and directly searchable; the structure-based mode has few characterized examples and no systematic search method, because its residues leave no contiguous sequence signature. Broad experimental binding screens are especially demanding for integral membrane proteins, which require specialized conditions. We therefore developed a computational workflow that searches predicted structures for surfaces able to accommodate a phosphate chain. We designed custom scores that integrate surface electrostatics, docking results and structural confidence to prioritize candidates. From 19,481 completed docking searches on 5,648 AlphaFold models representing 2,925 UniProt protein entries, we nominated 82 entries as candidates for noncovalent polyP binding. Predicted polyP contacts in 18 candidate entries overlapped experimentally characterized functional residues, linking the predicted interfaces to established sites of ligand recognition, regulation and membrane attachment. The workflow ranks computational results rather than measuring binding, providing specific targets for experimental investigation.",
+  "authors": [
+    "Wu J",
+    "Jia Z"
+  ],
+  "published_date": "2026-10-26",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.10.25.761654",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.10.25.761654.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1351783",
+    "raw_record": {
+      "id": "PPR1351783",
+      "source": "PPR",
+      "doi": "10.64898/2026.10.25.761654",
+      "title": "A structural screen for candidate polyphosphate binding surfaces in human membrane associated proteins",
+      "authorString": "Wu J, Jia Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wu J",
+            "lastName": "Wu",
+            "firstName": "Jianlin",
+            "initials": "J"
+          },
+          {
+            "fullName": "Jia Z",
+            "lastName": "Jia",
+            "firstName": "Zongchao",
+            "initials": "Z"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Inorganic polyphosphate (polyP) can alter protein function through noncovalent binding, yet its partners among human membrane associated proteins remain poorly characterized. PolyP is recognized through two modes: a structure-based mode driven by charge complementarity with sites assembled by protein folding, and a more recently defined sequence-based mode at histidine and lysine rich tracts. The sequence determinant is well defined and directly searchable; the structure-based mode has few characterized examples and no systematic search method, because its residues leave no contiguous sequence signature. Broad experimental binding screens are especially demanding for integral membrane proteins, which require specialized conditions. We therefore developed a computational workflow that searches predicted structures for surfaces able to accommodate a phosphate chain. We designed custom scores that integrate surface electrostatics, docking results and structural confidence to prioritize candidates. From 19,481 completed docking searches on 5,648 AlphaFold models representing 2,925 UniProt protein entries, we nominated 82 entries as candidates for noncovalent polyP binding. Predicted polyP contacts in 18 candidate entries overlapped experimentally characterized functional residues, linking the predicted interfaces to established sites of ligand recognition, regulation and membrane attachment. The workflow ranks computational results rather than measuring binding, providing specific targets for experimental investigation.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Natural Sciences and Engineering Research Council of Canada",
+            "grantId": "RGPIN-2024-05181",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.10.25.761654"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-10-28",
+      "firstPublicationDate": "2026-10-26",
+      "firstIndexDate": "2026-10-28",
+      "hasEvaluations": "N"
+    }
+  }
+}

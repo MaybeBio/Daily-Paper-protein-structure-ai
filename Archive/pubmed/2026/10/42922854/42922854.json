@@ -1,0 +1,93 @@
+{
+  "identity": {
+    "pmid": "42922854",
+    "doi": "",
+    "title": "The physical foundation beneath protein generative modeling."
+  },
+  "content": {
+    "abstract": "Physical equations in protein modeling appear to have been replaced by generative models trained directly on structure data. By learning a mapping from noise to data, sampling de novo protein structures has become much more efficient. However, such models can also learn non-physical features and break down with out-of-distribution settings which are typical in protein design campaigns. In this review, we highlight where the physics persists in protein generative modeling pipelines and the issues that linger when physically relevant components of a macromolecular system are left unmodeled. We present a perspective that respecting the underlying physics of macromolecular systems, increasingly through learned representations that are physically grounded and updating generative models with experimental data, is foundational to generative modeling for functional protein design.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lu, Tianyu",
+        "Huang, Po-Ssu"
+      ],
+      "short_names": [
+        "Lu T",
+        "Huang PS"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Bioengineering, Stanford University, Stanford, California, USA.",
+        "Department of Bioengineering, Stanford University, Stanford, California, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lu, Tianyu",
+        "short_name": "Lu T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Stanford University, Stanford, California, USA."
+        ]
+      },
+      {
+        "full_name": "Huang, Po-Ssu",
+        "short_name": "Huang PS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering, Stanford University, Stanford, California, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ArXiv"
+    ],
+    "journal_abbrev": [
+      "ArXiv"
+    ],
+    "pub_date": "2026 Sep 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/25 03:36",
+    "fetched_at": "2026-11-01 08:42:18"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42922854"
+    ],
+    "review": [
+      "42922854"
+    ],
+    "pmc": [
+      "13685594"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42922854/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "identity": {
+    "pmid": "42943756",
+    "doi": "10.3390/molecules31203686",
+    "title": "Comparative Conformational Sampling of Apo Adenylate Kinase by Enhanced Molecular Dynamics and a Sequence-Based Generative Ensemble Model."
+  },
+  "content": {
+    "abstract": "Conformational sampling remains a major challenge in molecular dynamics (MD) simulations of proteins with large-scale functional motions. Here, we use apo Escherichia coli adenylate kinase (AdK) as a benchmark for the open-closed transition and compare nine sampling protocols under a uniform explicit-solvent budget of 300 ns per method. The methods include unbiased MD, metadynamics, targeted MD (TMD), accelerated MD, simulated tempering, interpolation-based MD, and BioEmu. Closed-state sampling was evaluated relative to a reference-closed basin defined from ligand-stripped PDB 1AKE. TMD was the only method that both reached and maintained the closed reference, whereas unbiased MD did not enter this basin within 300 ns. Metadynamics increased sampling along the domain-distance coordinate but also promoted excessive LID opening, while simulated tempering showed a similar tendency. BioEmu generated closed-like conformations, but these states were not maintained during subsequent short MD simulations. Overall, the results show that collective-variable coverage does not necessarily correspond to stable target state occupancy and that different sampling methods provide different types of conformational information. These findings highlight the importance of selecting sampling strategies according to the specific scientific objective.",
+    "keywords": [
+      "BioEmu",
+      "Gaussian accelerated MD",
+      "adenylate kinase",
+      "conformational sampling",
+      "metadynamics",
+      "molecular dynamics",
+      "open-closed transition",
+      "simulated tempering",
+      "targeted MD"
+    ],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Adenylate Kinase/chemistry/metabolism",
+      "Protein Conformation",
+      "*Escherichia coli/enzymology"
+    ],
+    "pub_types": [
+      "Comparative Study",
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhao, Qingling",
+        "Cui, Ting",
+        "Li, Ying"
+      ],
+      "short_names": [
+        "Zhao Q",
+        "Cui T",
+        "Li Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8321-022X"
+      ],
+      "affiliations": [
+        "Library of Beijing Union University, Beijing 100101, China.",
+        "College of Biochemical Engineering, Beijing Union University, Beijing 100023, China.",
+        "Library of Beijing Union University, Beijing 100101, China.",
+        "College of Biochemical Engineering, Beijing Union University, Beijing 100023, China.",
+        "Library of Beijing Union University, Beijing 100101, China.",
+        "College of Biochemical Engineering, Beijing Union University, Beijing 100023, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhao, Qingling",
+        "short_name": "Zhao Q",
+        "identifiers": [],
+        "affiliations": [
+          "Library of Beijing Union University, Beijing 100101, China.",
+          "College of Biochemical Engineering, Beijing Union University, Beijing 100023, China."
+        ]
+      },
+      {
+        "full_name": "Cui, Ting",
+        "short_name": "Cui T",
+        "identifiers": [],
+        "affiliations": [
+          "Library of Beijing Union University, Beijing 100101, China.",
+          "College of Biochemical Engineering, Beijing Union University, Beijing 100023, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ying",
+        "short_name": "Li Y",
+        "identifiers": [
+          "0000-0001-8321-022X"
+        ],
+        "affiliations": [
+          "Library of Beijing Union University, Beijing 100101, China.",
+          "College of Biochemical Engineering, Beijing Union University, Beijing 100023, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecules (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Molecules"
+    ],
+    "pub_date": "2026 Oct 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Comparative Study",
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:32",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42943756"
+    ],
+    "review": [
+      "42943756"
+    ],
+    "pmc": [
+      "13707528"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=molecules31203686",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42943756/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

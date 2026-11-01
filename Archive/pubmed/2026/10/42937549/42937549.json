@@ -1,0 +1,191 @@
+{
+  "identity": {
+    "pmid": "42937549",
+    "doi": "10.1021/acsnano.6c12331",
+    "title": "Predictive beta-Sheet Protein Stabilization via Computationally Guided Metal Coordination with Simulations and AlphaFold3."
+  },
+  "content": {
+    "abstract": "Proteins that withstand mechanical forces in nature possess evolved architectures that resist forced unfolding, yet mimicking this robustness in engineered proteins remains challenging. Although metal coordination bonds can act as powerful molecular clamps, their incorporation has been largely empirical, with no rational method to identify where reinforcement would be most effective. Here, we present a predictive workflow that integrates all-atom molecular dynamics (MD) simulations to identify mechanical soft spots, AlphaFold3 (AF3) to assess the structural feasibility of engineered metal-chelating sites, and single-molecule force spectroscopy for experimental validation. Applying this approach to two previously AI-designed mechanostable beta-sheet proteins from the SuperMyo series, we demonstrate that Ni2+ coordination produces site-dependent reinforcement, with single-site variants producing substantial increases in unfolding force. Combining multiple coordination sites produced cumulative reinforcement, with a triple-site variant achieving a >110% gain and an unfolding force exceeding 400 pN. This closed-loop strategy connects computational prediction with experimental validation for the reinforcement of protein mechanical stability. Through programmable, site-specific metal coordination, the workflow enables systematic tuning of mechanical properties in beta-sheet protein scaffolds.",
+    "keywords": [
+      "AlphaFold3",
+      "Molecular dynamics simulations",
+      "metal coordination",
+      "protein mechanical stability",
+      "single-molecule force spectroscopy",
+      "beta-sheet proteins"
+    ],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "Protein Stability",
+      "Protein Conformation, beta-Strand",
+      "*Proteins/chemistry",
+      "*Nickel/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lu, Zhuojian",
+        "Xu, Shengbang",
+        "Zheng, Bin",
+        "Wan, Aoqi",
+        "Wang, Ruishi",
+        "Tian, Yifeng",
+        "Liu, Hongjia",
+        "Wang, Yanwei",
+        "Zheng, Peng"
+      ],
+      "short_names": [
+        "Lu Z",
+        "Xu S",
+        "Zheng B",
+        "Wan A",
+        "Wang R",
+        "Tian Y",
+        "Liu H",
+        "Wang Y",
+        "Zheng P"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-1671-8844",
+        "ORCID: 0009-0004-5452-2813",
+        "ORCID: 0000-0003-4792-6364"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "Translational Medical Research Center, Zhujiang Hospital, Southern Medical University, Guangzhou, Guangdong510280, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+        "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lu, Zhuojian",
+        "short_name": "Lu Z",
+        "identifiers": [
+          "0009-0006-1671-8844"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China.",
+          "Translational Medical Research Center, Zhujiang Hospital, Southern Medical University, Guangzhou, Guangdong510280, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Xu, Shengbang",
+        "short_name": "Xu S",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Bin",
+        "short_name": "Zheng B",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wan, Aoqi",
+        "short_name": "Wan A",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ruishi",
+        "short_name": "Wang R",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Tian, Yifeng",
+        "short_name": "Tian Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Liu, Hongjia",
+        "short_name": "Liu H",
+        "identifiers": [
+          "0009-0004-5452-2813"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yanwei",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Peng",
+        "short_name": "Zheng P",
+        "identifiers": [
+          "0000-0003-4792-6364"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Coordination Chemistry, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Chemistry and Biomedicine Innovation Center (ChemBIC), School of Chemistry and Chemical Engineering, Nanjing University, Nanjing, Jiangsu210023, P. R. China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS nano"
+    ],
+    "journal_abbrev": [
+      "ACS Nano"
+    ],
+    "pub_date": "2026 Oct 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:31",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42937549"
+    ],
+    "review": [
+      "42937549"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/ancac3/article-lookup/doi/10.1021/acsnano.6c12331",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

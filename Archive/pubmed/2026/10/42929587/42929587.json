@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "pmid": "42929587",
+    "doi": "10.1021/acs.jcim.6c02262",
+    "title": "Integrating Gaussian Accelerated Molecular Dynamics, beta-Variational Autoencoders, and Markov State Models Reveals the Activation Landscape of FGFR3 Kinase."
+  },
+  "content": {
+    "abstract": "Fibroblast growth factor receptor 3 (FGFR3) kinase plays a crucial role in cellular differentiation, proliferation, and skeletal development. Activation of the kinase domain through phosphorylation regulates the downstream signaling cascades, and its dysregulation leads to human dwarfism, skeletal dysplasia, and multiple cancers. However, the mechanistic basis of FGFR3 regulation by phosphorylation and ligand binding remains unclear. Here, we introduce an integrated GaMD-betaVAE-MSM pipeline, a hybrid physics-ML framework for studying kinase activation. Gaussian-accelerated molecular dynamics (GaMD) enhances simulations by reducing the energy barrier. The variational autoencoder with tunable regularization was used for nonlinear dimension reduction and identifying slow collective variables. The Markov state model (MSM) was used for identifying metastable states spanning active-inactive conformations. Our results show that phosphorylation drives pronounced domain rearrangement and activation-loop dynamics. The coordinated movement of the molecular brake and regulatory spine governs the kinase activation. Ligand interaction stabilizes the active phosphorylated state with a free energy of -19 kcal/mol. Protein structure network analysis uncovers the long-range allosteric pathways. The potential regulatory sites involving alphaCbeta4, beta34, and beta45 loops can be further exploited for allosteric intervention. Overall, this study highlights that phosphorylation and ligand binding dual regulate FGFR3 kinase through allosteric communication networks. The integrated GaMD-betaVAE-MSM pipeline provides mechanistic insights into FGFR3 activation and may help the rational design of next-generation FGFR3-targeted therapeutics resistant to gatekeeper mutants.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Receptor, Fibroblast Growth Factor, Type 3/chemistry/metabolism",
+      "*Markov Chains",
+      "Phosphorylation",
+      "Humans",
+      "Autoencoder",
+      "Ligands",
+      "Enzyme Activation",
+      "Normal Distribution",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mahapatra, Subhasmita",
+        "Kar, Parimal"
+      ],
+      "short_names": [
+        "Mahapatra S",
+        "Kar P"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8451-9739"
+      ],
+      "affiliations": [
+        "Mehta Family School of Biosciences and Biomedical Engineering, Indian Institute of Technology Indore, Khandwa Road, Indore453552, Madhya Pradesh, India.",
+        "Mehta Family School of Biosciences and Biomedical Engineering, Indian Institute of Technology Indore, Khandwa Road, Indore453552, Madhya Pradesh, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mahapatra, Subhasmita",
+        "short_name": "Mahapatra S",
+        "identifiers": [],
+        "affiliations": [
+          "Mehta Family School of Biosciences and Biomedical Engineering, Indian Institute of Technology Indore, Khandwa Road, Indore453552, Madhya Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Kar, Parimal",
+        "short_name": "Kar P",
+        "identifiers": [
+          "0000-0001-8451-9739"
+        ],
+        "affiliations": [
+          "Mehta Family School of Biosciences and Biomedical Engineering, Indian Institute of Technology Indore, Khandwa Road, Indore453552, Madhya Pradesh, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/26 11:29",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42929587"
+    ],
+    "review": [
+      "42929587"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02262",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

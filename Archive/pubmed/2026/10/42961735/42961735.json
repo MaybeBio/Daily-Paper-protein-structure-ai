@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "pmid": "42961735",
+    "doi": "10.1007/978-1-0716-5583-2_1",
+    "title": "Fine-Tuning a Protein Language Model for Epitope Library Generation and Sequence Filtering."
+  },
+  "content": {
+    "abstract": "Linear peptide epitopes play a key role in vaccines, immunotherapies, and diagnostics, yet discovering them remains difficult because peptide sequence space grows exponentially and experimentally confirmed epitopes are relatively few. This chapter presents a computational framework for the generation of synthetic linear epitope libraries that reproduce key statistical and sequence-level properties of naturally occurring epitopes. A large language model pre-trained on protein sequences and subsequently fine-tuned on curated epitope datasets is employed to generate biologically plausible peptide candidates beyond those observed experimentally. To further enrich functional relevance of the generated sequences, they are filtered using transformer-based classification models trained on viral and bacterial epitope datasets. These models are applied as discriminative tools to distinguish likely epitopes from non-epitopes rather than to infer pathogen origin. The resulting libraries are designed to be compatible with high-throughput experimental screening platforms, such as droplet microfluidics, enabling efficient integration of generative artificial intelligence with experimental immunology workflows.",
+    "keywords": [
+      "Classifier",
+      "Computational protocol",
+      "Epitope library",
+      "Generative modeling",
+      "Language model fine-tuning",
+      "Large language models",
+      "Protein design",
+      "Sequence filtering"
+    ],
+    "mesh_terms": [
+      "Large Language Models",
+      "*Epitopes/immunology/chemistry/genetics",
+      "*Peptide Library",
+      "*Computational Biology/methods",
+      "Immunoinformatics",
+      "Software",
+      "Epitope Mapping/methods",
+      "Humans",
+      "Generative Artificial Intelligence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Flechas Manrique, Natalia",
+        "Martinez Diez, Alberto",
+        "Lopez-Martinez, Elena",
+        "Andrea, Luc",
+        "Cortajarena, Aitziber L",
+        "Espinosa-Portales, Llorenc",
+        "Manteca, Aitor"
+      ],
+      "short_names": [
+        "Flechas Manrique N",
+        "Martinez Diez A",
+        "Lopez-Martinez E",
+        "Andrea L",
+        "Cortajarena AL",
+        "Espinosa-Portales L",
+        "Manteca A"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Multiverse Computing, Parque Cientifico y Tecnologico de Gipuzkoa, Donostia-San Sebastian, Spain.",
+        "Multiverse Computing, Parque Cientifico y Tecnologico de Gipuzkoa, Donostia-San Sebastian, Spain.",
+        "Centre for Cooperative Research in Biomaterials (CIC biomaGUNE), Basque Research and Technology Alliance (BRTA), Donostia-San Sebastian, Spain.",
+        "Multiverse Computing, Parque Cientifico y Tecnologico de Gipuzkoa, Donostia-San Sebastian, Spain.",
+        "Centre for Cooperative Research in Biomaterials (CIC biomaGUNE), Basque Research and Technology Alliance (BRTA), Donostia-San Sebastian, Spain.",
+        "Ikerbasque. Basque Foundation for Science, Bilbao, Spain.",
+        "Multiverse Computing, Parque Cientifico y Tecnologico de Gipuzkoa, Donostia-San Sebastian, Spain.",
+        "Centre for Cooperative Research in Biomaterials (CIC biomaGUNE), Basque Research and Technology Alliance (BRTA), Donostia-San Sebastian, Spain. amanteca@cicbiomagune.es."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Flechas Manrique, Natalia",
+        "short_name": "Flechas Manrique N",
+        "identifiers": [],
+        "affiliations": [
+          "Multiverse Computing, Parque Científico y Tecnológico de Gipuzkoa, Donostia-San Sebastián, Spain."
+        ]
+      },
+      {
+        "full_name": "Martínez Díez, Alberto",
+        "short_name": "Martínez Díez A",
+        "identifiers": [],
+        "affiliations": [
+          "Multiverse Computing, Parque Científico y Tecnológico de Gipuzkoa, Donostia-San Sebastián, Spain."
+        ]
+      },
+      {
+        "full_name": "López-Martínez, Elena",
+        "short_name": "López-Martínez E",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Cooperative Research in Biomaterials (CIC biomaGUNE), Basque Research and Technology Alliance (BRTA), Donostia-San Sebastián, Spain."
+        ]
+      },
+      {
+        "full_name": "Andrea, Luc",
+        "short_name": "Andrea L",
+        "identifiers": [],
+        "affiliations": [
+          "Multiverse Computing, Parque Científico y Tecnológico de Gipuzkoa, Donostia-San Sebastián, Spain."
+        ]
+      },
+      {
+        "full_name": "Cortajarena, Aitziber L",
+        "short_name": "Cortajarena AL",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Cooperative Research in Biomaterials (CIC biomaGUNE), Basque Research and Technology Alliance (BRTA), Donostia-San Sebastián, Spain.",
+          "Ikerbasque. Basque Foundation for Science, Bilbao, Spain."
+        ]
+      },
+      {
+        "full_name": "Espinosa-Portalés, Llorenç",
+        "short_name": "Espinosa-Portalés L",
+        "identifiers": [],
+        "affiliations": [
+          "Multiverse Computing, Parque Científico y Tecnológico de Gipuzkoa, Donostia-San Sebastián, Spain."
+        ]
+      },
+      {
+        "full_name": "Manteca, Aitor",
+        "short_name": "Manteca A",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Cooperative Research in Biomaterials (CIC biomaGUNE), Basque Research and Technology Alliance (BRTA), Donostia-San Sebastián, Spain. amanteca@cicbiomagune.es."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Methods in molecular biology (Clifton, N.J.)"
+    ],
+    "journal_abbrev": [
+      "Methods Mol Biol"
+    ],
+    "pub_date": "2027",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 17:43",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42961735"
+    ],
+    "review": [
+      "42961735"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

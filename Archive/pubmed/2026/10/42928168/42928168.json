@@ -1,0 +1,147 @@
+{
+  "identity": {
+    "pmid": "42928168",
+    "doi": "10.1186/s12896-026-01205-2",
+    "title": "MGS-HCT enables resistance gene discovery and functional sequence design in forest trees."
+  },
+  "content": {
+    "abstract": "Resistance gene discovery in forest trees remains challenging because of their large, repeat-rich genomes and the sparse distribution of functional elements, which restrict the direct application of deep learning approaches developed for crop species. While genomic language models have shown promise in crop species, their application to forest trees remains limited. Here, we present MGS-HCT (Multi-scale Gated Sparse Encoder-Hybrid Convolutional Transformer), a deep learning framework tailored for forest tree genomic sequences. The model integrates multi-scale gated units with structure-aware sparse attention for efficient sequence compression, and combines convolutional modules with transformer layers to capture both local motifs and long-range regulatory dependencies. We show that MGS-HCT supports two key applications in forest tree biotechnology: (1) the conditional generation and prioritization of putative NLR candidates for Alnus glutinosa (common alder) and (2) the de novo generation of synthetic DNA sequences containing promoter-like and splice-site-like elements. These results provide a computational foundation for accelerating disease-resistance gene discovery and genomic-assisted breeding in forest tree species, expanding the scope of deep learning from crop plants to forest genomics. By prioritizing candidates supported by multiple computational criteria for subsequent experimental validation, the framework is intended to narrow the experimental search space and help shorten the long breeding cycles of forest trees.",
+    "keywords": [
+      "DNA language model",
+      "Deep learning",
+      "Forest tree genomics",
+      "Inverse design",
+      "NLR resistance gene"
+    ],
+    "mesh_terms": [
+      "*Trees/genetics",
+      "*Disease Resistance/genetics",
+      "*Deep Learning",
+      "Forests",
+      "Genomics/methods"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Guan, Xuemei",
+        "Wei, Zhenguang",
+        "Wang, Liuyan",
+        "Zhi, Dezhi",
+        "Chen, Wenhui"
+      ],
+      "short_names": [
+        "Guan X",
+        "Wei Z",
+        "Wang L",
+        "Zhi D",
+        "Chen W"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-5497-1546"
+      ],
+      "affiliations": [
+        "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China. gxm_maomao1980@nefu.edu.cn.",
+        "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China.",
+        "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China.",
+        "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China.",
+        "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Guan, Xuemei",
+        "short_name": "Guan X",
+        "identifiers": [
+          "0009-0008-5497-1546"
+        ],
+        "affiliations": [
+          "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China. gxm_maomao1980@nefu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Wei, Zhenguang",
+        "short_name": "Wei Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Liuyan",
+        "short_name": "Wang L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China."
+        ]
+      },
+      {
+        "full_name": "Zhi, Dezhi",
+        "short_name": "Zhi D",
+        "identifiers": [],
+        "affiliations": [
+          "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Wenhui",
+        "short_name": "Chen W",
+        "identifiers": [],
+        "affiliations": [
+          "School of Control and Information Engineering, Northeast Forestry University, Harbin, 150040, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC biotechnology"
+    ],
+    "journal_abbrev": [
+      "BMC Biotechnol"
+    ],
+    "pub_date": "2026 Jul 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/26 05:30",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42928168"
+    ],
+    "review": [
+      "42928168"
+    ],
+    "pmc": [
+      "13700307"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcbiotechnol.biomedcentral.com/articles/10.1186/s12896-026-01205-2",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42928168/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

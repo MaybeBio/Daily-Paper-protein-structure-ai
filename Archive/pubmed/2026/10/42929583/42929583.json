@@ -1,0 +1,146 @@
+{
+  "identity": {
+    "pmid": "42929583",
+    "doi": "10.1021/acs.jcim.6c02582",
+    "title": "Evaluation of Physics-Based Pose Prediction and the Role of Receptor Flexibility in a Community Antiviral Blind Challenge."
+  },
+  "content": {
+    "abstract": "Prediction of protein-ligand binding modes is a key step in computer-aided drug design, since incorrect pose prediction inevitably limits the achievable accuracy of downstream physics-based affinity predictions. The ASAP-Polaris-OpenADMET antiviral competition was launched in 2025 as a means to prospectively test computational methods across a range of measurements that guide early prioritization during a drug discovery campaign including pose prediction. Here, we describe our two open-source, physics-based entries to the pose prediction challenge, which are based on templated molecular growth with hybrid machine learning/molecular mechanics interatomic potentials. We show that our approach was among the top-performing physics-based methods, and with a retrospective change to the workflow to make greater use of the training data as templates, we obtain a success rate of 74% across SARS-CoV-2 and MERS-CoV main protease target protein structures. Finally, we investigate the importance of receptor side-chain flexibility on retrospective performance. We find that building poses against an ensemble of feasible side-chain conformers is useful in generating improved binding poses but that the tested scoring functions are unable to successfully pick out native structures from the generated ensemble.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Antiviral Agents/pharmacology/chemistry",
+      "Protein Binding",
+      "SARS-CoV-2/enzymology/drug effects",
+      "Ligands",
+      "Protein Conformation",
+      "Humans",
+      "Machine Learning",
+      "Drug Design"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Khoualdi, Asma Feriel",
+        "Clark, Finlay",
+        "Horton, Joshua T",
+        "Cole, Daniel J"
+      ],
+      "short_names": [
+        "Khoualdi AF",
+        "Clark F",
+        "Horton JT",
+        "Cole DJ"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0474-5475",
+        "ORCID: 0000-0001-8694-7200",
+        "ORCID: 0000-0003-2933-0719"
+      ],
+      "affiliations": [
+        "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon TyneNE1 7RU, U.K.",
+        "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon TyneNE1 7RU, U.K.",
+        "Open Free Energy, Open Molecular Software Foundation, Davis, California95616, United States.",
+        "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon TyneNE1 7RU, U.K."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Khoualdi, Asma Feriel",
+        "short_name": "Khoualdi AF",
+        "identifiers": [],
+        "affiliations": [
+          "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon TyneNE1 7RU, U.K."
+        ]
+      },
+      {
+        "full_name": "Clark, Finlay",
+        "short_name": "Clark F",
+        "identifiers": [
+          "0000-0003-0474-5475"
+        ],
+        "affiliations": [
+          "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon TyneNE1 7RU, U.K."
+        ]
+      },
+      {
+        "full_name": "Horton, Joshua T",
+        "short_name": "Horton JT",
+        "identifiers": [
+          "0000-0001-8694-7200"
+        ],
+        "affiliations": [
+          "Open Free Energy, Open Molecular Software Foundation, Davis, California95616, United States."
+        ]
+      },
+      {
+        "full_name": "Cole, Daniel J",
+        "short_name": "Cole DJ",
+        "identifiers": [
+          "0000-0003-2933-0719"
+        ],
+        "affiliations": [
+          "School of Natural and Environmental Sciences, Newcastle University, Newcastle upon TyneNE1 7RU, U.K."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/26 11:29",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42929583"
+    ],
+    "review": [
+      "42929583"
+    ],
+    "pmc": [
+      "13715513"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42929583/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-438",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02582",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

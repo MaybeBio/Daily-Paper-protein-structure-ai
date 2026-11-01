@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "pmid": "42957731",
+    "doi": "10.1038/s41467-026-78105-8",
+    "title": "Evaluating generative models for structure-based drug discovery from de novo design to lead optimization."
+  },
+  "content": {
+    "abstract": "Advances in protein structure prediction have created opportunities for structure-based drug design, yet translating structural knowledge into actionable small-molecule ligands remains difficult. Existing benchmarks often use simplified datasets and computational surrogates that poorly capture the heterogeneity and constraints of real-world drug discovery. We introduce MolGenBench, a comprehensive benchmark for de novo molecular generation and hit-to-lead optimization built on a large, structurally diverse dataset. Evaluation of 17 leading methods reveals persistent limitations, including weak virtual-screening performance, limited coverage of target-specific bioactive space, frequent high-risk structural motifs, poor target awareness, and reduced generalization to unseen proteins. Although some models improve three-dimensional conformation generation, they still struggle to produce active molecules reliably. MolGenBench provides standardized data, metrics, and analyses that connect structural prediction with practical molecular design and guide the development of more effective structure-based generative models.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Drug Discovery/methods",
+      "*Drug Design",
+      "Models, Molecular",
+      "*Proteins/chemistry",
+      "Protein Conformation",
+      "Ligands",
+      "Generative Artificial Intelligence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cao, Duanhua",
+        "Fan, Zhehuan",
+        "Yu, Jie",
+        "Chen, Mingan",
+        "Jiang, Xinyu",
+        "Sheng, Xia",
+        "Wang, Xingyou",
+        "Zeng, Chuanlong",
+        "Luo, Xiaomin",
+        "Teng, Dan",
+        "Zheng, Mingyue"
+      ],
+      "short_names": [
+        "Cao D",
+        "Fan Z",
+        "Yu J",
+        "Chen M",
+        "Jiang X",
+        "Sheng X",
+        "Wang X",
+        "Zeng C",
+        "Luo X",
+        "Teng D",
+        "Zheng M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8559-3671",
+        "ORCID: 0009-0000-1262-9947",
+        "ORCID: 0000-0003-0426-3417",
+        "ORCID: 0000-0002-3323-3092"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Cardiovascular Diseases and Medical Innovation Center, Medical Artificial Intelligence Innovation Center, Shanghai East Hospital, Frontier Science Center for Stem Cell Research, School of Life Sciences and Technology, Tongji University, Shanghai, China. caodh@tongji.edu.cn.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "School of Information Science and Technology, ShanghaiTech University, Shanghai, China.",
+        "Lingang Laboratory, Shanghai, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "Lingang Laboratory, Shanghai, China.",
+        "School of Physical Science and Technology, ShanghaiTech University, Shanghai, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "University of Chinese Academy of Sciences, Beijing, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+        "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China. myzheng@simm.ac.cn.",
+        "University of Chinese Academy of Sciences, Beijing, China. myzheng@simm.ac.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cao, Duanhua",
+        "short_name": "Cao D",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Cardiovascular Diseases and Medical Innovation Center, Medical Artificial Intelligence Innovation Center, Shanghai East Hospital, Frontier Science Center for Stem Cell Research, School of Life Sciences and Technology, Tongji University, Shanghai, China. caodh@tongji.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Fan, Zhehuan",
+        "short_name": "Fan Z",
+        "identifiers": [],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Jie",
+        "short_name": "Yu J",
+        "identifiers": [],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "School of Information Science and Technology, ShanghaiTech University, Shanghai, China.",
+          "Lingang Laboratory, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Mingan",
+        "short_name": "Chen M",
+        "identifiers": [
+          "0000-0002-8559-3671"
+        ],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "Lingang Laboratory, Shanghai, China.",
+          "School of Physical Science and Technology, ShanghaiTech University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Xinyu",
+        "short_name": "Jiang X",
+        "identifiers": [
+          "0009-0000-1262-9947"
+        ],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Sheng, Xia",
+        "short_name": "Sheng X",
+        "identifiers": [],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xingyou",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Zeng, Chuanlong",
+        "short_name": "Zeng C",
+        "identifiers": [],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Xiaomin",
+        "short_name": "Luo X",
+        "identifiers": [
+          "0000-0003-0426-3417"
+        ],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China.",
+          "University of Chinese Academy of Sciences, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Teng, Dan",
+        "short_name": "Teng D",
+        "identifiers": [],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Mingyue",
+        "short_name": "Zheng M",
+        "identifiers": [
+          "0000-0002-3323-3092"
+        ],
+        "affiliations": [
+          "Drug Discovery and Design Center, State Key Laboratory of Drug Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, China. myzheng@simm.ac.cn.",
+          "University of Chinese Academy of Sciences, Beijing, China. myzheng@simm.ac.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Oct 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/30 05:30",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42957731"
+    ],
+    "review": [
+      "42957731"
+    ],
+    "pmc": [
+      "13720140"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

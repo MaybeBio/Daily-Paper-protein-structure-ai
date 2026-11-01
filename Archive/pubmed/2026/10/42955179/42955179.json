@@ -1,0 +1,141 @@
+{
+  "identity": {
+    "pmid": "42955179",
+    "doi": "10.1007/s10858-026-00499-w",
+    "title": "PNPShift: an NMR chemical shift predictor for purine-nucleotide-bound and unliganded proteins."
+  },
+  "content": {
+    "abstract": "Accurate prediction of protein chemical shifts is important for NMR-based structural and ensemble modeling. However, most existing predictors are designed for unliganded proteins and cannot quantitatively calculate the chemical shifts of purine nucleotide-bound proteins, which are encoded by approximately 10% of the human genome and play critical roles in signal transduction, energy metabolism, and other cellular processes. Here, we introduce PNPShift, an artificial neural network-based program designed to improve chemical shift prediction accuracy for purine nucleotide-bound proteins. By incorporating the PNPShift-X(PN) correction, PNPShift reduces (1)H(N) prediction errors in nucleotide-binding regions by up to ~ 30% across 28 tested purine nucleotide-bound proteins. PNPShift also improves (1)H(N) predictions for unliganded proteins, achieving a ~ 6% reduction in RMSE across an independent test set of 60 proteins. The utility of PNPShift in structural and dynamics modeling is demonstrated by its superior performance in maximum-entropy (MEM)-based ensemble refinement and its greater ability to discriminate native states from decoy conformations compared with other leading programs. PNPShift not only extends accurate chemical-shift prediction to purine nucleotide-bound proteins critical for diverse cellular functions, but also illustrates a general framework for developing predictors for other liganded protein systems.",
+    "keywords": [
+      "Artificial neural networks",
+      "Chemical shift prediction",
+      "NMR chemical shifts",
+      "Protein structure and dynamics",
+      "Purine nucleotide-bound proteins"
+    ],
+    "mesh_terms": [
+      "*Nuclear Magnetic Resonance, Biomolecular/methods",
+      "*Purine Nucleotides/chemistry/metabolism",
+      "*Proteins/chemistry/metabolism",
+      "Ligands",
+      "Neural Networks, Computer",
+      "Protein Binding",
+      "Humans",
+      "*Software",
+      "Models, Molecular",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zeng, Mingfei",
+        "Liu, Dan",
+        "Shui, Leilei",
+        "Wang, Hao",
+        "Long, Dong"
+      ],
+      "short_names": [
+        "Zeng M",
+        "Liu D",
+        "Shui L",
+        "Wang H",
+        "Long D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China.",
+        "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China.",
+        "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China.",
+        "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China.",
+        "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China. dlong@ustc.edu.cn.",
+        "Department of Chemistry, University of Science and Technology of China, Hefei, 230026, China. dlong@ustc.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zeng, Mingfei",
+        "short_name": "Zeng M",
+        "identifiers": [],
+        "affiliations": [
+          "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Dan",
+        "short_name": "Liu D",
+        "identifiers": [],
+        "affiliations": [
+          "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China."
+        ]
+      },
+      {
+        "full_name": "Shui, Leilei",
+        "short_name": "Shui L",
+        "identifiers": [],
+        "affiliations": [
+          "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Hao",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China."
+        ]
+      },
+      {
+        "full_name": "Long, Dong",
+        "short_name": "Long D",
+        "identifiers": [],
+        "affiliations": [
+          "MOE Key Laboratory for Cellular Dynamics, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230027, China. dlong@ustc.edu.cn.",
+          "Department of Chemistry, University of Science and Technology of China, Hefei, 230026, China. dlong@ustc.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of biomolecular NMR"
+    ],
+    "journal_abbrev": [
+      "J Biomol NMR"
+    ],
+    "pub_date": "2026 Oct 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/29 17:36",
+    "fetched_at": "2026-11-01 08:41:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42955179"
+    ],
+    "review": [
+      "42955179"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1007/s10858-026-00499-w",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

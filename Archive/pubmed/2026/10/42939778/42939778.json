@@ -1,0 +1,320 @@
+{
+  "identity": {
+    "pmid": "42939778",
+    "doi": "10.3390/biom16101524",
+    "title": "Salivary Proteomics Reveals Disease- and Therapy-Associated Molecular Patterns in Relapsing-Remitting Multiple Sclerosis."
+  },
+  "content": {
+    "abstract": "Multiple sclerosis (MS) is a chronic immune-mediated disease for which non-invasive biomarkers, able to detect disease- and treatment-associated molecular changes, are needed. We characterized the whole-saliva proteome of patients with relapsing-remitting (RR) MS at baseline before treatment initiation (MS-T0; n = 66) and after six months of disease-modifying therapy (MS-T1; n = 40), in comparison with healthy controls (HC; n = 31). Nano-liquid chromatography-high-resolution tandem mass spectrometry identified 1305 proteins, of which 209 differed among the main comparisons. Pairwise and paired analyses distinguished persistent RRMS-associated alterations, baseline-attenuation patterns with changes shifting towards HC levels, treatment-associated differences emerging at MS-T1, and longitudinal-only alterations. The identified patterns are descriptive and cannot be interpreted as evidence of pharmacological treatment effects or clinical response. The existence of specific RRMS alterations was supported by exploratory Random Forest, which classified HC, MS-T0 and MS-T1 samples using a panel of 50 proteins, most of which (96%) also showed significant changes in univariate tests. Reactome enrichment evidenced that proteins pertaining to the identified patterns are mainly involved in innate immunity, neutrophil degranulation, cell-death pathways, cytokine signalling, and protein folding. These findings indicate that six months of therapy was associated with substantial salivary proteome changes and support saliva as a candidate biofluid for longitudinal molecular monitoring and non-invasive detection of treatment-associated salivary proteome variations in RRMS.",
+    "keywords": [
+      "disease-modifying therapy",
+      "longitudinal monitoring",
+      "machine learning",
+      "mass spectrometry",
+      "proteomics",
+      "relapsing-remitting multiple sclerosis",
+      "saliva"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Multiple Sclerosis, Relapsing-Remitting/metabolism/drug therapy",
+      "*Proteomics/methods",
+      "Female",
+      "Male",
+      "Adult",
+      "*Saliva/metabolism",
+      "*Proteome/metabolism",
+      "Biomarkers/metabolism",
+      "Tandem Mass Spectrometry",
+      "Middle Aged"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Guadalupi, Giulia",
+        "Contini, Cristina",
+        "Piras, Chiara",
+        "Pisano, Giada",
+        "Frau, Jessica",
+        "Fenu, Giuseppe",
+        "Coghe, Giancarlo",
+        "Lai, Greca",
+        "Castagnola, Massimo",
+        "Messana, Irene",
+        "Diaz, Giacomo",
+        "Cabras, Tiziana",
+        "Olianas, Alessandra",
+        "Cocco, Eleonora",
+        "Manconi, Barbara",
+        "Lorefice, Lorena"
+      ],
+      "short_names": [
+        "Guadalupi G",
+        "Contini C",
+        "Piras C",
+        "Pisano G",
+        "Frau J",
+        "Fenu G",
+        "Coghe G",
+        "Lai G",
+        "Castagnola M",
+        "Messana I",
+        "Diaz G",
+        "Cabras T",
+        "Olianas A",
+        "Cocco E",
+        "Manconi B",
+        "Lorefice L"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0448-276X",
+        "ORCID: 0000-0002-0903-4675",
+        "ORCID: 0009-0002-6908-3433",
+        "ORCID: 0000-0002-0959-7259",
+        "ORCID: 0000-0002-1436-6105",
+        "ORCID: 0000-0003-1214-2383",
+        "ORCID: 0000-0001-7535-9825",
+        "ORCID: 0000-0003-4238-3233",
+        "ORCID: 0000-0002-3878-8820",
+        "ORCID: 0000-0002-2880-9915",
+        "ORCID: 0000-0003-2050-2908"
+      ],
+      "affiliations": [
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy.",
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Fondazione Policlinico Universitario Agostino Gemelli IRCCS, 00168 Rome, Italy.",
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Department of Biomedical Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy.",
+        "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy.",
+        "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Guadalupi, Giulia",
+        "short_name": "Guadalupi G",
+        "identifiers": [
+          "0000-0002-0448-276X"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Contini, Cristina",
+        "short_name": "Contini C",
+        "identifiers": [
+          "0000-0002-0903-4675"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Piras, Chiara",
+        "short_name": "Piras C",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Pisano, Giada",
+        "short_name": "Pisano G",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Frau, Jessica",
+        "short_name": "Frau J",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Fenu, Giuseppe",
+        "short_name": "Fenu G",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Coghe, Giancarlo",
+        "short_name": "Coghe G",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Lai, Greca",
+        "short_name": "Lai G",
+        "identifiers": [
+          "0009-0002-6908-3433"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Castagnola, Massimo",
+        "short_name": "Castagnola M",
+        "identifiers": [
+          "0000-0002-0959-7259"
+        ],
+        "affiliations": [
+          "Fondazione Policlinico Universitario Agostino Gemelli IRCCS, 00168 Rome, Italy."
+        ]
+      },
+      {
+        "full_name": "Messana, Irene",
+        "short_name": "Messana I",
+        "identifiers": [
+          "0000-0002-1436-6105"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Diaz, Giacomo",
+        "short_name": "Diaz G",
+        "identifiers": [
+          "0000-0003-1214-2383"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Cabras, Tiziana",
+        "short_name": "Cabras T",
+        "identifiers": [
+          "0000-0001-7535-9825"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Olianas, Alessandra",
+        "short_name": "Olianas A",
+        "identifiers": [
+          "0000-0003-4238-3233"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Cocco, Eleonora",
+        "short_name": "Cocco E",
+        "identifiers": [
+          "0000-0002-3878-8820"
+        ],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Manconi, Barbara",
+        "short_name": "Manconi B",
+        "identifiers": [
+          "0000-0002-2880-9915"
+        ],
+        "affiliations": [
+          "Department of Life and Environmental Sciences, University of Cagliari, 09121 Cagliari, Italy."
+        ]
+      },
+      {
+        "full_name": "Lorefice, Lorena",
+        "short_name": "Lorefice L",
+        "identifiers": [
+          "0000-0003-2050-2908"
+        ],
+        "affiliations": [
+          "Multiple Sclerosis Center, Binaghi Hospital, ASL Cagliari, University of Cagliari, 09126 Cagliari, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomolecules"
+    ],
+    "journal_abbrev": [
+      "Biomolecules"
+    ],
+    "pub_date": "2026 Oct 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/10/27 11:32",
+    "fetched_at": "2026-11-01 08:41:44"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42939778"
+    ],
+    "review": [
+      "42939778"
+    ],
+    "pmc": [
+      "13702458"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=biom16101524",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42939778/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-MST1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-2672",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
