@@ -1,0 +1,144 @@
+{
+  "identity": {
+    "pmid": "42994999",
+    "doi": "10.1101/gr.282132.126",
+    "title": "Bacterial protein function prediction via multimodal deep learning."
+  },
+  "content": {
+    "abstract": "Bacterial proteins are specialized with extensive functional diversity for survival in diverse and stressful environments. A significant portion of these proteins remains functionally uncharacterized, limiting our understanding of bacterial survival mechanisms. Hence, we develop Deep Expression STructure (DeepEST), a multimodal deep learning framework that predicts protein function in bacteria by assigning Gene Ontology (GO) terms. DeepEST comprises two modules: a multi-layer perceptron that uses gene expression and gene location, and a protein structure-based module that uses predicted structures and amino acid sequences. Within DeepEST, we integrate these modules through a learnable weighted linear combination and introduce a novel masked loss function to fine-tune the structure-based predictor for bacterial species. These choices are well suited for bacteria, in which functionally related genes frequently colocalize and are cotranscribed within operons, allowing transcription dynamics to serve as informative, condition-dependent signals. We show that DeepEST outperforms existing protein function prediction methods on a 25-species benchmark, relying solely on amino acid sequence or protein structure. Averaged over the 25 species, DeepEST reaches a protein-centric F (max) of 0.689 and a term-centric micro-AUPRC of 0.756, a relative improvement of 4.4% and 11.6% over the second-best method, the structure-based predictor DeepFRI. Moreover, DeepEST predicts GO terms for unclassified hypothetical proteins across 25 human bacterial pathogens, supporting their experimental characterization. DeepEST bridges organism-specific data integration and structure-based transfer learning, providing a method tailored for bacterial protein function prediction in settings with structural and multi-condition expression data.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Miklautz, Lukas",
+        "Fernandez, Leyden",
+        "Muzio, Giulia",
+        "Adamer, Michael",
+        "Borgwardt, Karsten",
+        "Avican, Kemal"
+      ],
+      "short_names": [
+        "Miklautz L",
+        "Fernandez L",
+        "Muzio G",
+        "Adamer M",
+        "Borgwardt K",
+        "Avican K"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2585-5895",
+        "ORCID: 0000-0001-8172-9132",
+        "ORCID: 0000-0001-5999-2030",
+        "ORCID: 0000-0002-8996-7167",
+        "ORCID: 0000-0001-7221-2393",
+        "ORCID: 0000-0003-0707-2050"
+      ],
+      "affiliations": [
+        "Max Planck Institute of Biochemistry.",
+        "Umea University.",
+        "ETH Zurich, Swiss Institute of Bioinformatics.",
+        "ETH Zurich, Swiss Institute of Bioinformatics.",
+        "Max Planck Institute of Biochemistry, ETH Zurich, Swiss Institute of Bioinformatics.",
+        "Umea University; kemal.avican@umu.se."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Miklautz, Lukas",
+        "short_name": "Miklautz L",
+        "identifiers": [
+          "0000-0002-2585-5895"
+        ],
+        "affiliations": [
+          "Max Planck Institute of Biochemistry."
+        ]
+      },
+      {
+        "full_name": "Fernandez, Leyden",
+        "short_name": "Fernandez L",
+        "identifiers": [
+          "0000-0001-8172-9132"
+        ],
+        "affiliations": [
+          "Umea University."
+        ]
+      },
+      {
+        "full_name": "Muzio, Giulia",
+        "short_name": "Muzio G",
+        "identifiers": [
+          "0000-0001-5999-2030"
+        ],
+        "affiliations": [
+          "ETH Zurich, Swiss Institute of Bioinformatics."
+        ]
+      },
+      {
+        "full_name": "Adamer, Michael",
+        "short_name": "Adamer M",
+        "identifiers": [
+          "0000-0002-8996-7167"
+        ],
+        "affiliations": [
+          "ETH Zurich, Swiss Institute of Bioinformatics."
+        ]
+      },
+      {
+        "full_name": "Borgwardt, Karsten",
+        "short_name": "Borgwardt K",
+        "identifiers": [
+          "0000-0001-7221-2393"
+        ],
+        "affiliations": [
+          "Max Planck Institute of Biochemistry, ETH Zurich, Swiss Institute of Bioinformatics."
+        ]
+      },
+      {
+        "full_name": "Avican, Kemal",
+        "short_name": "Avican K",
+        "identifiers": [
+          "0000-0003-0707-2050"
+        ],
+        "affiliations": [
+          "Umea University; kemal.avican@umu.se."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genome research"
+    ],
+    "journal_abbrev": [
+      "Genome Res"
+    ],
+    "pub_date": "2026 Nov 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/06 23:29",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42994999"
+    ],
+    "review": [
+      "42994999"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

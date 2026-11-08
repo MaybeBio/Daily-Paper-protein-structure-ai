@@ -1,0 +1,121 @@
+{
+  "identity": {
+    "pmid": "42979591",
+    "doi": "10.1093/bioadv/vbag296",
+    "title": "AmyloDeep: protein language model-based ensemble model for predicting amyloid propensity from the amino acid sequence."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Amyloids are predominantly beta-sheet-rich, stable protein structures that can maintain their presence in the human body for multiple years. Amyloid protein aggregates contribute to the development of multiple neurodegenerative diseases, such as Alzheimer's, Parkinson's, and Huntington's, and are involved in different vital functions, such as memory formation and immune system function. RESULTS: Here, we used advanced machine learning and deep learning techniques to predict amyloid propensity from the amino acid sequence. First, we aggregated labeled amino acid sequence data from multiple sources, obtaining a roughly balanced dataset of 2365 sequences for binary classification. We leveraged that data to both fine-tune the ESM2 model and to train new models based on protein embeddings from ESM2 and UniRep. The predictions from these models were then unified into a single soft voting ensemble model, yielding highly robust and accurate results. We further made a tool where users can provide the amino acid sequence and get the amyloid formation probabilities of different segments of the input sequence. AVAILABILITY AND IMPLEMENTATION: Users can access the light version of AmyloDeep through the web server at https://amylodeep.com/, and the full model is available as a Python package at https://pypi.org/project/amylodeep/.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Davtyan, Alisa",
+        "Khachatryan, Anahit",
+        "Petrosyan, Rafayel"
+      ],
+      "short_names": [
+        "Davtyan A",
+        "Khachatryan A",
+        "Petrosyan R"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-8671-6752",
+        "ORCID: 0009-0003-4583-341X",
+        "ORCID: 0000-0003-1888-0379"
+      ],
+      "affiliations": [
+        "Institute of Physics, Yerevan State University, Yerevan 0025, Armenia.",
+        "Institute of Physics, Yerevan State University, Yerevan 0025, Armenia.",
+        "Institute of Physics, Yerevan State University, Yerevan 0025, Armenia.",
+        "Zaven P. and Sonia Akian College of Science and Engineering, American University of Armenia, Yerevan 0019, Armenia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Davtyan, Alisa",
+        "short_name": "Davtyan A",
+        "identifiers": [
+          "0009-0000-8671-6752"
+        ],
+        "affiliations": [
+          "Institute of Physics, Yerevan State University, Yerevan 0025, Armenia."
+        ]
+      },
+      {
+        "full_name": "Khachatryan, Anahit",
+        "short_name": "Khachatryan A",
+        "identifiers": [
+          "0009-0003-4583-341X"
+        ],
+        "affiliations": [
+          "Institute of Physics, Yerevan State University, Yerevan 0025, Armenia."
+        ]
+      },
+      {
+        "full_name": "Petrosyan, Rafayel",
+        "short_name": "Petrosyan R",
+        "identifiers": [
+          "0000-0003-1888-0379"
+        ],
+        "affiliations": [
+          "Institute of Physics, Yerevan State University, Yerevan 0025, Armenia.",
+          "Zaven P. and Sonia Akian College of Science and Engineering, American University of Armenia, Yerevan 0019, Armenia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics advances"
+    ],
+    "journal_abbrev": [
+      "Bioinform Adv"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/04 11:29",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42979591"
+    ],
+    "review": [
+      "42979591"
+    ],
+    "pmc": [
+      "13730270"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42979591/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformaticsadvances/article-lookup/doi/10.1093/bioadv/vbag296",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

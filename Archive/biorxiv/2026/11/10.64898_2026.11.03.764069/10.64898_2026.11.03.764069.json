@@ -1,0 +1,519 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.03.764069",
+  "title": "CryoID2: deep learning-enhanced identification of protein and RNA from cryoEM maps",
+  "doi": "10.64898/2026.11.03.764069",
+  "abstract": "Identifying the molecular components of cryoEM/cryoET maps of endogenous or poorly characterized complexes remains a major bottleneck. CryoID2 addresses this by integrating deep learning–based feature prediction with sequence prioritization and structural evaluation. Three 3D U-Nets extract structure classes, key-atom positions, and reduced residue/nucleotide types from the input map. These predictions support backbone tracing and the generation of short sequence queries that rank candidates from a user-supplied pool—using BLASTp for proteins and a maximin strategy for RNA. Corresponding PDB or AlphaFold models are then retrieved, rigidly fitted using predicted features and experimental density, and ranked by map agreement. Module-level tests show high-recall feature prediction and resolution-dependent atom clustering, while a 52-case benchmark recovers near-reference fitting quality. In practice, cryoID2 correctly identified PfA-M17 from a 166-protein mass-spectrometry pool and the unannotated Ca-raiA RNA from a genome-derived non-coding sequence set, demonstrating a unified sequence-plus-structure route to molecular identification in cryoEM maps.",
+  "authors": [
+    "Qibo Xu",
+    "Xinye Yu",
+    "Leon Wu",
+    "Shi Feng",
+    "Z. Hong Zhou"
+  ],
+  "published_date": "2026-11-04",
+  "updated_date": "2026-11-04T15:25:15Z",
+  "journal": "bioRxiv",
+  "category": "Molecular Biology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.764069",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.03.764069.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Molecular Biology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Molecular Biology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            7
+          ]
+        ],
+        "date-time": "2026-11-07T11:26:52Z",
+        "timestamp": 1794050812254,
+        "version": "4.8.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            4
+          ]
+        ]
+      },
+      "group-title": "Molecular Biology",
+      "reference-count": 45,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                4
+              ]
+            ],
+            "date-time": "2026-11-04T00:00:00Z",
+            "timestamp": 1793750400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "award": [
+            "R01GM071940"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R01GM071940"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/001d55x84",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            4
+          ]
+        ]
+      },
+      "abstract": "<jats:title>SUMMARY</jats:title>\n                <jats:p>Identifying the molecular components of cryoEM/cryoET maps of endogenous or poorly characterized complexes remains a major bottleneck. CryoID2 addresses this by integrating deep learning–based feature prediction with sequence prioritization and structural evaluation. Three 3D U-Nets extract structure classes, key-atom positions, and reduced residue/nucleotide types from the input map. These predictions support backbone tracing and the generation of short sequence queries that rank candidates from a user-supplied pool—using BLASTp for proteins and a maximin strategy for RNA. Corresponding PDB or AlphaFold models are then retrieved, rigidly fitted using predicted features and experimental density, and ranked by map agreement. Module-level tests show high-recall feature prediction and resolution-dependent atom clustering, while a 52-case benchmark recovers near-reference fitting quality. In practice, cryoID2 correctly identified PfA-M17 from a 166-protein mass-spectrometry pool and the unannotated Ca-raiA RNA from a genome-derived non-coding sequence set, demonstrating a unified sequence-plus-structure route to molecular identification in cryoEM maps.</jats:p>",
+      "DOI": "10.64898/2026.11.03.764069",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            4
+          ]
+        ],
+        "date-time": "2026-11-04T15:25:15Z",
+        "timestamp": 1793805915000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "CryoID2: deep learning-enhanced identification of protein and RNA from cryoEM maps"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-2084-3390",
+          "authenticated-orcid": false,
+          "given": "Qibo",
+          "family": "Xu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "California NanoSystems Institute, University of California, Los Angeles, CA 90095, USA"
+            },
+            {
+              "name": "Department of Microbiology, Immunology, and Molecular Genetics, University of California, Los Angeles, CA 90095, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1764-1141",
+          "authenticated-orcid": false,
+          "given": "Xinye",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "California NanoSystems Institute, University of California, Los Angeles, CA 90095, USA"
+            },
+            {
+              "name": "Department of Microbiology, Immunology, and Molecular Genetics, University of California, Los Angeles, CA 90095, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-6227-8298",
+          "authenticated-orcid": false,
+          "given": "Leon",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "California NanoSystems Institute, University of California, Los Angeles, CA 90095, USA"
+            },
+            {
+              "name": "Department of Bioengineering, University of California, Los Angeles, CA 90095, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-5468-9791",
+          "authenticated-orcid": false,
+          "given": "Shi",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "California NanoSystems Institute, University of California, Los Angeles, CA 90095, USA"
+            },
+            {
+              "name": "Department of Bioengineering, University of California, Los Angeles, CA 90095, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8373-4717",
+          "authenticated-orcid": false,
+          "given": "Z. Hong",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "California NanoSystems Institute, University of California, Los Angeles, CA 90095, USA"
+            },
+            {
+              "name": "Department of Microbiology, Immunology, and Molecular Genetics, University of California, Los Angeles, CA 90095, USA"
+            },
+            {
+              "name": "Department of Bioengineering, University of California, Los Angeles, CA 90095, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.1251652"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2015.03.049"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/B978-0-12-386507-6.00001-4"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-019-0637-y"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2100514118"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-023-36577-y"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-026-10831-x"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adg4725"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2026.06.012"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2023.12.017"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07198-2"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/1873-3468.13948"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2017525118"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07215-4"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-023-02099-0"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-49647-6"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41594-025-01713-3"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-024-02149-8"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/28.1.235"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-021-03819-2"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkad1011"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07487-w"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/1471-2105-10-421"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.4792"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-319-24574-4_28"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-319-46723-8_49"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkae1010"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-020-0731-1"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ejmech.2016.01.015"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7554/eLife.21036"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkag185"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/JB.183.16.4823-4838.2001"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-55699-5"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-025-09073-0"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/gigascience/giaf127"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.36",
+          "unstructured": "Kingma DP , Ba J. Adam: A Method for Stochastic Optimization. In: 3rd International Conference on Learning Representations, ICLR 2015 [Internet]. 2015. Available from: https://arxiv.org/abs/1412.6980"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/34.1000236"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/25.17.3389"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12859-016-0930-z"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0022-2836(81)90087-5"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.89.22.10915"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gky1114"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S0567739476001873"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/comjnl/7.2.155"
+        },
+        {
+          "key": "2026110702500817000_2026.11.03.764069v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkad1019"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.03.764069",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            7
+          ]
+        ],
+        "date-time": "2026-11-07T10:50:13Z",
+        "timestamp": 1794048613000
+      },
+      "score": 45.917328,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.03.764069"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            4
+          ]
+        ]
+      },
+      "references-count": 45,
+      "URL": "https://doi.org/10.64898/2026.11.03.764069",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            4
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

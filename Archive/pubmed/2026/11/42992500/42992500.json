@@ -1,0 +1,131 @@
+{
+  "identity": {
+    "pmid": "42992500",
+    "doi": "10.1080/07391102.2026.2758346",
+    "title": "Replicate-resolved pressure-cooling responses of tobacco mosaic virus coat protein reveal robust volumetric changes and non-dominant conformational redistribution."
+  },
+  "content": {
+    "abstract": "High hydrostatic pressure can alter protein structure through changes in system volume, hydration, packing, and conformational sampling. We combined a sequential pressure and pressure-cooling molecular-dynamics pathway for tobacco mosaic virus coat protein (TMVcp) with replicate-resolved analysis of Native (1 bar, 300 K), high hydrostatic pressure (HHP; 2500 bar, 300 K), and HHP plus low temperature (HHP+LT; 2500 bar, 255 K). Three independently velocity-initialised 20 ns replicates were analysed per condition after discarding the first 200 ps, yielding 89,109 frames. Relative to Native, mean box volume decreased by 9.15% under HHP and 11.49% under HHP+LT, while density increased by 10.07% and 12.98%. Water occupancy within 0.35 nm increased by 10.73% and 18.45%, respectively; after normalization for bulk densification, the residual increase was near-null for HHP (+0.6%) but persisted for HHP+LT (+4.9%). In pooled Cartesian PCA, PC1-PC2 captured 38.5% of total variance but did not separate same-condition from across-condition replicate pairs (Jensen-Shannon divergence 0.771 versus 0.768; p = 0.476). Condition-associated signal instead concentrated in PC3-PC4, with mean divergence of 0.545 within conditions and 0.773 across conditions; selection-aware exact permutation retained significance (p = 0.0143). Pairwise C-alpha RMSD and backbone-dihedral PCA supported condition-associated differences, although first-half versus second-half divergences indicated incomplete convergence. Endpoint epitope comparisons showed residue-level enrichment for Native and HHP+LT, but not HHP. Overall, TMVcp exhibited robust volumetric responses, condition-dependent near-protein hydration, and reproducible but non-dominant conformational redistribution without implying equilibrium convergence or causal antibody remodelling. These findings distinguish pressure-driven densification from cooling-associated local hydration effects while preserving appropriate mechanistic caution.",
+    "keywords": [
+      "B-cell epitope prediction",
+      "Tobacco mosaic virus",
+      "coat protein",
+      "high hydrostatic pressure",
+      "hydration",
+      "molecular dynamics",
+      "principal component analysis",
+      "replicate simulations"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bonafe, Carlos Francisco Sampaio",
+        "Teixeira, Juan Philippe",
+        "Cesar de Melo Freire, Caio",
+        "Bajay, Miklos Maximiliano",
+        "de Lima Neto, Daniel Ferreira"
+      ],
+      "short_names": [
+        "Bonafe CFS",
+        "Teixeira JP",
+        "Cesar de Melo Freire C",
+        "Bajay MM",
+        "de Lima Neto DF"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8501-2753"
+      ],
+      "affiliations": [
+        "Protein Thermodynamics Laboratory, Department of Biochemistry, Institute of Biology, University of Campinas (UNICAMP), Campinas, SP, Brazil.",
+        "Programa Multicentrico em Bioquimica e Biologia Molecular (PMBqBM), Centro de Ciencias Agroveterinarias (CAV), Universidade do Estado de Santa Catarina (UDESC), Av. Luiz de Camoes, Lages, SC, Brazil.",
+        "Department of Genetics and Evolution, Center of Biological and Health Sciences, Federal University of Sao Carlos (UFSCar), Sao Carlos, SP, Brazil.",
+        "Programa Multicentrico em Bioquimica e Biologia Molecular (PMBqBM), Centro de Ciencias Agroveterinarias (CAV), Universidade do Estado de Santa Catarina (UDESC), Av. Luiz de Camoes, Lages, SC, Brazil.",
+        "Protein Thermodynamics Laboratory, Department of Biochemistry, Institute of Biology, University of Campinas (UNICAMP), Campinas, SP, Brazil.",
+        "Programa Multicentrico em Bioquimica e Biologia Molecular (PMBqBM), Centro de Ciencias Agroveterinarias (CAV), Universidade do Estado de Santa Catarina (UDESC), Av. Luiz de Camoes, Lages, SC, Brazil.",
+        "Department of Microbiology, Immunology and Parasitology, Center of Biological Sciences, Federal University of Santa Catarina (UFSC), Florianopolis, SC, Brazil."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bonafé, Carlos Francisco Sampaio",
+        "short_name": "Bonafé CFS",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Thermodynamics Laboratory, Department of Biochemistry, Institute of Biology, University of Campinas (UNICAMP), Campinas, SP, Brazil."
+        ]
+      },
+      {
+        "full_name": "Teixeira, Juan Philippe",
+        "short_name": "Teixeira JP",
+        "identifiers": [],
+        "affiliations": [
+          "Programa Multicêntrico em Bioquímica e Biologia Molecular (PMBqBM), Centro de Ciências Agroveterinárias (CAV), Universidade do Estado de Santa Catarina (UDESC), Av. Luiz de Camões, Lages, SC, Brazil."
+        ]
+      },
+      {
+        "full_name": "Cesar de Melo Freire, Caio",
+        "short_name": "Cesar de Melo Freire C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Genetics and Evolution, Center of Biological and Health Sciences, Federal University of São Carlos (UFSCar), São Carlos, SP, Brazil."
+        ]
+      },
+      {
+        "full_name": "Bajay, Miklos Maximiliano",
+        "short_name": "Bajay MM",
+        "identifiers": [],
+        "affiliations": [
+          "Programa Multicêntrico em Bioquímica e Biologia Molecular (PMBqBM), Centro de Ciências Agroveterinárias (CAV), Universidade do Estado de Santa Catarina (UDESC), Av. Luiz de Camões, Lages, SC, Brazil."
+        ]
+      },
+      {
+        "full_name": "de Lima Neto, Daniel Ferreira",
+        "short_name": "de Lima Neto DF",
+        "identifiers": [
+          "0000-0001-8501-2753"
+        ],
+        "affiliations": [
+          "Protein Thermodynamics Laboratory, Department of Biochemistry, Institute of Biology, University of Campinas (UNICAMP), Campinas, SP, Brazil.",
+          "Programa Multicêntrico em Bioquímica e Biologia Molecular (PMBqBM), Centro de Ciências Agroveterinárias (CAV), Universidade do Estado de Santa Catarina (UDESC), Av. Luiz de Camões, Lages, SC, Brazil.",
+          "Department of Microbiology, Immunology and Parasitology, Center of Biological Sciences, Federal University of Santa Catarina (UFSC), Florianópolis, SC, Brazil."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of biomolecular structure & dynamics"
+    ],
+    "journal_abbrev": [
+      "J Biomol Struct Dyn"
+    ],
+    "pub_date": "2026 Nov 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/06 11:33",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42992500"
+    ],
+    "review": [
+      "42992500"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

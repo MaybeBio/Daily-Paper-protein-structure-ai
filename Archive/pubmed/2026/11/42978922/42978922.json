@@ -1,0 +1,170 @@
+{
+  "identity": {
+    "pmid": "42978922",
+    "doi": "10.3389/fmolb.2026.1930582",
+    "title": "Bone morphogenetic protein 4 meets artificial intelligence: a comprehensive review of AI-driven advances in drug discovery, structural modeling, and clinical translation."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Bone Morphogenetic Protein 4 (BMP4), a member of the transforming growth factor-beta (TGF-beta) superfamily, plays pivotal roles in embryonic development, tissue homeostasis, and disease pathogenesis-including cancer, fibrosis, and fibrodysplasia ossificans progressiva (FOP). The rapid advancement of artificial intelligence (AI) and machine learning (ML) methodologies over the past 5 years has created unprecedented opportunities for understanding and therapeutically targeting BMP4 biology at multiple scales, from atomic-resolution structure prediction to population-level clinical prognostication. OBJECTIVE: This review systematically examines the intersection of BMP4 biology and AI across three core domains: (1) AI-driven drug discovery targeting BMP4 signaling pathways, (2) deep learning-based protein structure prediction and computational modeling of BMP4 and its receptor complexes, and (3) clinical AI applications for BMP4-associated diseases. METHODS: A narrative review with systematic search elements was conducted across PubMed, Scopus, Web of Science, bioRxiv, and arXiv for English-language publications from 2020 to 2026, supplemented by targeted searches via Semantic Scholar. Included studies were categorized as BMP4-specific, BMP receptor/BMP-pathway-targeted, or transferable AI methodology not yet applied to BMP4. RESULTS: We find that AI has accelerated BMP4-related research along multiple axes, though with important caveats. AlphaFold3 and related tools have generated high-confidence predicted models of BMP4-receptor complex architecture, aspects of which were previously intractable to experimental structure determination; these predictions remain to be fully validated experimentally. ML-guided virtual screening has identified first-in-class BMP pathway (receptor) modulators for FOP, although BMP4-specific small-molecule modulators have not yet been identified computationally. Single-cell transcriptomics combined with machine learning have revealed BMP4's context-dependent roles in glioblastoma cell state transitions and cancer-associated fibroblast biology; and LASSO-Cox regression models incorporating BMP4 expression have shown promising prognostic value in pancreatic adenocarcinoma and gastric cancer, pending prospective validation. Significant gaps persist-most notably the absence of BMP4-specific de novo protein design efforts, the scarcity of large-scale training datasets for BMP4-targeted drug discovery, and the limited integration of multimodal AI approaches in BMP4 clinical research. CONCLUSION: The convergence of BMP4 biology and AI represents a fertile research Frontier. While foundational tools are now in place, realizing the full translational potential of AI-augmented BMP4 research will require coordinated efforts in data generation, model development, and rigorous experimental and clinical validation. We outline priority directions for the next 5 years (approximately 2026-2031).",
+    "keywords": [
+      "AlphaFold",
+      "BMP4",
+      "artificial intelligence",
+      "drug discovery",
+      "machine learning",
+      "protein structure prediction"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sun, Wanli",
+        "Huo, Tongtong",
+        "Ye, Zhewei",
+        "Wei, Wu",
+        "Sun, Yanqing",
+        "Cai, Hui"
+      ],
+      "short_names": [
+        "Sun W",
+        "Huo T",
+        "Ye Z",
+        "Wei W",
+        "Sun Y",
+        "Cai H"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Traditional Chinese and Western Medicine, Gansu University of Chinese Medicine, Lanzhou, Gansu, China.",
+        "Gansu Provincial Hospital, Lanzhou, Gansu, China.",
+        "Wuhan University of Science and Technology, Wuhan, China.",
+        "Tongji Medical College, Union Hospital, Huazhong University of Science and Technology, Wuhan, China.",
+        "Tongji Medical College, Union Hospital, Huazhong University of Science and Technology, Wuhan, China.",
+        "Tongji Medical College, Union Hospital, Huazhong University of Science and Technology, Wuhan, China.",
+        "School of Traditional Chinese and Western Medicine, Gansu University of Chinese Medicine, Lanzhou, Gansu, China.",
+        "Gansu Provincial Hospital, Lanzhou, Gansu, China.",
+        "School of Traditional Chinese and Western Medicine, Gansu University of Chinese Medicine, Lanzhou, Gansu, China.",
+        "Gansu Provincial Hospital, Lanzhou, Gansu, China.",
+        "NHC Key Laboratory of Diagnosis and Therapy of Gastrointestinal Tumor, Gansu Provincial Hospital, Lanzhou, Gansu, China.",
+        "Key Laboratory of Molecular Diagnostics and Precision Medicine for Surgical Oncology in Gansu Province, Gansu Provincial Hospital, Lanzhou, Gansu, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sun, Wanli",
+        "short_name": "Sun W",
+        "identifiers": [],
+        "affiliations": [
+          "School of Traditional Chinese and Western Medicine, Gansu University of Chinese Medicine, Lanzhou, Gansu, China.",
+          "Gansu Provincial Hospital, Lanzhou, Gansu, China."
+        ]
+      },
+      {
+        "full_name": "Huo, Tongtong",
+        "short_name": "Huo T",
+        "identifiers": [],
+        "affiliations": [
+          "Wuhan University of Science and Technology, Wuhan, China.",
+          "Tongji Medical College, Union Hospital, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Zhewei",
+        "short_name": "Ye Z",
+        "identifiers": [],
+        "affiliations": [
+          "Tongji Medical College, Union Hospital, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Wu",
+        "short_name": "Wei W",
+        "identifiers": [],
+        "affiliations": [
+          "Tongji Medical College, Union Hospital, Huazhong University of Science and Technology, Wuhan, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Yanqing",
+        "short_name": "Sun Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Traditional Chinese and Western Medicine, Gansu University of Chinese Medicine, Lanzhou, Gansu, China.",
+          "Gansu Provincial Hospital, Lanzhou, Gansu, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Hui",
+        "short_name": "Cai H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Traditional Chinese and Western Medicine, Gansu University of Chinese Medicine, Lanzhou, Gansu, China.",
+          "Gansu Provincial Hospital, Lanzhou, Gansu, China.",
+          "NHC Key Laboratory of Diagnosis and Therapy of Gastrointestinal Tumor, Gansu Provincial Hospital, Lanzhou, Gansu, China.",
+          "Key Laboratory of Molecular Diagnostics and Precision Medicine for Surgical Oncology in Gansu Province, Gansu Provincial Hospital, Lanzhou, Gansu, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in molecular biosciences"
+    ],
+    "journal_abbrev": [
+      "Front Mol Biosci"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/04 05:31",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42978922"
+    ],
+    "review": [
+      "42978922"
+    ],
+    "pmc": [
+      "13728478"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42978922/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-68",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fmolb.2026.1930582",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

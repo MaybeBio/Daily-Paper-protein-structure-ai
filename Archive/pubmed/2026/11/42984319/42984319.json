@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "pmid": "42984319",
+    "doi": "10.1111/cbdd.70422",
+    "title": "Machine Learning-Guided Discovery of Novel Inhibitors of Escherichia coli MurB."
+  },
+  "content": {
+    "abstract": "MurB, a key enzyme involved in bacterial cell wall biosynthesis, represents a promising target for antibacterial drug discovery. In this study, a machine learning assay was employed to identify potential inhibitors targeting E. coli MurB. Five machine learning models were constructed using AutoMolDesigner, of which the RDKit_2D-based Model_2 was selected as the optimal activity-prediction model for virtual screening of an in-house compound library, yielding 238 compounds. These compounds were subsequently subjected to FRED molecular docking, and 16 candidate compounds were selected based on their hydrogen-bond interactions with the key active-site residue ASN A:233. Preliminary enzyme inhibition assays conducted at 50 muM identified 4 compounds (Q9, Q11, Q12, and Q13) with inhibition rates exceeding 50%. Further IC(5)(0) determination revealed values of 34.44, 31.45, 25.08, and 25.94 muM, respectively. Molecular dynamics simulations combined with principal component analysis were performed to investigate the dynamic behaviors and binding stability of the MurB-ligand complexes. In addition, a CCK-8 assay was conducted in HepG2 cells to evaluate the cytotoxicity of the active compounds preliminarily. Collectively, 4 low-cytotoxic micromolar MurB inhibitors were identified in this study, offering promising scaffolds for further mechanistic investigation and structural optimization.",
+    "keywords": [
+      "MurB",
+      "machine learning",
+      "molecular docking",
+      "virtual screening"
+    ],
+    "mesh_terms": [
+      "*Machine Learning",
+      "Molecular Docking Simulation",
+      "*Escherichia coli/enzymology/drug effects",
+      "Humans",
+      "Molecular Dynamics Simulation",
+      "Hep G2 Cells",
+      "*Enzyme Inhibitors/chemistry/pharmacology/metabolism",
+      "*Anti-Bacterial Agents/chemistry/pharmacology",
+      "Drug Discovery",
+      "Hydrogen Bonding",
+      "Catalytic Domain",
+      "Principal Component Analysis",
+      "Alkyl and Aryl Transferases"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Song, Shuhua",
+        "Liu, Qingxin",
+        "Luo, Aoqi",
+        "Shi, Xiao",
+        "Si, Xinxin"
+      ],
+      "short_names": [
+        "Song S",
+        "Liu Q",
+        "Luo A",
+        "Shi X",
+        "Si X"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-8202-5259",
+        "ORCID: 0009-0007-2708-9948",
+        "ORCID: 0000-0003-3868-7736",
+        "ORCID: 0000-0003-0393-4223"
+      ],
+      "affiliations": [
+        "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China.",
+        "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China.",
+        "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China.",
+        "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China.",
+        "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Song, Shuhua",
+        "short_name": "Song S",
+        "identifiers": [
+          "0009-0004-8202-5259"
+        ],
+        "affiliations": [
+          "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Qingxin",
+        "short_name": "Liu Q",
+        "identifiers": [
+          "0009-0007-2708-9948"
+        ],
+        "affiliations": [
+          "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Aoqi",
+        "short_name": "Luo A",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Xiao",
+        "short_name": "Shi X",
+        "identifiers": [
+          "0000-0003-3868-7736"
+        ],
+        "affiliations": [
+          "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China."
+        ]
+      },
+      {
+        "full_name": "Si, Xinxin",
+        "short_name": "Si X",
+        "identifiers": [
+          "0000-0003-0393-4223"
+        ],
+        "affiliations": [
+          "School of Pharmacy, Jiangsu Ocean University, Lianyungang, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chemical biology & drug design"
+    ],
+    "journal_abbrev": [
+      "Chem Biol Drug Des"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/05 10:52",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42984319"
+    ],
+    "review": [
+      "42984319"
+    ],
+    "pmc": [
+      "13735866"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/antibiotics.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Antibiotics"
+      },
+      {
+        "url": "https://doi.org/10.1111/cbdd.70422",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

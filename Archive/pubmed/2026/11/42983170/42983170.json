@@ -1,0 +1,197 @@
+{
+  "identity": {
+    "pmid": "42983170",
+    "doi": "10.1007/s43440-026-00917-8",
+    "title": "Identification of highly specific bacterial L-asparaginase through genome-wide computational screening and experimental validation."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Bacterial L-asparaginases are key therapeutics for acute lymphoblastic leukemia (ALL), but their clinical efficacy is limited by off-target L-glutaminase co-activity, which contributes to severe side effects. This study aimed to identify highly specific bacterial L-asparaginases with minimal L-glutaminase co-activity. METHODS: We screened ~ 85,000 prokaryotic genomes using a workflow integrating AlphaFold2 structure prediction, molecular docking, binding-energy estimation, and molecular dynamics simulations. Six top-ranked enzymes were selected for experimental validation. RESULTS: RhAII protein from Acidobacteriota sp. showed high specificity toward L-asparagine (L-Asn), with a Michaelis constant (K(M)) of 12 +/- 2 microM and turnover number (k(cat)) of 34 +/- 2 s(-)(1), and negligible L-glutaminase activity. Molecular dynamics (MD) simulations revealed a relationship between enzyme activity and the conformational dynamics of the flexible gating element (FGE), characterized by residue-level root mean square fluctuation (RMSF), and L-Asn positional fluctuations, evaluated by ligand root mean square deviation (RMSD) relative to the protein. High L-asparaginase activity was associated with optimal FGE dynamics and low L-Asn RMSD, consistent with stable substrate positioning within the active site. In contrast, enzymes with altered FGE dynamics relative to the reference EcAII enzyme from Escherichia coli, such as PoAII from Planctomycetota sp., showed poor L-asparaginase performance (K(M) 5797 +/- 1143 microM; k(cat) 1.2 +/- 0.1 s(-)(1)). CONCLUSIONS: Genome- and structure-guided screening identified RhAII as a promising antileukemic candidate for further validation in biological models. A key limitation of the computational workflow was the lack of correlation between predicted substrate binding energies and catalytic efficiency, highlighting the importance of active-site dynamics in enzyme kinetics.",
+    "keywords": [
+      "Enzyme kinetics",
+      "Flexible loops",
+      "L-asparaginase",
+      "L-glutaminase",
+      "Leukemia"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Janicki, Maciej",
+        "Zielezinski, Andrzej",
+        "Pierog, Izabela",
+        "Sliwiak, Joanna",
+        "Ludwikow, Agnieszka",
+        "Karlowski, Wojciech M",
+        "Jaskolski, Mariusz",
+        "Loch, Joanna I"
+      ],
+      "short_names": [
+        "Janicki M",
+        "Zielezinski A",
+        "Pierog I",
+        "Sliwiak J",
+        "Ludwikow A",
+        "Karlowski WM",
+        "Jaskolski M",
+        "Loch JI"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7800-2792",
+        "ORCID: 0000-0002-8096-3776",
+        "ORCID: 0009-0000-4831-0225",
+        "ORCID: 0000-0003-1153-6380",
+        "ORCID: 0000-0002-6393-544X",
+        "ORCID: 0000-0002-8086-5404",
+        "ORCID: 0000-0003-1587-6489",
+        "ORCID: 0000-0002-7345-4527"
+      ],
+      "affiliations": [
+        "Department of Biotechnology, Institute of Molecular Biology and Biotechnology, Faculty of Biology, Adam Mickiewicz University, Poznan, Poland.",
+        "Laboratory of Computational Biology, Faculty of Biology, Adam Mickiewicz University, Poznan, Poland.",
+        "Department of Crystal Chemistry and Crystal Physics, Faculty of Chemistry, Jagiellonian University, Gronostajowa 2, Krakow, 30-387, Poland.",
+        "Doctoral School of Exact and Natural Sciences, Jagiellonian University, Krakow, Poland.",
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland.",
+        "Department of Biotechnology, Institute of Molecular Biology and Biotechnology, Faculty of Biology, Adam Mickiewicz University, Poznan, Poland.",
+        "Laboratory of Computational Biology, Faculty of Biology, Adam Mickiewicz University, Poznan, Poland.",
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznan, Poland.",
+        "Department of Crystallography, Faculty of Chemistry, Adam Mickiewicz University, Poznan, Poland.",
+        "Department of Crystal Chemistry and Crystal Physics, Faculty of Chemistry, Jagiellonian University, Gronostajowa 2, Krakow, 30-387, Poland. joanna.loch@uj.edu.pl."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Janicki, Maciej",
+        "short_name": "Janicki M",
+        "identifiers": [
+          "0000-0001-7800-2792"
+        ],
+        "affiliations": [
+          "Department of Biotechnology, Institute of Molecular Biology and Biotechnology, Faculty of Biology, Adam Mickiewicz University, Poznań, Poland."
+        ]
+      },
+      {
+        "full_name": "Zielezinski, Andrzej",
+        "short_name": "Zielezinski A",
+        "identifiers": [
+          "0000-0002-8096-3776"
+        ],
+        "affiliations": [
+          "Laboratory of Computational Biology, Faculty of Biology, Adam Mickiewicz University, Poznań, Poland."
+        ]
+      },
+      {
+        "full_name": "Pieróg, Izabela",
+        "short_name": "Pieróg I",
+        "identifiers": [
+          "0009-0000-4831-0225"
+        ],
+        "affiliations": [
+          "Department of Crystal Chemistry and Crystal Physics, Faculty of Chemistry, Jagiellonian University, Gronostajowa 2, Kraków, 30-387, Poland.",
+          "Doctoral School of Exact and Natural Sciences, Jagiellonian University, Kraków, Poland."
+        ]
+      },
+      {
+        "full_name": "Śliwiak, Joanna",
+        "short_name": "Śliwiak J",
+        "identifiers": [
+          "0000-0003-1153-6380"
+        ],
+        "affiliations": [
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznań, Poland."
+        ]
+      },
+      {
+        "full_name": "Ludwików, Agnieszka",
+        "short_name": "Ludwików A",
+        "identifiers": [
+          "0000-0002-6393-544X"
+        ],
+        "affiliations": [
+          "Department of Biotechnology, Institute of Molecular Biology and Biotechnology, Faculty of Biology, Adam Mickiewicz University, Poznań, Poland."
+        ]
+      },
+      {
+        "full_name": "Karlowski, Wojciech M",
+        "short_name": "Karlowski WM",
+        "identifiers": [
+          "0000-0002-8086-5404"
+        ],
+        "affiliations": [
+          "Laboratory of Computational Biology, Faculty of Biology, Adam Mickiewicz University, Poznań, Poland."
+        ]
+      },
+      {
+        "full_name": "Jaskolski, Mariusz",
+        "short_name": "Jaskolski M",
+        "identifiers": [
+          "0000-0003-1587-6489"
+        ],
+        "affiliations": [
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Poznań, Poland.",
+          "Department of Crystallography, Faculty of Chemistry, Adam Mickiewicz University, Poznań, Poland."
+        ]
+      },
+      {
+        "full_name": "Loch, Joanna I",
+        "short_name": "Loch JI",
+        "identifiers": [
+          "0000-0002-7345-4527"
+        ],
+        "affiliations": [
+          "Department of Crystal Chemistry and Crystal Physics, Faculty of Chemistry, Jagiellonian University, Gronostajowa 2, Kraków, 30-387, Poland. joanna.loch@uj.edu.pl."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Pharmacological reports : PR"
+    ],
+    "journal_abbrev": [
+      "Pharmacol Rep"
+    ],
+    "pub_date": "2026 Nov 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/05 10:52",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42983170"
+    ],
+    "review": [
+      "42983170"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/10.1007/s43440-026-00917-8",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-472",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

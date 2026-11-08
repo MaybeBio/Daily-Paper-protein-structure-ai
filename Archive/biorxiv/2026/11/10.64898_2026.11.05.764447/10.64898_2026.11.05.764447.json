@@ -1,0 +1,332 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.05.764447",
+  "title": "pLM-bVAE: protein language model-enhanced binary representation improves quantum annealing-based protein sequence design",
+  "doi": "10.64898/2026.11.05.764447",
+  "abstract": "Quantum annealing (QA) has been explored as an approach for protein design in vast combinatorial sequence spaces. Applying QA to protein sequence design requires amino acid sequences to be encoded as binary vectors, and optimized vectors to be decoded back into amino acid sequences. Thus, both the quality of binary encoding and sequence reconstruction accuracy are important for effective QA-based optimization. Binary variational autoencoder (bVAE) has been used to map protein sequences to binary representations in QA-based protein sequence design. However, bVAE was originally developed for natural language modeling, and its suitability for proteins has not been systematically evaluated. Here, we present pLM-bVAE, which incorporates protein representations derived from a pretrained protein language model (pLM) into the original bVAE model. In computational experiments on three public protein variant datasets, pLM-bVAE showed higher sequence reconstruction accuracy and binary encoding performance than bVAE. Moreover, we incorporated pLM-bVAE into a QA-based protein sequence design framework. Across all three datasets, pLM-bVAE generated more high-scoring sequences with greater sequence dissimilarity from the training and validation data than bVAE. Our results demonstrate that pLM-bVAE provides an effective binary representation for improving QA-based protein sequence design. Availability The source code used in this manuscript is available at https://github.com/hueda8/pLM-bVAE.",
+  "authors": [
+    "Hiromi H Ueda",
+    "Andrejs Tučs",
+    "Koji Tsuda",
+    "Mitsuo Umetsu",
+    "Yutaka Saito"
+  ],
+  "published_date": "2026-11-06",
+  "updated_date": "2026-11-06T23:00:12Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764447",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764447.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ],
+        "date-time": "2026-11-06T23:27:45Z",
+        "timestamp": 1794007665402,
+        "version": "4.8.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                6
+              ]
+            ],
+            "date-time": "2026-11-06T00:00:00Z",
+            "timestamp": 1793923200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "New Energy and Industrial Technology Development Organization",
+          "award": [
+            "20000157-0"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "20000157-0"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/0055k7a87",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "New Energy and Industrial Technology Development Organization",
+          "award": [
+            "23201802-0"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "23201802-0"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/0055k7a87",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "award": [
+            "22H03691"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "22H03691"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/00hhkn466",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "26KJ0289"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "26KJ0289"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/00hhkn466",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ]
+      },
+      "abstract": "<jats:p>\n                  Quantum annealing (QA) has been explored as an approach for protein design in vast combinatorial sequence spaces. Applying QA to protein sequence design requires amino acid sequences to be encoded as binary vectors, and optimized vectors to be decoded back into amino acid sequences. Thus, both the quality of binary encoding and sequence reconstruction accuracy are important for effective QA-based optimization. Binary variational autoencoder (bVAE) has been used to map protein sequences to binary representations in QA-based protein sequence design. However, bVAE was originally developed for natural language modeling, and its suitability for proteins has not been systematically evaluated. Here, we present pLM-bVAE, which incorporates protein representations derived from a pretrained protein language model (pLM) into the original bVAE model. In computational experiments on three public protein variant datasets, pLM-bVAE showed higher sequence reconstruction accuracy and binary encoding performance than bVAE. Moreover, we incorporated pLM-bVAE into a QA-based protein sequence design framework. Across all three datasets, pLM-bVAE generated more high-scoring sequences with greater sequence dissimilarity from the training and validation data than bVAE. Our results demonstrate that pLM-bVAE provides an effective binary representation for improving QA-based protein sequence design.\n                  <jats:bold>Availability</jats:bold>\n                  The source code used in this manuscript is available at https://github.com/hueda8/pLM-bVAE.\n                </jats:p>",
+      "DOI": "10.64898/2026.11.05.764447",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ],
+        "date-time": "2026-11-06T23:00:12Z",
+        "timestamp": 1794006012000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "pLM-bVAE: protein language model-enhanced binary representation improves quantum annealing-based protein sequence design"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-9586-9339",
+          "authenticated-orcid": false,
+          "given": "Hiromi H",
+          "family": "Ueda",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Kitasato University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrejs",
+          "family": "Tučs",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "RIKEN;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4288-1606",
+          "authenticated-orcid": false,
+          "given": "Koji",
+          "family": "Tsuda",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The University of Tokyo;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4390-0263",
+          "authenticated-orcid": false,
+          "given": "Mitsuo",
+          "family": "Umetsu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tohoku University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4853-0153",
+          "authenticated-orcid": false,
+          "given": "Yutaka",
+          "family": "Saito",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Kitasato University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.05.764447",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ],
+        "date-time": "2026-11-06T23:00:12Z",
+        "timestamp": 1794006012000
+      },
+      "score": 77.83442,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.05.764447"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.11.05.764447",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            6
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

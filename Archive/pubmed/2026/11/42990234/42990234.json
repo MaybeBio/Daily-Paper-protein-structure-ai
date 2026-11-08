@@ -1,0 +1,264 @@
+{
+  "identity": {
+    "pmid": "42990234",
+    "doi": "10.64898/2025.12.22.695963",
+    "title": "A multispecies foundation model for genome function prediction, gene annotation and sequence design."
+  },
+  "content": {
+    "abstract": "Comparative genomics and synthetic biology require models that can interpret, annotate, and design DNA sequences across species, yet genomic models have not combined these capabilities beyond a few well-characterized organisms. Here we introduce Nucleotide Transformer v3 (NTv3), a long-context cross-kingdom foundation model that provides a common backbone for functional prediction, gene annotation and controllable sequence generation across phylogenetically diverse species. NTv3 is pretrained on more than 128,000 genomes using sequences up to 1 Mb and post-trained on 16,262 functional tracks across 15 animal and plant genomes. NTv3 performs comparably to AlphaGenome on matched human assays and matches or exceeds evaluated published models for functional-track prediction across 19 species spanning mammals, birds, fish, plants, fungi and protists. Ablation experiments show that both genome pre-training and expanding functional supervision from human and mouse to 15 species improve track prediction. Leveraging these learned functional representations, NTv3 outperforms leading ab initio gene predictors across mammals, plants and insects, with fewer spurious gene models and improved recovery and reduced fragmentation of long genes. Finally, the same representations can be used with discrete diffusion to design regulatory DNA sequences with specific activity levels. We demonstrate this in plant and fly promoters and enhancers, and experimentally validate the activity and promoter selectivity of the generated fly enhancers. Together, NTv3 unifies genome interpretation, gene annotation and regulatory sequence design across the animal and plant kingdoms, with direct relevance to agriculture, biodiversity research and biotechnology.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Boshar, Sam",
+        "Evans, Benjamin",
+        "Tang, Ziqi",
+        "Adel, Yanis",
+        "Bornachot, Yohan",
+        "Sidbon, Shawn",
+        "Lorbeer, Franziska K",
+        "Picard, Armand",
+        "Rajesh, Chandana",
+        "Seitz, Evan",
+        "Emms, David",
+        "Mendoza-Revilla, Javier",
+        "Hernandez, Ariana",
+        "Al-Ani, Fatimah",
+        "Karch, Tristan",
+        "Schiff, Yair",
+        "Lopez, Marie",
+        "Laterre, Alexandre",
+        "Beguir, Karim",
+        "Koo, Peter",
+        "Kuleshov, Volodymyr",
+        "Stark, Alexander",
+        "de Almeida, Bernardo P",
+        "Pierrot, Thomas"
+      ],
+      "short_names": [
+        "Boshar S",
+        "Evans B",
+        "Tang Z",
+        "Adel Y",
+        "Bornachot Y",
+        "Sidbon S",
+        "Lorbeer FK",
+        "Picard A",
+        "Rajesh C",
+        "Seitz E",
+        "Emms D",
+        "Mendoza-Revilla J",
+        "Hernandez A",
+        "Al-Ani F",
+        "Karch T",
+        "Schiff Y",
+        "Lopez M",
+        "Laterre A",
+        "Beguir K",
+        "Koo P",
+        "Kuleshov V",
+        "Stark A",
+        "de Almeida BP",
+        "Pierrot T"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4026-9333",
+        "ORCID: 0000-0002-6084-6775",
+        "ORCID: 0000-0002-5227-6194"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Boshar, Sam",
+        "short_name": "Boshar S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Evans, Benjamin",
+        "short_name": "Evans B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Tang, Ziqi",
+        "short_name": "Tang Z",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Adel, Yanis",
+        "short_name": "Adel Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Bornachot, Yohan",
+        "short_name": "Bornachot Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sidbon, Shawn",
+        "short_name": "Sidbon S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Lorbeer, Franziska K",
+        "short_name": "Lorbeer FK",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Picard, Armand",
+        "short_name": "Picard A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Rajesh, Chandana",
+        "short_name": "Rajesh C",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Seitz, Evan",
+        "short_name": "Seitz E",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Emms, David",
+        "short_name": "Emms D",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mendoza-Revilla, Javier",
+        "short_name": "Mendoza-Revilla J",
+        "identifiers": [
+          "0000-0002-4026-9333"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hernandez, Ariana",
+        "short_name": "Hernandez A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Al-Ani, Fatimah",
+        "short_name": "Al-Ani F",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Karch, Tristan",
+        "short_name": "Karch T",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Schiff, Yair",
+        "short_name": "Schiff Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Lopez, Marie",
+        "short_name": "Lopez M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Laterre, Alexandre",
+        "short_name": "Laterre A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Beguir, Karim",
+        "short_name": "Beguir K",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Koo, Peter",
+        "short_name": "Koo P",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kuleshov, Volodymyr",
+        "short_name": "Kuleshov V",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Stark, Alexander",
+        "short_name": "Stark A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "de Almeida, Bernardo P",
+        "short_name": "de Almeida BP",
+        "identifiers": [
+          "0000-0002-6084-6775"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Pierrot, Thomas",
+        "short_name": "Pierrot T",
+        "identifiers": [
+          "0000-0002-5227-6194"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Oct 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/06 11:33",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42990234"
+    ],
+    "review": [
+      "42990234"
+    ],
+    "pmc": [
+      "13733737"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

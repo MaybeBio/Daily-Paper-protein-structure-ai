@@ -1,0 +1,217 @@
+{
+  "identity": {
+    "pmid": "42975931",
+    "doi": "10.1073/pnas.2619560123",
+    "title": "Cooling fast and slow: Characterizing the effects of vitrification in cryo-EM and the subsequent recovery of equilibrium populations."
+  },
+  "content": {
+    "abstract": "Single-particle cryogenic electron microscopy (cryo-EM), a powerful class of techniques in structural biology with the potential to resolve molecular ensembles, requires that samples be vitrified to protect them from the high vacuum of the electron microscope. However, the effects of vitrification on biomolecular ensembles are unknown. To study them, we carried out extensive molecular dynamics simulations (over 50 ms) of the Trp-cage miniprotein at equilibrium and undergoing rapid cooling. We simulated seven cooling rates spanning three orders of magnitude, with the slowest coolings matching experimental rates. By inspecting molecular mobility and density-temperature trajectories for water with and without protein, we found that water vitrification is unaltered by the protein. To track protein conformation changes, and to relate them to kinetics, we made a Markov State Model (MSM) of Trp-cage from 5.4 ms of equilibrium sampling at 277 K. We observed that MSM states with a characteristic time longer than the duration of the nonequilibrium cooling tend to be more robust to artifacts induced by such cooling. Critically, although we observe that some states vanish in the equilibrium ensemble at 230 K, none do in our nonequilibrium cooled ensembles. To account for these perturbations, we developed a thermodynamic inference framework for recovering equilibrium populations from vitrified ensembles. These results indicate that cryo-EM has the capacity to be an accurate technique for the study of biomolecular ensembles.",
+    "keywords": [
+      "cryo-EM",
+      "molecular biophysics",
+      "molecular dynamics",
+      "nonequilibrium thermodynamics"
+    ],
+    "mesh_terms": [
+      "*Vitrification",
+      "*Cryoelectron Microscopy/methods",
+      "Molecular Dynamics Simulation",
+      "Protein Conformation",
+      "Water/chemistry",
+      "Cold Temperature",
+      "Kinetics",
+      "Markov Chains"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Clark, Robert",
+        "Smith, Louis G",
+        "Leighton, Matthew P",
+        "Szukalo, Ryan J",
+        "Khalid, Syma",
+        "Debenedetti, Pablo G",
+        "Cossio, Pilar",
+        "Astore, Miro A",
+        "Hanson, Sonya M"
+      ],
+      "short_names": [
+        "Clark R",
+        "Smith LG",
+        "Leighton MP",
+        "Szukalo RJ",
+        "Khalid S",
+        "Debenedetti PG",
+        "Cossio P",
+        "Astore MA",
+        "Hanson SM"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-7030-1741",
+        "ORCID: 0000-0002-4765-9967",
+        "ORCID: 0000-0002-3893-9502",
+        "ORCID: 0000-0002-3694-5044",
+        "ORCID: 0000-0003-1881-1728",
+        "ORCID: 0000-0002-5404-9948",
+        "ORCID: 0000-0001-8960-5353"
+      ],
+      "affiliations": [
+        "Department of Biochemistry, University of Oxford, Oxford OX12JD United Kingdom. ROR: https://ror.org/052gg0110",
+        "Department of Biochemistry and Biophysics, University of Pennsylvania, Philadelphia, PA 19104. ROR: https://ror.org/00b30xv10",
+        "Department of Physics, Quantitative Biology Institute, Yale University, New Haven, CT 06511. ROR: https://ror.org/03v76x132",
+        "Center for Computational Biology, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59",
+        "Department of Chemistry, Princeton University, Princeton, NJ 08544. ROR: https://ror.org/00hx57361",
+        "Department of Biochemistry, University of Oxford, Oxford OX12JD United Kingdom. ROR: https://ror.org/052gg0110",
+        "Department of Chemical and Biological Engineering, Princeton University, Princeton, NJ 08544. ROR: https://ror.org/00hx57361",
+        "Center for Computational Biology, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59",
+        "Center for Computational Mathematics, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59",
+        "Center for Computational Biology, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59",
+        "Center for Computational Mathematics, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59",
+        "Center for Computational Biology, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59",
+        "Center for Computational Mathematics, Flatiron Institute, New York, NY 10010. ROR: https://ror.org/00sekdz59"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Clark, Robert",
+        "short_name": "Clark R",
+        "identifiers": [
+          "0009-0002-7030-1741"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Oxford, Oxford OX12JD United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Smith, Louis G",
+        "short_name": "Smith LG",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Biophysics, University of Pennsylvania, Philadelphia, PA 19104."
+        ]
+      },
+      {
+        "full_name": "Leighton, Matthew P",
+        "short_name": "Leighton MP",
+        "identifiers": [
+          "0000-0002-4765-9967"
+        ],
+        "affiliations": [
+          "Department of Physics, Quantitative Biology Institute, Yale University, New Haven, CT 06511.",
+          "Center for Computational Biology, Flatiron Institute, New York, NY 10010."
+        ]
+      },
+      {
+        "full_name": "Szukalo, Ryan J",
+        "short_name": "Szukalo RJ",
+        "identifiers": [
+          "0000-0002-3893-9502"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Princeton University, Princeton, NJ 08544."
+        ]
+      },
+      {
+        "full_name": "Khalid, Syma",
+        "short_name": "Khalid S",
+        "identifiers": [
+          "0000-0002-3694-5044"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Oxford, Oxford OX12JD United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Debenedetti, Pablo G",
+        "short_name": "Debenedetti PG",
+        "identifiers": [
+          "0000-0003-1881-1728"
+        ],
+        "affiliations": [
+          "Department of Chemical and Biological Engineering, Princeton University, Princeton, NJ 08544."
+        ]
+      },
+      {
+        "full_name": "Cossio, Pilar",
+        "short_name": "Cossio P",
+        "identifiers": [
+          "0000-0002-5404-9948"
+        ],
+        "affiliations": [
+          "Center for Computational Biology, Flatiron Institute, New York, NY 10010.",
+          "Center for Computational Mathematics, Flatiron Institute, New York, NY 10010."
+        ]
+      },
+      {
+        "full_name": "Astore, Miro A",
+        "short_name": "Astore MA",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Computational Biology, Flatiron Institute, New York, NY 10010.",
+          "Center for Computational Mathematics, Flatiron Institute, New York, NY 10010."
+        ]
+      },
+      {
+        "full_name": "Hanson, Sonya M",
+        "short_name": "Hanson SM",
+        "identifiers": [
+          "0000-0001-8960-5353"
+        ],
+        "affiliations": [
+          "Center for Computational Biology, Flatiron Institute, New York, NY 10010.",
+          "Center for Computational Mathematics, Flatiron Institute, New York, NY 10010."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proceedings of the National Academy of Sciences of the United States of America"
+    ],
+    "journal_abbrev": [
+      "Proc Natl Acad Sci U S A"
+    ],
+    "pub_date": "2026 Nov 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/03 17:35",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42975931"
+    ],
+    "review": [
+      "42975931"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2619560123?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://yoda.yale.edu/clinical-trial/nct00367237-a-randomized-multicenter-international-open-label-study-of-infliximab-plus-methotrexate-versus-methotrexate-mtx-alone-for-the-treatment-of-mtx-naive-subjects-with-active-psoriatic/",
+        "provider": "The YODA Project",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "A Randomized, Multicenter, International, Open-label Study of Infliximab Plus Methotrexate Versus Methotrexate (MTX) Alone for the Treatment of MTX naïve Subjects With Active Psoriatic Arthritis"
+      }
+    ],
+    "text_mined": []
+  }
+}

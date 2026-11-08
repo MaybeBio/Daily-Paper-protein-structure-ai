@@ -1,0 +1,141 @@
+{
+  "identity": {
+    "pmid": "42990235",
+    "doi": "10.64898/2026.10.26.761768",
+    "title": "PHENOMS: Open-Source Software for Rust-Accelerated Hydrogen-Bond Analysis in Molecular Dynamics Simulations."
+  },
+  "content": {
+    "abstract": "Hydrogen-deuterium exchange mass spectrometry (HDX-MS) provides powerful insight into protein structure and dynamics, but interpretation of protection patterns at atomic resolution often requires complementary computational modeling. We present PHENOMS, an open-source Python package that integrates molecular dynamics trajectories with HDX-MS data to analyze backbone hydrogen-bond networks by tracking how individual hydrogen bonds and residue-residue contacts form, break, and reorganize throughout the simulations. This residue-level analysis can reveal local structural changes that may be missed by conventional global trajectory metrics. PHENOMS employs a multithreaded, Rust-accelerated computational engine that achieved an average 16-fold speedup (up to 100-fold) over widely used Python-based MD analysis packages in our benchmarks, while retaining individual hydrogen-bond resolution in every trajectory frame. We demonstrate PHENOMS through multiple retrospective case studies using published and in-house datasets, showing that it can recapitulate HDX-MS protection patterns, identify key residues that drive coordinated structural changes, and benchmark the computational efficiency of the approach. With automated quality-control workflows, PHENOMS provides a framework for integrating hydrogen-bond analysis with HDX-MS data or serves as a standalone, high-throughput tool for analyzing MD trajectories for broader applications in protein engineering, drug discovery, and structural biology.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Novy, Brandon",
+        "Lin, Shu-Hang",
+        "Dey, Rishabh",
+        "Temple, Brenda",
+        "Hajicek, Nicole",
+        "Petrotchenko, Evgeniy V",
+        "Borchers, Christoph H",
+        "Sondek, John",
+        "Popov, Konstantin I"
+      ],
+      "short_names": [
+        "Novy B",
+        "Lin SH",
+        "Dey R",
+        "Temple B",
+        "Hajicek N",
+        "Petrotchenko EV",
+        "Borchers CH",
+        "Sondek J",
+        "Popov KI"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1034-0223",
+        "ORCID: 0000-0002-9394-972X"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Novy, Brandon",
+        "short_name": "Novy B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Lin, Shu-Hang",
+        "short_name": "Lin SH",
+        "identifiers": [
+          "0000-0002-1034-0223"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dey, Rishabh",
+        "short_name": "Dey R",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Temple, Brenda",
+        "short_name": "Temple B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hajicek, Nicole",
+        "short_name": "Hajicek N",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Petrotchenko, Evgeniy V",
+        "short_name": "Petrotchenko EV",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Borchers, Christoph H",
+        "short_name": "Borchers CH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sondek, John",
+        "short_name": "Sondek J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Popov, Konstantin I",
+        "short_name": "Popov KI",
+        "identifiers": [
+          "0000-0002-9394-972X"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Oct 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/06 11:33",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42990235"
+    ],
+    "review": [
+      "42990235"
+    ],
+    "pmc": [
+      "13733869"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

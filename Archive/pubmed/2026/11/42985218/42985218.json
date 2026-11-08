@@ -1,0 +1,118 @@
+{
+  "identity": {
+    "pmid": "42985218",
+    "doi": "10.1039/d6ra07903b",
+    "title": "When does a funnel become a trap? A Gomboc-inspired model of protein folding landscapes."
+  },
+  "content": {
+    "abstract": "The protein folding problem remains a fundamental challenge in biophysics. While energy landscape theory resolves Levinthal's paradox through funnel-shaped landscapes, the quantitative effects of landscape ruggedness on folding kinetics are not fully understood. We introduce a computational model inspired by Gomboc, a convex 3D shape with one stable equilibrium and one unstable equilibrium, as an analogy for protein folding landscapes. Using a tunable ruggedness parameter, we simulate \"folding\" across multiple ruggedness conditions (r = 0 and r = 10(-8) to 10(-3)), spanning five orders of magnitude in the positive-r regime. At minimal ruggedness (10(-8)), the model achieves 83% success in reaching native-like states. Increasing the ruggedness to 10(-7)-10(-5) reduces the success rate to 25-39%, reflecting landscape trapping as an analog for kinetic trapping in physical folding. Benchmarking against the TPR1 domain via Rosetta and AlphaFold3 reveals native-like coverages of 77% and 90%, respectively, showing qualitative correspondence with the Gomboc model's success rates at low ruggedness. These findings suggest that the Gomboc-inspired model captures essential features of folding landscape quality and may serve as a useful heuristic for comparing foldability across different systems, bridging mathematical topology with protein biophysics.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shityakov, Sergey",
+        "Skorb, Ekaterina V",
+        "Nosonovsky, Michael"
+      ],
+      "short_names": [
+        "Shityakov S",
+        "Skorb EV",
+        "Nosonovsky M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6953-9771",
+        "ORCID: 0000-0003-0888-1693",
+        "ORCID: 0000-0003-0980-3670"
+      ],
+      "affiliations": [
+        "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University Lomonosova Street 9 Saint Petersburg 191002 Russia nosonovs@uwm.edu.",
+        "Department of Biology and General Genetics, Sechenov First Moscow State Medical University (Sechenov University) Izmaylovskiy Boulevard 8 Moscow 105043 Russia.",
+        "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University Lomonosova Street 9 Saint Petersburg 191002 Russia nosonovs@uwm.edu.",
+        "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University Lomonosova Street 9 Saint Petersburg 191002 Russia nosonovs@uwm.edu.",
+        "Department of Biology and General Genetics, Sechenov First Moscow State Medical University (Sechenov University) Izmaylovskiy Boulevard 8 Moscow 105043 Russia.",
+        "College of Engineering and Applied Science, University of Wisconsin-Milwaukee Milwaukee WI 53211 USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shityakov, Sergey",
+        "short_name": "Shityakov S",
+        "identifiers": [
+          "0000-0002-6953-9771"
+        ],
+        "affiliations": [
+          "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University Lomonosova Street 9 Saint Petersburg 191002 Russia nosonovs@uwm.edu.",
+          "Department of Biology and General Genetics, Sechenov First Moscow State Medical University (Sechenov University) Izmaylovskiy Boulevard 8 Moscow 105043 Russia."
+        ]
+      },
+      {
+        "full_name": "Skorb, Ekaterina V",
+        "short_name": "Skorb EV",
+        "identifiers": [
+          "0000-0003-0888-1693"
+        ],
+        "affiliations": [
+          "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University Lomonosova Street 9 Saint Petersburg 191002 Russia nosonovs@uwm.edu."
+        ]
+      },
+      {
+        "full_name": "Nosonovsky, Michael",
+        "short_name": "Nosonovsky M",
+        "identifiers": [
+          "0000-0003-0980-3670"
+        ],
+        "affiliations": [
+          "Laboratory of Chemoinformatics, Infochemistry Scientific Center, ITMO University Lomonosova Street 9 Saint Petersburg 191002 Russia nosonovs@uwm.edu.",
+          "Department of Biology and General Genetics, Sechenov First Moscow State Medical University (Sechenov University) Izmaylovskiy Boulevard 8 Moscow 105043 Russia.",
+          "College of Engineering and Applied Science, University of Wisconsin-Milwaukee Milwaukee WI 53211 USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "RSC advances"
+    ],
+    "journal_abbrev": [
+      "RSC Adv"
+    ],
+    "pub_date": "2026 Nov 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/05 11:46",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42985218"
+    ],
+    "review": [
+      "42985218"
+    ],
+    "pmc": [
+      "13733664"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1039/d6ra07903b",
+        "provider": "Royal Society of Chemistry",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "identity": {
+    "pmid": "42982897",
+    "doi": "10.1038/s41592-026-03250-3",
+    "title": "RobPicker: a meta-learning framework for robust identification of macromolecules in cryo-electron tomograms."
+  },
+  "content": {
+    "abstract": "Accurate particle picking of macromolecules of diverse types, shapes and sizes in cryo-electron tomography (cryo-ET) is critical for understanding the molecular architecture of biological systems in their native state. Current deep learning methods have shown potential for identifying macromolecules in tomograms; however, they are vulnerable to annotation noise in the training data and to imbalanced distributions of macromolecule species. Here, to address these limitations, we developed RobPicker, a meta-learning framework that effectively mitigates these issues by automatically learning to correct label errors and by placing greater emphasis on smaller and rarer macromolecule species. In evaluations across diverse cryo-ET datasets with noisy labels and imbalanced species distributions, RobPicker substantially outperforms state-of-the-art methods, particularly in identifying small and rare macromolecules. The robustness and efficiency of RobPicker led to improved resolution in 3D density maps of protein structures, enabling high-resolution cellular structural biology analysis.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Cryoelectron Microscopy/methods",
+      "*Electron Microscope Tomography/methods",
+      "*Macromolecular Substances/chemistry",
+      "*Deep Learning",
+      "Imaging, Three-Dimensional/methods",
+      "*Image Processing, Computer-Assisted/methods",
+      "Software",
+      "Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liang, Youwei",
+        "Hosseini, Ramtin",
+        "Rahmani, Hamidreza",
+        "Singh, Digvijay",
+        "Zhang, Ruiyi",
+        "Zhang, Li",
+        "Guo, Han",
+        "Choe, Sang",
+        "Lee, Joan",
+        "Xu, Min",
+        "Segal, Eran",
+        "Zou, James",
+        "Williamson, James",
+        "Villa, Elizabeth",
+        "Grotjahn, Danielle A",
+        "Xie, Pengtao"
+      ],
+      "short_names": [
+        "Liang Y",
+        "Hosseini R",
+        "Rahmani H",
+        "Singh D",
+        "Zhang R",
+        "Zhang L",
+        "Guo H",
+        "Choe S",
+        "Lee J",
+        "Xu M",
+        "Segal E",
+        "Zou J",
+        "Williamson J",
+        "Villa E",
+        "Grotjahn DA",
+        "Xie P"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0222-6989",
+        "ORCID: 0000-0002-7411-4436",
+        "ORCID: 0000-0002-6859-1164",
+        "ORCID: 0000-0001-8880-4764",
+        "ORCID: 0000-0002-8772-468X",
+        "ORCID: 0000-0003-4677-9809",
+        "ORCID: 0000-0001-5908-7882",
+        "ORCID: 0000-0003-0521-174X"
+      ],
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, CA, USA.",
+        "School of Biological Sciences, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Computer Science, Carnegie Mellon University, Pittsburgh, PA, USA.",
+        "School of Biological Sciences, University of California San Diego, La Jolla, CA, USA.",
+        "Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, USA.",
+        "Department of Computer Science and Applied Mathematics, Weizmann Institute of Science, Rehovot, Israel.",
+        "Department of Molecular Cell Biology, Weizmann Institute of Science, Rehovot, Israel.",
+        "Department of Biomedical Data Science, Stanford University, Stanford, CA, USA.",
+        "Department of Computer Science, Stanford University, Stanford, CA, USA.",
+        "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, CA, USA.",
+        "School of Biological Sciences, University of California San Diego, La Jolla, CA, USA.",
+        "Howard Hughes Medical Institute, University of California San Diego, La Jolla, CA, USA.",
+        "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, CA, USA.",
+        "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA. p1xie@ucsd.edu.",
+        "Department of Medicine, University of California San Diego, La Jolla, CA, USA. p1xie@ucsd.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liang, Youwei",
+        "short_name": "Liang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Hosseini, Ramtin",
+        "short_name": "Hosseini R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Rahmani, Hamidreza",
+        "short_name": "Rahmani H",
+        "identifiers": [
+          "0000-0003-0222-6989"
+        ],
+        "affiliations": [
+          "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Singh, Digvijay",
+        "short_name": "Singh D",
+        "identifiers": [
+          "0000-0002-7411-4436"
+        ],
+        "affiliations": [
+          "School of Biological Sciences, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Ruiyi",
+        "short_name": "Zhang R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Li",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Guo, Han",
+        "short_name": "Guo H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Choe, Sang",
+        "short_name": "Choe S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Carnegie Mellon University, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Lee, Joan",
+        "short_name": "Lee J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biological Sciences, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Xu, Min",
+        "short_name": "Xu M",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Segal, Eran",
+        "short_name": "Segal E",
+        "identifiers": [
+          "0000-0002-6859-1164"
+        ],
+        "affiliations": [
+          "Department of Computer Science and Applied Mathematics, Weizmann Institute of Science, Rehovot, Israel.",
+          "Department of Molecular Cell Biology, Weizmann Institute of Science, Rehovot, Israel."
+        ]
+      },
+      {
+        "full_name": "Zou, James",
+        "short_name": "Zou J",
+        "identifiers": [
+          "0000-0001-8880-4764"
+        ],
+        "affiliations": [
+          "Department of Biomedical Data Science, Stanford University, Stanford, CA, USA.",
+          "Department of Computer Science, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Williamson, James",
+        "short_name": "Williamson J",
+        "identifiers": [
+          "0000-0002-8772-468X"
+        ],
+        "affiliations": [
+          "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Villa, Elizabeth",
+        "short_name": "Villa E",
+        "identifiers": [
+          "0000-0003-4677-9809"
+        ],
+        "affiliations": [
+          "School of Biological Sciences, University of California San Diego, La Jolla, CA, USA.",
+          "Howard Hughes Medical Institute, University of California San Diego, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Grotjahn, Danielle A",
+        "short_name": "Grotjahn DA",
+        "identifiers": [
+          "0000-0001-5908-7882"
+        ],
+        "affiliations": [
+          "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Xie, Pengtao",
+        "short_name": "Xie P",
+        "identifiers": [
+          "0000-0003-0521-174X"
+        ],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, University of California San Diego, La Jolla, CA, USA. p1xie@ucsd.edu.",
+          "Department of Medicine, University of California San Diego, La Jolla, CA, USA. p1xie@ucsd.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature methods"
+    ],
+    "journal_abbrev": [
+      "Nat Methods"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/05 10:52",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42982897"
+    ],
+    "review": [
+      "42982897"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41592-026-03250-3",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

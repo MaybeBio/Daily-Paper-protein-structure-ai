@@ -1,0 +1,109 @@
+{
+  "identity": {
+    "pmid": "42989483",
+    "doi": "10.1002/pro.70840",
+    "title": "Comprehensive assessment of disordered linker predictions using data from the third critical assessment of protein intrinsic disorder."
+  },
+  "content": {
+    "abstract": "Disordered flexible linkers (DFLs) are an abundant type of intrinsically disordered regions that contribute to many cellular functions by facilitating movement between adjacent functional domains. Several new sequence-based predictors of DFL regions have been published in recent years, prompting the need to evaluate their predictive performance comparatively. We used the recently released data from the third Critical Assessment of protein Intrinsic Disorder prediction (CAID3) to comprehensively evaluate nine DFL predictors, including seven methods that participated in CAID3 and two additional, recently published DFL predictors. We expanded the CAID3 evaluation by examining predictions on a larger dataset and, arguably, more practical test scenarios that assess predictions at the residue, region, and protein levels. We also evaluated on a subset of CAID3 proteins that share less than 30% sequence similarity with the training sets of the included DFL predictors, yielding more robust estimates of predictive performance. We showed that several DFL predictors accurately identify DFL residues among other types of disordered residues. We also found that different methods perform better in different scenarios, with several methods producing very accurate predictions of DFL residues and a few performing well when predicting proteins with DFLs. While our results suggest that progress has been made in recent years, driven by the use of deep learning and protein language models, we also identified a major weakness in current tools, as they are unable to reproduce the correct sizes and numbers of DFL regions. We also suggested several ways to develop new DFL predictors that would address this issue.",
+    "keywords": [
+      "assessment",
+      "disordered linkers",
+      "intrinsic disorder",
+      "prediction",
+      "protein structure"
+    ],
+    "mesh_terms": [
+      "*Intrinsically Disordered Proteins/chemistry",
+      "Prediction Algorithms",
+      "*Computational Biology/methods",
+      "Databases, Protein",
+      "Models, Molecular",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhao, Bi",
+        "Yu, Jing",
+        "Kurgan, Lukasz"
+      ],
+      "short_names": [
+        "Zhao B",
+        "Yu J",
+        "Kurgan L"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7749-0314"
+      ],
+      "affiliations": [
+        "Genomics Program, College of Public Health, University of South Florida, Tampa, Florida, USA.",
+        "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA.",
+        "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhao, Bi",
+        "short_name": "Zhao B",
+        "identifiers": [],
+        "affiliations": [
+          "Genomics Program, College of Public Health, University of South Florida, Tampa, Florida, USA."
+        ]
+      },
+      {
+        "full_name": "Yu, Jing",
+        "short_name": "Yu J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA."
+        ]
+      },
+      {
+        "full_name": "Kurgan, Lukasz",
+        "short_name": "Kurgan L",
+        "identifiers": [
+          "0000-0002-7749-0314"
+        ],
+        "affiliations": [
+          "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/06 07:12",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42989483"
+    ],
+    "review": [
+      "42989483"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "identity": {
+    "pmid": "42974302",
+    "doi": "10.1039/d6dd00139d",
+    "title": "LM2KM: feature extraction from pretrained protein and molecular language models combined with quantum mechanics (QM) features for K (M) predictions."
+  },
+  "content": {
+    "abstract": "The Michaelis constant (K (M)) is a key parameter for characterizing enzyme-substrate interactions and plays an essential role in enzyme kinetics modeling and physiologically based pharmacokinetic (PBPK) applications. However, experimental determination of K (M) is labor-intensive, and existing computational prediction approaches remain limited in accuracy and scalability. In this study, we systematically evaluated pretrained protein and molecule language models for K (M) prediction by integrating four protein language models (PLMs) and two molecule language models (MLMs) to encode enzyme sequences and substrate structures, respectively. Principal component analysis (PCA) was applied to reduce feature dimensionality, and a wide range of representation combinations were assessed. Our results indicated that protein representations derived from the last four layers of ProtT5 using approximately 70 features, combined with 20 CLS-based molecular features from MolFormer, provided a well-balanced and efficient representation for K (M) prediction. In addition, the incorporation of quantum mechanics (QM) descriptors consistently improved prediction performance across all tested configurations, with the model R (2) of 0.537. In summary, this work provides a flexible and extensible framework for large-scale K (M) prediction, with strong potential to facilitate enzyme pathway identification, drug and lead screening, and sequence-based protein design, supporting broader applications in enzyme kinetics-driven modeling and drug development.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhai, Jingchen",
+        "Cai, Lianjin",
+        "Niu, Taoyu",
+        "Xie, Lei",
+        "Wang, Junmei"
+      ],
+      "short_names": [
+        "Zhai J",
+        "Cai L",
+        "Niu T",
+        "Xie L",
+        "Wang J"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-2214-1397",
+        "ORCID: 0000-0002-9607-8229"
+      ],
+      "affiliations": [
+        "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu.",
+        "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu.",
+        "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu.",
+        "Center for Drug Discovery & School of Pharmacy and Pharmaceutical Sciences, Northeastern University Boston MA USA.",
+        "Department of Computer Science, Hunter College, The City University of New York New York NY USA lxie@iscb.org.",
+        "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhai, Jingchen",
+        "short_name": "Zhai J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu."
+        ]
+      },
+      {
+        "full_name": "Cai, Lianjin",
+        "short_name": "Cai L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu."
+        ]
+      },
+      {
+        "full_name": "Niu, Taoyu",
+        "short_name": "Niu T",
+        "identifiers": [
+          "0009-0004-2214-1397"
+        ],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu."
+        ]
+      },
+      {
+        "full_name": "Xie, Lei",
+        "short_name": "Xie L",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Drug Discovery & School of Pharmacy and Pharmaceutical Sciences, Northeastern University Boston MA USA.",
+          "Department of Computer Science, Hunter College, The City University of New York New York NY USA lxie@iscb.org."
+        ]
+      },
+      {
+        "full_name": "Wang, Junmei",
+        "short_name": "Wang J",
+        "identifiers": [
+          "0000-0002-9607-8229"
+        ],
+        "affiliations": [
+          "Department of Pharmaceutical Sciences and Computational Chemical Genomics Screening Center, School of Pharmacy, University of Pittsburgh Pittsburgh Pennsylvania 15261 USA juw79@pitt.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Digital discovery"
+    ],
+    "journal_abbrev": [
+      "Digit Discov"
+    ],
+    "pub_date": "2026 Oct 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/03 12:05",
+    "fetched_at": "2026-11-08 08:36:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42974302"
+    ],
+    "review": [
+      "42974302"
+    ],
+    "pmc": [
+      "13725812"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42974302/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

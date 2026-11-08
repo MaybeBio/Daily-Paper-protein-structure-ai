@@ -1,0 +1,137 @@
+{
+  "identity": {
+    "pmid": "42976221",
+    "doi": "10.1371/journal.pcbi.1014931",
+    "title": "Folding without glutamine: Proteome-scale removal of a canonical amino acid."
+  },
+  "content": {
+    "abstract": "All known life uses a canonical alphabet of 20 amino acids, yet which residues are structurally essential remains untested at proteome scale. Isoleucine was recently eliminated from ribosomal proteins in Escherichia coli, establishing that amino acid alphabet reduction is feasible. Here we ask whether an entire amino acid can be eliminated from a proteome, and develop a computational framework to identify the best target. Using two independent approaches - ProteinMPNN structure-based probabilities and multiple sequence alignment conservation - we define \"keep-score\" as the fraction of positions where the native residue is optimal. Both methods converge on an unexpected candidate: glutamine has the lowest keep-score, with proline and glycine the highest - counter to substitution-matrix intuition. Glutamine's low keep-score is not explained by a single obvious substitute; glutamate is preferred in only 14% of replacements. Removing this target proteome-wide, we replaced every glutamine across 4,148 proteins with ProteinMPNN-optimal alternatives and modeled the resulting sequences with AlphaFold2. The recoded proteome maintained native-like structures: 85.5% of models exceeded a TMscore of 0.8, indistinguishable from the 85.9% baseline for rebuilt native sequences. Orthogonal validation - ESMFold predictions, Rosetta energy calculations, and conformational ensemble comparisons - revealed no evidence of systematic misfolding attributable to glutamine removal. As a consistency check, a glutamine-free TEM-1 beta-lactamase designed with ProteinMPNN conferred ampicillin resistance in E. coli, indicating fold preservation can extend to biological function. Evolutionary evidence further supports these findings: 24% of E. coli proteins have glutamine-free orthologs in prokaryotic genomes, and glutamine ranks lowest in keep-score in Saccharomyces cerevisiae. These results show that an entire amino acid can be removed from a proteome with folds broadly preserved, establishing keep-score as a general framework and glutamine as the primary candidate for recoding. Crucially, this reflects a computational analysis of structural replaceability, not a demonstration of biological dispensability.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Proteome/chemistry",
+      "*Glutamine/chemistry",
+      "*Protein Folding",
+      "*Amino Acids/chemistry",
+      "Amino Acid Sequence",
+      "Models, Molecular",
+      "Protein Conformation",
+      "Escherichia coli",
+      "Computational Biology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Garciarrubio, Alejandro",
+        "Ramos-Cerrillo, Blanca",
+        "Morett, Enrique",
+        "Segovia, Lorenzo"
+      ],
+      "short_names": [
+        "Garciarrubio A",
+        "Ramos-Cerrillo B",
+        "Morett E",
+        "Segovia L"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4924-2823",
+        "ORCID: 0000-0002-4291-4711"
+      ],
+      "affiliations": [
+        "Departamento de Ingenieria Celular y Biocatalisis, Instituto de Biotecnologia, Universidad Nacional Autonoma de Mexico, Cuernavaca, Morelos, Mexico.",
+        "Departamento de Ingenieria Celular y Biocatalisis, Instituto de Biotecnologia, Universidad Nacional Autonoma de Mexico, Cuernavaca, Morelos, Mexico.",
+        "Departamento de Ingenieria Celular y Biocatalisis, Instituto de Biotecnologia, Universidad Nacional Autonoma de Mexico, Cuernavaca, Morelos, Mexico.",
+        "Departamento de Ingenieria Celular y Biocatalisis, Instituto de Biotecnologia, Universidad Nacional Autonoma de Mexico, Cuernavaca, Morelos, Mexico."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Garciarrubio, Alejandro",
+        "short_name": "Garciarrubio A",
+        "identifiers": [
+          "0000-0002-4924-2823"
+        ],
+        "affiliations": [
+          "Departamento de Ingeniería Celular y Biocatálisis, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Cuernavaca, Morelos, México."
+        ]
+      },
+      {
+        "full_name": "Ramos-Cerrillo, Blanca",
+        "short_name": "Ramos-Cerrillo B",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Ingeniería Celular y Biocatálisis, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Cuernavaca, Morelos, México."
+        ]
+      },
+      {
+        "full_name": "Morett, Enrique",
+        "short_name": "Morett E",
+        "identifiers": [],
+        "affiliations": [
+          "Departamento de Ingeniería Celular y Biocatálisis, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Cuernavaca, Morelos, México."
+        ]
+      },
+      {
+        "full_name": "Segovia, Lorenzo",
+        "short_name": "Segovia L",
+        "identifiers": [
+          "0000-0002-4291-4711"
+        ],
+        "affiliations": [
+          "Departamento de Ingeniería Celular y Biocatálisis, Instituto de Biotecnología, Universidad Nacional Autónoma de México, Cuernavaca, Morelos, México."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/03 17:35",
+    "fetched_at": "2026-11-08 08:35:35"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42976221"
+    ],
+    "review": [
+      "42976221"
+    ],
+    "pmc": [
+      "13743030"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014931",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3350",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
