@@ -1,0 +1,126 @@
+{
+  "identity": {
+    "pmid": "43006747",
+    "doi": "10.1002/advs.78703",
+    "title": "EZpred: Improving Deep Learning-Based Enzyme Function Prediction Using Unlabeled Sequence Homologs."
+  },
+  "content": {
+    "abstract": "Features extracted from sequence homologs significantly enhance the accuracy of deep learning-based protein structure prediction. Indeed, homolog-aware models such as AlphaFold generally produce more accurate protein structures compared to single sequence-based methods like ESMfold. In contrast, features from sequence homologs are seldom employed for deep learning-based prediction of the biological functions of a protein, such as Gene Ontology terms or Enzyme Commission (EC) numbers. Although a small number of models also incorporate function labels from sequence homologs, they cannot utilize features extracted from homologs that lack function labels. To address this gap, we developed EZpred, which is the first deep learning model to use sequence homologs by extracting their sequence features while ignoring any function labels. Starting with the target sequence and homologs identified by MMseqs2, EZpred extracts sequence features using the ESM-C protein language model. These features are then fed into a deep learning model to predict the EC numbers of the target protein. For test enzymes with < 30% sequence identity to any training proteins, the F1-score of EZpred EC number prediction is at least 34% higher than state-of-the-art EC number prediction models. These results demonstrate the strong positive impact of sequence homologs in deep learning-based enzyme function prediction.",
+    "keywords": [
+      "deep learning",
+      "enzyme commission (EC) number",
+      "protein function prediction",
+      "sequence homologs"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Chengxin",
+        "Liu, Quancheng",
+        "Freddolino, Lydia"
+      ],
+      "short_names": [
+        "Zhang C",
+        "Liu Q",
+        "Freddolino L"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7290-1324",
+        "ORCID: 0009-0004-8207-2629",
+        "ORCID: 0000-0002-5821-4226"
+      ],
+      "affiliations": [
+        "Gilbert S Omenn Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Gilbert S Omenn Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Gilbert S Omenn Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Biological Chemistry, University of Michigan, Ann Arbor, Michigan, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Chengxin",
+        "short_name": "Zhang C",
+        "identifiers": [
+          "0000-0001-7290-1324"
+        ],
+        "affiliations": [
+          "Gilbert S Omenn Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Liu, Quancheng",
+        "short_name": "Liu Q",
+        "identifiers": [
+          "0009-0004-8207-2629"
+        ],
+        "affiliations": [
+          "Gilbert S Omenn Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Freddolino, Lydia",
+        "short_name": "Freddolino L",
+        "identifiers": [
+          "0000-0002-5821-4226"
+        ],
+        "affiliations": [
+          "Gilbert S Omenn Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, Michigan, USA.",
+          "Department of Biological Chemistry, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
+    ],
+    "journal_abbrev": [
+      "Adv Sci (Weinh)"
+    ],
+    "pub_date": "2026 Nov 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/10 11:36",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43006747"
+    ],
+    "review": [
+      "43006747"
+    ],
+    "pmc": [
+      "13750008"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43006747/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

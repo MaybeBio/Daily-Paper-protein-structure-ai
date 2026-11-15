@@ -1,0 +1,116 @@
+{
+  "identity": {
+    "pmid": "43018386",
+    "doi": "10.1063/5.0357166",
+    "title": "Markov state model for the forced unfolding of a small peptide."
+  },
+  "content": {
+    "abstract": "The mechanical unfolding of molecular complexes or biomolecules can routinely be studied using methods of single molecule force spectroscopy. In particular, the application of a force ramp with a constant pulling velocity in conjunction with stochastic modeling can be used to obtain valuable information regarding the relevant kinetics and the energy landscape. The computational counterpart of this type of experiment, using molecular dynamics simulations with atomistic resolution, allows us to gain insights into the molecular rearrangements underlying the unfolding process. However, due to the large difference in time scales, often coarse graining procedures are applied in the simulations. Most of the utilized techniques do not allow us to follow the atomistic details of the relevant conformational transitions due to the structural simplifications used to speed up the simulations. Here, we apply an earlier developed dynamic coarse graining technique based on Markov state modeling to a model peptidic system that does not unfold in a simple two-state manner. Using the donor-acceptor distances of the helical hydrogen bonds as collective variables and performing a dimension reduction allows us to construct a Markov model of the unfolding process that correctly represents the microscopic behavior of the system for not too fast pulling velocities. The chosen example shows that the method can be used to mimic the mechanical unfolding process of systems for which the end-to-end distance does not provide a sufficient order parameter and that do not unfold in a simple cooperative manner.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Markov Chains",
+      "*Peptides/chemistry",
+      "*Protein Unfolding",
+      "*Molecular Dynamics Simulation",
+      "Hydrogen Bonding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Oestereich, Marco",
+        "Gauss, Jurgen",
+        "Diezemann, Gregor"
+      ],
+      "short_names": [
+        "Oestereich M",
+        "Gauss J",
+        "Diezemann G"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-4409-5948",
+        "ORCID: 0000-0002-6432-9345",
+        "ORCID: 0000-0002-6347-8672"
+      ],
+      "affiliations": [
+        "Department Chemie, Johannes Gutenberg-Universitat Mainz, Duesbergweg 10-14, 55128 Mainz, Germany.",
+        "Department Chemie, Johannes Gutenberg-Universitat Mainz, Duesbergweg 10-14, 55128 Mainz, Germany.",
+        "Department Chemie, Johannes Gutenberg-Universitat Mainz, Duesbergweg 10-14, 55128 Mainz, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Oestereich, Marco",
+        "short_name": "Oestereich M",
+        "identifiers": [
+          "0009-0002-4409-5948"
+        ],
+        "affiliations": [
+          "Department Chemie, Johannes Gutenberg-Universität Mainz, Duesbergweg 10-14, 55128 Mainz, Germany."
+        ]
+      },
+      {
+        "full_name": "Gauss, Jürgen",
+        "short_name": "Gauss J",
+        "identifiers": [
+          "0000-0002-6432-9345"
+        ],
+        "affiliations": [
+          "Department Chemie, Johannes Gutenberg-Universität Mainz, Duesbergweg 10-14, 55128 Mainz, Germany."
+        ]
+      },
+      {
+        "full_name": "Diezemann, Gregor",
+        "short_name": "Diezemann G",
+        "identifiers": [
+          "0000-0002-6347-8672"
+        ],
+        "affiliations": [
+          "Department Chemie, Johannes Gutenberg-Universität Mainz, Duesbergweg 10-14, 55128 Mainz, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of chemical physics"
+    ],
+    "journal_abbrev": [
+      "J Chem Phys"
+    ],
+    "pub_date": "2026 Nov 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/12 11:32",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43018386"
+    ],
+    "review": [
+      "43018386"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.aip.org/aip/jcp/article-lookup/doi/10.1063/5.0357166",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

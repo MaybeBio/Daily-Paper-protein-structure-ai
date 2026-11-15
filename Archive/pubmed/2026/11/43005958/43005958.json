@@ -1,0 +1,119 @@
+{
+  "identity": {
+    "pmid": "43005958",
+    "doi": "10.1039/d6sc04555c",
+    "title": "Quantum-accurate enhanced sampling and mini-protein folding through replica exchange for multiscale neural network potentials."
+  },
+  "content": {
+    "abstract": "Neural network potentials (NNPs) have emerged as efficient alternatives to computationally demanding quantum-mechanical (QM) methods. AMPv3-EE-BMS25 (short AMP-BMS) is an equivariant NNP designed for multiscale ML/MM simulations that captures directional and long-range interactions. In classical molecular dynamics (MD) simulations, enhanced-sampling techniques are applied to cross large energy barriers and improve convergence. Among those, replica exchange with solute tempering (REST2) is an efficient method that selectively scales solute interactions while keeping the bath temperature fixed, thereby reducing the number of replicas required. Here, we present a REST2-like algorithm compatible with multiscale ML/MM simulations. This algorithm is combined with AMP-BMS by exploiting the separability of its Hamiltonian into solute-solute, solute-solvent, and solvent-solvent contributions. We validate the REST2-AMP approach on several peptidic systems in explicit solvent and demonstrate folding of the mini-proteins chignolin and CLN025 from extended conformations. Thus, our REST2 approach for ML/MM enables access to biologically relevant timescales while maintaining near-DFT accuracy.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Solazzo, Riccardo",
+        "Gordiy, Igor",
+        "Riniker, Sereina"
+      ],
+      "short_names": [
+        "Solazzo R",
+        "Gordiy I",
+        "Riniker S"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-2177-2620",
+        "ORCID: 0000-0002-6540-1804",
+        "ORCID: 0000-0003-1893-4031"
+      ],
+      "affiliations": [
+        "Department of Chemistry and Applied Biosciences, ETH Zurich Vladimir-Prelog-Weg 2 8093 Zurich Switzerland sriniker@ethz.ch.",
+        "Department of Chemistry and Applied Biosciences, ETH Zurich Vladimir-Prelog-Weg 2 8093 Zurich Switzerland sriniker@ethz.ch.",
+        "Department of Chemistry and Applied Biosciences, ETH Zurich Vladimir-Prelog-Weg 2 8093 Zurich Switzerland sriniker@ethz.ch."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Solazzo, Riccardo",
+        "short_name": "Solazzo R",
+        "identifiers": [
+          "0009-0008-2177-2620"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Applied Biosciences, ETH Zürich Vladimir-Prelog-Weg 2 8093 Zürich Switzerland sriniker@ethz.ch."
+        ]
+      },
+      {
+        "full_name": "Gordiy, Igor",
+        "short_name": "Gordiy I",
+        "identifiers": [
+          "0000-0002-6540-1804"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Applied Biosciences, ETH Zürich Vladimir-Prelog-Weg 2 8093 Zürich Switzerland sriniker@ethz.ch."
+        ]
+      },
+      {
+        "full_name": "Riniker, Sereina",
+        "short_name": "Riniker S",
+        "identifiers": [
+          "0000-0003-1893-4031"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Applied Biosciences, ETH Zürich Vladimir-Prelog-Weg 2 8093 Zürich Switzerland sriniker@ethz.ch."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chemical science"
+    ],
+    "journal_abbrev": [
+      "Chem Sci"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/10 11:36",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43005958"
+    ],
+    "review": [
+      "43005958"
+    ],
+    "pmc": [
+      "13747000"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43005958/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1039/d6sc04555c",
+        "provider": "Royal Society of Chemistry",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

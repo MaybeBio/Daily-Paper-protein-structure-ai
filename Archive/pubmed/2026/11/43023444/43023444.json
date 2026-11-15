@@ -1,0 +1,202 @@
+{
+  "identity": {
+    "pmid": "43023444",
+    "doi": "10.2174/0115734099515065261105060228",
+    "title": "Addressing Eroom's Law: The Shift Toward Clinically Driven Artificial Intelligence in Drug Discovery."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Pharmaceutical Research and Development (R&D) is characterized by high costs, lengthy timelines, and frequent clinical failure. Eroom's Law describes the historical decline in new drug approvals per unit of R&D expenditure. Artificial Intelligence-driven Drug Discovery (AIDD) offers new approaches to target identification, molecular design, and property prediction, but improved computational performance alone does not establish clinical benefit. OBJECTIVE: This narrative review examines how AIDD can facilitate transitioning from target identification to molecular design and clinical evaluation. METHODS: It discusses graph neural networks, structure prediction, and generative models alongside pharmacological and clinical evidence. Four dimensions structure the discussion: target structure and dynamics; subcellular localization and target accessibility; pharmacokinetics and binding kinetics; and clinical factors. They provide a qualitative framework for identifying evidence gaps, not a mathematical model or predictive tool for drug efficacy. A complementary target-molecule-clinical framework illustrates how experimental and clinical evidence can inform earlier stages of drug development. RESULTS: Clinical examples, including rentosertib and GTAEXS617, emphasize distinguishing design objectives, preclinical findings, and clinical observations. Rentosertib's phase IIa trial provides an early clinical signal, although its limited sample size and duration preclude conclusions regarding sustained benefit. Training-data bias, data leakage, limited interpretability, synthetic accessibility, and uncertain generalizability beyond the training domain remain important concerns. This review acknowledges selective coverage of the literature and study-design heterogeneity. CONCLUSION: Assessing whether AIDD can improve overall drug-development efficiency requires comparative evidence on development time, cost, safety, and clinical success. Experimental validation and longitudinal clinical follow-up remain essential for evaluating these outcomes.",
+    "keywords": [
+      "AlphaFold",
+      "Artificial intelligence",
+      "Eroom's law",
+      "drug discovery",
+      "foundation models",
+      "systems pharmacology."
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "He, Jin-Zang",
+        "Huo, Zi-Xiang",
+        "Wang, Chen-Yu",
+        "Ye, Yan-Hong",
+        "Shi, Zheng-Jie",
+        "Sun, Jia-Lu",
+        "Meng, Ze-Yu",
+        "Wang, Na-Na",
+        "Ming, Han-Yue",
+        "Xu, Sen",
+        "Meng, Jian-Li",
+        "Wang, Shou-Ni"
+      ],
+      "short_names": [
+        "He JZ",
+        "Huo ZX",
+        "Wang CY",
+        "Ye YH",
+        "Shi ZJ",
+        "Sun JL",
+        "Meng ZY",
+        "Wang NN",
+        "Ming HY",
+        "Xu S",
+        "Meng JL",
+        "Wang SN"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-1158-1031"
+      ],
+      "affiliations": [
+        "Yantai Yantaishan Hospital, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China.",
+        "Qilu Hospital of Shandong University, Qingdao, Shandong, China.",
+        "Yantai Yantaishan Hospital, Yantai, Shandong, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "He, Jin-Zang",
+        "short_name": "He JZ",
+        "identifiers": [],
+        "affiliations": [
+          "Yantai Yantaishan Hospital, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Huo, Zi-Xiang",
+        "short_name": "Huo ZX",
+        "identifiers": [
+          "0009-0003-1158-1031"
+        ],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Chen-Yu",
+        "short_name": "Wang CY",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Yan-Hong",
+        "short_name": "Ye YH",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Zheng-Jie",
+        "short_name": "Shi ZJ",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Jia-Lu",
+        "short_name": "Sun JL",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Ze-Yu",
+        "short_name": "Meng ZY",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Na-Na",
+        "short_name": "Wang NN",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Ming, Han-Yue",
+        "short_name": "Ming HY",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Sen",
+        "short_name": "Xu S",
+        "identifiers": [],
+        "affiliations": [
+          "Shandong Medical and Pharmaceutical University, Yantai, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Jian-Li",
+        "short_name": "Meng JL",
+        "identifiers": [],
+        "affiliations": [
+          "Qilu Hospital of Shandong University, Qingdao, Shandong, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Shou-Ni",
+        "short_name": "Wang SN",
+        "identifiers": [],
+        "affiliations": [
+          "Yantai Yantaishan Hospital, Yantai, Shandong, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current computer-aided drug design"
+    ],
+    "journal_abbrev": [
+      "Curr Comput Aided Drug Des"
+    ],
+    "pub_date": "2026 Nov 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/13 11:29",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43023444"
+    ],
+    "review": [
+      "43023444"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

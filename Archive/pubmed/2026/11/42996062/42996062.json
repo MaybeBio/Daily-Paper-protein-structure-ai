@@ -1,0 +1,144 @@
+{
+  "identity": {
+    "pmid": "42996062",
+    "doi": "10.64898/2026.10.16.26365771",
+    "title": "Functional architecture of rare protein coding variation across 786,871 exomes."
+  },
+  "content": {
+    "abstract": "Protein coding variants span the gamut of structural and functional effects on proteins, and they have similarly heterogeneous effects on traits. Their functional effects can be predicted and categorized, particularly using machine learning models, and integrating these predictors benefits gene discovery. However, it remains unclear how well known structural features and predicted functional scores explain the heterogeneous effects of protein coding variants on human complex traits. We introduce the Kernel Allelic Series Model (KASM), which integrates multiple functional annotations to form a kernel describing how allelic effects within a gene covary. We apply it to exome data from 26 traits and 786,871 individuals from UK Biobank and All of Us, integrating 35 annotations describing protein structure and predicting allelic effects. We estimate that rare missense heritability is at least 1.27+/-0.09% on average, 1.83+/-0.11% under our most flexible model, exceeding pLoF heritability (0.87+/-0.05%) and far exceeding missense burden heritability as previously estimated (0.54+/-0.04%). AlphaMissense is the single most enriched missense predictor, but a composite score doubles its enrichment. A series of structural features is enriched for heritability, from amino acid chemical features and structural motifs to residue contacts and protein-protein interaction interfaces. Examining pairs of variants, we find that most missense effects are modestly correlated, but an exception is when residues are close in 3D structure but distant in 1D sequence; such pairs also covary across species. Finally, we analyze individual genes and identify gene-specific enrichments, like a 95-fold enrichment among PIEZO1 hydrogen bond residues, that nominate functional hypotheses.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hou, Kangcheng",
+        "Li, Hui",
+        "Nason, Emily",
+        "Finucane, Hilary",
+        "Sunyaev, Shamil",
+        "O'Connor, Luke J"
+      ],
+      "short_names": [
+        "Hou K",
+        "Li H",
+        "Nason E",
+        "Finucane H",
+        "Sunyaev S",
+        "O'Connor LJ"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7110-5596",
+        "ORCID: 0000-0003-3625-2851",
+        "ORCID: 0009-0005-3117-6951",
+        "ORCID: 0000-0003-3864-9828",
+        "ORCID: 0000-0001-5715-5677",
+        "ORCID: 0000-0003-2730-9668"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Hou, Kangcheng",
+        "short_name": "Hou K",
+        "identifiers": [
+          "0000-0001-7110-5596"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Li, Hui",
+        "short_name": "Li H",
+        "identifiers": [
+          "0000-0003-3625-2851"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Nason, Emily",
+        "short_name": "Nason E",
+        "identifiers": [
+          "0009-0005-3117-6951"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Finucane, Hilary",
+        "short_name": "Finucane H",
+        "identifiers": [
+          "0000-0003-3864-9828"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sunyaev, Shamil",
+        "short_name": "Sunyaev S",
+        "identifiers": [
+          "0000-0001-5715-5677"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "O'Connor, Luke J",
+        "short_name": "O'Connor LJ",
+        "identifiers": [
+          "0000-0003-2730-9668"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "medRxiv : the preprint server for health sciences"
+    ],
+    "journal_abbrev": [
+      "medRxiv"
+    ],
+    "pub_date": "2026 Oct 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/08 00:48",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42996062"
+    ],
+    "review": [
+      "42996062"
+    ],
+    "pmc": [
+      "13738838"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42996062/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.10.16.26365771",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

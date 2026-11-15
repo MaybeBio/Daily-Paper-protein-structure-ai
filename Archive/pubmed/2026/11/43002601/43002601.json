@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "pmid": "43002601",
+    "doi": "10.1093/bib/bbag630",
+    "title": "Impact of training data on deep learning-based RNA 3D structure quality assessment."
+  },
+  "content": {
+    "abstract": "Accurate reference-free assessment of predicted RNA 3D structures is essential for large-scale RNA modeling, yet the impact of training data on deep learning-based quality predictors remains poorly understood. Here, we present a systematic cross-training analysis of three deep learning predictors for RNA 3D structure quality assessment, each originally developed on distinct training sets. By retraining each predictor on alternative (nonnative) datasets-including RNA3DQA, a new set created specifically for this project-and evaluating performance on independent RNA-Puzzles benchmarks, we systematically assess the relative contributions of model architecture and training data composition. Our results reveal pronounced differences in cross-dataset generalization, with predictors often performing better when trained on nonnative datasets than on their native ones. Notably, the impact of the training datasets varied across predictors, with RNA3DQA yielding the overall best accuracy and ranking stability results specifically for the ARES model. Native training sets yielded better performance for RNA3DCNN and lociPARSE. These findings demonstrate that the characteristics of the training data play a dominant, model-dependent role in shaping the performance and robustness of reference-free RNA 3D structure quality assessment methods. We conclude with practical recommendations for designing transferable training datasets and for benchmarking deep learning-based quality predictors in RNA structural bioinformatics.",
+    "keywords": [
+      "RNA 3D structure prediction",
+      "deep learning",
+      "general quality assessment",
+      "reference-free evaluation"
+    ],
+    "mesh_terms": [
+      "*Deep Learning",
+      "*RNA/chemistry",
+      "*Nucleic Acid Conformation",
+      "Models, Molecular",
+      "*Computational Biology/methods"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Adamczyk, Bartosz",
+        "Szachniuk, Marta",
+        "Antczak, Maciej"
+      ],
+      "short_names": [
+        "Adamczyk B",
+        "Szachniuk M",
+        "Antczak M"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-6451-1420",
+        "ORCID: 0000-0002-8724-7908",
+        "ORCID: 0000-0002-5320-2023"
+      ],
+      "affiliations": [
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/14, PL-61-704 Poznan, Poland.",
+        "Institute of Computing Science, Poznan University of Technology, Jacka Rychlewskiego 1, PL-61-131 Poznan, Poland.",
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/14, PL-61-704 Poznan, Poland.",
+        "Institute of Computing Science, Poznan University of Technology, Jacka Rychlewskiego 1, PL-61-131 Poznan, Poland.",
+        "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/14, PL-61-704 Poznan, Poland.",
+        "Institute of Computing Science, Poznan University of Technology, Jacka Rychlewskiego 1, PL-61-131 Poznan, Poland."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Adamczyk, Bartosz",
+        "short_name": "Adamczyk B",
+        "identifiers": [
+          "0009-0008-6451-1420"
+        ],
+        "affiliations": [
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/14, PL-61-704 Poznan, Poland.",
+          "Institute of Computing Science, Poznan University of Technology, Jacka Rychlewskiego 1, PL-61-131 Poznan, Poland."
+        ]
+      },
+      {
+        "full_name": "Szachniuk, Marta",
+        "short_name": "Szachniuk M",
+        "identifiers": [
+          "0000-0002-8724-7908"
+        ],
+        "affiliations": [
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/14, PL-61-704 Poznan, Poland.",
+          "Institute of Computing Science, Poznan University of Technology, Jacka Rychlewskiego 1, PL-61-131 Poznan, Poland."
+        ]
+      },
+      {
+        "full_name": "Antczak, Maciej",
+        "short_name": "Antczak M",
+        "identifiers": [
+          "0000-0002-5320-2023"
+        ],
+        "affiliations": [
+          "Institute of Bioorganic Chemistry, Polish Academy of Sciences, Noskowskiego 12/14, PL-61-704 Poznan, Poland.",
+          "Institute of Computing Science, Poznan University of Technology, Jacka Rychlewskiego 1, PL-61-131 Poznan, Poland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 17:30",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43002601"
+    ],
+    "review": [
+      "43002601"
+    ],
+    "pmc": [
+      "13747016"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43002601/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bib/article-lookup/doi/10.1093/bib/bbag630",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

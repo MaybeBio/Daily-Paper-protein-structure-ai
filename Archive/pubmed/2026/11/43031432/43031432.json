@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "pmid": "43031432",
+    "doi": "10.1093/genetics/iyag313",
+    "title": "Tuned Fitness Landscapes for Benchmarking Model-Guided Protein Design."
+  },
+  "content": {
+    "abstract": "Machine learning-guided directed evolution (MLDE) is an emerging paradigm of protein design where ML models trained on experimental data are used to guide exploration of a protein fitness landscape. Building an MLDE pipeline involves many design choices across the design-build-test-learn loop ranging from data collection strategies to modeling. The cost of collecting experimental data makes benchmarking every component of these pipelines prohibitively difficult, necessitating the development of synthetic landscapes. In this work, we develop a framework called SLIP (\"Synthetic Landscape Inference for Proteins\") for constructing synthetic landscapes with tunable difficulty based on Potts models. This framework can be extended to any protein family for which there is a sequence alignment. We show that our tuning framework provides landscapes sufficiently challenging to benchmark MLDE pipelines. SLIP is open-source and is available at https://github.com/google-research/slip.",
+    "keywords": [
+      "deep mutational scanning",
+      "fitness landscapes",
+      "machine learning",
+      "protein engineering"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Thomas, Neil",
+        "Agarwala, Atish",
+        "Belanger, David",
+        "Song, Yun S",
+        "Colwell, Lucy J"
+      ],
+      "short_names": [
+        "Thomas N",
+        "Agarwala A",
+        "Belanger D",
+        "Song YS",
+        "Colwell LJ"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9089-1921"
+      ],
+      "affiliations": [
+        "University of California, Berkeley, Berkeley, CA 94720, USA.",
+        "Google DeepMind, Cambridge, MA 02142, USA.",
+        "Google DeepMind, Cambridge, MA 02142, USA.",
+        "University of California, Berkeley, Berkeley, CA 94720, USA.",
+        "Google DeepMind, Cambridge, MA 02142, USA.",
+        "Department of Chemistry, University of Cambridge, Cambridge CB2 1EW, UK."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Thomas, Neil",
+        "short_name": "Thomas N",
+        "identifiers": [
+          "0000-0002-9089-1921"
+        ],
+        "affiliations": [
+          "University of California, Berkeley, Berkeley, CA 94720, USA."
+        ]
+      },
+      {
+        "full_name": "Agarwala, Atish",
+        "short_name": "Agarwala A",
+        "identifiers": [],
+        "affiliations": [
+          "Google DeepMind, Cambridge, MA 02142, USA."
+        ]
+      },
+      {
+        "full_name": "Belanger, David",
+        "short_name": "Belanger D",
+        "identifiers": [],
+        "affiliations": [
+          "Google DeepMind, Cambridge, MA 02142, USA."
+        ]
+      },
+      {
+        "full_name": "Song, Yun S",
+        "short_name": "Song YS",
+        "identifiers": [],
+        "affiliations": [
+          "University of California, Berkeley, Berkeley, CA 94720, USA."
+        ]
+      },
+      {
+        "full_name": "Colwell, Lucy J",
+        "short_name": "Colwell LJ",
+        "identifiers": [],
+        "affiliations": [
+          "Google DeepMind, Cambridge, MA 02142, USA.",
+          "Department of Chemistry, University of Cambridge, Cambridge CB2 1EW, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genetics"
+    ],
+    "journal_abbrev": [
+      "Genetics"
+    ],
+    "pub_date": "2026 Nov 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/14 05:33",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43031432"
+    ],
+    "review": [
+      "43031432"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

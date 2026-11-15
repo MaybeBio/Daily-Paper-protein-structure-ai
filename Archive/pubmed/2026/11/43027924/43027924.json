@@ -1,0 +1,171 @@
+{
+  "identity": {
+    "pmid": "43027924",
+    "doi": "10.3390/ijms27219676",
+    "title": "Emerging Computational Advances in Simulating PCSK9 Variant Dynamics for Therapeutic Design Against Hypercholesterolemia."
+  },
+  "content": {
+    "abstract": "Proprotein convertase subtilisin/kexin type 9 (PCSK9) is a premier model for precision medicine, having moved from genetic discovery to approved therapeutics within two decades. Yet despite the clinical success of monoclonal antibodies, small interfering RNA and the newly approved oral macrocyclic-peptide inhibitor class, targeting PCSK9 remains a demanding biophysical challenge. Clinical translation has concentrated almost entirely on the rigid, well-resolved subtilisin-like catalytic domain that interfaces with the low-density lipoprotein receptor (LDLR). By contrast, the C-terminal cysteine- and histidine-rich domain (CHRD), which governs allosteric regulation, protein trafficking and post-translational modification, is highly disordered and largely elusive in experimental structures, leaving a critical regulatory network therapeutically unexploited. This review examines how advanced computational biology is bridging that structural gap, organizing the computational landscape of PCSK9 around the biophysical mechanisms of gain- and loss-of-function variants. We detail how explicit-solvent molecular dynamics, free-energy calculations and cryptic-pocket detection expose the functional plasticity and allosteric networks that static crystallography cannot capture, and we evaluate the convergence of these physics-based approaches with artificial intelligence, including deep-learning structure prediction and generative design of de novo nanobody and peptide binders. Therapeutic development and the structural literature currently point in diverging directions: drug discovery remains focused on the crowded LDLR-binding interface, whereas computational methods are beginning to identify candidate sites beyond it. We argue that the next advance in PCSK9 therapeutics will come from integrating generative artificial intelligence with rigorous enhanced sampling in a unified pipeline, deliberately shifting focus toward the disordered regulatory domains that have evaded classical screening.",
+    "keywords": [
+      "PCSK9",
+      "cysteine-histidine-rich domain (CHRD)",
+      "gain-of-function and loss-of-function variants",
+      "generative protein design",
+      "molecular dynamics simulation"
+    ],
+    "mesh_terms": [
+      "*Proprotein Convertase 9/genetics/chemistry/metabolism",
+      "Humans",
+      "Molecular Dynamics Simulation",
+      "*Hypercholesterolemia/drug therapy/genetics/metabolism",
+      "Drug Design",
+      "*Computational Biology/methods"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Opazo, Ma Cecilia",
+        "Gallegos, Andres",
+        "Munoz, Antar",
+        "Zapata, Roger",
+        "Rivera, Juan Carlos",
+        "Sepulveda, Romina V",
+        "Aguayo, Daniel"
+      ],
+      "short_names": [
+        "Opazo MC",
+        "Gallegos A",
+        "Munoz A",
+        "Zapata R",
+        "Rivera JC",
+        "Sepulveda RV",
+        "Aguayo D"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-2339-4364",
+        "ORCID: 0000-0001-8899-1440",
+        "ORCID: 0000-0001-6807-0820"
+      ],
+      "affiliations": [
+        "Facultad de Medicina Veterinaria y Agronomia, Instituto de Ciencias Naturales, Universidad de Las Americas, Santiago 7500975, Chile.",
+        "Centro de Investigacion en Ciencias Biologicas y Quimicas, Universidad de Las Americas, Santiago 7500975, Chile.",
+        "Centro de Investigacion en Ciencias Biologicas y Quimicas, Universidad de Las Americas, Santiago 7500975, Chile.",
+        "Programa de Magister en Ciencias Biologicas y Quimicas, Facultad de Medicina Veterinaria y Agronomia, Instituto de Ciencias Naturales, Universidad de las Americas, Santiago 7500000, Chile.",
+        "Centro de Investigacion en Ciencias Biologicas y Quimicas, Universidad de Las Americas, Santiago 7500975, Chile.",
+        "Programa de Magister en Ciencias Biologicas y Quimicas, Facultad de Medicina Veterinaria y Agronomia, Instituto de Ciencias Naturales, Universidad de las Americas, Santiago 7500000, Chile.",
+        "Departamento de Ciencias de la Ingenieria, Facultad de Ingenieria, Universidad Andres Bello, Santiago 8370146, Chile.",
+        "Departamento de Ciencias de la Ingenieria, Facultad de Ingenieria, Universidad Andres Bello, Santiago 8370146, Chile.",
+        "Institute for Advanced Biomedical Research, Charles R. Drew University of Medicine and Science, Los Angeles, CA 90059, USA.",
+        "Center for Bioinformatics and Integrative Biology (CBIB), Facultad de Ciencias de La Vida, Universidad Andres Bello, Santiago 8370146, Chile.",
+        "ANID-Millenium Science Initiative Program-Millenium Nucleus in Data Science for Plant Resilience (PhytoLearning), Santiago 8370186, Chile.",
+        "Departamento de Ciencias de la Ingenieria, Facultad de Ingenieria, Universidad Andres Bello, Santiago 8370146, Chile."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Opazo, Ma Cecilia",
+        "short_name": "Opazo MC",
+        "identifiers": [],
+        "affiliations": [
+          "Facultad de Medicina Veterinaria y Agronomía, Instituto de Ciencias Naturales, Universidad de Las Américas, Santiago 7500975, Chile.",
+          "Centro de Investigación en Ciencias Biológicas y Químicas, Universidad de Las Américas, Santiago 7500975, Chile."
+        ]
+      },
+      {
+        "full_name": "Gallegos, Andrés",
+        "short_name": "Gallegos A",
+        "identifiers": [],
+        "affiliations": [
+          "Centro de Investigación en Ciencias Biológicas y Químicas, Universidad de Las Américas, Santiago 7500975, Chile.",
+          "Programa de Magister en Ciencias Biológicas y Químicas, Facultad de Medicina Veterinaria y Agronomía, Instituto de Ciencias Naturales, Universidad de las Américas, Santiago 7500000, Chile."
+        ]
+      },
+      {
+        "full_name": "Muñoz, Antar",
+        "short_name": "Muñoz A",
+        "identifiers": [],
+        "affiliations": [
+          "Centro de Investigación en Ciencias Biológicas y Químicas, Universidad de Las Américas, Santiago 7500975, Chile.",
+          "Programa de Magister en Ciencias Biológicas y Químicas, Facultad de Medicina Veterinaria y Agronomía, Instituto de Ciencias Naturales, Universidad de las Américas, Santiago 7500000, Chile.",
+          "Departamento de Ciencias de la Ingeniería, Facultad de Ingeniería, Universidad Andrés Bello, Santiago 8370146, Chile."
+        ]
+      },
+      {
+        "full_name": "Zapata, Roger",
+        "short_name": "Zapata R",
+        "identifiers": [
+          "0009-0003-2339-4364"
+        ],
+        "affiliations": [
+          "Departamento de Ciencias de la Ingeniería, Facultad de Ingeniería, Universidad Andrés Bello, Santiago 8370146, Chile."
+        ]
+      },
+      {
+        "full_name": "Rivera, Juan Carlos",
+        "short_name": "Rivera JC",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Advanced Biomedical Research, Charles R. Drew University of Medicine and Science, Los Angeles, CA 90059, USA."
+        ]
+      },
+      {
+        "full_name": "Sepúlveda, Romina V",
+        "short_name": "Sepúlveda RV",
+        "identifiers": [
+          "0000-0001-8899-1440"
+        ],
+        "affiliations": [
+          "Center for Bioinformatics and Integrative Biology (CBIB), Facultad de Ciencias de La Vida, Universidad Andres Bello, Santiago 8370146, Chile.",
+          "ANID-Millenium Science Initiative Program-Millenium Nucleus in Data Science for Plant Resilience (PhytoLearning), Santiago 8370186, Chile."
+        ]
+      },
+      {
+        "full_name": "Aguayo, Daniel",
+        "short_name": "Aguayo D",
+        "identifiers": [
+          "0000-0001-6807-0820"
+        ],
+        "affiliations": [
+          "Departamento de Ciencias de la Ingeniería, Facultad de Ingeniería, Universidad Andrés Bello, Santiago 8370146, Chile."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Oct 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/14 05:32",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43027924"
+    ],
+    "review": [
+      "43027924"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

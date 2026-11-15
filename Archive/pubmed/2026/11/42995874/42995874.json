@@ -1,0 +1,232 @@
+{
+  "identity": {
+    "pmid": "42995874",
+    "doi": "10.64898/2026.10.19.759896",
+    "title": "Reliable and Efficient Agentic Protein Design with Toolset Harnessing."
+  },
+  "content": {
+    "abstract": "Computational protein design workflows require the orchestration of multiple tools, data formats, and analysis steps that are often fragmented. Here, we introduce Chaperone, a lightweight and customizable framework that enables seamless integration of RFdiffusion3 (RFD3) [1] with downstream sequence design, structure prediction, and evaluation tools, including ProteinMPNN [2], AlphaFold3 (AF3) [3], and more than 50 other protein design tools. By combining a programmable agent-friendly interface with parallelized execution on high-performance computing systems, Chaperone as a harness enables rapid iteration and scalable exploration of complex protein design workflows. Across an evaluation of nine biomolecular design tasks, we find using Chaperone reduces total token usage relative to baseline agents by 86% and GPU costs by 64%, while increasing the overall computational design pass rate. We demonstrate Chaperone's utility for large-scale design-space exploration through a two-week end-to-end small-molecule binder design campaign, yielding low nanomolar binders to cortisol zero shot. We further demonstrate its versatility across distinct design challenges, including the design of a symmetric 12-subunit self-assembly nanoparticle and a linker that mediates interactions between C2- and D3-symmetric protein complexes to form crystalline assemblies. Together, these results demonstrate how agent harnesses built around standardized tool interfaces can substantially improve the efficiency and success of complex, long-horizon agentic design workflows in biology. We make Chaperone freely available to the community on GitHub: https://github.com/RosettaCommons/chaperone .",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Butcher, Jasper",
+        "Chen, Jie",
+        "Hunt, Andrew",
+        "Haas, Cyrus M",
+        "Dai, Wenzhao",
+        "Sharma, Shajesh",
+        "Mitra, Raktim",
+        "Salike, Saman",
+        "Koob, Jeremy",
+        "Muraishi, Aiko",
+        "Li, Zhe",
+        "Pyles, Harley",
+        "Tyka, Michael D",
+        "Bauer, Magnus S",
+        "Brent, Rafi I",
+        "Mittal, Anant",
+        "King, Neil P",
+        "Baker, David"
+      ],
+      "short_names": [
+        "Butcher J",
+        "Chen J",
+        "Hunt A",
+        "Haas CM",
+        "Dai W",
+        "Sharma S",
+        "Mitra R",
+        "Salike S",
+        "Koob J",
+        "Muraishi A",
+        "Li Z",
+        "Pyles H",
+        "Tyka MD",
+        "Bauer MS",
+        "Brent RI",
+        "Mittal A",
+        "King NP",
+        "Baker D"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-4864-1330"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Butcher, Jasper",
+        "short_name": "Butcher J",
+        "identifiers": [
+          "0009-0004-4864-1330"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Chen, Jie",
+        "short_name": "Chen J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hunt, Andrew",
+        "short_name": "Hunt A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Haas, Cyrus M",
+        "short_name": "Haas CM",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Dai, Wenzhao",
+        "short_name": "Dai W",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Sharma, Shajesh",
+        "short_name": "Sharma S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mitra, Raktim",
+        "short_name": "Mitra R",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Salike, Saman",
+        "short_name": "Salike S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Koob, Jeremy",
+        "short_name": "Koob J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Muraishi, Aiko",
+        "short_name": "Muraishi A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Li, Zhe",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Pyles, Harley",
+        "short_name": "Pyles H",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Tyka, Michael D",
+        "short_name": "Tyka MD",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Bauer, Magnus S",
+        "short_name": "Bauer MS",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Brent, Rafi I",
+        "short_name": "Brent RI",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mittal, Anant",
+        "short_name": "Mittal A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "King, Neil P",
+        "short_name": "King NP",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Baker, David",
+        "short_name": "Baker D",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Oct 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/08 00:48",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42995874"
+    ],
+    "review": [
+      "42995874"
+    ],
+    "pmc": [
+      "13738521"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42995874/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1104",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.10.19.759896",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

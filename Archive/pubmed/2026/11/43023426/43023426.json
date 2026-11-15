@@ -1,0 +1,87 @@
+{
+  "identity": {
+    "pmid": "43023426",
+    "doi": "10.1093/bioinformatics/btag816",
+    "title": "Leveraging amino acid embeddings for accurate translation efficiency prediction."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Accurate prediction of translation efficiency from mRNA sequences is an important step toward mRNA sequence design. In recent years, the widespread adoption of high-resolution ribosome profiling techniques, such as Ribo-seq, has led to rapid accumulation of large-scale datasets that capture the relationship between mRNA sequences and translation efficiency. This progress has facilitated the development of machine-learning-based models for translation efficiency prediction. However, most existing approaches rely primarily on mRNA-derived features, such as codon usage frequency and 5' untranslated regions (5'UTRs), and do not directly utilize the amino-acid-level information. RESULTS: In this study, we show that incorporating distributed representations (embeddings) of amino acid sequences translated from mRNA as model features can improve translation efficiency prediction. By combining fixed amino acid embeddings derived from a pretrained protein language model with mRNA-derived features, the proposed model integrates complementary protein-level and nucleotide-level information for more accurate prediction of translation efficiency. AVAILABILITY AND IMPLEMENTATION: Codes are available at GitHub (https://github.com/gterai/AA_emb) and Zenodo (https://doi.org/10.5281/zenodo.23968476).",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Terai, Goro",
+        "Asai, Kiyoshi"
+      ],
+      "short_names": [
+        "Terai G",
+        "Asai K"
+      ],
+      "auids": [],
+      "affiliations": [
+        "AI-Empowered Life Science Initiative (ALIS), Co-creation Center for Future Science Systems (CCFSS), Research Organization of Information and Systems (ROIS), 4-1-1 Toranomon, 105-6923, Minato-ku, Tokyo, Japan.",
+        "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, University of Tokyo, 5-1-5 Kashiwanoha, 277-8561, Kashiwa-shi, Chiba, Japan.",
+        "AI-Empowered Life Science Initiative (ALIS), Co-creation Center for Future Science Systems (CCFSS), Research Organization of Information and Systems (ROIS), 4-1-1 Toranomon, 105-6923, Minato-ku, Tokyo, Japan.",
+        "School of Life Science and Technology, Institute of Science Tokyo, 2-12-1-M6-12 Ookayama, 152-8550, Meguro-ku, Tokyo, Japan.",
+        "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, University of Tokyo, 5-1-5 Kashiwanoha, 277-8561, Kashiwa-shi, Chiba, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Terai, Goro",
+        "short_name": "Terai G",
+        "identifiers": [],
+        "affiliations": [
+          "AI-Empowered Life Science Initiative (ALIS), Co-creation Center for Future Science Systems (CCFSS), Research Organization of Information and Systems (ROIS), 4-1-1 Toranomon, 105-6923, Minato-ku, Tokyo, Japan.",
+          "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, University of Tokyo, 5-1-5 Kashiwanoha, 277-8561, Kashiwa-shi, Chiba, Japan."
+        ]
+      },
+      {
+        "full_name": "Asai, Kiyoshi",
+        "short_name": "Asai K",
+        "identifiers": [],
+        "affiliations": [
+          "AI-Empowered Life Science Initiative (ALIS), Co-creation Center for Future Science Systems (CCFSS), Research Organization of Information and Systems (ROIS), 4-1-1 Toranomon, 105-6923, Minato-ku, Tokyo, Japan.",
+          "School of Life Science and Technology, Institute of Science Tokyo, 2-12-1-M6-12 Ookayama, 152-8550, Meguro-ku, Tokyo, Japan.",
+          "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, University of Tokyo, 5-1-5 Kashiwanoha, 277-8561, Kashiwa-shi, Chiba, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/13 11:29",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43023426"
+    ],
+    "review": [
+      "43023426"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

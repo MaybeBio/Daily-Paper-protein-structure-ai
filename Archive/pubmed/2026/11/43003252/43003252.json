@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "pmid": "43003252",
+    "doi": "10.1016/j.mbs.2026.109848",
+    "title": "Multi-model prediction and comparative study of protein folding rates based on LASSO feature selection."
+  },
+  "content": {
+    "abstract": "Accurate prediction of protein folding rates is essential for understanding protein dynamics. However, existing structural parameters show limited generalizability across two-state and multi-state proteins and are affected by multicollinearity. Here, LASSO regression was applied to a training set of 145 proteins to identify six structural features (L(eff), LRO, ACO, Sheet, H(nc), and P(beta)) from 12 structural parameters. These features were used to construct four machine learning models (RR, RF, SVM, and SSA-BP). Model performance was evaluated on an independent test set of 29 proteins, with bootstrap resampling used to assess performance uncertainty. On the full test set, RF achieved the lowest RMSE and MAE, whereas SSA-BP showed the highest correlation coefficient (R =0.9282). Folding-type-specific analysis revealed distinct model performance patterns between two-state and multi-state proteins. SHAP analysis further showed that the relative contributions of structural features varied across models and folding types, with L(eff), LRO, and ACO making substantial contributions. Overall, the proposed framework integrates feature selection, predictive modeling, and model interpretation, providing an interpretable approach for protein folding rate prediction.",
+    "keywords": [
+      "Bootstrap analysis",
+      "Feature selection",
+      "LASSO regression",
+      "Machine learning",
+      "Protein folding rate",
+      "SHAP"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Guanhong",
+        "Xiao, Liping",
+        "Yu, Mingzhou",
+        "Bai, Gongxun",
+        "Jiang, Zhouting"
+      ],
+      "short_names": [
+        "Chen G",
+        "Xiao L",
+        "Yu M",
+        "Bai G",
+        "Jiang Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China.",
+        "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China.",
+        "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China.",
+        "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China.",
+        "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China. Electronic address: z.jiang@cjlu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Guanhong",
+        "short_name": "Chen G",
+        "identifiers": [],
+        "affiliations": [
+          "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Xiao, Liping",
+        "short_name": "Xiao L",
+        "identifiers": [],
+        "affiliations": [
+          "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Mingzhou",
+        "short_name": "Yu M",
+        "identifiers": [],
+        "affiliations": [
+          "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Bai, Gongxun",
+        "short_name": "Bai G",
+        "identifiers": [],
+        "affiliations": [
+          "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Zhouting",
+        "short_name": "Jiang Z",
+        "identifiers": [],
+        "affiliations": [
+          "China Jiliang University, College of Science, Hangzhou, 310028, Zhejiang, China. Electronic address: z.jiang@cjlu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Mathematical biosciences"
+    ],
+    "journal_abbrev": [
+      "Math Biosci"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 23:27",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43003252"
+    ],
+    "review": [
+      "43003252"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0025-5564(26)00238-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CALR-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

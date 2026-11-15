@@ -1,0 +1,139 @@
+{
+  "identity": {
+    "pmid": "43001918",
+    "doi": "10.1021/acs.jcim.6c02169",
+    "title": "Benchmarking Protein-Ligand Cofolding Models: Correct Ligand Placement Is Decoupled From Accurate Protein Conformation."
+  },
+  "content": {
+    "abstract": "AI-driven cofolding models have become central tools for predicting protein-ligand complexes, yet it remains unclear whether the resulting structures recover the correct protein conformation or merely place the ligand plausibly within an otherwise mispredicted fold. Here, we benchmark four state-of-the-art cofolding models, AlphaFold3, RoseTTAFold3, Boltz-2, and Chai-1, and show that correct ligand placement is systematically decoupled from accurate prediction of the surrounding protein conformation. As test systems, we use kinases and Class A G protein-coupled receptors (GPCRs), families whose pharmacology depends on well-defined conformational states. To enable a prospective assessment, we evaluate complexes released after the training cutoffs of all tested models, together with one earlier nucleotide-bound structure as a control. We find that state-defining structural features, including kinase activation-loop, DFG/DYG geometries, and GPCR intracellular conformations such as ICL3, are frequently mispredicted even when ligand root-mean-square deviation (RMSD) is low. Cofolding adaptively remodels the orthosteric pocket around the bound ligand, but this local adaptation rarely propagates to the correct global conformation. Incorporating state-annotated templates and filtered multiple sequence alignments (MSAs) improves conformational recovery in some cases but has little effect in others, and model confidence metrics correlate with small-molecule placement but cannot report whether the local pocket geometry was recovered. Furthermore, while orthosteric ligand placement is generally reliable, the single allosteric complex in our set is misplaced by all models, even under explicit guidance. These results identify conformational decoupling as a fundamental limitation of current cofolding approaches across the systems evaluated, with direct implications for state-selective and structure-based drug design.",
+    "keywords": [],
+    "mesh_terms": [
+      "Ligands",
+      "Protein Conformation",
+      "*Models, Molecular",
+      "*Protein Folding",
+      "Benchmarking",
+      "*Receptors, G-Protein-Coupled/chemistry/metabolism",
+      "*Proteins/chemistry/metabolism",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Obendorf, Leon",
+        "Doering, Niklas Piet",
+        "Knaus, Petra",
+        "Wolber, Gerhard"
+      ],
+      "short_names": [
+        "Obendorf L",
+        "Doering NP",
+        "Knaus P",
+        "Wolber G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5641-4961",
+        "ORCID: 0009-0004-8238-2985",
+        "ORCID: 0000-0002-5344-0048"
+      ],
+      "affiliations": [
+        "Department of Biology, Chemistry and Pharmacy, Institute of Biochemistry, Signal Transduction Group, Freie Universitat Berlin, Thielallee 64, Berlin14195, Germany.",
+        "Department of Biology, Chemistry and Pharmacy, Institute of Pharmacy, Molecular Design Group, Freie Universitat Berlin, Konigin-Luise-Str. 2 + 4, Berlin14195, Germany.",
+        "Department of Biology, Chemistry and Pharmacy, Institute of Biochemistry, Signal Transduction Group, Freie Universitat Berlin, Thielallee 64, Berlin14195, Germany.",
+        "Department of Biology, Chemistry and Pharmacy, Institute of Pharmacy, Molecular Design Group, Freie Universitat Berlin, Konigin-Luise-Str. 2 + 4, Berlin14195, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Obendorf, Leon",
+        "short_name": "Obendorf L",
+        "identifiers": [
+          "0000-0002-5641-4961"
+        ],
+        "affiliations": [
+          "Department of Biology, Chemistry and Pharmacy, Institute of Biochemistry, Signal Transduction Group, Freie Universität Berlin, Thielallee 64, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Doering, Niklas Piet",
+        "short_name": "Doering NP",
+        "identifiers": [
+          "0009-0004-8238-2985"
+        ],
+        "affiliations": [
+          "Department of Biology, Chemistry and Pharmacy, Institute of Pharmacy, Molecular Design Group, Freie Universität Berlin, Königin-Luise-Str. 2 + 4, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Knaus, Petra",
+        "short_name": "Knaus P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, Chemistry and Pharmacy, Institute of Biochemistry, Signal Transduction Group, Freie Universität Berlin, Thielallee 64, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Wolber, Gerhard",
+        "short_name": "Wolber G",
+        "identifiers": [
+          "0000-0002-5344-0048"
+        ],
+        "affiliations": [
+          "Department of Biology, Chemistry and Pharmacy, Institute of Pharmacy, Molecular Design Group, Freie Universität Berlin, Königin-Luise-Str. 2 + 4, Berlin14195, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 11:43",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43001918"
+    ],
+    "review": [
+      "43001918"
+    ],
+    "pmc": [
+      "13753516"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43001918/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02169",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

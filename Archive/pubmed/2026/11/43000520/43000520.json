@@ -1,0 +1,245 @@
+{
+  "identity": {
+    "pmid": "43000520",
+    "doi": "10.1038/s41467-026-78458-0",
+    "title": "A cryptic binding pocket regulates the metal-dependent activity of Cas9."
+  },
+  "content": {
+    "abstract": "Cas9 is a metal-dependent nuclease used for genome editing across diverse cells and organisms exhibiting distinct ionic environments, yet how metal ions regulate its catalytic function, and consequently its editing efficiency remains unclear. Here, molecular simulations, Markov state models, and mixed quantum-classical approaches reveal that divalent metals promote activation of the catalytic HNH domain through formation of a divalent metal-binding pocket (DBP) at the HNH-RuvC interface. This cryptic pocket emerges dynamically during HNH activation and is supported by NMR measurements revealing metal-dependent structural perturbations within the HNH-L2 region. Mutations targeting the DBP disrupt HNH activation and impair the coupled catalytic activity of both nucleases, identifying the pocket as a key regulator of Cas9's metal-dependent activity. Together with quantum-classical simulations revealing distinct catalytic behaviours among divalent metals, these findings uncover an ion-dependent regulatory mechanism in Cas9 with insights for genome editing across diverse biological environments.",
+    "keywords": [],
+    "mesh_terms": [
+      "Binding Sites",
+      "*Metals/metabolism",
+      "Catalytic Domain",
+      "*CRISPR-Associated Protein 9/metabolism/chemistry/genetics",
+      "Mutation",
+      "Molecular Dynamics Simulation",
+      "Gene Editing",
+      "Cations, Divalent/metabolism",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahsan, Mohd",
+        "Knight, Alexa L",
+        "Saha, Aakash",
+        "Ramos, Delisa",
+        "Strohkendl, Isabel",
+        "Skeens, Erin",
+        "West, Madeline S",
+        "Luo, Jinping",
+        "Dresser, Charlotte S",
+        "Taylor, David W",
+        "Lisi, George P",
+        "Palermo, Giulia"
+      ],
+      "short_names": [
+        "Ahsan M",
+        "Knight AL",
+        "Saha A",
+        "Ramos D",
+        "Strohkendl I",
+        "Skeens E",
+        "West MS",
+        "Luo J",
+        "Dresser CS",
+        "Taylor DW",
+        "Lisi GP",
+        "Palermo G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0583-4413",
+        "ORCID: 0000-0002-0580-1291",
+        "ORCID: 0009-0007-6299-5145",
+        "ORCID: 0000-0002-6198-1194",
+        "ORCID: 0000-0001-8878-5655",
+        "ORCID: 0000-0003-1404-8737"
+      ],
+      "affiliations": [
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, USA.",
+        "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA.",
+        "Department of Bioengineering and Chemistry, University of California Riverside, Riverside, CA, USA.",
+        "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA.",
+        "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA.",
+        "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA.",
+        "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA.",
+        "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA.",
+        "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA.",
+        "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA.",
+        "Interdisciplinary Life Sciences Graduate Programs, University of Texas at Austin, Austin, TX, USA.",
+        "Giuliani Center for Systems and Synthetic Biology, University of Texas at Austin, Austin, TX, USA.",
+        "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA. george_lisi@brown.edu.",
+        "Giuliani RNA Center, Brown University, Providence, RI, USA. george_lisi@brown.edu.",
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, USA. gpalermo@ucla.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ahsan, Mohd",
+        "short_name": "Ahsan M",
+        "identifiers": [
+          "0000-0002-0583-4413"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Knight, Alexa L",
+        "short_name": "Knight AL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA."
+        ]
+      },
+      {
+        "full_name": "Saha, Aakash",
+        "short_name": "Saha A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Chemistry, University of California Riverside, Riverside, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Ramos, Delisa",
+        "short_name": "Ramos D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Strohkendl, Isabel",
+        "short_name": "Strohkendl I",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Skeens, Erin",
+        "short_name": "Skeens E",
+        "identifiers": [
+          "0000-0002-0580-1291"
+        ],
+        "affiliations": [
+          "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA."
+        ]
+      },
+      {
+        "full_name": "West, Madeline S",
+        "short_name": "West MS",
+        "identifiers": [
+          "0009-0007-6299-5145"
+        ],
+        "affiliations": [
+          "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Luo, Jinping",
+        "short_name": "Luo J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA."
+        ]
+      },
+      {
+        "full_name": "Dresser, Charlotte S",
+        "short_name": "Dresser CS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA."
+        ]
+      },
+      {
+        "full_name": "Taylor, David W",
+        "short_name": "Taylor DW",
+        "identifiers": [
+          "0000-0002-6198-1194"
+        ],
+        "affiliations": [
+          "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, USA.",
+          "Interdisciplinary Life Sciences Graduate Programs, University of Texas at Austin, Austin, TX, USA.",
+          "Giuliani Center for Systems and Synthetic Biology, University of Texas at Austin, Austin, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Lisi, George P",
+        "short_name": "Lisi GP",
+        "identifiers": [
+          "0000-0001-8878-5655"
+        ],
+        "affiliations": [
+          "Department of Molecular Biology, Cell Biology & Biochemistry, Brown University, Providence, RI, USA. george_lisi@brown.edu.",
+          "Giuliani RNA Center, Brown University, Providence, RI, USA. george_lisi@brown.edu."
+        ]
+      },
+      {
+        "full_name": "Palermo, Giulia",
+        "short_name": "Palermo G",
+        "identifiers": [
+          "0000-0003-1404-8737"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, Los Angeles, CA, USA. gpalermo@ucla.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Oct 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 11:03",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43000520"
+    ],
+    "review": [
+      "43000520"
+    ],
+    "pmc": [
+      "13745514"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-78458-0",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43000520/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

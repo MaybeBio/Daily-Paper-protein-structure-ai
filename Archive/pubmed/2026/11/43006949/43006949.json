@@ -1,0 +1,133 @@
+{
+  "identity": {
+    "pmid": "43006949",
+    "doi": "10.1021/acs.jctc.6c01588",
+    "title": "MARS: Machine-Learned Force Field Framework for Automated Conformational Sampling, Vibrational Spectroscopy, and Microsolvation."
+  },
+  "content": {
+    "abstract": "We present MARS, an open-source Python package for automated conformational ensemble generation, infrared spectrum prediction, and explicit microsolvation of molecular systems. Built on JAX for GPU acceleration and automatic differentiation, MARS is carried out with machine-learned force fields (MLFFs), including SO3LR and MACE, with a four-phase conformational sampling workflow combining metadynamics, multitemperature molecular dynamics, and genetic algorithms. The package provides automated vibrational mode classification using Wilson B-matrix projections and functional group identification via graph-based pattern matching. We benchmark MARS on chemically diverse systems, including alkanes, halogenated aromatics, amino acids, peptides, drug-like molecules, phosphamides, host-guest complexes, and microsolvated biomolecular models. Semiempirical quantum-chemical methods have until now provided the practical state of the art for automated conformational sampling. Our benchmarks show that modern MLFFs can improve upon this paradigm by combining greater accuracy for high-level relative conformer energies with lower computational cost and more favorable scaling with molecular size. IR benchmarks against experimental gas-phase spectra additionally show performance comparable to quantum-chemical methods, with chemically interpretable mode assignments. Applications to alanine peptides, proline/beta-cyclodextrin inclusion complexes, alanine dipeptide, and 2-methoxycyclohexanone further demonstrate that MARS captures conformational reorganization, noncovalent binding motifs, solvent-induced stability shifts, and spectroscopic signatures. These results establish MARS as a transferable and accessible platform for ensemble-based molecular modeling with machine-learned potentials. MARS is freely available at github.com/tcpunilu/mars.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Suarez-Dou, Sergio",
+        "Gallegos, Miguel",
+        "Brunig, Florian N",
+        "Tkatchenko, Alexandre"
+      ],
+      "short_names": [
+        "Suarez-Dou S",
+        "Gallegos M",
+        "Brunig FN",
+        "Tkatchenko A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7929-9468",
+        "ORCID: 0000-0001-7472-8158",
+        "ORCID: 0000-0001-8583-6488",
+        "ORCID: 0000-0002-1012-4854"
+      ],
+      "affiliations": [
+        "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Suárez-Dou, Sergio",
+        "short_name": "Suárez-Dou S",
+        "identifiers": [
+          "0000-0002-7929-9468"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Gallegos, Miguel",
+        "short_name": "Gallegos M",
+        "identifiers": [
+          "0000-0001-7472-8158"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Brünig, Florian N",
+        "short_name": "Brünig FN",
+        "identifiers": [
+          "0000-0001-8583-6488"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Tkatchenko, Alexandre",
+        "short_name": "Tkatchenko A",
+        "identifiers": [
+          "0000-0002-1012-4854"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, L-1511Luxembourg City, Luxembourg."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Nov 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/10 11:36",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43006949"
+    ],
+    "review": [
+      "43006949"
+    ],
+    "pmc": [
+      "13757767"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-538",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01588",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

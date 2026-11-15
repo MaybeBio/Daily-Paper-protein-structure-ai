@@ -1,0 +1,212 @@
+{
+  "identity": {
+    "pmid": "43002008",
+    "doi": "10.1021/acs.biomac.6c01393",
+    "title": "SeqSol-FECS: An Integrated Deep Learning and Structural Modeling Framework for Protein Solubility Engineering."
+  },
+  "content": {
+    "abstract": "Escherichia coli is widely used as a workhorse for heterologous protein expression. However, insoluble protein expression is frequently encountered. The mechanisms underlying protein solubility remain incompletely understood, limiting the effectiveness of current protein solubility engineering strategies. Here, SeqSol, a sequence-level solubility prediction model capable of prioritizing single-amino-acid substitutions through WT-mutant rescoring, was developed using 71,425 proteins. SeqSol achieved an accuracy of 75.8% and an AUC of 0.840 on an independent test set and correctly identified experimentally validated solubility-enhancing mutations from diverse proteins. To minimize the risk of activity loss, candidate mutation sites were prioritized according to conformational flexibility, relative solvent accessibility, and evolutionary conservation before solubility engineering. Using only 30 experimentally tested mutations, the resulting SeqSol-FECS framework increased the solubility of two industrial enzymes from 56.18% and 10.53% to over 95%, respectively, while maintaining their specific activities. SeqSol-FECS provides an efficient strategy for enzyme solubility engineering and biomanufacturing applications.",
+    "keywords": [
+      "Escherichia coli",
+      "deep learning",
+      "inclusion bodies",
+      "protein language models",
+      "protein solubility",
+      "structure-guided mutagenesis"
+    ],
+    "mesh_terms": [
+      "*Protein Engineering/methods",
+      "Solubility",
+      "*Deep Learning",
+      "Escherichia coli/genetics",
+      "Models, Molecular",
+      "Protein Conformation",
+      "Amino Acid Substitution",
+      "Mutation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Guo, Qian",
+        "Zhou, Xiao-Ting",
+        "Zhou, Ren",
+        "Fang, Zhang-Rong",
+        "Shen, Qi",
+        "Xue, Ya-Ping",
+        "Zheng, Yu-Guo"
+      ],
+      "short_names": [
+        "Guo Q",
+        "Zhou XT",
+        "Zhou R",
+        "Fang ZR",
+        "Shen Q",
+        "Xue YP",
+        "Zheng YG"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7032-2182",
+        "ORCID: 0000-0003-0370-2502",
+        "ORCID: 0000-0002-6358-6243"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+        "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Guo, Qian",
+        "short_name": "Guo Q",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Xiao-Ting",
+        "short_name": "Zhou XT",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Ren",
+        "short_name": "Zhou R",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Fang, Zhang-Rong",
+        "short_name": "Fang ZR",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Shen, Qi",
+        "short_name": "Shen Q",
+        "identifiers": [
+          "0000-0002-7032-2182"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Xue, Ya-Ping",
+        "short_name": "Xue YP",
+        "identifiers": [
+          "0000-0003-0370-2502"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Yu-Guo",
+        "short_name": "Zheng YG",
+        "identifiers": [
+          "0000-0002-6358-6243"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Green Chemical Synthesis and Conversion, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "National and Local Joint Engineering Research Center for Biomanufacturing of Chiral Chemicals, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Key Laboratory of Bioorganic Synthesis of Zhejiang Province, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China.",
+          "Engineering Research Center of Bioconversion and Biopurification of Ministry of Education, College of Biotechnology and Bioengineering, Zhejiang University of Technology, Hangzhou310014, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomacromolecules"
+    ],
+    "journal_abbrev": [
+      "Biomacromolecules"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 11:43",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43002008"
+    ],
+    "review": [
+      "43002008"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/bomaf6/article-lookup/doi/10.1021/acs.biomac.6c01393",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

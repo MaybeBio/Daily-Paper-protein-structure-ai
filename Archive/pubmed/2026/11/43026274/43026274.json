@@ -1,0 +1,244 @@
+{
+  "identity": {
+    "pmid": "43026274",
+    "doi": "10.1038/s41401-026-01957-9",
+    "title": "Structure-based virtual screening with AlphaFold identifies CLIP1-LTK inhibitors."
+  },
+  "content": {
+    "abstract": "Artificial intelligence-based protein structure prediction provides new opportunities for structure-based drug discovery, especially for targets lacking experimental structures. Determining whether AlphaFold2- and AlphaFold3-derived models can reliably support structure-based virtual screening remains a critical issue. In this study, we systematically evaluated the applicability of AlphaFold2- and AlphaFold3-derived models for structure-based virtual screening and assessed the performance of different VS pipeline configurations that integrate AlphaFold models with diverse docking and scoring combinations. Based on our benchmarking results, we established a hierarchical VS methodology and applied this approach to CLIP1-LTK, an oncogenic fusion protein lacking an experimentally resolved structure. Using this pipeline, a library of approximately three million compounds was virtually screened, leading to the identification of potential inhibitor candidates. Similarity-based analog searching identified QL07, which exhibited an IC(50) value of 524.27 nM. QL07 inhibited CLIP1-LTK downstream signaling pathways and induced apoptosis in transformed Ba/F3-CLIP1-LTK cells. Furthermore, QL07 suppressed the growth of CLIP1-LTK-positive tumors in xenograft models. These findings underscore the utility of AlphaFold models in overcoming structural limitations in drug discovery and demonstrate their feasibility in identifying promising small-molecule inhibitors against protein targets without experimentally-determined structures.",
+    "keywords": [
+      "AlphaFold",
+      "LTK",
+      "drug discovery",
+      "virtual screening"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qu, Wang-Lin",
+        "Zhang, Xu-Jun",
+        "Wang, Gao-Ang",
+        "Tian, Wei-Xin",
+        "Chen, Kang",
+        "Ye, Yuan-Yi",
+        "Chen, Shi-Cheng",
+        "Hu, Ru-Bi",
+        "Liu, Yi-Fei",
+        "Shen, Chao",
+        "Li, Dan",
+        "Kang, Yu",
+        "Tian, Sheng",
+        "Teng, Peng",
+        "Hou, Ting-Jun",
+        "Pan, Pei-Chen"
+      ],
+      "short_names": [
+        "Qu WL",
+        "Zhang XJ",
+        "Wang GA",
+        "Tian WX",
+        "Chen K",
+        "Ye YY",
+        "Chen SC",
+        "Hu RB",
+        "Liu YF",
+        "Shen C",
+        "Li D",
+        "Kang Y",
+        "Tian S",
+        "Teng P",
+        "Hou TJ",
+        "Pan PC"
+      ],
+      "auids": [],
+      "affiliations": [
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "Department of Clinical Pharmacy, the First Affiliated Hospital, Zhejiang University School of Medicine, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China.",
+        "College of Pharmaceutical Sciences, Soochow University, Suzhou, 215123, China. stian@suda.edu.cn.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China. pengteng@zju.edu.cn.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China. tingjunhou@zju.edu.cn.",
+        "Zhejiang Key Laboratory of Intelligent Drug Discovery and Development, Jinhua Institute of Zhejiang University, Jinhua, 321000, China. tingjunhou@zju.edu.cn.",
+        "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China. panpeichen@zju.edu.cn.",
+        "Zhejiang Key Laboratory of Intelligent Drug Discovery and Development, Jinhua Institute of Zhejiang University, Jinhua, 321000, China. panpeichen@zju.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qu, Wang-Lin",
+        "short_name": "Qu WL",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xu-Jun",
+        "short_name": "Zhang XJ",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Gao-Ang",
+        "short_name": "Wang GA",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Wei-Xin",
+        "short_name": "Tian WX",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Kang",
+        "short_name": "Chen K",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Yuan-Yi",
+        "short_name": "Ye YY",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Shi-Cheng",
+        "short_name": "Chen SC",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Ru-Bi",
+        "short_name": "Hu RB",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yi-Fei",
+        "short_name": "Liu YF",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Shen, Chao",
+        "short_name": "Shen C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Clinical Pharmacy, the First Affiliated Hospital, Zhejiang University School of Medicine, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Li, Dan",
+        "short_name": "Li D",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Kang, Yu",
+        "short_name": "Kang Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Sheng",
+        "short_name": "Tian S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Soochow University, Suzhou, 215123, China. stian@suda.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Teng, Peng",
+        "short_name": "Teng P",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China. pengteng@zju.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Hou, Ting-Jun",
+        "short_name": "Hou TJ",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China. tingjunhou@zju.edu.cn.",
+          "Zhejiang Key Laboratory of Intelligent Drug Discovery and Development, Jinhua Institute of Zhejiang University, Jinhua, 321000, China. tingjunhou@zju.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Pan, Pei-Chen",
+        "short_name": "Pan PC",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmaceutical Sciences, Zhejiang University, Hangzhou, 310058, China. panpeichen@zju.edu.cn.",
+          "Zhejiang Key Laboratory of Intelligent Drug Discovery and Development, Jinhua Institute of Zhejiang University, Jinhua, 321000, China. panpeichen@zju.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Acta pharmacologica Sinica"
+    ],
+    "journal_abbrev": [
+      "Acta Pharmacol Sin"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/14 05:32",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43026274"
+    ],
+    "review": [
+      "43026274"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

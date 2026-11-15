@@ -1,0 +1,138 @@
+{
+  "identity": {
+    "pmid": "43028255",
+    "doi": "10.3390/ijms272110012",
+    "title": "AI-Assisted Molecular Structure Prediction from Tandem Mass Spectra: Reliability and Validation."
+  },
+  "content": {
+    "abstract": "Artificial intelligence (AI) has broadened the interpretation of tandem mass spectra (MS/MS) beyond experimental library matching, enabling molecular fingerprint prediction, candidate ranking, and generation of previously unlisted structures. Yet these outputs do not all support the same claim about chemical identity. This review briefly summarizes database-restricted retrieval, database-free generation, and scaffold-guided hybrid methods, and then asks what additional evidence is needed to turn a plausible structure into a defensible annotation. We examine failure modes involving incomplete candidate spaces, erroneous precursor assignments, structurally related isomers, leakage between training and test data, and misinterpreted confidence scores. The review contributes two practical elements: a candidate-discrimination workflow, in which alternative structures are retained and targeted measurements such as multienergy fragmentation, retention behavior, ion mobility, and authentic standards are selected according to the unresolved structural question; and an evidence-to-claim checklist that links each question to the most informative measurement and to the strongest supportable identification confidence level. Both synthesize established analytical principles for small-molecule electrospray LC-HRMS/MS rather than constituting a validated scoring algorithm. By making the basis of each annotation transparent, they are intended to improve the practical value of AI-assisted MS/MS in metabolomics, pharmaceutical analysis, environmental screening, and forensic toxicology.",
+    "keywords": [
+      "artificial intelligence",
+      "database retrieval",
+      "molecular generation",
+      "structure prediction",
+      "tandem mass spectrometry"
+    ],
+    "mesh_terms": [
+      "*Tandem Mass Spectrometry/methods",
+      "*Artificial Intelligence",
+      "Molecular Structure",
+      "Reproducibility of Results",
+      "Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yu, Jun Sang",
+        "Jeong, Sung Hue",
+        "Kim, Yejin",
+        "Lee, Dong Keun",
+        "Yoo, Hye Hyun"
+      ],
+      "short_names": [
+        "Yu JS",
+        "Jeong SH",
+        "Kim Y",
+        "Lee DK",
+        "Yoo HH"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5720-5934",
+        "ORCID: 0009-0006-2723-3930",
+        "ORCID: 0000-0001-8282-852X"
+      ],
+      "affiliations": [
+        "College of Pharmacy, Jeju National University, Jeju 63243, Republic of Korea.",
+        "Pharmacomicrobiomics Research Center, College of Pharmacy, Hanyang University, Ansan 15588, Republic of Korea.",
+        "Pharmacomicrobiomics Research Center, College of Pharmacy, Hanyang University, Ansan 15588, Republic of Korea.",
+        "GENECT, Konkuk University Campus Town, Seoul 05073, Republic of Korea.",
+        "Pharmacomicrobiomics Research Center, College of Pharmacy, Hanyang University, Ansan 15588, Republic of Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yu, Jun Sang",
+        "short_name": "Yu JS",
+        "identifiers": [
+          "0000-0002-5720-5934"
+        ],
+        "affiliations": [
+          "College of Pharmacy, Jeju National University, Jeju 63243, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Jeong, Sung Hue",
+        "short_name": "Jeong SH",
+        "identifiers": [],
+        "affiliations": [
+          "Pharmacomicrobiomics Research Center, College of Pharmacy, Hanyang University, Ansan 15588, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Kim, Yejin",
+        "short_name": "Kim Y",
+        "identifiers": [
+          "0009-0006-2723-3930"
+        ],
+        "affiliations": [
+          "Pharmacomicrobiomics Research Center, College of Pharmacy, Hanyang University, Ansan 15588, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Lee, Dong Keun",
+        "short_name": "Lee DK",
+        "identifiers": [],
+        "affiliations": [
+          "GENECT, Konkuk University Campus Town, Seoul 05073, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Yoo, Hye Hyun",
+        "short_name": "Yoo HH",
+        "identifiers": [
+          "0000-0001-8282-852X"
+        ],
+        "affiliations": [
+          "Pharmacomicrobiomics Research Center, College of Pharmacy, Hanyang University, Ansan 15588, Republic of Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/14 05:32",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43028255"
+    ],
+    "review": [
+      "43028255"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

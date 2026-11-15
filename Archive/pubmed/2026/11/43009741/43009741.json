@@ -1,0 +1,137 @@
+{
+  "identity": {
+    "pmid": "43009741",
+    "doi": "10.1177/08828245261499794",
+    "title": "peleke-1: A Suite of Protein Language Models Fine-Tuned for Targeted Antibody Sequence Generation."
+  },
+  "content": {
+    "abstract": "The discovery of therapeutic antibodies is a traditionally arduous process. Today, the lab-based process of antibody discovery consists of several time-consuming steps that involve live animal immunization, B-cell harvesting, hybridoma creation, and then downstream engineering and evaluation. However, the use of artificial intelligence in drug design has previously been shown effective in the rapid generation of protein-specific binders, small molecules, and even antibody therapeutics, thereby replacing some of the primary steps of the drug discovery process. Here, we present peleke-1, a suite of protein language models fine-tuned from state-of-the-art large language models using curated antibody-antigen complex data. These models generate targeted antibody Fv sequences for a given antigen sequence input at-scale. This suite of models provides a reliable, artificial intelligence-driven approach for in silico therapeutic antibody discovery along with an open-source framework for future antibody language model tuning.",
+    "keywords": [
+      "antibodies",
+      "artificial intelligence",
+      "drug design",
+      "protein folding",
+      "protein language model"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Santolla, Nicholas",
+        "Pridgen, Trey",
+        "Nigam, Prbhuv",
+        "Ford, Colby T"
+      ],
+      "short_names": [
+        "Santolla N",
+        "Pridgen T",
+        "Nigam P",
+        "Ford CT"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-3686-9131",
+        "ORCID: 0000-0002-7859-3622"
+      ],
+      "affiliations": [
+        "School of Data Science, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+        "DataDaily, LLC, Charlotte, North Carolina, USA.",
+        "Bioinformatics and Genomics, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+        "North Carolina School of Science and Mathematics, Durham, North Carolina, USA.",
+        "School of Data Science, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+        "Bioinformatics and Genomics, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+        "Silico Biosciences, Tuple, LLC, Charlotte, North Carolina, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Santolla, Nicholas",
+        "short_name": "Santolla N",
+        "identifiers": [
+          "0009-0009-3686-9131"
+        ],
+        "affiliations": [
+          "School of Data Science, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+          "DataDaily, LLC, Charlotte, North Carolina, USA."
+        ]
+      },
+      {
+        "full_name": "Pridgen, Trey",
+        "short_name": "Pridgen T",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics and Genomics, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA."
+        ]
+      },
+      {
+        "full_name": "Nigam, Prbhuv",
+        "short_name": "Nigam P",
+        "identifiers": [],
+        "affiliations": [
+          "North Carolina School of Science and Mathematics, Durham, North Carolina, USA."
+        ]
+      },
+      {
+        "full_name": "Ford, Colby T",
+        "short_name": "Ford CT",
+        "identifiers": [
+          "0000-0002-7859-3622"
+        ],
+        "affiliations": [
+          "School of Data Science, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+          "Bioinformatics and Genomics, The University of North Carolina at Charlotte, Charlotte, North Carolina, USA.",
+          "Silico Biosciences, Tuple, LLC, Charlotte, North Carolina, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Viral immunology"
+    ],
+    "journal_abbrev": [
+      "Viral Immunol"
+    ],
+    "pub_date": "2026 Nov 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/11 11:33",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43009741"
+    ],
+    "review": [
+      "43009741"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/08828245261499794?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-972",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

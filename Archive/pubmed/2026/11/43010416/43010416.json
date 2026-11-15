@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "pmid": "43010416",
+    "doi": "10.1021/acs.analchem.6c01893",
+    "title": "Integrating Ion Mobility Mass Spectrometry Data with AlphaFold and Rosetta Improves Protein Complex Structure Prediction."
+  },
+  "content": {
+    "abstract": "Ion mobility mass spectrometry (IM-MS) provides valuable structural information about protein shape and size through collision cross section (CCS). However, it lacks atomic level structural detail. While AlphaFold has been successful in predicting monomeric protein structure, it can struggle with modeling protein complexes. To address these limitations, we developed a method that integrates IM-MS data with AlphaFold and Rosetta to improve complex structure prediction. Our approach docks AlphaFold predicted subunits with Rosetta and selects the resulting models with a newly developed score that incorporates experimental or simulated CCS data. Using this strategy, we were able to improve normalized root mean square deviation (RMSD100) values for 26 of 38 (68%) complexes compared to AlphaFold-Multimer. Furthermore, 14 of these systems improved significantly from greater than 4 A RMSD100 to less than 4 A. This method demonstrates a robust approach to overcome limitations in complex assembly modeling.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Ion Mobility Spectrometry/methods",
+      "*Proteins/chemistry",
+      "Models, Molecular",
+      "*Mass Spectrometry/methods",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Narayanasamy, Akshaya",
+        "Drake, Zachary C",
+        "Turzo, S M Bargeen A",
+        "Rolland, Amber D",
+        "Prell, James S",
+        "Wysocki, Vicki H",
+        "Lindert, Steffen"
+      ],
+      "short_names": [
+        "Narayanasamy A",
+        "Drake ZC",
+        "Turzo SMBA",
+        "Rolland AD",
+        "Prell JS",
+        "Wysocki VH",
+        "Lindert S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7505-9168",
+        "ORCID: 0000-0003-0495-2538",
+        "ORCID: 0000-0002-3976-3473"
+      ],
+      "affiliations": [
+        "Department of Chemistry and Biochemistry, University of California, Los Angeles, California90095, United States.",
+        "Department of Chemistry and Biochemistry, University of California, Los Angeles, California90095, United States.",
+        "Center for Computational Biology, Flatiron Institute, 162 Fifth Avenue, New York, New York10010, United States.",
+        "Department of Chemistry and Biochemistry and Materials Science Institute, University of Oregon, Eugene, Oregon97403-1253, United States.",
+        "Department of Chemistry and Biochemistry and Materials Science Institute, University of Oregon, Eugene, Oregon97403-1253, United States.",
+        "School of Chemistry and Biochemistry, Georgia Tech, Atlanta, Georgia30332, United States.",
+        "Department of Chemistry and Biochemistry, University of California, Los Angeles, California90095, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Narayanasamy, Akshaya",
+        "short_name": "Narayanasamy A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California, Los Angeles, California90095, United States."
+        ]
+      },
+      {
+        "full_name": "Drake, Zachary C",
+        "short_name": "Drake ZC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California, Los Angeles, California90095, United States."
+        ]
+      },
+      {
+        "full_name": "Turzo, S M Bargeen A",
+        "short_name": "Turzo SMBA",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Computational Biology, Flatiron Institute, 162 Fifth Avenue, New York, New York10010, United States."
+        ]
+      },
+      {
+        "full_name": "Rolland, Amber D",
+        "short_name": "Rolland AD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry and Materials Science Institute, University of Oregon, Eugene, Oregon97403-1253, United States."
+        ]
+      },
+      {
+        "full_name": "Prell, James S",
+        "short_name": "Prell JS",
+        "identifiers": [
+          "0000-0002-7505-9168"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry and Materials Science Institute, University of Oregon, Eugene, Oregon97403-1253, United States."
+        ]
+      },
+      {
+        "full_name": "Wysocki, Vicki H",
+        "short_name": "Wysocki VH",
+        "identifiers": [
+          "0000-0003-0495-2538"
+        ],
+        "affiliations": [
+          "School of Chemistry and Biochemistry, Georgia Tech, Atlanta, Georgia30332, United States."
+        ]
+      },
+      {
+        "full_name": "Lindert, Steffen",
+        "short_name": "Lindert S",
+        "identifiers": [
+          "0000-0002-3976-3473"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California, Los Angeles, California90095, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Nov 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/11 11:33",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43010416"
+    ],
+    "review": [
+      "43010416"
+    ],
+    "pmc": [
+      "13758948"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c01893",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

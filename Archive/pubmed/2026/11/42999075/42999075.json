@@ -1,0 +1,127 @@
+{
+  "identity": {
+    "pmid": "42999075",
+    "doi": "10.64898/2026.09.03.749137",
+    "title": "Edge-Aware Graph Attention Networks for Interpreting Biophysical Mechanisms from Molecular Dynamics Simulations."
+  },
+  "content": {
+    "abstract": "Graph attention networks (GATs) are emerging as powerful aritficial intelligence (AI) tools for learning biomolecular dynamics, yet extracting mechanistic insight from learned attention remains challenging. Here, we present an interpretable AI approach that combines molecular dynamics prediction with mechanistic interpretation through attention-derived communication networks. We develop three edge-aware GAT models - Edge-Conditioned, Edge-Injected, and Edge-Gated - that differ in how edge information is incorporated during message passing. Relative to a standard GAT, our edge-aware models improve coordinate prediction while recovering complementary aspects of residue communication. Application to Chignolin and HIV-1 protease demonstrates their ability to characterize communication networks underlying protein folding, allostery, and mutation-induced functional remodeling. Analysis of the communication networks using graph-based descriptors of communication throughput, intensity, and relay revealed that the Edge-Conditioned model preferentially emphasizes communication hubs characterized by high communication throughput and intensity, the Edge-Injected model preferentially highlights high-intensity communication within functionally important regions, and the Edge-Gated model most clearly resolves long-range communication relay. Overall, this approach provides an interpretable AI strategy for uncovering the communication mechanisms that underlie folding, allostery, and long-range signal propagation in molecular machines, while also supporting AI-guided modulation of biomolecular function and rational protein engineering.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahsan, Mohd",
+        "Pindi, Chinmai",
+        "Rodriguez, Larry",
+        "Shah, Paaras",
+        "Palermo, Giulia"
+      ],
+      "short_names": [
+        "Ahsan M",
+        "Pindi C",
+        "Rodriguez L",
+        "Shah P",
+        "Palermo G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2527-7204",
+        "ORCID: 0009-0004-4838-7977",
+        "ORCID: 0000-0003-1404-8737"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Ahsan, Mohd",
+        "short_name": "Ahsan M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Pindi, Chinmai",
+        "short_name": "Pindi C",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Rodriguez, Larry",
+        "short_name": "Rodriguez L",
+        "identifiers": [
+          "0000-0002-2527-7204"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Shah, Paaras",
+        "short_name": "Shah P",
+        "identifiers": [
+          "0009-0004-4838-7977"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Palermo, Giulia",
+        "short_name": "Palermo G",
+        "identifiers": [
+          "0000-0003-1404-8737"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Oct 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/08 10:33",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42999075"
+    ],
+    "review": [
+      "42999075"
+    ],
+    "pmc": [
+      "13742392"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42999075/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.09.03.749137",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

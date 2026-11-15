@@ -1,0 +1,366 @@
+{
+  "identity": {
+    "pmid": "43018325",
+    "doi": "10.1021/acs.jpclett.6c01962",
+    "title": "Terahertz-Driven Conformational Remodeling of Filamentous Actin: Insights into Intense Terahertz-Field-Mediated Biopolymer Responses."
+  },
+  "content": {
+    "abstract": "We demonstrate the precise, noninvasive control of filamentous actin (F-actin) conformations using high-intensity terahertz (THz) pulses via a dominantly nonthermal mechanism. By combining femtosecond time-resolved mid-infrared spectroscopy, Fourier-transform infrared (FTIR) spectroscopy, super-resolution confocal imaging, and a data-driven machine learning pipeline (CNN-UMAP-K-means), we show that 0.4 THz pulses selectively weaken intermolecular beta-sheet structures (1615 cm-1) while enhancing alpha-helical content (1650 cm-1) in F-actin, driving a dynamical shift toward monomer-like (G-actin) vibrational energy relaxation (VER) with up to 95% spectral similarity. In A549 cells, THz irradiation systematically reduces F-actin aggregation, as evidenced by fluorescence imaging. The spectral and dynamical changes induced by THz differ distinctly from thermal denaturation, with no characteristic peak shift observed under heating, supporting a dominantly nonthermal mechanism; our observations are consistent with coupling between intense terahertz fields and collective low-frequency intermonomer vibrational motions within F-actin filaments. The machine learning framework enables unbiased clustering and quantitative similarity analysis to identify optimal irradiation parameters (70 muJ, 10 min) that maximize selective F-actin remodeling without perturbing G-actin integrity. This work establishes intense THz as a powerful photonic tool for manipulating protein assemblies at molecular and cellular levels, advancing our fundamental understanding of THz-biopolymer interactions for biophotonic applications.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Actins/chemistry",
+      "*Terahertz Radiation",
+      "Biopolymers/chemistry",
+      "Spectroscopy, Fourier Transform Infrared",
+      "Humans",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Chang",
+        "Zhang, Baolong",
+        "Shi, Chaojing",
+        "Liao, Guoqian",
+        "Wei, Yanyu",
+        "Ma, Jinglong",
+        "Ma, Ziyang",
+        "Zhu, Jiangrui",
+        "Li, Zhaoyu",
+        "Gao, Chutong",
+        "Zhang, Yaqun",
+        "Fu, Rao",
+        "Huang, Xiaorui",
+        "Liu, Ying",
+        "Qi, Feng",
+        "Ye, Fangfu",
+        "Guo, QianJin",
+        "Chen, Jianing",
+        "Wu, Xiaojun",
+        "Li, Ming",
+        "Fang, Weihai",
+        "Li, Yutong",
+        "Li, Yunliang"
+      ],
+      "short_names": [
+        "Liu C",
+        "Zhang B",
+        "Shi C",
+        "Liao G",
+        "Wei Y",
+        "Ma J",
+        "Ma Z",
+        "Zhu J",
+        "Li Z",
+        "Gao C",
+        "Zhang Y",
+        "Fu R",
+        "Huang X",
+        "Liu Y",
+        "Qi F",
+        "Ye F",
+        "Guo Q",
+        "Chen J",
+        "Wu X",
+        "Li M",
+        "Fang W",
+        "Li Y",
+        "Li Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1279-105X",
+        "ORCID: 0000-0001-8737-6286",
+        "ORCID: 0000-0002-5328-5826",
+        "ORCID: 0000-0002-1668-465X"
+      ],
+      "affiliations": [
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "College of Chemistry, Beijing Normal University, Beijing100875, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing Institute of Petrochemical Technology , Beijing102617, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "Songshan Lake Materials Laboratory, Dongguan, Guangdong523808, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "Beijing Institute of Petrochemical Technology , Beijing102617, China.",
+        "College of Chemistry, Beijing Normal University, Beijing100875, China.",
+        "Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang110169, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "Beijing Institute of Petrochemical Technology , Beijing102617, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "School of Electronic and Information Engineering, Beihang University, Beijing100191, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "College of Chemistry, Beijing Normal University, Beijing100875, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+        "Songshan Lake Materials Laboratory, Dongguan, Guangdong523808, China.",
+        "Collaborative Innovation Center of IFSA (CICIFSA), Shanghai Jiao Tong University, Shanghai200240, China.",
+        "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+        "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Chang",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "College of Chemistry, Beijing Normal University, Beijing100875, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Baolong",
+        "short_name": "Zhang B",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Chaojing",
+        "short_name": "Shi C",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "Beijing Institute of Petrochemical Technology , Beijing102617, China."
+        ]
+      },
+      {
+        "full_name": "Liao, Guoqian",
+        "short_name": "Liao G",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+          "Songshan Lake Materials Laboratory, Dongguan, Guangdong523808, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Yanyu",
+        "short_name": "Wei Y",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Jinglong",
+        "short_name": "Ma J",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Ziyang",
+        "short_name": "Ma Z",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Jiangrui",
+        "short_name": "Zhu J",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Li, Zhaoyu",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Chutong",
+        "short_name": "Gao C",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yaqun",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Fu, Rao",
+        "short_name": "Fu R",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Xiaorui",
+        "short_name": "Huang X",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing Institute of Petrochemical Technology , Beijing102617, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Ying",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Chemistry, Beijing Normal University, Beijing100875, China."
+        ]
+      },
+      {
+        "full_name": "Qi, Feng",
+        "short_name": "Qi F",
+        "identifiers": [],
+        "affiliations": [
+          "Shenyang Institute of Automation, Chinese Academy of Sciences, Shenyang110169, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Fangfu",
+        "short_name": "Ye F",
+        "identifiers": [
+          "0000-0003-1279-105X"
+        ],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+        ]
+      },
+      {
+        "full_name": "Guo, QianJin",
+        "short_name": "Guo Q",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing Institute of Petrochemical Technology , Beijing102617, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Jianing",
+        "short_name": "Chen J",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Xiaojun",
+        "short_name": "Wu X",
+        "identifiers": [
+          "0000-0001-8737-6286"
+        ],
+        "affiliations": [
+          "School of Electronic and Information Engineering, Beihang University, Beijing100191, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ming",
+        "short_name": "Li M",
+        "identifiers": [
+          "0000-0002-5328-5826"
+        ],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+        ]
+      },
+      {
+        "full_name": "Fang, Weihai",
+        "short_name": "Fang W",
+        "identifiers": [
+          "0000-0002-1668-465X"
+        ],
+        "affiliations": [
+          "College of Chemistry, Beijing Normal University, Beijing100875, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yutong",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China.",
+          "Songshan Lake Materials Laboratory, Dongguan, Guangdong523808, China.",
+          "Collaborative Innovation Center of IFSA (CICIFSA), Shanghai Jiao Tong University, Shanghai200240, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yunliang",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing National Laboratory for Condensed Matter Physics, Institute of Physics, Chinese Academy of Sciences, Beijing100190, China.",
+          "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing100049, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry letters"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem Lett"
+    ],
+    "pub_date": "2026 Nov 12",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/12 11:32",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43018325"
+    ],
+    "review": [
+      "43018325"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpclcd/article-lookup/doi/10.1021/acs.jpclett.6c01962",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

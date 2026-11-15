@@ -1,0 +1,124 @@
+{
+  "identity": {
+    "pmid": "42997815",
+    "doi": "10.1002/qub2.70062",
+    "title": "Predicting the alternative conformation of a known protein structure based on the distogram of AlphaFold2."
+  },
+  "content": {
+    "abstract": "AlphaFold2 (AF2) has become one of the most established and leading tools for predicting protein structures, although it often favors a single conformation. While it has been shown that sampling different conformations is possible by manipulating the multiple sequence alignment (MSA), the potential for multi-state information within a standard AF2 prediction remains underexplored. In this work, we demonstrate that even with a deep MSA, AF2 predictions encode structural heterogeneity. Specifically, we observe that the predicted residue-residue distance distributions often exhibit multiple probability peaks before recycling, suggesting the presence of alternative states. We derive state-specific distance restraints by fitting and separating these multi-peak distributions. These restraints are then incorporated into Rosetta as energy terms to model large-scale conformational transitions. Across multiple protein systems undergoing diverse types of conformational changes, our method effectively samples alternative conformations starting from an input conformation, producing models comparable to those from existing approaches. Our findings highlight a previously underutilized feature of AF2 predictions and offer a novel strategy to take advantage of these insights to study conformational flexibility and dynamics in proteins. This work broadens the applicability of AF2 in structural biology and the modeling of multi-state protein systems.",
+    "keywords": [
+      "alternative conformation",
+      "deep learning",
+      "distogram",
+      "multi-state protein",
+      "protein structure prediction"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Jiaxuan",
+        "Zhu, Zefeng",
+        "Song, Chen"
+      ],
+      "short_names": [
+        "Li J",
+        "Zhu Z",
+        "Song C"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-3625-5617",
+        "ORCID: 0000-0002-2761-3291",
+        "ORCID: 0000-0001-9730-3216"
+      ],
+      "affiliations": [
+        "Center for Quantitative Biology Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+        "College of Life Sciences Yantai University Yantai China.",
+        "Center for Quantitative Biology Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+        "Peking-Tsinghua Center for Life Sciences Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+        "Center for Quantitative Biology Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+        "Peking-Tsinghua Center for Life Sciences Academy for Advanced Interdisciplinary Studies Peking University Beijing China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Jiaxuan",
+        "short_name": "Li J",
+        "identifiers": [
+          "0009-0001-3625-5617"
+        ],
+        "affiliations": [
+          "Center for Quantitative Biology Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+          "College of Life Sciences Yantai University Yantai China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Zefeng",
+        "short_name": "Zhu Z",
+        "identifiers": [
+          "0000-0002-2761-3291"
+        ],
+        "affiliations": [
+          "Center for Quantitative Biology Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+          "Peking-Tsinghua Center for Life Sciences Academy for Advanced Interdisciplinary Studies Peking University Beijing China."
+        ]
+      },
+      {
+        "full_name": "Song, Chen",
+        "short_name": "Song C",
+        "identifiers": [
+          "0000-0001-9730-3216"
+        ],
+        "affiliations": [
+          "Center for Quantitative Biology Academy for Advanced Interdisciplinary Studies Peking University Beijing China.",
+          "Peking-Tsinghua Center for Life Sciences Academy for Advanced Interdisciplinary Studies Peking University Beijing China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Quantitative biology (Beijing, China)"
+    ],
+    "journal_abbrev": [
+      "Quant Biol"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/08 00:48",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "42997815"
+    ],
+    "review": [
+      "42997815"
+    ],
+    "pmc": [
+      "13742378"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/42997815/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

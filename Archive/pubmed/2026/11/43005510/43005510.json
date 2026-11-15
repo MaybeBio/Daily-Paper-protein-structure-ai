@@ -1,0 +1,202 @@
+{
+  "identity": {
+    "pmid": "43005510",
+    "doi": "10.1155/humu/8234670",
+    "title": "In Silico Assessment of SYNGAP1 Missense Variant Pathogenicity."
+  },
+  "content": {
+    "abstract": "SynGAP, a critical regulator at the postsynaptic density, is associated with Alzheimer's disease, tumorigenesis, and most notably, SYNGAP1-related disorders (SRD), which manifests as autism, epilepsy, and cognitive impairment. SRD is likely primarily caused by SynGAP missense (SGM) variants, whose pathogenicity is difficult to confirm experimentally. To address this issue, a wide range of structure- and/or sequence-based as well as machine learning- and deep learning-based in silico predictors were benchmarked against clinically annotated SRD data. Folding stability calculations (e.g., Foldetta) and deep learning methods ESM1b and AlphaMissense showed the highest prediction accuracy under default settings. Applying optimized nondefault thresholds, especially with AlphaMissense, could further improve predictor performance. The predictions exhibited a strong structural pattern: Pathogenic variants were highly enriched within defined structural domains, particularly the GAP and PH domains, whereas variants located in nondomain and nonmotif regions were predominantly predicted to be benign. The verified phosphosites and predicted phase separation impacting variants occupy matching sections, including the protein's N-terminal region and the vicinity of putative SH3-binding motif in the disordered regions. Thus, these regions collectively could act as phase separation-promoting segments, complementing the protein's trimerization-coupled coiled-coil domain. Finally, the SynGAP Missense (SGM) server was presented to support SynGAP variant assessment. The SGM server integrates a Data Table with top-performing predictors, a 3D Viewer for structure-level assessment and AI-generated lay summaries for all variants arising from single-base substitutions, including those not yet observed in public databases.",
+    "keywords": [
+      "SYNGAP1",
+      "SYNGAP1-related disorders (SRD)",
+      "SynGAP",
+      "SynGAP missense (SGM) server",
+      "database",
+      "missense mutation",
+      "missense variant",
+      "pathogenicity prediction"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Mutation, Missense",
+      "*ras GTPase-Activating Proteins/genetics/chemistry",
+      "*Computational Biology/methods",
+      "Computer Simulation",
+      "Machine Learning",
+      "Models, Molecular",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ali, Aliaa E",
+        "Otranen, Henna-Riikka M",
+        "Lehtonen, Jukka V",
+        "Courtney, Michael J",
+        "Pentikainen, Olli T",
+        "Postila, Pekka A"
+      ],
+      "short_names": [
+        "Ali AE",
+        "Otranen HM",
+        "Lehtonen JV",
+        "Courtney MJ",
+        "Pentikainen OT",
+        "Postila PA"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2503-6854",
+        "ORCID: 0009-0004-4553-3457",
+        "ORCID: 0000-0003-0385-0636",
+        "ORCID: 0000-0001-8693-3933",
+        "ORCID: 0000-0001-7188-4016",
+        "ORCID: 0000-0002-2947-7991"
+      ],
+      "affiliations": [
+        "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+        "InFLAMES Research Flagship University of Turku Turku Finland utu.fi.",
+        "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+        "InFLAMES Research Flagship University of Turku Turku Finland utu.fi.",
+        "Structural Bioinformatics Laboratory Department of Natural and Health Sciences Abo Akademi University Turku Finland abo.fi.",
+        "InFLAMES Research Flagship Abo Akademi University Turku Finland abo.fi.",
+        "Neuronal Signalling Laboratory and Turku Screening Unit Turku Bioscience Centre University of Turku and Abo Akademi University Turku Finland.",
+        "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+        "InFLAMES Research Flagship University of Turku Turku Finland utu.fi.",
+        "Aurlide Ltd. Turku Finland.",
+        "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+        "InFLAMES Research Flagship University of Turku Turku Finland utu.fi.",
+        "Neuronal Signalling Laboratory and Turku Screening Unit Turku Bioscience Centre University of Turku and Abo Akademi University Turku Finland.",
+        "Aurlide Ltd. Turku Finland."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ali, Aliaa E",
+        "short_name": "Ali AE",
+        "identifiers": [
+          "0000-0003-2503-6854"
+        ],
+        "affiliations": [
+          "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+          "InFLAMES Research Flagship University of Turku Turku Finland utu.fi."
+        ]
+      },
+      {
+        "full_name": "Otranen, Henna-Riikka M",
+        "short_name": "Otranen HM",
+        "identifiers": [
+          "0009-0004-4553-3457"
+        ],
+        "affiliations": [
+          "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+          "InFLAMES Research Flagship University of Turku Turku Finland utu.fi."
+        ]
+      },
+      {
+        "full_name": "Lehtonen, Jukka V",
+        "short_name": "Lehtonen JV",
+        "identifiers": [
+          "0000-0003-0385-0636"
+        ],
+        "affiliations": [
+          "Structural Bioinformatics Laboratory Department of Natural and Health Sciences Åbo Akademi University Turku Finland abo.fi.",
+          "InFLAMES Research Flagship Åbo Akademi University Turku Finland abo.fi."
+        ]
+      },
+      {
+        "full_name": "Courtney, Michael J",
+        "short_name": "Courtney MJ",
+        "identifiers": [
+          "0000-0001-8693-3933"
+        ],
+        "affiliations": [
+          "Neuronal Signalling Laboratory and Turku Screening Unit Turku Bioscience Centre University of Turku and Åbo Akademi University Turku Finland."
+        ]
+      },
+      {
+        "full_name": "Pentikäinen, Olli T",
+        "short_name": "Pentikäinen OT",
+        "identifiers": [
+          "0000-0001-7188-4016"
+        ],
+        "affiliations": [
+          "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+          "InFLAMES Research Flagship University of Turku Turku Finland utu.fi.",
+          "Aurlide Ltd. Turku Finland."
+        ]
+      },
+      {
+        "full_name": "Postila, Pekka A",
+        "short_name": "Postila PA",
+        "identifiers": [
+          "0000-0002-2947-7991"
+        ],
+        "affiliations": [
+          "Institute of Biomedicine Integrative Physiology and Pharmacology Faculty of Medicine University of Turku Turku Finland utu.fi.",
+          "InFLAMES Research Flagship University of Turku Turku Finland utu.fi.",
+          "Neuronal Signalling Laboratory and Turku Screening Unit Turku Bioscience Centre University of Turku and Åbo Akademi University Turku Finland.",
+          "Aurlide Ltd. Turku Finland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Human mutation"
+    ],
+    "journal_abbrev": [
+      "Hum Mutat"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/10 11:36",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43005510"
+    ],
+    "review": [
+      "43005510"
+    ],
+    "pmc": [
+      "13745803"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43005510/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1155/humu/8234670",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

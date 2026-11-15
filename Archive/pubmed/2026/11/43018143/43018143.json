@@ -1,0 +1,147 @@
+{
+  "identity": {
+    "pmid": "43018143",
+    "doi": "10.1080/19420862.2026.2760737",
+    "title": "Beyond AlphaFold 3: a standardised benchmark of open-source co-folding models for antibody-antigen complexes, from docking accuracy to interaction specificity."
+  },
+  "content": {
+    "abstract": "Co-folding models are increasingly used to predict antibody-antigen complexes for epitope mapping, candidate triage and structure-guided de novo design or engineering, yet the latest generation of these models has not been compared under standardized conditions. We benchmark AlphaFold 3, Protenix-v2, ESMFold2, ESMFold2-fast and OpenDDE on 200 test-set complexes (121 Fvs and 79 V(H)Hs) from SAbDab2-Bench, a newly curated dataset, and a reconstructed antibody-antigen subset of FoldBench, Ab-FoldBench. Using standardized inputs, sampling, and interface metrics that isolate the antibody-antigen interface, we compare docking accuracy, inference-time scaling, confidence-based candidate structure selection and sensitivity to interaction perturbations. OpenDDE achieved the highest median DockQ and docking pass rate, followed by Protenix-v2, although their difference was not statistically significant. Both models outperformed AlphaFold 3 on these measures, alongside offering fewer licensing restrictions on model and prediction use. We further find that model confidence was generally effective at identifying accurate predictions but showed model-dependent variations. To probe interaction specificity, which is essential for antibody design, we generated decoys through non-conservative interface mutations, and non-cognate antigen shuffling. Confidence decreased for both perturbations, but more consistently for non-cognate antigens than for interface mutations, with OpenDDE retaining comparatively high confidence for many decoys. Overall, Protenix-v2 combined high docking accuracy with strong rejection of perturbed interfaces, OpenDDE achieved the highest docking accuracy, albeit at the longest runtime, while ESMFold2-fast offered the fastest inference for large-scale triage. These results provide an up-to-date guidance framework for selecting and configuring co-folding models in antibody discovery, design, and engineering.",
+    "keywords": [
+      "Antibody design",
+      "VHH",
+      "antibody docking",
+      "antibody engineering",
+      "antibody screening",
+      "antibody structure prediction",
+      "co-folding model",
+      "epitope mapping",
+      "nanobody"
+    ],
+    "mesh_terms": [
+      "*Antigen-Antibody Complex/chemistry/immunology",
+      "*Molecular Docking Simulation",
+      "Humans",
+      "Epitope Mapping/methods",
+      "Protein Folding",
+      "Benchmarking",
+      "*Software",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ramon, Aubin",
+        "Cheruku, Arnav",
+        "Zhao, Haowen",
+        "Sormanni, Pietro"
+      ],
+      "short_names": [
+        "Ramon A",
+        "Cheruku A",
+        "Zhao H",
+        "Sormanni P"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-5502-5961",
+        "ORCID: 0009-0004-9651-1872",
+        "ORCID: 0009-0001-0402-163X",
+        "ORCID: 0000-0002-6228-2221"
+      ],
+      "affiliations": [
+        "Department of Chemical Engineering, Imperial College London, London, UK.",
+        "Department of Chemical Engineering, Imperial College London, London, UK.",
+        "Department of Chemical Engineering, Imperial College London, London, UK.",
+        "Yusuf Hamied Department of Chemistry, University of Cambridge, Cambridge, UK.",
+        "Department of Chemical Engineering, Imperial College London, London, UK."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ramon, Aubin",
+        "short_name": "Ramon A",
+        "identifiers": [
+          "0009-0002-5502-5961"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering, Imperial College London, London, UK."
+        ]
+      },
+      {
+        "full_name": "Cheruku, Arnav",
+        "short_name": "Cheruku A",
+        "identifiers": [
+          "0009-0004-9651-1872"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering, Imperial College London, London, UK."
+        ]
+      },
+      {
+        "full_name": "Zhao, Haowen",
+        "short_name": "Zhao H",
+        "identifiers": [
+          "0009-0001-0402-163X"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering, Imperial College London, London, UK.",
+          "Yusuf Hamied Department of Chemistry, University of Cambridge, Cambridge, UK."
+        ]
+      },
+      {
+        "full_name": "Sormanni, Pietro",
+        "short_name": "Sormanni P",
+        "identifiers": [
+          "0000-0002-6228-2221"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering, Imperial College London, London, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "mAbs"
+    ],
+    "journal_abbrev": [
+      "MAbs"
+    ],
+    "pub_date": "2026 Dec 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/12 11:32",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43018143"
+    ],
+    "review": [
+      "43018143"
+    ],
+    "pmc": [
+      "13761387"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.tandfonline.com/doi/10.1080/19420862.2026.2760737?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

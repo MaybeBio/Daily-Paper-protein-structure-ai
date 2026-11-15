@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "pmid": "43001931",
+    "doi": "10.1021/acs.jcim.6c02394",
+    "title": "Design Trade-Offs between Target Binding and Self-Association Revealed by De Novo SARS-CoV-2 Binders."
+  },
+  "content": {
+    "abstract": "De novo protein binders have emerged as a powerful platform for molecular recognition, yet achieving high affinity while maintaining favorable biophysical properties remains a major challenge. Here, using the SARS-CoV-2 receptor-binding domain (RBD) as a model target, we generated two de novo protein binder design campaigns that deliberately imposed different trade-offs between binding and monomeric behavior, and benchmarked them against a set of experimentally validated binders. Through integrated experimental and computational analyses, we show that binder design is constrained by two distinct failure modes that require different optimization strategies. None of the 22 original designs showed measurable binding to the RBD, with one class remaining monomeric but failing to achieve sufficient target binding, while the other had more competent binding interfaces but exhibited excessive surface hydrophobicity that promoted self-association. By integrating AlphaFold-based predictions, molecular dynamics simulations, docking analyses, and surface aggregation propensity (SAP) calculations, we establish complementary computational signatures that distinguish these failure modes and reveal their underlying structural determinants. Guided by these insights, we prospectively redesigned a representative failed binder by reducing noninterface hydrophobicity while preserving folding and binding interface quality. Experimental characterization by SEC-MALS, surface plasmon resonance, and circular dichroism confirmed that the redesigned variants were stable monomers and acquired low muM binding affinities. Together, our results define the mechanistic trade-offs between binding and self-association in de novo protein binder design and provide a framework for diagnosing and rationally overcoming common design failure modes.",
+    "keywords": [],
+    "mesh_terms": [
+      "Protein Binding",
+      "Molecular Dynamics Simulation",
+      "*SARS-CoV-2/metabolism/chemistry",
+      "Hydrophobic and Hydrophilic Interactions",
+      "Molecular Docking Simulation",
+      "*Spike Glycoprotein, Coronavirus/metabolism/chemistry",
+      "Binding Sites",
+      "Protein Domains",
+      "Humans",
+      "*Drug Design"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Carcelen, Lourdes",
+        "Penas-Utrilla, Daniel",
+        "Ferrero, Diego S",
+        "Ferrer-Orta, Cristina",
+        "Nadal, Marta",
+        "Colizzi, Francesco",
+        "Munoz, Juana C",
+        "Taules, Marta",
+        "Verdaguer, Nuria",
+        "Marcos, Enrique"
+      ],
+      "short_names": [
+        "Carcelen L",
+        "Penas-Utrilla D",
+        "Ferrero DS",
+        "Ferrer-Orta C",
+        "Nadal M",
+        "Colizzi F",
+        "Munoz JC",
+        "Taules M",
+        "Verdaguer N",
+        "Marcos E"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5601-1452",
+        "ORCID: 0000-0001-8736-4082"
+      ],
+      "affiliations": [
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain.",
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain.",
+        "Virus and Large Biological Complexes, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 15, 08028Barcelona, Spain.",
+        "Virus and Large Biological Complexes, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 15, 08028Barcelona, Spain.",
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain.",
+        "Molecular Ocean Lab, Institute for Advanced Chemistry of Catalonia (IQAC), CSIC, Jordi Girona 18-26, 08034Barcelona, Spain.",
+        "Department of Marine Biology and Oceanography, Institut de Ciencies del Mar (ICM), CSIC, Passeig Maritim de la Barceloneta 37-49, 08003Barcelona, Spain.",
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain.",
+        "Molecular Interactions Analysis Unit, Centres Cientifics i Tecnologics (CCIT), Universitat de Barcelona (UB), Barcelona08028, Spain.",
+        "Virus and Large Biological Complexes, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 15, 08028Barcelona, Spain.",
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Carcelén, Lourdes",
+        "short_name": "Carcelén L",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Peñas-Utrilla, Daniel",
+        "short_name": "Peñas-Utrilla D",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Ferrero, Diego S",
+        "short_name": "Ferrero DS",
+        "identifiers": [],
+        "affiliations": [
+          "Virus and Large Biological Complexes, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 15, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Ferrer-Orta, Cristina",
+        "short_name": "Ferrer-Orta C",
+        "identifiers": [],
+        "affiliations": [
+          "Virus and Large Biological Complexes, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 15, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Nadal, Marta",
+        "short_name": "Nadal M",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Colizzi, Francesco",
+        "short_name": "Colizzi F",
+        "identifiers": [
+          "0000-0001-5601-1452"
+        ],
+        "affiliations": [
+          "Molecular Ocean Lab, Institute for Advanced Chemistry of Catalonia (IQAC), CSIC, Jordi Girona 18-26, 08034Barcelona, Spain.",
+          "Department of Marine Biology and Oceanography, Institut de Ciències del Mar (ICM), CSIC, Passeig Marítim de la Barceloneta 37-49, 08003Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Muñoz, Juana C",
+        "short_name": "Muñoz JC",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Taulés, Marta",
+        "short_name": "Taulés M",
+        "identifiers": [],
+        "affiliations": [
+          "Molecular Interactions Analysis Unit, Centres Científics i Tecnològics (CCIT), Universitat de Barcelona (UB), Barcelona08028, Spain."
+        ]
+      },
+      {
+        "full_name": "Verdaguer, Núria",
+        "short_name": "Verdaguer N",
+        "identifiers": [],
+        "affiliations": [
+          "Virus and Large Biological Complexes, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 15, 08028Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Marcos, Enrique",
+        "short_name": "Marcos E",
+        "identifiers": [
+          "0000-0001-8736-4082"
+        ],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Baldiri Reixac 10, 08028Barcelona, Spain."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 11:43",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43001931"
+    ],
+    "review": [
+      "43001931"
+    ],
+    "pmc": [
+      "13753715"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43001931/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-438",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02394",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

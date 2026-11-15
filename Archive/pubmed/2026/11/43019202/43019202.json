@@ -1,0 +1,287 @@
+{
+  "identity": {
+    "pmid": "43019202",
+    "doi": "10.1038/s41598-026-65034-1",
+    "title": "Structure-based discovery of inhibitors of Mac1 domain of nonstructural protein-3 of SARS-CoV-2 by machine learning-augmented screening of chemical space."
+  },
+  "content": {
+    "abstract": "Significant efforts have been recently dedicated to the discovery of small molecule inhibitors against the Macrodomain 1 (Mac1) of nonstructural protein 3 (NSP3) as potential antivirals for SARS-CoV-2. Thus, Mac1 has also been selected as the target for the Critical Assessment of Hit-finding Experiments (CACHE) challenge #3. As contestants in that challenge, we developed a computational strategy that ranked on the top among all 23 participants in the competition and resulted in the discovery of a novel chemical series of non-charged Mac1 inhibitors. Those have been identified through the combination of machine learning-accelerated virtual screening of Enamine REAL Diversity Subset of approximately 25 million compounds and consequent hit expansion into the entire Enamine REAL Space library. In particular, the initially identified hit compound CACHE3-HI_1706_56 (K(D) = 20 microM) was explored by probing 17 close analogues from a library of 44 billion molecules from the Enamine REAL. Most of those analogues effectively displaced the Mac1-binding ADP-ribose peptide, and 12 were confirmed to engage with Mac1 by Surface Plasmon Resonance experiments, revealing a new chemical series of compounds for hit-to-lead optimization. The structure of the CACHE3-HI_1706_56-Mac1 complex was further determined at high resolution with crystallography, confirming initial computational predictions. Our results illustrate the effectiveness of ML-accelerated docking to rapidly identify novel chemical series and provide a strong foundation for the development of SARS-CoV-2 NSP3 Mac1 inhibitors. SUPPLEMENTARY INFORMATION: The online version contains supplementary material available at https://doi.org/10.1038/s41598-026-65034-1.",
+    "keywords": [
+      "CACHE challenge",
+      "Mac1",
+      "Machine learning",
+      "SARS-CoV-2",
+      "Virtual screening"
+    ],
+    "mesh_terms": [
+      "*Machine Learning",
+      "*SARS-CoV-2/drug effects",
+      "Humans",
+      "*Antiviral Agents/pharmacology/chemistry",
+      "*Drug Discovery/methods",
+      "*Viral Nonstructural Proteins/antagonists & inhibitors/chemistry/metabolism",
+      "Molecular Docking Simulation",
+      "Small Molecule Libraries/pharmacology/chemistry",
+      "Protein Domains",
+      "*Betacoronavirus/drug effects",
+      "Protein Binding",
+      "Coronavirus 3C Proteases/antagonists & inhibitors/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ban, Fuqiang",
+        "Ravichandran, Rahul",
+        "Correy, Galen J",
+        "Herasymenko, Oleksandra",
+        "Silva, Madhushika",
+        "Ackloo, Suzanne",
+        "Bolotokova, Albina",
+        "Chau, Irene",
+        "Gibson, Elisa",
+        "Harding, Rachel",
+        "Hutchinson, Ashley",
+        "Loppnau, Peter",
+        "Fraser, James S",
+        "Schapira, Matthieu",
+        "Cherkasov, Artem",
+        "Gentile, Francesco"
+      ],
+      "short_names": [
+        "Ban F",
+        "Ravichandran R",
+        "Correy GJ",
+        "Herasymenko O",
+        "Silva M",
+        "Ackloo S",
+        "Bolotokova A",
+        "Chau I",
+        "Gibson E",
+        "Harding R",
+        "Hutchinson A",
+        "Loppnau P",
+        "Fraser JS",
+        "Schapira M",
+        "Cherkasov A",
+        "Gentile F"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8299-1976"
+      ],
+      "affiliations": [
+        "The Vancouver Prostate Centre, Department of Urologic Sciences, University of British Columbia, Vancouver, BC Canada.",
+        "Department of Chemistry and Biomolecular Sciences, University of Ottawa, Ottawa, ON Canada.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA USA.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Department of Pharmacology & Toxicology, University of Toronto, Toronto, ON Canada.",
+        "Leslie Dan Faculty of Pharmacy, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA USA.",
+        "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+        "Princess Margaret Cancer Centre, University Health Network, Toronto, ON Canada.",
+        "Department of Pharmacology & Toxicology, University of Toronto, Toronto, ON Canada.",
+        "The Vancouver Prostate Centre, Department of Urologic Sciences, University of British Columbia, Vancouver, BC Canada.",
+        "Department of Chemistry and Biomolecular Sciences, University of Ottawa, Ottawa, ON Canada.",
+        "Ottawa Institute of Systems Biology, Ottawa, ON Canada."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ban, Fuqiang",
+        "short_name": "Ban F",
+        "identifiers": [],
+        "affiliations": [
+          "The Vancouver Prostate Centre, Department of Urologic Sciences, University of British Columbia, Vancouver, BC Canada."
+        ]
+      },
+      {
+        "full_name": "Ravichandran, Rahul",
+        "short_name": "Ravichandran R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biomolecular Sciences, University of Ottawa, Ottawa, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Correy, Galen J",
+        "short_name": "Correy GJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA USA."
+        ]
+      },
+      {
+        "full_name": "Herasymenko, Oleksandra",
+        "short_name": "Herasymenko O",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Silva, Madhushika",
+        "short_name": "Silva M",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Ackloo, Suzanne",
+        "short_name": "Ackloo S",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Bolotokova, Albina",
+        "short_name": "Bolotokova A",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Chau, Irene",
+        "short_name": "Chau I",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Gibson, Elisa",
+        "short_name": "Gibson E",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Harding, Rachel",
+        "short_name": "Harding R",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+          "Department of Pharmacology & Toxicology, University of Toronto, Toronto, ON Canada.",
+          "Leslie Dan Faculty of Pharmacy, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Hutchinson, Ashley",
+        "short_name": "Hutchinson A",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Loppnau, Peter",
+        "short_name": "Loppnau P",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Fraser, James S",
+        "short_name": "Fraser JS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioengineering and Therapeutic Sciences, University of California, San Francisco, San Francisco, CA USA."
+        ]
+      },
+      {
+        "full_name": "Schapira, Matthieu",
+        "short_name": "Schapira M",
+        "identifiers": [],
+        "affiliations": [
+          "Structural Genomics Consortium, University of Toronto, Toronto, ON Canada.",
+          "Princess Margaret Cancer Centre, University Health Network, Toronto, ON Canada.",
+          "Department of Pharmacology & Toxicology, University of Toronto, Toronto, ON Canada."
+        ]
+      },
+      {
+        "full_name": "Cherkasov, Artem",
+        "short_name": "Cherkasov A",
+        "identifiers": [],
+        "affiliations": [
+          "The Vancouver Prostate Centre, Department of Urologic Sciences, University of British Columbia, Vancouver, BC Canada."
+        ]
+      },
+      {
+        "full_name": "Gentile, Francesco",
+        "short_name": "Gentile F",
+        "identifiers": [
+          "0000-0001-8299-1976"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biomolecular Sciences, University of Ottawa, Ottawa, ON Canada.",
+          "Ottawa Institute of Systems Biology, Ottawa, ON Canada."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Scientific reports"
+    ],
+    "journal_abbrev": [
+      "Sci Rep"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/12 18:48",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43019202"
+    ],
+    "review": [
+      "43019202"
+    ],
+    "pmc": [
+      "13719499"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41598-026-65034-1",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-438",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

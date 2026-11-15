@@ -1,0 +1,147 @@
+{
+  "identity": {
+    "pmid": "43023316",
+    "doi": "10.1177/15578666261499737",
+    "title": "A Synthetic Benchmark for Topology-Aware Modeling of Multispecific Antibody Function."
+  },
+  "content": {
+    "abstract": "Multispecific antibodies (msAbs) offer transformative therapeutic potential by engaging multiple epitopes simultaneously, yet their efficacy is an emergent property governed by complex molecular architectures. Rational design is often bottlenecked by the inability to predict how subtle changes in domain topology influence functional outcomes, a challenge exacerbated by the scarcity of comprehensive experimental data. Here, we introduce Synapse, a biologically inspired synthetic benchmark for topology-aware modeling of msAbs. First, we present a generative method that combines nonlinear per-domain sequence-to-score landscapes with connectivity-dependent synthetic readouts. Second, we propose a graph neural network architecture that explicitly encodes these topological constraints, distinguishing between format configurations that appear identical to the evaluated connectivity-agnostic multilayer perceptron. We demonstrate that this model learns topology-dependent structure-function relationships on synthetic landscapes and evaluate a transfer learning workflow as infrastructure for adaptation to biological datasets. We showcase our framework with a trispecific T cell engager-inspired synthetic topology-dependent optimization task and a constrained ranking of common light chain candidates against a composite objective. This work provides a controlled benchmarking environment for developing and evaluating topology-aware computational tools for msAb modeling. All experiments use synthetic data; no biological validation is performed.",
+    "keywords": [
+      "antibody",
+      "artificial intelligence",
+      "multispecific",
+      "property prediction",
+      "protein design",
+      "structural biology"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Southern, Joshua",
+        "Lu, Changpeng",
+        "Nerli, Santrupti",
+        "Stanton, Samuel D",
+        "Watkins, Andrew M",
+        "Seeger, Franziska",
+        "Dreyer, Frederic A"
+      ],
+      "short_names": [
+        "Southern J",
+        "Lu C",
+        "Nerli S",
+        "Stanton SD",
+        "Watkins AM",
+        "Seeger F",
+        "Dreyer FA"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0445-7863"
+      ],
+      "affiliations": [
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA.",
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA.",
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA.",
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA.",
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA.",
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA.",
+        "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Southern, Joshua",
+        "short_name": "Southern J",
+        "identifiers": [],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      },
+      {
+        "full_name": "Lu, Changpeng",
+        "short_name": "Lu C",
+        "identifiers": [],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      },
+      {
+        "full_name": "Nerli, Santrupti",
+        "short_name": "Nerli S",
+        "identifiers": [],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      },
+      {
+        "full_name": "Stanton, Samuel D",
+        "short_name": "Stanton SD",
+        "identifiers": [],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      },
+      {
+        "full_name": "Watkins, Andrew M",
+        "short_name": "Watkins AM",
+        "identifiers": [],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      },
+      {
+        "full_name": "Seeger, Franziska",
+        "short_name": "Seeger F",
+        "identifiers": [],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      },
+      {
+        "full_name": "Dreyer, Frédéric A",
+        "short_name": "Dreyer FA",
+        "identifiers": [
+          "0000-0002-0445-7863"
+        ],
+        "affiliations": [
+          "Prescient Design, Genentech Inc., South San Francisco, California, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of computational biology : a journal of computational molecular cell biology"
+    ],
+    "journal_abbrev": [
+      "J Comput Biol"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/13 11:29",
+    "fetched_at": "2026-11-15 08:49:21"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43023316"
+    ],
+    "review": [
+      "43023316"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

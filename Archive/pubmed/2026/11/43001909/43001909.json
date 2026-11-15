@@ -1,0 +1,125 @@
+{
+  "identity": {
+    "pmid": "43001909",
+    "doi": "10.1021/acs.jcim.6c02785",
+    "title": "Geometric-Chemical Distance between Protein Surfaces."
+  },
+  "content": {
+    "abstract": "Proteins recognize, bind, and catalyze through molecular surfaces, where geometry and chemical patterning determine interaction. Comparing these surfaces requires both a geometric-chemical distance and a correspondence that relates one complete surface to another. Here, we introduce IFACE (Intrinsic Field-Aligned Coupled Embedding). IFACE derives a symmetric geometric-chemical distance by optimizing a probabilistic coupling over intrinsic geometry, mean curvature, electrostatics, hydrophobicity, and hydrogen-bond propensity. The same coupling provides an explicit surface map. For molecular-dynamics conformers, IFACE distinguishes the same protein from distinct proteins more accurately than TM-distance and a Laplace-Beltrami spectral distance. A Jensen-Shannon distribution distance performs best in this binary identity test because aggregate surface-feature distributions already identify each protein. A distance must also satisfy a global requirement: Its pairwise values must place many distinct protein surfaces consistently in one space. We therefore tested IFACE across six protein families. It produces the strongest family classification and clustering among the distributional, spectral, MaSIF, and SurfaceID comparisons. The inferred maps preserve geodesic neighborhoods and transfer heme-centered pocket regions across cytochrome P450 proteins. IFACE therefore provides, from one construction, both a distance between complete protein surfaces and the local map that explains that distance.",
+    "keywords": [],
+    "mesh_terms": [
+      "Surface Properties",
+      "*Proteins/chemistry",
+      "Molecular Dynamics Simulation",
+      "Protein Conformation",
+      "Hydrophobic and Hydrophilic Interactions",
+      "Hydrogen Bonding",
+      "Static Electricity"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Swami, Himanshu",
+        "McBride, John M",
+        "Eckmann, Jean-Pierre",
+        "Tlusty, Tsvi"
+      ],
+      "short_names": [
+        "Swami H",
+        "McBride JM",
+        "Eckmann JP",
+        "Tlusty T"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9662-3725"
+      ],
+      "affiliations": [
+        "Department of Physics, Ulsan National Institute of Science and Technology, 50 UNIST-Gil, Ulsan44919, South Korea.",
+        "Department of Physics, Ulsan National Institute of Science and Technology, 50 UNIST-Gil, Ulsan44919, South Korea.",
+        "Acoustics Research Institute, Austrian Academy of Sciences, Dominikanerbastei 16, AT-1010Vienna, Austria.",
+        "Departement de Physique Theorique et Section de Mathematiques, Universite de Geneve, 24 Quai Ernest-Ansermet, CH-1211Geneva 4, Switzerland.",
+        "Department of Physics, Ulsan National Institute of Science and Technology, 50 UNIST-Gil, Ulsan44919, South Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Swami, Himanshu",
+        "short_name": "Swami H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Ulsan National Institute of Science and Technology, 50 UNIST-Gil, Ulsan44919, South Korea."
+        ]
+      },
+      {
+        "full_name": "McBride, John M",
+        "short_name": "McBride JM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Ulsan National Institute of Science and Technology, 50 UNIST-Gil, Ulsan44919, South Korea.",
+          "Acoustics Research Institute, Austrian Academy of Sciences, Dominikanerbastei 16, AT-1010Vienna, Austria."
+        ]
+      },
+      {
+        "full_name": "Eckmann, Jean-Pierre",
+        "short_name": "Eckmann JP",
+        "identifiers": [],
+        "affiliations": [
+          "Département de Physique Théorique et Section de Mathématiques, Université de Genève, 24 Quai Ernest-Ansermet, CH-1211Geneva 4, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Tlusty, Tsvi",
+        "short_name": "Tlusty T",
+        "identifiers": [
+          "0000-0002-9662-3725"
+        ],
+        "affiliations": [
+          "Department of Physics, Ulsan National Institute of Science and Technology, 50 UNIST-Gil, Ulsan44919, South Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/09 11:43",
+    "fetched_at": "2026-11-15 08:49:51"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43001909"
+    ],
+    "review": [
+      "43001909"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02785",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
