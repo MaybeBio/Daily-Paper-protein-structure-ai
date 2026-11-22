@@ -1,0 +1,336 @@
+{
+  "identity": {
+    "pmid": "43046377",
+    "doi": "10.1021/acs.analchem.6c04419",
+    "title": "Second-Derivative IR Spectroscopy Reveals Hidden Modes of Structural Organization within Conformational Disorder."
+  },
+  "content": {
+    "abstract": "Intrinsically disordered proteins (IDPs) and regions constitute a significant fraction of the proteome. Unlike globular proteins, IDPs exist as dynamic conformational ensembles, allowing functional versatility while challenging conventional structural methods, necessitating an integrated, multi-method approach. Here, we systematically compare IDPs and globular proteins using Fourier Transform Infrared (FTIR) and circular dichroism (CD) spectroscopies to investigate not simply the presence of disorder but also its structural organization. By analyzing the second derivatives of the Amide I' absorption spectra, we identified a distinct spectral fingerprint of IDPs. Detailed analysis reveals that the spectral features encode distinct modes of structural organization within conformationally heterogeneous ensembles. Notably, the integration of second-derivative FTIR (SD-IR) and CD spectroscopies uncovers conformational states that are not captured by conventional techniques devoted to secondary structure characterization. Specifically, we identified conditions in which proteins retain a conformational order despite exhibiting random coil CD signatures (\"ordered random coils\") as well as states displaying canonical alpha-helical CD features while maintaining substantial structural heterogeneity (\"disordered alpha-helices\"). Molecular dynamics simulations support these assignments, revealing the structural basis underlying the spectroscopic findings. Finally, we demonstrate the efficacy of SD-IR spectroscopy for validating putative IDPs, exemplified by the silkworm protein sericin. Overall, this study establishes second-derivative analysis of the Amide I' band not merely as a diagnostic marker of disorder but also as a powerful approach to resolve distinct organizational states within conformationally heterogeneous protein ensembles.",
+    "keywords": [
+      "amide I'",
+      "conformational dynamics",
+      "globular proteins",
+      "infrared spectroscopy",
+      "intrinsically disordered proteins",
+      "molecular dynamics",
+      "second derivative",
+      "secondary structures",
+      "sericin",
+      "structural organization within disorder"
+    ],
+    "mesh_terms": [
+      "Spectroscopy, Fourier Transform Infrared/methods",
+      "Circular Dichroism",
+      "Animals",
+      "Molecular Dynamics Simulation",
+      "*Intrinsically Disordered Proteins/chemistry",
+      "Protein Structure, Secondary",
+      "Protein Conformation",
+      "Bombyx/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ami, Diletta",
+        "Vertemara, Jacopo",
+        "Mangiagalli, Marco",
+        "Mereghetti, Paolo",
+        "Fossati, Mattia Pietro",
+        "Bianchi, Greta",
+        "Vesentini, Simone",
+        "Brocca, Stefania",
+        "Zampella, Giuseppe",
+        "Natalello, Antonino"
+      ],
+      "short_names": [
+        "Ami D",
+        "Vertemara J",
+        "Mangiagalli M",
+        "Mereghetti P",
+        "Fossati MP",
+        "Bianchi G",
+        "Vesentini S",
+        "Brocca S",
+        "Zampella G",
+        "Natalello A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3352-1000",
+        "ORCID: 0000-0001-8211-165X",
+        "ORCID: 0000-0001-6012-592X",
+        "ORCID: 0009-0008-1580-7815",
+        "ORCID: 0000-0001-7256-4436",
+        "ORCID: 0000-0003-0517-6016",
+        "ORCID: 0000-0002-1489-272X"
+      ],
+      "affiliations": [
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Bioinformatics Consultant, 15061Arquata Scrivia, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Department of Electronics, Information, and Bioengineering, Politecnico di Milano, 20133Milano, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy.",
+        "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ami, Diletta",
+        "short_name": "Ami D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Vertemara, Jacopo",
+        "short_name": "Vertemara J",
+        "identifiers": [
+          "0000-0002-3352-1000"
+        ],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Mangiagalli, Marco",
+        "short_name": "Mangiagalli M",
+        "identifiers": [
+          "0000-0001-8211-165X"
+        ],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Mereghetti, Paolo",
+        "short_name": "Mereghetti P",
+        "identifiers": [
+          "0000-0001-6012-592X"
+        ],
+        "affiliations": [
+          "Bioinformatics Consultant, 15061Arquata Scrivia, Italy."
+        ]
+      },
+      {
+        "full_name": "Fossati, Mattia Pietro",
+        "short_name": "Fossati MP",
+        "identifiers": [
+          "0009-0008-1580-7815"
+        ],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Bianchi, Greta",
+        "short_name": "Bianchi G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Vesentini, Simone",
+        "short_name": "Vesentini S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronics, Information, and Bioengineering, Politecnico di Milano, 20133Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Brocca, Stefania",
+        "short_name": "Brocca S",
+        "identifiers": [
+          "0000-0001-7256-4436"
+        ],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Zampella, Giuseppe",
+        "short_name": "Zampella G",
+        "identifiers": [
+          "0000-0003-0517-6016"
+        ],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      },
+      {
+        "full_name": "Natalello, Antonino",
+        "short_name": "Natalello A",
+        "identifiers": [
+          "0000-0002-1489-272X"
+        ],
+        "affiliations": [
+          "Department of Biotechnology and Biosciences, University of Milano-Bicocca, 20126Milano, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Analytical chemistry"
+    ],
+    "journal_abbrev": [
+      "Anal Chem"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 05:33",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43046377",
+      "29621630",
+      "32579908",
+      "19256572",
+      "17256894",
+      "26387104",
+      "8683582",
+      "26387102",
+      "41082321",
+      "9244389",
+      "26387099",
+      "12549920",
+      "8384041",
+      "18288813",
+      "12033923",
+      "42905560",
+      "30840442",
+      "1917308",
+      "31809054",
+      "37108059",
+      "10631603",
+      "26926394",
+      "9466917",
+      "8457576",
+      "32145192",
+      "24763499",
+      "21138254",
+      "41259435",
+      "38646777",
+      "22760325",
+      "2328291",
+      "29925019",
+      "22415204",
+      "22397736",
+      "9154918",
+      "31756456",
+      "35129612",
+      "37553525",
+      "1988014",
+      "7772415",
+      "38275091",
+      "27548131",
+      "39983022",
+      "28097742",
+      "8910572",
+      "41485670",
+      "28226222",
+      "35934194",
+      "10677237",
+      "14962598",
+      "30909517",
+      "7918448",
+      "7516704",
+      "23924239",
+      "36674958",
+      "30813315",
+      "29022355",
+      "32771522",
+      "25287424",
+      "24028416",
+      "41073429",
+      "24671380",
+      "34545666",
+      "32103094",
+      "17557782",
+      "11842409",
+      "9184943",
+      "24008243",
+      "27023758",
+      "32859072",
+      "27844185",
+      "11316877",
+      "19350368",
+      "24410358",
+      "7548162",
+      "33310020",
+      "10861379",
+      "20857992",
+      "36930141",
+      "36934808",
+      "25262612",
+      "26735936",
+      "30527137",
+      "25816771",
+      "30979035",
+      "41706900",
+      "31241933",
+      "39576261",
+      "37646172",
+      "29364151",
+      "26387101",
+      "10457593",
+      "22760329",
+      "28258312",
+      "24050152",
+      "33810353",
+      "32034199",
+      "21038040",
+      "22506277",
+      "27111521"
+    ],
+    "review": [
+      "43046377",
+      "26387104",
+      "26387102",
+      "26387099",
+      "18288813",
+      "30840442",
+      "35129612",
+      "27548131",
+      "28226222",
+      "30909517",
+      "25287424",
+      "34545666",
+      "24008243",
+      "27023758",
+      "19350368",
+      "30527137",
+      "30979035",
+      "29364151",
+      "26387101"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/ancham/article-lookup/doi/10.1021/acs.analchem.6c04419",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

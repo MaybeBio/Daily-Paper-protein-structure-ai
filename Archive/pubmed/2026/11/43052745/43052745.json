@@ -1,0 +1,284 @@
+{
+  "identity": {
+    "pmid": "43052745",
+    "doi": "10.1186/s12859-026-06611-z",
+    "title": "CMAdb: a structurally annotated database of chaperone-mediated autophagy substrates."
+  },
+  "content": {
+    "abstract": "Chaperone-Mediated Autophagy (CMA) is a highly selective pathway of protein degradation implicated in multiple diseases. The precise role of the pathway under pathological conditions is speculated to be largely governed by the nature of the substrate undergoing degradation. Although numerous proteins containing KFERQ-like motifs have been identified as CMA substrates, the information remains scattered across the literature. Importantly, the structural determinants governing CMA substrate recognition are poorly understood, particularly, in proteins with multiple potential targeting motifs, whose functionality may depend on motif exposure, solvent accessibility, and secondary structure preferences. In this work, we developed the Chaperone-Mediated Autophagy substrate database (CMAdb), the first dedicated CMA substrate database integrating 103 curated UniProt entries corresponding to experimentally validated CMA substrates, 463 annotated CMA-targeting motifs, structural annotations of 158 canonical motif instances, full-length protein structural information, and ortholog-based sequence and structural comparisons. These assessments incorporate both experimentally resolved and AlphaFold (AF)-predicted structures. Where experimentally resolved structures of the same protein are available, they are used to assess agreement with the corresponding AF model. For homologous proteins, sequence- and structure-based comparisons are provided to facilitate structural interpretation. In total, the database provides approximately 8000 superimposed structures together with annotations of structural features and CMA-targeting motifs. Analysis of the curated canonical CMA substrate dataset showed that approximately 72% of the identified CMA-targeting motifs are located within alpha-helical regions. ~81% of the motifs are observed to be solvent-exposed overall, while the central residue exhibits the highest proportion of buried conformations. Additionally, we provide an interactive web server that allows users to query any protein and seamlessly retrieve all integrated information, including CMA-targeting motif predictions, solvent accessibility analysis, sequence and structural alignments, and structural comparisons of AlphaFold-predicted models with experimentally resolved and homologous protein structures. The CMAdb developed in this study is freely accessible via the webserver at https://cma-substrates.co.in . In this study, we leveraged the tool to identify context-dependent motifs in CMA substrates through the integration of sequence and structural annotations, literature-curated evidence of context-dependent conformational transitions, and with template-based structural comparisons.",
+    "keywords": [
+      "AlphaFold",
+      "Chaperone-mediated autophagy",
+      "Motif",
+      "Sequence similarity",
+      "Structural templates",
+      "Structure-function relationship",
+      "Substrate"
+    ],
+    "mesh_terms": [
+      "*Databases, Protein",
+      "*Chaperone-Mediated Autophagy",
+      "Amino Acid Motifs",
+      "*Molecular Chaperones/metabolism/chemistry",
+      "*Proteins/chemistry/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sahu, Devid",
+        "Kaur, Joytika",
+        "Puthin, Nihar",
+        "Kumari, Sweta",
+        "Somani, Archit",
+        "Malhotra, Nidhi"
+      ],
+      "short_names": [
+        "Sahu D",
+        "Kaur J",
+        "Puthin N",
+        "Kumari S",
+        "Somani A",
+        "Malhotra N"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0218-3440"
+      ],
+      "affiliations": [
+        "Department of Chemistry, School of Natural Sciences, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India.",
+        "Department of Chemistry, School of Natural Sciences, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India.",
+        "Department of Computer Science and Engineering, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India.",
+        "Department of Computer Science and Engineering, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India.",
+        "Department of Computer Science and Engineering, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India.",
+        "Department of Chemistry, School of Natural Sciences, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India. nidhi.malhotra@snu.edu.in."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sahu, Devid",
+        "short_name": "Sahu D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, School of Natural Sciences, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India."
+        ]
+      },
+      {
+        "full_name": "Kaur, Joytika",
+        "short_name": "Kaur J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, School of Natural Sciences, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India."
+        ]
+      },
+      {
+        "full_name": "Puthin, Nihar",
+        "short_name": "Puthin N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India."
+        ]
+      },
+      {
+        "full_name": "Kumari, Sweta",
+        "short_name": "Kumari S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India."
+        ]
+      },
+      {
+        "full_name": "Somani, Archit",
+        "short_name": "Somani A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India."
+        ]
+      },
+      {
+        "full_name": "Malhotra, Nidhi",
+        "short_name": "Malhotra N",
+        "identifiers": [
+          "0000-0002-0218-3440"
+        ],
+        "affiliations": [
+          "Department of Chemistry, School of Natural Sciences, Shiv Nadar Institution of Eminence, Gautam Buddha Nagar, Uttar Pradesh, 201314, India. nidhi.malhotra@snu.edu.in."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC bioinformatics"
+    ],
+    "journal_abbrev": [
+      "BMC Bioinformatics"
+    ],
+    "pub_date": "2026 Aug 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/19 05:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43052745",
+      "31150375",
+      "41968850",
+      "31623164",
+      "39818775",
+      "34926330",
+      "42932954",
+      "40999919",
+      "41683593",
+      "33389491",
+      "36010638",
+      "38060380",
+      "39128268",
+      "42475469",
+      "25342746",
+      "39611307",
+      "29695419",
+      "41255949",
+      "39719232",
+      "24323530",
+      "30983487",
+      "39795875",
+      "41405201",
+      "39548290",
+      "40114294",
+      "23880665",
+      "35883693",
+      "29949106",
+      "41249047",
+      "38168260",
+      "19433452",
+      "40892950",
+      "29800676",
+      "42725027",
+      "25724482",
+      "38397859",
+      "16782460",
+      "38775879",
+      "19852836",
+      "37798944",
+      "23452232",
+      "23404999",
+      "42142583",
+      "10938088",
+      "42139252",
+      "32057360",
+      "36321557",
+      "35435804",
+      "36695937",
+      "40601390",
+      "23071649",
+      "32924767",
+      "40449592",
+      "15149326",
+      "17933773",
+      "37524243",
+      "35000546",
+      "40162788",
+      "22653298",
+      "41525106",
+      "27171370",
+      "28806134",
+      "30072379",
+      "35595057",
+      "27484893",
+      "20160146",
+      "35267139",
+      "42109171",
+      "30821613",
+      "41231102",
+      "41165476",
+      "39212196",
+      "29233876",
+      "31965560",
+      "34540559",
+      "32971884",
+      "39513615",
+      "20976518",
+      "16922694",
+      "40898415",
+      "24477641",
+      "41778671",
+      "37530436",
+      "28110910",
+      "34593046",
+      "42605754",
+      "19509306",
+      "34629183",
+      "26573864",
+      "29745830",
+      "42014216",
+      "28748601",
+      "34225914",
+      "38569476",
+      "37509689",
+      "40083922",
+      "20955581",
+      "14631067",
+      "31776997",
+      "42062474"
+    ],
+    "review": [
+      "43052745",
+      "31623164",
+      "39818775",
+      "34926330",
+      "40999919",
+      "41683593",
+      "33389491",
+      "36010638",
+      "24323530",
+      "39548290",
+      "35883693",
+      "29949106",
+      "29800676",
+      "42725027",
+      "25724482",
+      "38397859",
+      "16782460",
+      "38775879",
+      "36321557",
+      "36695937",
+      "40601390",
+      "27484893",
+      "20160146",
+      "29233876",
+      "31965560",
+      "32971884",
+      "39513615",
+      "20976518",
+      "34593046",
+      "42014216",
+      "28748601",
+      "37509689",
+      "40083922"
+    ],
+    "pmc": [
+      "13779936"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-026-06611-z",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "identity": {
+    "pmid": "43037143",
+    "doi": "10.1002/pro.70868",
+    "title": "COQ4 variants disrupt enzyme function by altering the structural framework of the catalytic channel."
+  },
+  "content": {
+    "abstract": "Coenzyme Q is an essential redox-active lipid involved in key cellular pathways, with COQ4 playing a critical role in its synthesis. Here we have employed biochemical, structural, and functional approaches to investigate the molecular impact of missense variants and the role of the conserved HDxxH(x)11E motif of human COQ4. Far-UV circular dichroism spectra indicated that these variants largely preserve their native alpha-helical structure, suggesting that zinc binding is not required for maintaining the secondary structure of human COQ4. However, atomic absorption spectroscopy revealed that zinc-binding capacity is impaired by variants located both within and outside the metal-binding site, demonstrating that zinc coordination is sensitive to structural changes throughout the COQ4 protein. Functional complementation in yeast showed that most COQ4 variants impaired respiratory growth. Furthermore, homology modeling and molecular docking with the polyprenyl-4-hydroxybenzoic acid substrate identified that most pathogenic mutations affect residues essential for shaping the catalytic channel or for the correct positioning of alpha helices. Ultimately, our data provide evidence that COQ4 function depends on the integrity of its overall structural architecture rather than on metal binding alone.",
+    "keywords": [
+      "COQ4",
+      "coenzyme Q",
+      "functional complementation",
+      "protein modeling",
+      "protein purification"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Catalytic Domain",
+      "*Ubiquinone/chemistry/metabolism/genetics",
+      "Zinc/metabolism/chemistry",
+      "Saccharomyces cerevisiae/genetics/metabolism/enzymology",
+      "Molecular Docking Simulation",
+      "Models, Molecular",
+      "Amino Acid Sequence",
+      "*Mutation, Missense"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Calderan, Cristina",
+        "Marchi, Marco",
+        "Morbiato, Laura",
+        "Fonseca, Luis Vazquez",
+        "Di Palma, Michele",
+        "Cerqua, Cristina",
+        "Doimo, Mara",
+        "Steiner, Roberto A",
+        "Sartori, Geppo",
+        "Lopreiato, Raffaele",
+        "Agosto, Caterina",
+        "Bruno, Irene",
+        "Sturlese, Mattia",
+        "de Laureto, Patrizia Polverino",
+        "Palazzi, Luana",
+        "Ongaro, Alberto",
+        "Mattarei, Andrea",
+        "Trevisson, Eva",
+        "Viola, Giampietro",
+        "Cozza, Giorgio",
+        "Salviati, Leonardo",
+        "Tonello, Fiorella",
+        "Desbats, Maria Andrea"
+      ],
+      "short_names": [
+        "Calderan C",
+        "Marchi M",
+        "Morbiato L",
+        "Fonseca LV",
+        "Di Palma M",
+        "Cerqua C",
+        "Doimo M",
+        "Steiner RA",
+        "Sartori G",
+        "Lopreiato R",
+        "Agosto C",
+        "Bruno I",
+        "Sturlese M",
+        "de Laureto PP",
+        "Palazzi L",
+        "Ongaro A",
+        "Mattarei A",
+        "Trevisson E",
+        "Viola G",
+        "Cozza G",
+        "Salviati L",
+        "Tonello F",
+        "Desbats MA"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7769-7502",
+        "ORCID: 0009-0003-7061-4972",
+        "ORCID: 0000-0002-0710-9389",
+        "ORCID: 0000-0002-6771-5233",
+        "ORCID: 0000-0001-7084-9745",
+        "ORCID: 0000-0003-0584-8871",
+        "ORCID: 0000-0002-0367-6781",
+        "ORCID: 0000-0002-2023-0749",
+        "ORCID: 0000-0002-5380-6265",
+        "ORCID: 0000-0001-9329-165X",
+        "ORCID: 0000-0002-5155-4682",
+        "ORCID: 0000-0001-5642-9963",
+        "ORCID: 0000-0001-8935-8938",
+        "ORCID: 0000-0003-2643-0650"
+      ],
+      "affiliations": [
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Biomedical Sciences, University of Padova, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Biomedical Sciences, University of Padova, Padova, Italy.",
+        "Randall Centre for Cell and Molecular Biophysics, King's College London, London, UK.",
+        "Department of Biomedical Sciences, University of Padova, Padova, Italy.",
+        "Department of Biomedical Sciences, University of Padova, Padova, Italy.",
+        "Pediatric Neurology Unit, Padova University Hospital, Padova, Italy.",
+        "Institute for Maternal and Child Health, IRCCS Burlo Garofolo, Trieste, Italy.",
+        "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy.",
+        "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy.",
+        "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy.",
+        "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy.",
+        "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Experimental Pharmacology, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Department of Molecular Medicine, University of Padova, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy.",
+        "Neuroscience Institute, CNR of Italy, Padova, Italy.",
+        "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+        "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Citta della Speranza, Padova, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Calderan, Cristina",
+        "short_name": "Calderan C",
+        "identifiers": [
+          "0000-0001-7769-7502"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Marchi, Marco",
+        "short_name": "Marchi M",
+        "identifiers": [
+          "0009-0003-7061-4972"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Morbiato, Laura",
+        "short_name": "Morbiato L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Fonseca, Luis Vazquez",
+        "short_name": "Fonseca LV",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Di Palma, Michele",
+        "short_name": "Di Palma M",
+        "identifiers": [
+          "0000-0002-0710-9389"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Cerqua, Cristina",
+        "short_name": "Cerqua C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Doimo, Mara",
+        "short_name": "Doimo M",
+        "identifiers": [
+          "0000-0002-6771-5233"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Steiner, Roberto A",
+        "short_name": "Steiner RA",
+        "identifiers": [
+          "0000-0001-7084-9745"
+        ],
+        "affiliations": [
+          "Department of Biomedical Sciences, University of Padova, Padova, Italy.",
+          "Randall Centre for Cell and Molecular Biophysics, King's College London, London, UK."
+        ]
+      },
+      {
+        "full_name": "Sartori, Geppo",
+        "short_name": "Sartori G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Lopreiato, Raffaele",
+        "short_name": "Lopreiato R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Agosto, Caterina",
+        "short_name": "Agosto C",
+        "identifiers": [
+          "0000-0003-0584-8871"
+        ],
+        "affiliations": [
+          "Pediatric Neurology Unit, Padova University Hospital, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Bruno, Irene",
+        "short_name": "Bruno I",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Maternal and Child Health, IRCCS Burlo Garofolo, Trieste, Italy."
+        ]
+      },
+      {
+        "full_name": "Sturlese, Mattia",
+        "short_name": "Sturlese M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "de Laureto, Patrizia Polverino",
+        "short_name": "de Laureto PP",
+        "identifiers": [
+          "0000-0002-0367-6781"
+        ],
+        "affiliations": [
+          "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Palazzi, Luana",
+        "short_name": "Palazzi L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Ongaro, Alberto",
+        "short_name": "Ongaro A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Mattarei, Andrea",
+        "short_name": "Mattarei A",
+        "identifiers": [
+          "0000-0002-2023-0749"
+        ],
+        "affiliations": [
+          "Department of Pharmaceutical and Pharmacological Sciences, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Trevisson, Eva",
+        "short_name": "Trevisson E",
+        "identifiers": [
+          "0000-0002-5380-6265"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Viola, Giampietro",
+        "short_name": "Viola G",
+        "identifiers": [
+          "0000-0001-9329-165X"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Experimental Pharmacology, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Cozza, Giorgio",
+        "short_name": "Cozza G",
+        "identifiers": [
+          "0000-0002-5155-4682"
+        ],
+        "affiliations": [
+          "Department of Molecular Medicine, University of Padova, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Salviati, Leonardo",
+        "short_name": "Salviati L",
+        "identifiers": [
+          "0000-0001-5642-9963"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Tonello, Fiorella",
+        "short_name": "Tonello F",
+        "identifiers": [
+          "0000-0001-8935-8938"
+        ],
+        "affiliations": [
+          "Neuroscience Institute, CNR of Italy, Padova, Italy."
+        ]
+      },
+      {
+        "full_name": "Desbats, Maria Andrea",
+        "short_name": "Desbats MA",
+        "identifiers": [
+          "0000-0003-2643-0650"
+        ],
+        "affiliations": [
+          "Department of Women's and Children's Health, University of Padova, Padova, Italy.",
+          "Laboratory of Clinical Genetics, Fondazione Istituto di Ricerca Pediatrica (IRP) Città della Speranza, Padova, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/16 11:32",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43037143",
+      "11469793",
+      "19022396",
+      "16624818",
+      "18474229",
+      "38014483",
+      "25658047",
+      "31152065",
+      "22520078",
+      "15548532",
+      "22741521",
+      "26808124",
+      "42479387",
+      "24406904",
+      "42657169",
+      "34837835",
+      "10846076",
+      "23270816",
+      "21067515",
+      "24140869",
+      "19370060",
+      "11866512",
+      "14517221",
+      "24152547",
+      "14698290",
+      "10788499",
+      "1429724",
+      "22368301",
+      "33480396",
+      "2538628",
+      "33704555",
+      "38295803",
+      "15292213",
+      "7563095",
+      "41999022",
+      "15779893",
+      "28407364",
+      "1740455",
+      "15292171",
+      "26008578",
+      "30721696",
+      "39500468",
+      "14701817",
+      "18341589",
+      "16407191",
+      "11553629",
+      "28637443",
+      "34656997",
+      "22593570",
+      "9368756",
+      "29069390",
+      "18844375",
+      "12721307",
+      "32205446",
+      "15339932",
+      "29402945",
+      "11727705",
+      "31048406",
+      "26717309",
+      "7937736",
+      "15301536",
+      "34162742",
+      "26933063",
+      "33799326",
+      "31226318",
+      "30556504",
+      "20389282",
+      "25118650",
+      "42196261",
+      "1885593",
+      "7797500",
+      "9126850",
+      "41547173",
+      "38014142",
+      "25766873",
+      "31644822",
+      "28911116",
+      "31968288",
+      "11535055",
+      "10978272",
+      "30395931",
+      "29980630",
+      "18203200",
+      "12473669",
+      "10329139",
+      "21130133",
+      "19448856",
+      "28854674",
+      "17215247",
+      "18540885",
+      "42714630",
+      "32479562",
+      "25084328",
+      "17194761",
+      "1958667",
+      "10588896",
+      "18801050",
+      "11939775",
+      "31167910",
+      "19588889"
+    ],
+    "review": [
+      "43037143",
+      "11727705"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/pro.70868",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

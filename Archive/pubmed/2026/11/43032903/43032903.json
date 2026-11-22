@@ -1,0 +1,227 @@
+{
+  "identity": {
+    "pmid": "43032903",
+    "doi": "10.1002/pro.70882",
+    "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions."
+  },
+  "content": {
+    "abstract": "Accurate modeling of synthetic protein-protein interactions is essential for designing therapeutics, diagnostics, and molecular imaging reagents. Although deep learning has transformed protein structure prediction, modeling heteromeric interactions mediated by flexible loops-as in antibodies, nanobodies, and monobodies-remains challenging due to weak coevolutionary signals at binding interfaces and substantial conformational variability. Here, we present a framework that guides AlphaFold predictions of loop-mediated interactions using synthetic multiple sequence alignments (MSAs) generated through ProteinMPNN interface design. Benchmarks across nanobody-, antibody-, and monobody-antigen complexes show that designed MSAs encode interface-specific contact information that can be leveraged in two complementary ways. First, AlphaFold2-Multimer and AlphaFold3 predictions conditioned on designed MSAs produce confident and accurate structures for compatible interfaces, while yielding low-confidence or structurally inconsistent predictions for incompatible sequences or docking poses, enabling improved evaluation of candidate protein-protein complex models-particularly relevant for protein design. Second, when applied to AlphaFold-predicted structures, designed MSAs guide structural refinement and reranking, enabling the development of a strategy that improves blind structure prediction in low-confidence cases without exhaustive sampling. Together, these results establish designed MSAs as controllable inputs for structure prediction, with applications in protein design and blind prediction of challenging protein-protein interactions.",
+    "keywords": [
+      "MSA",
+      "ProteinMPNN",
+      "antibodies",
+      "nanobodies",
+      "protein structure prediction",
+      "protein-protein docking"
+    ],
+    "mesh_terms": [
+      "*Sequence Alignment/methods",
+      "*Proteins/chemistry",
+      "Models, Molecular",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Carcelen, Lourdes",
+        "Casadesus, Alexandre",
+        "Marcos, Enrique"
+      ],
+      "short_names": [
+        "Carcelen L",
+        "Casadesus A",
+        "Marcos E"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8736-4082"
+      ],
+      "affiliations": [
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Barcelona, Spain.",
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Barcelona, Spain.",
+        "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Barcelona, Spain."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Carcelén, Lourdes",
+        "short_name": "Carcelén L",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Casadesús, Alexandre",
+        "short_name": "Casadesús A",
+        "identifiers": [],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Marcos, Enrique",
+        "short_name": "Marcos E",
+        "identifiers": [
+          "0000-0001-8736-4082"
+        ],
+        "affiliations": [
+          "Protein Design and Modeling Lab, Department of Structural Biology, Molecular Biology Institute of Barcelona (IBMB), CSIC, Barcelona, Spain."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/15 00:57",
+    "fetched_at": "2026-11-22 09:22:04"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43032903",
+      "41084281",
+      "42581579",
+      "37565699",
+      "41261173",
+      "31918654",
+      "40980933",
+      "41014267",
+      "41249430",
+      "40661500",
+      "40585263",
+      "41313605",
+      "37949999",
+      "38913900",
+      "37650367",
+      "18287115",
+      "42734515",
+      "38148272",
+      "28166227",
+      "40092441",
+      "37905971",
+      "40424178",
+      "42480528",
+      "35900023",
+      "37293073",
+      "39766238",
+      "33828153",
+      "41279404",
+      "41170922",
+      "40476317",
+      "37546760",
+      "41201924",
+      "40751131",
+      "37578163",
+      "41534519",
+      "38986287",
+      "37861057",
+      "17827204",
+      "40820259",
+      "40452318",
+      "42999194",
+      "39763873",
+      "38718835",
+      "42777011",
+      "41896666",
+      "36273003",
+      "28093407",
+      "42957427",
+      "36641210",
+      "36355460",
+      "42691505",
+      "39625988",
+      "42425235",
+      "40501681",
+      "41174317",
+      "37328552",
+      "39167052",
+      "40973412",
+      "42475469",
+      "38472223",
+      "39446390",
+      "20839234",
+      "41885376",
+      "40792461",
+      "27965389",
+      "34363243",
+      "43035671",
+      "31407406",
+      "34112907",
+      "41614412",
+      "31746034",
+      "41326937",
+      "24170409",
+      "41548135",
+      "42769622",
+      "41147497",
+      "35883541",
+      "42079070",
+      "42568581",
+      "41377499",
+      "41863324",
+      "34599769",
+      "42222300",
+      "42732698",
+      "37485822",
+      "42152751",
+      "40610378",
+      "41104652",
+      "41831109",
+      "36130276",
+      "40671257",
+      "37321965",
+      "42855451",
+      "39684679",
+      "33961009",
+      "40966105",
+      "40401693",
+      "38921957",
+      "42875608",
+      "43018143"
+    ],
+    "review": [
+      "43032903",
+      "39766238",
+      "38986287",
+      "42425235"
+    ],
+    "pmc": [
+      "13768987"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43032903/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1002/pro.70882",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

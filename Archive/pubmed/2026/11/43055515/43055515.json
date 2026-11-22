@@ -1,0 +1,247 @@
+{
+  "identity": {
+    "pmid": "43055515",
+    "doi": "10.1093/bib/bbag637",
+    "title": "G4SAINT enables interpretable prediction of RNA G-quadruplex binding proteins across the human proteome via domain-guided learning."
+  },
+  "content": {
+    "abstract": "RNA G-quadruplexes (RG4s) are noncanonical four-stranded RNA structures that regulate post-transcriptional processes and are linked to multiple diseases, yet identifying their binding proteins remains experimentally challenging and computationally limited. Here, we present G4SAINT, a deep learning framework that predicts RG4-binding potential directly from protein sequence, structural, and domain-guided features. G4SAINT integrates residue-level embeddings from protein language models with graph neural networks and domain-guided attention to capture complementary signals across modalities. Across multiple benchmarks, G4SAINT outperforms existing approaches and accurately highlights regions associated with RG4 recognition. By leveraging multi-task learning across related binding prediction tasks, it enables scalable application to large, uncharacterized human proteomes. Overall, G4SAINT provides a robust and extensible approach for systematic discovery of RG4-binding proteins, offering new opportunities for understanding RNA-protein interactions and identifying potential therapeutic targets. Our code and datasets are available at: https://github.com/o-nwn-o/G4SAINT.",
+    "keywords": [
+      "RNA G-quadruplex-binding proteins",
+      "RNA G-quadruplexes",
+      "deep learning",
+      "domain-aware attention",
+      "multi-task learning",
+      "protein structure representation"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*G-Quadruplexes",
+      "*RNA-Binding Proteins/metabolism/chemistry/genetics",
+      "*Proteome/metabolism",
+      "*RNA/metabolism/chemistry",
+      "*Deep Learning",
+      "Graph Neural Networks",
+      "Computational Biology/methods",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Weng, Nan",
+        "Xiong, Dapeng",
+        "Shu, Huiling",
+        "Tao, Tiantong",
+        "Sun, Xiao"
+      ],
+      "short_names": [
+        "Weng N",
+        "Xiong D",
+        "Shu H",
+        "Tao T",
+        "Sun X"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1048-7775"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China.",
+        "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China.",
+        "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China.",
+        "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China.",
+        "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Weng, Nan",
+        "short_name": "Weng N",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China."
+        ]
+      },
+      {
+        "full_name": "Xiong, Dapeng",
+        "short_name": "Xiong D",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China."
+        ]
+      },
+      {
+        "full_name": "Shu, Huiling",
+        "short_name": "Shu H",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China."
+        ]
+      },
+      {
+        "full_name": "Tao, Tiantong",
+        "short_name": "Tao T",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Xiao",
+        "short_name": "Sun X",
+        "identifiers": [
+          "0000-0003-1048-7775"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Digital Medical Engineering, School of Biological Science and Medical Engineering, Southeast University, No. 2 Southeast University Road, Jiangning Distric, Nanjing, Jiangsu 211189, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 03:58",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43055515",
+      "41712756",
+      "42916609",
+      "40646507",
+      "34905768",
+      "36124670",
+      "28245811",
+      "42475469",
+      "36350614",
+      "41996289",
+      "31483777",
+      "42636031",
+      "42703973",
+      "42635121",
+      "42581007",
+      "39804669",
+      "42468752",
+      "39847338",
+      "42635213",
+      "42360418",
+      "39214282",
+      "42605055",
+      "40795814",
+      "42119874",
+      "34614161",
+      "40883253",
+      "42323855",
+      "30423078",
+      "40961942",
+      "43035671",
+      "36243987",
+      "42478599",
+      "40914361",
+      "41878917",
+      "40662818",
+      "32808039",
+      "40794872",
+      "40997583",
+      "42633564",
+      "42911490",
+      "42319254",
+      "32976590",
+      "41448304",
+      "40971668",
+      "26467480",
+      "40914406",
+      "39892680",
+      "40146403",
+      "39695955",
+      "30256975",
+      "32178871",
+      "42190366",
+      "41964251",
+      "39079742",
+      "38519458",
+      "39961524",
+      "42635221",
+      "24151078",
+      "42954309",
+      "42288985",
+      "34929730",
+      "39153682",
+      "41276805",
+      "42605800",
+      "41237312",
+      "29129743",
+      "40601256",
+      "33334313",
+      "31067608",
+      "42235771",
+      "37479077",
+      "34904666",
+      "40977268",
+      "38521588",
+      "40814145",
+      "40304181",
+      "42126415",
+      "41962361",
+      "42700827",
+      "29970003",
+      "41947423",
+      "41134132",
+      "42599984",
+      "42126889",
+      "40957717",
+      "32860827",
+      "39956833",
+      "29722865",
+      "42235009",
+      "41284811",
+      "41596767",
+      "41385420",
+      "42872781",
+      "41816949",
+      "32920048",
+      "42412843",
+      "42450193",
+      "22574904",
+      "32338139",
+      "40483648"
+    ],
+    "review": [
+      "43055515",
+      "42468752",
+      "32178871",
+      "41964251"
+    ],
+    "pmc": [
+      "13783198"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bib/article-lookup/doi/10.1093/bib/bbag637",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

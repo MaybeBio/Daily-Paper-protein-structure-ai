@@ -1,0 +1,509 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.13.766391",
+  "title": "ProtFlap: Structure-based Deep Learning Prediction of Protein Flexibility from Atomic Energy Networks",
+  "doi": "10.64898/2026.11.13.766391",
+  "abstract": "Protein flexibility is a key determinant of molecular recognition, catalysis, and regulation, yet remains difficult to characterise at scale. Molecular dynamics (MD) simulations provide detailed descriptions of time-dependent dynamics but are computationally expensive. Although recent AI-based structure prediction methods have substantially improved access to high-quality static protein structures, they inherently lack information regarding the dynamic fluctuations essential for functional understanding. There is therefore a need for scalable, structure-based computational approaches that can infer intrinsic protein flexibility without explicit dynamical sampling. We present ProtFlap, a graph neural network framework for predicting relative residue-level flexibility directly from static protein structures. ProtFlap represents proteins as residue interaction graphs and integrates empirical atomic energy features extracted from a single energy-minimised snapshot with structural and sequence-derived descriptors. Central to our approach is the hypothesis that the local atomic energy network encoded in a frozen protein structure contains sufficient information to estimate structural flexibility. Trained using atomic mobility labels, quantified via normalised root-mean-square fluctuation (RMSF) derived from short MD simulations, ProtFlap achieves robust and accurate flexibility prediction across diverse protein domains. Feature attribution analysis reveals that van der Waals–related energy terms are the dominant contributors to the prediction. Key Points ProtFlap is a graph neural network that predicts intrinsic residue-level protein flexibility. The framework evaluates single, static structures, bypassing computationally expensive molecular dynamics simulations. Predictions are physically grounded by integrating structural descriptors with empirical atomic energy terms. Feature analysis reveals that local thermodynamic constraints, primarily Van der Waals forces, dominate flexibility prediction.",
+  "authors": [
+    "Humaira Lubna",
+    "Yoonjoo Choi"
+  ],
+  "published_date": "2026-11-16",
+  "updated_date": "2026-11-16T18:15:15Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766391",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766391.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T11:14:52Z",
+        "timestamp": 1795173292777,
+        "version": "4.10.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 48,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                16
+              ]
+            ],
+            "date-time": "2026-11-16T00:00:00Z",
+            "timestamp": 1794787200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Ministry of Health and Welfare",
+          "award": [
+            "RS-2025-25459531"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2025-25459531"
+              ]
+            }
+          ]
+        },
+        {
+          "award": [
+            "RS-2025-02213506"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2025-02213506"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01wpjm123",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "RS-2026-25505636"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2026-25505636"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01wpjm123",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "RS-2026-25505288"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2026-25505288"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01wpjm123",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>Protein flexibility is a key determinant of molecular recognition, catalysis, and regulation, yet remains difficult to characterise at scale. Molecular dynamics (MD) simulations provide detailed descriptions of time-dependent dynamics but are computationally expensive. Although recent AI-based structure prediction methods have substantially improved access to high-quality static protein structures, they inherently lack information regarding the dynamic fluctuations essential for functional understanding. There is therefore a need for scalable, structure-based computational approaches that can infer intrinsic protein flexibility without explicit dynamical sampling. We present ProtFlap, a graph neural network framework for predicting relative residue-level flexibility directly from static protein structures. ProtFlap represents proteins as residue interaction graphs and integrates empirical atomic energy features extracted from a single energy-minimised snapshot with structural and sequence-derived descriptors. Central to our approach is the hypothesis that the local atomic energy network encoded in a frozen protein structure contains sufficient information to estimate structural flexibility. Trained using atomic mobility labels, quantified via normalised root-mean-square fluctuation (RMSF) derived from short MD simulations, ProtFlap achieves robust and accurate flexibility prediction across diverse protein domains. Feature attribution analysis reveals that van der Waals–related energy terms are the dominant contributors to the prediction.</jats:p>\n                <jats:sec>\n                  <jats:title>Key Points</jats:title>\n                  <jats:list list-type=\"bullet\">\n                    <jats:list-item>\n                      <jats:p>ProtFlap is a graph neural network that predicts intrinsic residue-level protein flexibility.</jats:p>\n                    </jats:list-item>\n                    <jats:list-item>\n                      <jats:p>The framework evaluates single, static structures, bypassing computationally expensive molecular dynamics simulations.</jats:p>\n                    </jats:list-item>\n                    <jats:list-item>\n                      <jats:p>Predictions are physically grounded by integrating structural descriptors with empirical atomic energy terms.</jats:p>\n                    </jats:list-item>\n                    <jats:list-item>\n                      <jats:p>Feature analysis reveals that local thermodynamic constraints, primarily Van der Waals forces, dominate flexibility prediction.</jats:p>\n                    </jats:list-item>\n                  </jats:list>\n                </jats:sec>",
+      "DOI": "10.64898/2026.11.13.766391",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ],
+        "date-time": "2026-11-16T18:15:15Z",
+        "timestamp": 1794852915000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "ProtFlap: Structure-based Deep Learning Prediction of Protein Flexibility from Atomic Energy Networks"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0000-0696-5733",
+          "authenticated-orcid": false,
+          "given": "Humaira",
+          "family": "Lubna",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Microbiology and Immunology Chonnam National University Medical School"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9687-8093",
+          "authenticated-orcid": false,
+          "given": "Yoonjoo",
+          "family": "Choi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The National Immunotherapy Innovation Center Hwasun, Jeollanam-do 58128"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.softx.2015.06.001"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/3292500.3330701"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.abj8754"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jbc.2022.101901"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.22922"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12859-018-2083-8"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pcbi.1003926"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btp163"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pcbi.1005659"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.10",
+          "unstructured": "G. D. Fasman . Handbook of Biochemistry and Molecular Biology: Nucleic Acids, Volume I. [3 Ed]. 1975. URL https://books.google.co.kr/books?id=yK250QEACAAJ."
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fimmu.2018.03065"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sbi.2022.102434"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/asia.201000938"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.032522499"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-1-0716-3327-4_35"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.neuron.2018.08.011"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.21123"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.445869"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-021-03819-2"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/bip.360221211"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/28.1.374"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0167-4838(84)90312-1"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/1479-7364-4-3-207"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0022-2836(82)90515-0"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adv9817"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2007.05.004"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0031791"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.28",
+          "unstructured": "Scott M. Lundberg and Su-In Lee . A unified approach to interpreting model predictions. Proceedings of the 31st International Conference on Neural Information Processing Systems, pages 4768–4777, 2017."
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42256-020-00290-y"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-022-01488-1"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.12688/f1000research.7931.1"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btae160"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cpc.2010.04.018"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jctc.8b00529"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btl032"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-49858-x"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sbi.2017.04.006"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.chemrev.8b00290"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0022-2836(92)90534-q"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1098/rsif.2011.0584"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmb.2021.166882"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkad1084"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jctc.4c01682"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaf412"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/molecules30122570"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12859-016-1117-3"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-017-07677-9"
+        },
+        {
+          "key": "2026112002151135000_2026.11.13.766391v1.48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btab187"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.13.766391",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T10:15:21Z",
+        "timestamp": 1795169721000
+      },
+      "score": 68.77616,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.13.766391"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "references-count": 48,
+      "URL": "https://doi.org/10.64898/2026.11.13.766391",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

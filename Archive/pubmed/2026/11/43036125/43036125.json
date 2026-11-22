@@ -1,0 +1,302 @@
+{
+  "identity": {
+    "pmid": "43036125",
+    "doi": "10.1002/mrm.70667",
+    "title": "Liver T1, T2, T2*, and PDFF Mapping at 0.55 T Using Rosette MRF With Optimized Sequence Design and Deep Image Reconstruction."
+  },
+  "content": {
+    "abstract": "PURPOSE: Quantitative imaging on mid-field (0.55 T) MRI systems can suffer from poor precision due to low SNR. This work presents an MRF pulse sequence optimized with Cramer-Rao lower bound (CRLB) and combined with a multi-echo deep image prior (DIP) reconstruction for co-registered T1/T2/T2*/PDFF mapping in the liver at 0.55 T within a single breath-hold. METHODS: A 20 s 2D multi-echo rosette MRF breath-hold acquisition was implemented on a 0.55 T wide-bore system. The sequence design was optimized via pseudorandom search using a CRLB-based objective for T1/T2 encoding and compared with reference designs. Data were reconstructed using (i) an iterative low-rank (LR) reconstruction and (ii) a multi-echo DIP jointly modeling TR- and echo-domain dynamics including B0 effects. Water/fat separation preceded dictionary matching for T1/T2; curve fitting was used to calculate T2* and PDFF was derived from M0 with noise-bias correction. The method was evaluated in numerical simulations, NIST and fat-fraction phantom scans, and in vivo acquisitions in 10 healthy subjects. A linear mixed-effects model was used to evaluate the effects of sequence design and reconstruction method on mapping accuracy and precision. RESULTS: Optimized sequences achieved lower CRLB cost than reference designs and, in simulations, CRLB cost was correlated with T1/T2 ROI variability (R(2) = 0.76 LR; R(2) = 0.83 DIP). Phantom experiments showed agreement with reference values. In vivo, both sequence optimization and DIP reconstruction significantly reduced the standard deviation of all four parameters in liver ROIs. CONCLUSION: CRLB-guided acquisition and multi-echo DIP reconstruction enable accurate and precise liver MRF T1/T2/T2*/PDFF mapping at 0.55 T in a single breath-hold.",
+    "keywords": [
+      "MR fingerprinting",
+      "deep image prior",
+      "fat quantification",
+      "liver MRI",
+      "quantitative MRI",
+      "sequence optimization"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Griesler, Tom",
+        "Hamilton, Jesse",
+        "Cummings, Evan",
+        "Richardson, Jacob",
+        "Whiteman, Andrew",
+        "Gram, Maximilian",
+        "Cruz, Gastao",
+        "Hussain, Hero",
+        "Seiberlich, Nicole"
+      ],
+      "short_names": [
+        "Griesler T",
+        "Hamilton J",
+        "Cummings E",
+        "Richardson J",
+        "Whiteman A",
+        "Gram M",
+        "Cruz G",
+        "Hussain H",
+        "Seiberlich N"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-3777-5483",
+        "ORCID: 0000-0002-4463-481X",
+        "ORCID: 0009-0009-8553-0628",
+        "ORCID: 0000-0002-7397-9104"
+      ],
+      "affiliations": [
+        "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Biostatistics, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Internal Medicine I, University Hospital Wuerzburg, Wuerzburg, Germany.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+        "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Griesler, Tom",
+        "short_name": "Griesler T",
+        "identifiers": [
+          "0009-0003-3777-5483"
+        ],
+        "affiliations": [
+          "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Hamilton, Jesse",
+        "short_name": "Hamilton J",
+        "identifiers": [
+          "0000-0002-4463-481X"
+        ],
+        "affiliations": [
+          "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Cummings, Evan",
+        "short_name": "Cummings E",
+        "identifiers": [
+          "0009-0009-8553-0628"
+        ],
+        "affiliations": [
+          "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Richardson, Jacob",
+        "short_name": "Richardson J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Whiteman, Andrew",
+        "short_name": "Whiteman A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biostatistics, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Gram, Maximilian",
+        "short_name": "Gram M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA.",
+          "Department of Internal Medicine I, University Hospital Wuerzburg, Wuerzburg, Germany."
+        ]
+      },
+      {
+        "full_name": "Cruz, Gastao",
+        "short_name": "Cruz G",
+        "identifiers": [
+          "0000-0002-7397-9104"
+        ],
+        "affiliations": [
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Hussain, Hero",
+        "short_name": "Hussain H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      },
+      {
+        "full_name": "Seiberlich, Nicole",
+        "short_name": "Seiberlich N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering, University of Michigan, Ann Arbor, Michigan, USA.",
+          "Department of Radiology, University of Michigan, Ann Arbor, Michigan, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Magnetic resonance in medicine"
+    ],
+    "journal_abbrev": [
+      "Magn Reson Med"
+    ],
+    "pub_date": "2026 Nov 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/16 05:32",
+    "fetched_at": "2026-11-22 09:22:04"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43036125",
+      "41664247",
+      "41569085",
+      "32406125",
+      "34792212",
+      "35081260",
+      "35811730",
+      "36574163",
+      "31736146",
+      "41903750",
+      "33124081",
+      "42848196",
+      "36204572",
+      "42604958",
+      "34601737",
+      "34091035",
+      "38098428",
+      "26114603",
+      "34888911",
+      "40235764",
+      "34116134",
+      "31834641",
+      "34799854",
+      "41903184",
+      "37015305",
+      "34940906",
+      "40407793",
+      "36656152",
+      "33690905",
+      "34752644",
+      "30910696",
+      "34100680",
+      "42517452",
+      "38386904",
+      "27038043",
+      "32500541",
+      "41284564",
+      "41925845",
+      "37655444",
+      "33949741",
+      "39414686",
+      "38513790",
+      "42159302",
+      "32544278",
+      "33783066",
+      "36040337",
+      "38923009",
+      "38872384",
+      "40995826",
+      "31502715",
+      "30684282",
+      "40665614",
+      "39192381",
+      "37999629",
+      "40944613",
+      "40632800",
+      "41085013",
+      "40663223",
+      "37202655",
+      "38617145",
+      "42830466",
+      "38305588",
+      "39718435",
+      "37392413",
+      "41587646",
+      "41499911",
+      "38650444",
+      "37946191",
+      "34487357",
+      "40511639",
+      "41091190",
+      "41038241",
+      "35084744",
+      "42852856",
+      "30834594",
+      "37885320",
+      "40387505",
+      "42304796",
+      "27981641",
+      "39567357",
+      "41816087",
+      "33716931",
+      "31131500",
+      "36924805",
+      "32243665",
+      "42685994",
+      "40851297",
+      "31631385",
+      "40129089",
+      "42702748",
+      "41134326",
+      "41088533",
+      "32061964",
+      "31425810",
+      "38156945",
+      "37939972",
+      "42537343",
+      "41571160",
+      "32720408",
+      "30578569"
+    ],
+    "review": [
+      "43036125"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/mrm.70667",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3480",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

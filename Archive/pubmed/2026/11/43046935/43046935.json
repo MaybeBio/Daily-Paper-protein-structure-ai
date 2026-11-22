@@ -1,0 +1,317 @@
+{
+  "identity": {
+    "pmid": "43046935",
+    "doi": "10.1093/bib/bbag639",
+    "title": "ANCHOR: AI-NGS consensus hierarchy for optimized refinement of high-affinity binders from affinity maturation."
+  },
+  "content": {
+    "abstract": "Affinity maturation for the systematic discovery of high-affinity protein reagents remains a major challenge in display-based protein engineering, largely because phenotypic enrichment frequently fails to correlate with true binding affinity. To improve candidate identification, we developed ANCHOR, an artificial intelligence (AI) and next-generation sequencing (NGS) consensus hierarchy for optimized refinement that implements a score-decoupled, two-stage strategy. Enrichment-trained classifier and regression models are used to construct a candidate pool, from which group-specific consensus sequences are subsequently derived without ranking candidates solely by individual model scores. Using the phosphotyrosine-binding Fyn SH2 domain as a model system, the two models achieved strong performance on untouched independent test sets (classification area under the receiver operating characteristic curve (AUROC) = 0.974; regression Pearson's r = 0.870). By leveraging a biopanning-guided filter, ANCHOR reduced the searchable sequence space by approximately four orders of magnitude while maintaining a ~90% overlap with exhaustive screening and retained 297 enrichment-predicted variants. These variants were grouped by residue identity at the least-conserved position (P4) and consensus sequences were derived within each group. Among the 16 evaluable consensus variants, 9 (56%) matched or exceeded the affinity of TrM, a previously established 100-fold-improved superbinder, with several showing a two-fold further improvement. Exploratory analyses using a structural proxy indicated robustness to parameter choices and a higher observed hit rate for ANCHOR than for the evaluated alternatives. Application to a public anti-HER2 scFv yeast-display NGS dataset demonstrated computational portability across datasets and library designs. Collectively, ANCHOR provides a practical framework for prioritizing affinity-maturation candidates from display-derived NGS data.",
+    "keywords": [
+      "antibody engineering",
+      "deep learning algorithms",
+      "high-affinity binding domains",
+      "next-generation sequencing (NGS)",
+      "phage display",
+      "post-translational modifications (PTMs)"
+    ],
+    "mesh_terms": [
+      "*Artificial Intelligence",
+      "*High-Throughput Nucleotide Sequencing/methods",
+      "Humans",
+      "*Proto-Oncogene Proteins c-fyn/genetics/chemistry/metabolism",
+      "src Homology Domains",
+      "Protein Engineering/methods",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zou, Yang",
+        "Li, Shuhao",
+        "Jiang, Haoqiang",
+        "Zhang, Lin",
+        "Deng, Li",
+        "Zhang, Hanzhong",
+        "Wang, Bin",
+        "Liu, Huadong",
+        "Li, Lei"
+      ],
+      "short_names": [
+        "Zou Y",
+        "Li S",
+        "Jiang H",
+        "Zhang L",
+        "Deng L",
+        "Zhang H",
+        "Wang B",
+        "Liu H",
+        "Li L"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-6572-9298",
+        "ORCID: 0000-0003-0266-8939"
+      ],
+      "affiliations": [
+        "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China.",
+        "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China.",
+        "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China.",
+        "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China.",
+        "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China.",
+        "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China.",
+        "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China.",
+        "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China.",
+        "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zou, Yang",
+        "short_name": "Zou Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China."
+        ]
+      },
+      {
+        "full_name": "Li, Shuhao",
+        "short_name": "Li S",
+        "identifiers": [
+          "0000-0001-6572-9298"
+        ],
+        "affiliations": [
+          "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Haoqiang",
+        "short_name": "Jiang H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lin",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Li",
+        "short_name": "Deng L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Hanzhong",
+        "short_name": "Zhang H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Bin",
+        "short_name": "Wang B",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medicine, Qingdao University, 308 Ningxia Road, Shinan District, Qingdao, Shandong 266071, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Huadong",
+        "short_name": "Liu H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China."
+        ]
+      },
+      {
+        "full_name": "Li, Lei",
+        "short_name": "Li L",
+        "identifiers": [
+          "0000-0003-0266-8939"
+        ],
+        "affiliations": [
+          "School of Health and Life Sciences & NHC Key Laboratory of Cardiopulmonary Rehabilitation and Functional Recovery, University of Health and Rehabilitation Sciences, 369 Dengyun Road, High-tech Zone, Qingdao, Shandong 266113, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 05:33",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43046935",
+      "42475469",
+      "33314411",
+      "41452380",
+      "23012655",
+      "41088778",
+      "33712669",
+      "33382949",
+      "34750410",
+      "7589101",
+      "17242027",
+      "7504171",
+      "40485531",
+      "37851522",
+      "40473542",
+      "40121162",
+      "26046845",
+      "35722314",
+      "33078896",
+      "7680435",
+      "22155429",
+      "22027369",
+      "19397369",
+      "35585318",
+      "1383690",
+      "30431205",
+      "28674295",
+      "7528772",
+      "33261041",
+      "18267011",
+      "35622130",
+      "29472918",
+      "9219519",
+      "10704309",
+      "21991353",
+      "7479908",
+      "7520528",
+      "31976323",
+      "41266040",
+      "42828741",
+      "21298565",
+      "27461106",
+      "30482845",
+      "31247224",
+      "36366500",
+      "35157277",
+      "37842638",
+      "38519906",
+      "40497643",
+      "41912385",
+      "42921901",
+      "10835283",
+      "17130124",
+      "29116522",
+      "28336957",
+      "37679637",
+      "10955995",
+      "19178193",
+      "8805554",
+      "29899114",
+      "41742824",
+      "7988556",
+      "28092037",
+      "24728074",
+      "40429825",
+      "22442244",
+      "23422437",
+      "9351806",
+      "38917007",
+      "18842137",
+      "41648218",
+      "40143108",
+      "29799714",
+      "9890970",
+      "10860756",
+      "19148904",
+      "30854567",
+      "36683172",
+      "42292354",
+      "7929055",
+      "26895405",
+      "42569891",
+      "28092036",
+      "34260225",
+      "32540967",
+      "11052678",
+      "39329979",
+      "41939694",
+      "32722783",
+      "32511232",
+      "42982710",
+      "26384592",
+      "33385028",
+      "42925410",
+      "34850665",
+      "21887699",
+      "11851339",
+      "27650972",
+      "31411543",
+      "18721137"
+    ],
+    "review": [
+      "43046935",
+      "41452380",
+      "28674295",
+      "29472918",
+      "31247224",
+      "41912385",
+      "41939694",
+      "27650972"
+    ],
+    "pmc": [
+      "13778493"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43046935/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-ERBB2-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1532",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bib/article-lookup/doi/10.1093/bib/bbag639",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

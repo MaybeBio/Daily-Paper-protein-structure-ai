@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "pmid": "43049421",
+    "doi": "10.1021/acs.jafc.6c10096",
+    "title": "Rational Design of a Cytochrome P450 for Efficient 11alpha-Hydroxylation of Steroids by Integrating Genome Mining and Global Dynamic Simulations."
+  },
+  "content": {
+    "abstract": "The 11alpha-hydroxylation of steroids is essential for their semisynthesis. However, natural 11alpha-hydroxylases are scarce and generally exhibit low catalytic activity. In this study, a structure-function-guided computational approach was applied to identify a cytochrome P450 monooxygenase (CosaP450) with 11alpha-hydroxylation activity. By modulating the flexibility of the gating helix (N62-E75), the engineered variant MT3 (T72Q/F70T/Y226Q) increased the production of 11alpha,17alpha-hydroxyprogesterone (11alpha,17alpha-OHP) from 680 mg/L to 1140 mg/L. Then, the targeted engineering of the substrate channel and active site was employed based on the multiscale MD simulations, and the mutant MT6 (T72Q/F70T/Y226Q/V374A/G137T/E118G) achieved a yield of 1863 mg/L. MD analysis revealed that V374A relieved channel steric hindrance, while G137T/E118G remodeled the hydrogen-bond network to stabilize the binding conformation. Redox partner engineering further enhanced the titer of MT6 AnCPR to 2489 mg/L. This work establishes a computational framework for rational discovery and engineering of efficient 11alpha-hydroxylases, providing a promising strategy for enzymatic steroid functionalization.",
+    "keywords": [
+      "11alpha-hydroxylase",
+      "Active site",
+      "Gating helix",
+      "Hydrogen-bond network",
+      "Multiscale MD simulations",
+      "Redox partner engineering",
+      "Substrate channel"
+    ],
+    "mesh_terms": [
+      "Hydroxylation",
+      "*Cytochrome P-450 Enzyme System/genetics/chemistry/metabolism",
+      "*Steroids/metabolism/chemistry",
+      "Molecular Dynamics Simulation",
+      "Catalytic Domain",
+      "*Bacterial Proteins/chemistry/genetics/metabolism",
+      "Protein Engineering",
+      "Substrate Specificity"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Du, Yuyao",
+        "Xie, Tianmeng",
+        "Sun, Ming",
+        "Chen, Xun",
+        "Liu, Weidong",
+        "Lu, Fuping",
+        "Qin, Hui-Min",
+        "Mao, Shuhong"
+      ],
+      "short_names": [
+        "Du Y",
+        "Xie T",
+        "Sun M",
+        "Chen X",
+        "Liu W",
+        "Lu F",
+        "Qin HM",
+        "Mao S"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-4856-0389",
+        "ORCID: 0000-0001-7954-7700",
+        "ORCID: 0000-0002-0610-8827",
+        "ORCID: 0000-0002-2588-3634",
+        "ORCID: 0000-0003-2090-0367"
+      ],
+      "affiliations": [
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China.",
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China.",
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China.",
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China.",
+        "National Engineering Laboratory of Industrial Enzymes, Tianjin Institute of Industrial Biotechnology Chinese Academy of Sciences, Tianjin300308, China.",
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China.",
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China.",
+        "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Du, Yuyao",
+        "short_name": "Du Y",
+        "identifiers": [
+          "0009-0004-4856-0389"
+        ],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Tianmeng",
+        "short_name": "Xie T",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Ming",
+        "short_name": "Sun M",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xun",
+        "short_name": "Chen X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Weidong",
+        "short_name": "Liu W",
+        "identifiers": [
+          "0000-0001-7954-7700"
+        ],
+        "affiliations": [
+          "National Engineering Laboratory of Industrial Enzymes, Tianjin Institute of Industrial Biotechnology Chinese Academy of Sciences, Tianjin300308, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Fuping",
+        "short_name": "Lu F",
+        "identifiers": [
+          "0000-0002-0610-8827"
+        ],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Hui-Min",
+        "short_name": "Qin HM",
+        "identifiers": [
+          "0000-0002-2588-3634"
+        ],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      },
+      {
+        "full_name": "Mao, Shuhong",
+        "short_name": "Mao S",
+        "identifiers": [
+          "0000-0003-2090-0367"
+        ],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, National Engineering Laboratory for Industrial Enzymes, Tianjin300457, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of agricultural and food chemistry"
+    ],
+    "journal_abbrev": [
+      "J Agric Food Chem"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43049421",
+      "33145893",
+      "26716578",
+      "29509407",
+      "41654527",
+      "27686671",
+      "41203179",
+      "41247079",
+      "38145763",
+      "28780179",
+      "40829512",
+      "31540985",
+      "40650002",
+      "41980198",
+      "40107536",
+      "22208530",
+      "41820354",
+      "29931794",
+      "36511686",
+      "36847541",
+      "28471358",
+      "42481229",
+      "35654275",
+      "42322907",
+      "41315274",
+      "41226764",
+      "28163026",
+      "22532270",
+      "25765306",
+      "41612368",
+      "41260442",
+      "21877691",
+      "25372679",
+      "27246733",
+      "11412116",
+      "22765880",
+      "28687492",
+      "40654266",
+      "30224054",
+      "39702940",
+      "33397832",
+      "41819347",
+      "39513359",
+      "30098040",
+      "29728383",
+      "28990705",
+      "30888147",
+      "31669370",
+      "26061496",
+      "36655276",
+      "22208729",
+      "33712579",
+      "25302415",
+      "34204747",
+      "17868686",
+      "42980414",
+      "29723739",
+      "32243054",
+      "28302483",
+      "20850485",
+      "34965086",
+      "28053093",
+      "29512903",
+      "18481342",
+      "20100815",
+      "25855791",
+      "41844511",
+      "23262457",
+      "29124283",
+      "40076785",
+      "17073788",
+      "41756023",
+      "27936485",
+      "26334717",
+      "29021826",
+      "39440611",
+      "42083269",
+      "30633519",
+      "29596916",
+      "38971159",
+      "37977731",
+      "41429466",
+      "18830657",
+      "23828198",
+      "33085147",
+      "29522682",
+      "28758225",
+      "26478560",
+      "36853033",
+      "41802472",
+      "21308129",
+      "31288417",
+      "28533033",
+      "28583351",
+      "20302567",
+      "26757175",
+      "31324634",
+      "28428022",
+      "41422993",
+      "10956654"
+    ],
+    "review": [
+      "43049421",
+      "28780179",
+      "42481229",
+      "26061496",
+      "34965086",
+      "21308129",
+      "28583351"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jafcau/article-lookup/doi/10.1021/acs.jafc.6c10096",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

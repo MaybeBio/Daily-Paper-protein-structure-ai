@@ -1,0 +1,198 @@
+{
+  "identity": {
+    "pmid": "43049322",
+    "doi": "10.1063/5.0353224",
+    "title": "Structure, diffusion, and relaxation in a charge-neutral prothymosin alpha-histone H1 condensate."
+  },
+  "content": {
+    "abstract": "Condensates formed by oppositely charged intrinsically disordered proteins (IDPs) provide model systems for understanding how transient electrostatic interactions govern structure and dynamics in biomolecular assemblies. Here, we develop a sequence-resolved coarse-grained framework for charge-complementary protein mixtures and apply it to a nearly charge-neutral system containing 50 prothymosin alpha (ProTalpha) and 40 histone H1 molecules. The single-bead-per-residue model combines a hydropathy-based description of disordered regions with a structure-based Go-type native-contact potential of the folded domain of histone H1. Pressure-controlled equilibration over P = 2-12 bars is used to generate states of progressively increasing density, followed by NVT production simulations at the corresponding fixed volumes. Chain dimensions-the radius of gyration Rg, end-to-end distance RN, and their ratio R=⟨RN2⟩/⟨Rg2⟩-remain nearly unchanged across these states, whereas translational mobility and chain relaxation slow markedly with increasing density. Center-of-mass motion remains subdiffusive, with effective diffusion coefficients decreasing from  approximately 0.22 to 0.05-0.06 nm2/ns and substantial chain-to-chain dynamical heterogeneity. Chain relaxation is well described by a stretched exponential, C(t)=exp[-(t/tauR)beta], with beta < 1. ProTalpha exhibits approximately Rouse-like mode scaling, whereas histone H1 deviates from Rouse behavior because of its composite globular-domain/disordered-tail architecture. Despite strong preferential ProTalpha-H1 association, individual intermolecular contacts remain short lived (taubind  approximately  0.4-0.7 ns) compared with global chain relaxation (tauR  approximately  12-136 ns), establishing a fast-exchange regime in which local contacts continuously reorganize rather than form persistent cross-links. The framework provides a computationally tractable route for connecting sequence, molecular architecture, and collective dynamics in charge-complementary protein assemblies and can be extended, with appropriate reparameterization, to other IDP-rich systems.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Thymosin/analogs & derivatives/chemistry",
+      "*Histones/chemistry",
+      "Diffusion",
+      "*Protein Precursors/chemistry",
+      "Molecular Dynamics Simulation",
+      "Static Electricity",
+      "Protein Conformation",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bhattacharya, Aniket"
+      ],
+      "short_names": [
+        "Bhattacharya A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4370-0037"
+      ],
+      "affiliations": [
+        "Department of Physics, University of Central Florida, Orlando, Florida 32816-2385, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bhattacharya, Aniket",
+        "short_name": "Bhattacharya A",
+        "identifiers": [
+          "0000-0002-4370-0037"
+        ],
+        "affiliations": [
+          "Department of Physics, University of Central Florida, Orlando, Florida 32816-2385, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The Journal of chemical physics"
+    ],
+    "journal_abbrev": [
+      "J Chem Phys"
+    ],
+    "pub_date": "2026 Nov 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 11:31",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43049322",
+      "40185744",
+      "23912807",
+      "41481439",
+      "39718971",
+      "42475469",
+      "22125611",
+      "30430826",
+      "31325636",
+      "40791470",
+      "9628907",
+      "23318954",
+      "27936491",
+      "42922609",
+      "29466338",
+      "25375525",
+      "39977663",
+      "30865832",
+      "25604147",
+      "41824503",
+      "17929838",
+      "33617899",
+      "36346711",
+      "42953606",
+      "41088757",
+      "30913885",
+      "33096105",
+      "33184256",
+      "20434447",
+      "35157519",
+      "30527335",
+      "27450728",
+      "32357776",
+      "30187212",
+      "31626641",
+      "39412378",
+      "15268287",
+      "42954985",
+      "41566033",
+      "36674958",
+      "15959866",
+      "32073728",
+      "39248414",
+      "25207671",
+      "37215004",
+      "39499823",
+      "41137856",
+      "24204592",
+      "10698632",
+      "17949994",
+      "39595597",
+      "22807669",
+      "30414042",
+      "27098855",
+      "40095314",
+      "21819149",
+      "30933517",
+      "10631119",
+      "40009520",
+      "26910732",
+      "32822449",
+      "38250712",
+      "35727975",
+      "30824373",
+      "11970472",
+      "41086136",
+      "26366527",
+      "39225535",
+      "26445449",
+      "18391415",
+      "38260590",
+      "42790418",
+      "20145808",
+      "8814229",
+      "42852731",
+      "40768165",
+      "42917450",
+      "15600673",
+      "37619707",
+      "43043693",
+      "19747922",
+      "28483149",
+      "38165099",
+      "9639554",
+      "18517417",
+      "24053720",
+      "34439840",
+      "33302617",
+      "27310139",
+      "36131545",
+      "32393642",
+      "42905560",
+      "35044776",
+      "37470705",
+      "23166645",
+      "22813934",
+      "21954601",
+      "19933333",
+      "41169547",
+      "41298246"
+    ],
+    "review": [
+      "43049322",
+      "27450728"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.aip.org/aip/jcp/article-lookup/doi/10.1063/5.0353224",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

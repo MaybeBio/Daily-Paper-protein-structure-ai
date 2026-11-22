@@ -1,0 +1,509 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.12.766037",
+  "title": "Biomolecular design through latent reasoning with RFD4-Proteina",
+  "doi": "10.64898/2026.11.12.766037",
+  "abstract": "Biomolecular design requires finding chemically and geometrically compatible arrangements of interacting atoms and molecules. The complexity of problems which can be tackled by deep learning design models is limited by both the molecular landscape they encompass and their ability to explore that landscape effectively. Here we introduce RFD4-Proteina, which addresses these limitations through intrinsic and extrinsic reasoning within a shared chemical and conformational latent space. The latent space encompasses standard and modified amino acids, sugars, DNA, and RNA, with force-field supervision favoring physically plausible atomic reconstructions. Within this space, intrinsic reasoning uses recurrent refinement to adaptively allocate computation, while extrinsic reasoning guides search with arbitrary constraints such as energetic or geometric criteria. Across in silico protein design benchmarks, RFD4-Proteina achieves higher design success rates at greater generation throughput than all previous methods evaluated, with further gains from conformational flexibility, recurrent refinement, and search. The same model performs equivalently to or better than state-of-the-art specialist methods for side-chain packing, sequence design, conformational sampling, and design refinement. We demonstrate the power and versatility of RFD4-Proteina experimentally by designing specific and cross-reactive binders to therapeutically relevant targets, recognizing phosphorylations, controlling glycosylation, and creating enzymes that catalyze both bond-breaking and bond-forming reactions, including a first proof-of-concept demonstration of a de novo designed enzyme for active pharmaceutical ingredient synthesis. By unifying diverse chemistry, conformational flexibility, and scalable reasoning in a single physically grounded latent space, RFD4-Proteina expands the frontier of biomolecular design.",
+  "authors": [
+    "Corley N",
+    "Didi K",
+    "Kazman MW",
+    "Brent RI",
+    "Bauer MS",
+    "Biswas R",
+    "Bonzanini JE",
+    "Chazin-Gray AM",
+    "Chen J",
+    "Favor A",
+    "Gantz M",
+    "Jones HA",
+    "Kim P",
+    "Lunn-Halbert MC",
+    "McNamara-Bordewick NK",
+    "Salike S",
+    "See DL",
+    "Sharma S",
+    "Sun E",
+    "Venkatesh P",
+    "Woodbury SM",
+    "Wu K",
+    "Zhang Y",
+    "Allen JD",
+    "Butcher J",
+    "Chang L",
+    "Cho Y",
+    "Courbet A",
+    "Coventry B",
+    "Dallago C",
+    "Delfosse ES",
+    "Eisenach HE",
+    "Garcia Sanchez M",
+    "Geffner T",
+    "Goreshnik I",
+    "Greisen P",
+    "Hunt AC",
+    "Kim DE",
+    "Kim D",
+    "King BR",
+    "Krishna R",
+    "Li Y",
+    "Li ZM",
+    "Muraishi A",
+    "Muratspahíc E",
+    "Nagl O",
+    "Rangel GH",
+    "Ruder A",
+    "Shin H",
+    "Xu Z",
+    "Yang Y",
+    "Crispin M",
+    "King NP",
+    "DiMaio F",
+    "Bhardwaj G",
+    "Bronstein M",
+    "Kreis K",
+    "Hilvert D",
+    "Green AP",
+    "Vahdat A",
+    "Baker D"
+  ],
+  "published_date": "2026-11-15",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1368903",
+    "raw_record": {
+      "id": "PPR1368903",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.12.766037",
+      "title": "Biomolecular design through latent reasoning with RFD4-Proteina",
+      "authorString": "Corley N, Didi K, Kazman MW, Brent RI, Bauer MS, Biswas R, Bonzanini JE, Chazin-Gray AM, Chen J, Favor A, Gantz M, Jones HA, Kim P, Lunn-Halbert MC, McNamara-Bordewick NK, Salike S, See DL, Sharma S, Sun E, Venkatesh P, Woodbury SM, Wu K, Zhang Y, Allen JD, Butcher J, Chang L, Cho Y, Courbet A, Coventry B, Dallago C, Delfosse ES, Eisenach HE, Garcia Sanchez M, Geffner T, Goreshnik I, Greisen P, Hunt AC, Kim DE, Kim D, King BR, Krishna R, Li Y, Li ZM, Muraishi A, Muratspahíc E, Nagl O, Rangel GH, Ruder A, Shin H, Xu Z, Yang Y, Crispin M, King NP, DiMaio F, Bhardwaj G, Bronstein M, Kreis K, Hilvert D, Green AP, Vahdat A, Baker D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Corley N",
+            "lastName": "Corley",
+            "firstName": "Nathaniel",
+            "initials": "N"
+          },
+          {
+            "fullName": "Didi K",
+            "lastName": "Didi",
+            "firstName": "Kieran",
+            "initials": "K"
+          },
+          {
+            "fullName": "Kazman MW",
+            "lastName": "Kazman",
+            "firstName": "Maxwell",
+            "initials": "MW"
+          },
+          {
+            "fullName": "Brent RI",
+            "lastName": "Brent",
+            "firstName": "Rafael",
+            "initials": "RI"
+          },
+          {
+            "fullName": "Bauer MS",
+            "lastName": "Bauer",
+            "firstName": "Magnus",
+            "initials": "MS"
+          },
+          {
+            "fullName": "Biswas R",
+            "lastName": "Biswas",
+            "firstName": "Riti",
+            "initials": "R"
+          },
+          {
+            "fullName": "Bonzanini JE",
+            "lastName": "Bonzanini",
+            "firstName": "Julia",
+            "initials": "JE"
+          },
+          {
+            "fullName": "Chazin-Gray AM",
+            "lastName": "Chazin-Gray",
+            "firstName": "Adam",
+            "initials": "AM"
+          },
+          {
+            "fullName": "Chen J",
+            "lastName": "Chen",
+            "firstName": "Jie",
+            "initials": "J"
+          },
+          {
+            "fullName": "Favor A",
+            "lastName": "Favor",
+            "firstName": "Andrew",
+            "initials": "A"
+          },
+          {
+            "fullName": "Gantz M",
+            "lastName": "Gantz",
+            "firstName": "Maximilian",
+            "initials": "M"
+          },
+          {
+            "fullName": "Jones HA",
+            "lastName": "Jones",
+            "firstName": "Henry",
+            "initials": "HA"
+          },
+          {
+            "fullName": "Kim P",
+            "lastName": "Kim",
+            "firstName": "Paul",
+            "initials": "P"
+          },
+          {
+            "fullName": "Lunn-Halbert MC",
+            "lastName": "Lunn-Halbert",
+            "firstName": "Margaret",
+            "initials": "MC"
+          },
+          {
+            "fullName": "McNamara-Bordewick NK",
+            "lastName": "McNamara-Bordewick",
+            "firstName": "Nora",
+            "initials": "NK"
+          },
+          {
+            "fullName": "Salike S",
+            "lastName": "Salike",
+            "firstName": "Saman",
+            "initials": "S"
+          },
+          {
+            "fullName": "See DL",
+            "lastName": "See",
+            "firstName": "DéJenaé",
+            "initials": "DL"
+          },
+          {
+            "fullName": "Sharma S",
+            "lastName": "Sharma",
+            "firstName": "Shajesh",
+            "initials": "S"
+          },
+          {
+            "fullName": "Sun E",
+            "lastName": "Sun",
+            "firstName": "Eric",
+            "initials": "E"
+          },
+          {
+            "fullName": "Venkatesh P",
+            "lastName": "Venkatesh",
+            "firstName": "Preetham",
+            "initials": "P"
+          },
+          {
+            "fullName": "Woodbury SM",
+            "lastName": "Woodbury",
+            "firstName": "Seth",
+            "initials": "SM"
+          },
+          {
+            "fullName": "Wu K",
+            "lastName": "Wu",
+            "firstName": "Kejia",
+            "initials": "K"
+          },
+          {
+            "fullName": "Zhang Y",
+            "lastName": "Zhang",
+            "firstName": "Yuyang",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Allen JD",
+            "lastName": "Allen",
+            "firstName": "Joel",
+            "initials": "JD"
+          },
+          {
+            "fullName": "Butcher J",
+            "lastName": "Butcher",
+            "firstName": "Jasper",
+            "initials": "J"
+          },
+          {
+            "fullName": "Chang L",
+            "lastName": "Chang",
+            "firstName": "Lemuel",
+            "initials": "L"
+          },
+          {
+            "fullName": "Cho Y",
+            "lastName": "Cho",
+            "firstName": "Yehlin",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Courbet A",
+            "lastName": "Courbet",
+            "firstName": "Alexis",
+            "initials": "A"
+          },
+          {
+            "fullName": "Coventry B",
+            "lastName": "Coventry",
+            "firstName": "Brian",
+            "initials": "B"
+          },
+          {
+            "fullName": "Dallago C",
+            "lastName": "Dallago",
+            "firstName": "Christian",
+            "initials": "C"
+          },
+          {
+            "fullName": "Delfosse ES",
+            "lastName": "Delfosse",
+            "firstName": "Elliot",
+            "initials": "ES"
+          },
+          {
+            "fullName": "Eisenach HE",
+            "lastName": "Eisenach",
+            "firstName": "Helen",
+            "initials": "HE"
+          },
+          {
+            "fullName": "Garcia Sanchez M",
+            "lastName": "Garcia Sanchez",
+            "firstName": "Mariana",
+            "initials": "M"
+          },
+          {
+            "fullName": "Geffner T",
+            "lastName": "Geffner",
+            "firstName": "Tomas",
+            "initials": "T"
+          },
+          {
+            "fullName": "Goreshnik I",
+            "lastName": "Goreshnik",
+            "firstName": "Inna",
+            "initials": "I"
+          },
+          {
+            "fullName": "Greisen P",
+            "lastName": "Greisen",
+            "firstName": "Per",
+            "initials": "P"
+          },
+          {
+            "fullName": "Hunt AC",
+            "lastName": "Hunt",
+            "firstName": "Andrew",
+            "initials": "AC"
+          },
+          {
+            "fullName": "Kim DE",
+            "lastName": "Kim",
+            "firstName": "David",
+            "initials": "DE"
+          },
+          {
+            "fullName": "Kim D",
+            "lastName": "Kim",
+            "firstName": "Donghyo",
+            "initials": "D"
+          },
+          {
+            "fullName": "King BR",
+            "lastName": "King",
+            "firstName": "Brianne",
+            "initials": "BR"
+          },
+          {
+            "fullName": "Krishna R",
+            "lastName": "Krishna",
+            "firstName": "Rohith",
+            "initials": "R"
+          },
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yanjing",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Li ZM",
+            "lastName": "Li",
+            "firstName": "Zi Ming",
+            "initials": "ZM"
+          },
+          {
+            "fullName": "Muraishi A",
+            "lastName": "Muraishi",
+            "firstName": "Aiko",
+            "initials": "A"
+          },
+          {
+            "fullName": "Muratspahíc E",
+            "lastName": "Muratspahíc",
+            "firstName": "Edin",
+            "initials": "E"
+          },
+          {
+            "fullName": "Nagl O",
+            "lastName": "Nagl",
+            "firstName": "Oliver",
+            "initials": "O"
+          },
+          {
+            "fullName": "Rangel GH",
+            "lastName": "Rangel",
+            "firstName": "Griffin",
+            "initials": "GH"
+          },
+          {
+            "fullName": "Ruder A",
+            "lastName": "Ruder",
+            "firstName": "Antonia",
+            "initials": "A"
+          },
+          {
+            "fullName": "Shin H",
+            "lastName": "Shin",
+            "firstName": "Hojeong",
+            "initials": "H"
+          },
+          {
+            "fullName": "Xu Z",
+            "lastName": "Xu",
+            "firstName": "Zefei",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Yang Y",
+            "lastName": "Yang",
+            "firstName": "Yuwei",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Crispin M",
+            "lastName": "Crispin",
+            "firstName": "Max",
+            "initials": "M"
+          },
+          {
+            "fullName": "King NP",
+            "lastName": "King",
+            "firstName": "Neil",
+            "initials": "NP"
+          },
+          {
+            "fullName": "DiMaio F",
+            "lastName": "DiMaio",
+            "firstName": "Frank",
+            "initials": "F"
+          },
+          {
+            "fullName": "Bhardwaj G",
+            "lastName": "Bhardwaj",
+            "firstName": "Gaurav",
+            "initials": "G"
+          },
+          {
+            "fullName": "Bronstein M",
+            "lastName": "Bronstein",
+            "firstName": "Michael",
+            "initials": "M"
+          },
+          {
+            "fullName": "Kreis K",
+            "lastName": "Kreis",
+            "firstName": "Karsten",
+            "initials": "K"
+          },
+          {
+            "fullName": "Hilvert D",
+            "lastName": "Hilvert",
+            "firstName": "Donald",
+            "initials": "D"
+          },
+          {
+            "fullName": "Green AP",
+            "lastName": "Green",
+            "firstName": "Anthony",
+            "initials": "AP"
+          },
+          {
+            "fullName": "Vahdat A",
+            "lastName": "Vahdat",
+            "firstName": "Arash",
+            "initials": "A"
+          },
+          {
+            "fullName": "Baker D",
+            "lastName": "Baker",
+            "firstName": "David",
+            "initials": "D"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Biomolecular design requires finding chemically and geometrically compatible arrangements of interacting atoms and molecules. The complexity of problems which can be tackled by deep learning design models is limited by both the molecular landscape they encompass and their ability to explore that landscape effectively. Here we introduce RFD4-Proteina, which addresses these limitations through intrinsic and extrinsic reasoning within a shared chemical and conformational latent space. The latent space encompasses standard and modified amino acids, sugars, DNA, and RNA, with force-field supervision favoring physically plausible atomic reconstructions. Within this space, intrinsic reasoning uses recurrent refinement to adaptively allocate computation, while extrinsic reasoning guides search with arbitrary constraints such as energetic or geometric criteria. Across  in silico protein design benchmarks, RFD4-Proteina achieves higher design success rates at greater generation throughput than all previous methods evaluated, with further gains from conformational flexibility, recurrent refinement, and search. The same model performs equivalently to or better than state-of-the-art specialist methods for side-chain packing, sequence design, conformational sampling, and design refinement. We demonstrate the power and versatility of RFD4-Proteina experimentally by designing specific and cross-reactive binders to therapeutically relevant targets, recognizing phosphorylations, controlling glycosylation, and creating enzymes that catalyze both bond-breaking and bond-forming reactions, including a first proof-of-concept demonstration of a  de novo designed enzyme for active pharmaceutical ingredient synthesis. By unifying diverse chemistry, conformational flexibility, and scalable reasoning in a single physically grounded latent space, RFD4-Proteina expands the frontier of biomolecular design.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.12.766037"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-17",
+      "firstPublicationDate": "2026-11-15",
+      "firstIndexDate": "2026-11-17",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.14.766675",
+  "title": "Parametric and AI-Assisted Design of Right-Handed Four-Helix Coiled Coils",
+  "doi": "10.64898/2026.11.14.766675",
+  "abstract": "Right-handed, antiparallel α-helical coiled coils are rare in nature and remain challenging targets for de novo protein design. Here, we combined parametric backbone generation with deep-learning-based sequence design and structure prediction to systematically explore this underrepresented region of coiled-coil structural space. We compared three ProteinMPNN design strategies: repeat-constrained homotetramer design, unconstrained homotetramer design, and unconstrained heterotetramer design. Removing strict sequence repeat constraints increased the fraction of designs satisfying structural confidence and topology criteria approximately sixfold, from 0.44% to 2.80%, while simultaneous optimization of two distinct peptide sequences yielded a success rate of 3.04%. Selected designs were evaluated for assembly using a split-luciferase complementation assay in mammalian cells, followed by circular dichroism spectroscopy and molecular dynamics simulations. Five of six experimentally characterized designs exhibited predominantly α-helical structures, with apparent melting temperatures ranging from 55.2 to 72.5 °C. The crystal structure of the most stable design, Heteromer-2, determined at 1.92 Å resolution, confirmed the intended right-handed, antiparallel architecture, with a backbone RMSD of only 0.45 Å relative to the computational model. Our findings establish a strategy for designing noncanonical coiled-coil architectures by combining precise parametric control of backbone geometry with flexible, AI-assisted sequence optimization.",
+  "authors": [
+    "Kluge P",
+    "Useini A",
+    "Shabani F",
+    "Kieslich B",
+    "Kazimir A",
+    "Sträter N",
+    "Lamers C",
+    "Gemming S",
+    "Künze G"
+  ],
+  "published_date": "2026-11-18",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.14.766675",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.14.766675.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1372242",
+    "raw_record": {
+      "id": "PPR1372242",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.14.766675",
+      "title": "Parametric and AI-Assisted Design of Right-Handed Four-Helix Coiled Coils",
+      "authorString": "Kluge P, Useini A, Shabani F, Kieslich B, Kazimir A, Sträter N, Lamers C, Gemming S, Künze G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Kluge P",
+            "lastName": "Kluge",
+            "firstName": "Paul",
+            "initials": "P"
+          },
+          {
+            "fullName": "Useini A",
+            "lastName": "Useini",
+            "firstName": "Abibe",
+            "initials": "A"
+          },
+          {
+            "fullName": "Shabani F",
+            "lastName": "Shabani",
+            "firstName": "Faezeh",
+            "initials": "F"
+          },
+          {
+            "fullName": "Kieslich B",
+            "lastName": "Kieslich",
+            "firstName": "Björn",
+            "initials": "B"
+          },
+          {
+            "fullName": "Kazimir A",
+            "lastName": "Kazimir",
+            "firstName": "Aleksandr",
+            "initials": "A"
+          },
+          {
+            "fullName": "Sträter N",
+            "lastName": "Sträter",
+            "firstName": "Norbert",
+            "initials": "N"
+          },
+          {
+            "fullName": "Lamers C",
+            "lastName": "Lamers",
+            "firstName": "Christina",
+            "initials": "C"
+          },
+          {
+            "fullName": "Gemming S",
+            "lastName": "Gemming",
+            "firstName": "Sibylle",
+            "initials": "S"
+          },
+          {
+            "fullName": "Künze G",
+            "lastName": "Künze",
+            "firstName": "Georg",
+            "initials": "G"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Right-handed, antiparallel α-helical coiled coils are rare in nature and remain challenging targets for de novo protein design. Here, we combined parametric backbone generation with deep-learning-based sequence design and structure prediction to systematically explore this underrepresented region of coiled-coil structural space. We compared three ProteinMPNN design strategies: repeat-constrained homotetramer design, unconstrained homotetramer design, and unconstrained heterotetramer design. Removing strict sequence repeat constraints increased the fraction of designs satisfying structural confidence and topology criteria approximately sixfold, from 0.44% to 2.80%, while simultaneous optimization of two distinct peptide sequences yielded a success rate of 3.04%. Selected designs were evaluated for assembly using a split-luciferase complementation assay in mammalian cells, followed by circular dichroism spectroscopy and molecular dynamics simulations. Five of six experimentally characterized designs exhibited predominantly α-helical structures, with apparent melting temperatures ranging from 55.2 to 72.5 °C. The crystal structure of the most stable design, Heteromer-2, determined at 1.92 Å resolution, confirmed the intended right-handed, antiparallel architecture, with a backbone RMSD of only 0.45 Å relative to the computational model. Our findings establish a strategy for designing noncanonical coiled-coil architectures by combining precise parametric control of backbone geometry with flexible, AI-assisted sequence optimization.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.14.766675"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-20",
+      "firstPublicationDate": "2026-11-18",
+      "firstIndexDate": "2026-11-20",
+      "hasEvaluations": "N"
+    }
+  }
+}

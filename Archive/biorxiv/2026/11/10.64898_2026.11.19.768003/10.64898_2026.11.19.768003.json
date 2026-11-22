@@ -1,0 +1,112 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.19.768003",
+  "title": "SIREN: Predicting RNA-Small Molecule Interaction using Language Models without Requiring Structure",
+  "doi": "10.64898/2026.11.19.768003",
+  "abstract": "RNA-targeted drug discovery is constrained by the scarcity of resolved RNA tertiary structures and the conformational flexibility of RNA, which limit the applicability of structure-based virtual screening. Here, SIREN (Small molecule Interaction with RNA via sEquence-based predictioN) is presented, a sequence-based framework that ranks small molecules for a given RNA target directly from its primary sequence without requiring tertiary structure. SIREN integrates a pretrained RNA language model with molecular language model embeddings and physicochemical descriptors through an interaction network that outputs a target-specific compound-ranking score. On four held-out ROBIN riboswitch targets, SIREN outperforms the structure-based methods RNAmigos2, RNAmigos++, and rDock in both enrichment and overall discrimination, and a cross-target derangement analysis confirms that its rankings depend on RNA identity rather than general ligand propensity alone. On an independent HIV-1 TAR benchmark, SIREN achieves strong discrimination without an experimentally derived RNA conformational ensemble. Prospective screening against IRES-derived RNA hairpins from cMyc and XIAP mRNAs further identifies multiple experimentally validated, micromolar-affinity binders from a diverse chemical library. These results demonstrate that SIREN generalizes to unseen RNA targets, transfers across independent benchmarks, and provides a scalable, structure-free framework for RNA-targeted compound prioritization that complements existing structure-based screening approaches.",
+  "authors": [
+    "Jang W",
+    "Kim Y",
+    "Heo J",
+    "Lee Y",
+    "Shin W"
+  ],
+  "published_date": "2026-11-20",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.768003",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.768003.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1373501",
+    "raw_record": {
+      "id": "PPR1373501",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.19.768003",
+      "title": "SIREN: Predicting RNA-Small Molecule Interaction using Language Models without Requiring Structure",
+      "authorString": "Jang W, Kim Y, Heo J, Lee Y, Shin W.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Jang W",
+            "lastName": "Jang",
+            "firstName": "Wonkyeong",
+            "initials": "W"
+          },
+          {
+            "fullName": "Kim Y",
+            "lastName": "Kim",
+            "firstName": "Yein",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Heo J",
+            "lastName": "Heo",
+            "firstName": "Jinseo",
+            "initials": "J"
+          },
+          {
+            "fullName": "Lee Y",
+            "lastName": "Lee",
+            "firstName": "Yeongju",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Shin W",
+            "lastName": "Shin",
+            "firstName": "Woong-Hee",
+            "initials": "W"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "RNA-targeted drug discovery is constrained by the scarcity of resolved RNA tertiary structures and the conformational flexibility of RNA, which limit the applicability of structure-based virtual screening. Here, SIREN (Small molecule Interaction with RNA via sEquence-based predictioN) is presented, a sequence-based framework that ranks small molecules for a given RNA target directly from its primary sequence without requiring tertiary structure. SIREN integrates a pretrained RNA language model with molecular language model embeddings and physicochemical descriptors through an interaction network that outputs a target-specific compound-ranking score. On four held-out ROBIN riboswitch targets, SIREN outperforms the structure-based methods RNAmigos2, RNAmigos++, and rDock in both enrichment and overall discrimination, and a cross-target derangement analysis confirms that its rankings depend on RNA identity rather than general ligand propensity alone. On an independent HIV-1 TAR benchmark, SIREN achieves strong discrimination without an experimentally derived RNA conformational ensemble. Prospective screening against IRES-derived RNA hairpins from cMyc and XIAP mRNAs further identifies multiple experimentally validated, micromolar-affinity binders from a diverse chemical library. These results demonstrate that SIREN generalizes to unseen RNA targets, transfers across independent benchmarks, and provides a scalable, structure-free framework for RNA-targeted compound prioritization that complements existing structure-based screening approaches.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.19.768003"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-21",
+      "firstPublicationDate": "2026-11-20",
+      "firstIndexDate": "2026-11-21",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "pmid": "43051144",
+    "doi": "10.1016/j.str.2026.10.012",
+    "title": "DAQplugin: Interactive deep learning-based validation of Cryo-EM protein models in ChimeraX."
+  },
+  "content": {
+    "abstract": "Although protein structures are increasingly determined by cryogenic electron microscopy (cryo-EM), structure modeling frequently suffers from residue misassignments and sequence register shifts, particularly in regions with ambiguous density. Here, we present DAQplugin, a ChimeraX plugin for real-time evaluation of protein models against cryo-EM density maps using the deep-learning-based residue-wise model quality (DAQ) score. Unlike existing validation tools applied after model construction, DAQplugin enables interactive validation during model building and refinement. DAQ identifies residue assignment errors, including sequence register shifts, as well as local conformational modeling errors. DAQplugin also guides correction of sequence register shifts by suggesting alternative residue placements along the backbone. The plugin is computationally efficient and runs on standard CPUs without requiring GPU hardware, enabling deep-learning-based validation on ordinary laptops during interactive model building, model-map fitting, and refinement. DAQplugin facilitates more accurate interpretation of cryo-EM density maps and improves the reliability assessment of protein structure models.",
+    "keywords": [
+      "ChimeraX",
+      "DAQ score",
+      "cryo electron microscopy",
+      "cryo-EM",
+      "plugin",
+      "protein structure modeling",
+      "software",
+      "structure validation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Terashi, Genki",
+        "Zhu, Han",
+        "Kihara, Daisuke"
+      ],
+      "short_names": [
+        "Terashi G",
+        "Zhu H",
+        "Kihara D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biological Sciences, Purdue University, West Lafayette, IN 47907, USA.",
+        "Department of Computer Science, Purdue University, West Lafayette, IN 47907, USA.",
+        "Department of Biological Sciences, Purdue University, West Lafayette, IN 47907, USA; Department of Computer Science, Purdue University, West Lafayette, IN 47907, USA. Electronic address: dkihara@purdue.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Terashi, Genki",
+        "short_name": "Terashi G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Purdue University, West Lafayette, IN 47907, USA."
+        ]
+      },
+      {
+        "full_name": "Zhu, Han",
+        "short_name": "Zhu H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Purdue University, West Lafayette, IN 47907, USA."
+        ]
+      },
+      {
+        "full_name": "Kihara, Daisuke",
+        "short_name": "Kihara D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biological Sciences, Purdue University, West Lafayette, IN 47907, USA; Department of Computer Science, Purdue University, West Lafayette, IN 47907, USA. Electronic address: dkihara@purdue.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Structure (London, England : 1993)"
+    ],
+    "journal_abbrev": [
+      "Structure"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 23:29",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43051144",
+      "42368008",
+      "35953671",
+      "36601803",
+      "39543043",
+      "39996138",
+      "36303800",
+      "42196370",
+      "42463260",
+      "42463252",
+      "40631196",
+      "41174029",
+      "42584949",
+      "38160703",
+      "35775980",
+      "37774136",
+      "41756897",
+      "39927816",
+      "29132296",
+      "40719420",
+      "37982712",
+      "40036588",
+      "38260535",
+      "41757224",
+      "30917528",
+      "32152330",
+      "32621234",
+      "40654703",
+      "41314215",
+      "39314387",
+      "35152277",
+      "37485023",
+      "20109465",
+      "35831370",
+      "37253357",
+      "42691619",
+      "40152222",
+      "40366028",
+      "36171544",
+      "35132244",
+      "36773336",
+      "40612328",
+      "40645653",
+      "37783885",
+      "30299652",
+      "34084774",
+      "37395405",
+      "42282590",
+      "39477926",
+      "36681181",
+      "37398020",
+      "39394203",
+      "38710720",
+      "33954706",
+      "29788317",
+      "36139128",
+      "32771523",
+      "23674685",
+      "42423100",
+      "39838545",
+      "28949136",
+      "33542514",
+      "21244844",
+      "33863902",
+      "34398978",
+      "37904978",
+      "37314404",
+      "39058381",
+      "31390767",
+      "35849043",
+      "37549063",
+      "41509633",
+      "31872764",
+      "41238963",
+      "36323866",
+      "37434945",
+      "36671518",
+      "35838364",
+      "38517699",
+      "40460619",
+      "29872001",
+      "37497443",
+      "35959463",
+      "33083802",
+      "27436409",
+      "40703102",
+      "41401630",
+      "39576577",
+      "42398788",
+      "27444391",
+      "37585026",
+      "36967040",
+      "30198894",
+      "39255135",
+      "32043355",
+      "33404525",
+      "34944417",
+      "39433880",
+      "34142833",
+      "28636906"
+    ],
+    "review": [
+      "43051144",
+      "39996138",
+      "42463260",
+      "39927816",
+      "41757224",
+      "36773336",
+      "30299652",
+      "36681181",
+      "36323866",
+      "29872001"
+    ],
+    "pmc": [
+      "13784730"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969-2126(26)00330-8",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

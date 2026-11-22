@@ -1,0 +1,212 @@
+{
+  "identity": {
+    "pmid": "43047851",
+    "doi": "10.1177/11779322261501059",
+    "title": "Towards Automated Protein Family Annotation in SCOPe Using Protein Language Models."
+  },
+  "content": {
+    "abstract": "The SCOP and CATH databases are publicly available resources that provide hierarchical annotations describing the structural and evolutionary relationships of protein domains. While considerable effort has been devoted to developing AI-based approaches for large-scale annotation within CATH, comparable developments for SCOPe remain relatively limited. CATHe and its successor CATHe2 have recently demonstrated the effectiveness of protein language model (pLM) embeddings combined with feed-forward neural networks for remote homology detection and superfamily classification in CATH. In this work, we adapt the CATHe2 framework to the SCOPe hierarchy and investigate its ability to perform protein family classification using amino acid sequences alone. Experiments were conducted on the ASTRAL SCOPe 2.08 dataset comprising 15,177 domains filtered at a maximum sequence identity of 40%. The proposed approach achieved F1-scores of 80.6% +/-2.9% and 68.5% +/-2.1% on the Top50 and Top1000 family classification tasks, respectively. When considering all 2,158 families containing at least two domains, an F1-score of 58.0% +/-1.6% was obtained. These results demonstrate that pLM-based embeddings can effectively capture family-level relationships within SCOPe despite the challenging remote homology setting and the limited number of training examples available for many families, providing a promising step toward large-scale automated annotation of SCOPe domains.",
+    "keywords": [
+      "CATHe",
+      "CATHe2",
+      "Protein embeddings",
+      "Protein family classification",
+      "Protein language models (pLMs)",
+      "Remote homology detection",
+      "SCOPe"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Traseira, Manuel",
+        "Abbass, Jad"
+      ],
+      "short_names": [
+        "Traseira M",
+        "Abbass J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3491-8237"
+      ],
+      "affiliations": [
+        "School of Computer Science and Mathematics, Kingston University, London, UK. RINGGOLD: 4264",
+        "School of Computer Science and Mathematics, Kingston University, London, UK. RINGGOLD: 4264"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Traseira, Manuel",
+        "short_name": "Traseira M",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science and Mathematics, Kingston University, London, UK."
+        ]
+      },
+      {
+        "full_name": "Abbass, Jad",
+        "short_name": "Abbass J",
+        "identifiers": [
+          "0000-0002-3491-8237"
+        ],
+        "affiliations": [
+          "School of Computer Science and Mathematics, Kingston University, London, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics and biology insights"
+    ],
+    "journal_abbrev": [
+      "Bioinform Biol Insights"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43047851",
+      "41282431",
+      "36648327",
+      "42475469",
+      "40889305",
+      "24564500",
+      "17379694",
+      "24304899",
+      "19325884",
+      "27914894",
+      "12386002",
+      "42826574",
+      "21704312",
+      "37725369",
+      "18237410",
+      "40728618",
+      "30398663",
+      "36321557",
+      "37964216",
+      "42378434",
+      "38488154",
+      "33001599",
+      "32621218",
+      "41867810",
+      "20158924",
+      "42068288",
+      "42752891",
+      "42398027",
+      "38505995",
+      "38706315",
+      "41633121",
+      "38303473",
+      "41273410",
+      "40938959",
+      "25262355",
+      "36348281",
+      "17570145",
+      "42730944",
+      "15854658",
+      "42525952",
+      "42335477",
+      "36466147",
+      "31847804",
+      "24316367",
+      "15608188",
+      "30500919",
+      "35702380",
+      "10592246",
+      "35134113",
+      "38175775",
+      "37211194",
+      "41162438",
+      "41959221",
+      "23078280",
+      "33237325",
+      "41224841",
+      "39131267",
+      "15647305",
+      "41947423",
+      "29993950",
+      "18342336",
+      "40465845",
+      "21082426",
+      "40662775",
+      "39988825",
+      "26139634",
+      "41023434",
+      "40601261",
+      "41902287",
+      "37205395",
+      "12520050",
+      "42823192",
+      "23437136",
+      "40973623",
+      "41813255",
+      "39921962",
+      "39631489",
+      "26253692",
+      "17488755",
+      "39237735",
+      "42173334",
+      "42248581",
+      "17709341",
+      "38664627",
+      "38895377",
+      "40966546",
+      "36642409",
+      "40601249",
+      "39896621",
+      "43000244",
+      "38254915",
+      "42430199",
+      "39145441",
+      "40067411",
+      "39565206",
+      "11752317",
+      "42177353",
+      "11790833",
+      "19558651",
+      "40628826"
+    ],
+    "review": [
+      "43047851",
+      "36321557",
+      "33001599",
+      "39921962"
+    ],
+    "pmc": [
+      "13775224"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/11779322261501059?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43047851/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

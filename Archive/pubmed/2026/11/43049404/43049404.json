@@ -1,0 +1,319 @@
+{
+  "identity": {
+    "pmid": "43049404",
+    "doi": "10.1021/acs.jafc.6c09480",
+    "title": "Affinity Engineering of a Hyaluronic Acid-Specific Carbohydrate-Binding Module Using a Rule-Constrained Large Language Model Agent."
+  },
+  "content": {
+    "abstract": "Hyaluronic acid (HA) is widely used in food and nutritional supplements, yet reliable quantification in complex matrices remains limited by the lack of cost-effective, high-affinity recognition elements. Carbohydrate-binding modules (CBMs) are stable, recombinantly accessible, and intrinsically selective for polysaccharides. However, their native affinity is often insufficient for sensitive analysis. Here, we developed a rule-constrained large language model (LLM)-based agent for affinity optimization of the HA-binding CBM SrCBM70. The agent converts structural, energetic, and evolutionary information into rule constraints that compress the mutation search space, then refines design through iterative feedback from experimental affinity data. After two rounds of iterative optimization, the double mutant E29W/T112S reached a Kd of 154 +/- 7 nM, a 20.9-fold improvement over WT SrCBM70, and retained HA specificity. Mechanistic analysis suggested that E29W enhanced CH-pi interactions and T112S expanded the protein-HA contact interface. This work provides a nanomolar HA-recognition element for food analysis and establishes an agentic protein engineering strategy with potential extension to CBM affinity engineering.",
+    "keywords": [
+      "affinity engineering",
+      "agentic protein engineering",
+      "carbohydrate-binding module",
+      "food analysis",
+      "hyaluronic acid",
+      "polysaccharide recognition"
+    ],
+    "mesh_terms": [
+      "*Hyaluronic Acid/chemistry/metabolism",
+      "Protein Engineering",
+      "Carbohydrate Binding Modules",
+      "Large Language Models",
+      "Protein Binding",
+      "Kinetics",
+      "*Bacterial Proteins/chemistry/genetics/metabolism",
+      "Binding Sites"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sun, Menghui",
+        "Liu, Kaimeng",
+        "Du, Jiawei",
+        "Lin, Yinhua",
+        "Wang, Xi",
+        "Liu, Chen",
+        "Mei, Xuanwei",
+        "Fan, Chuan",
+        "Chang, Yaoguang",
+        "Xue, Changhu"
+      ],
+      "short_names": [
+        "Sun M",
+        "Liu K",
+        "Du J",
+        "Lin Y",
+        "Wang X",
+        "Liu C",
+        "Mei X",
+        "Fan C",
+        "Chang Y",
+        "Xue C"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8234-7272",
+        "ORCID: 0000-0002-6976-2906"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+        "Shanghai Verydigit Intelligent Technology, 211 Wenjing Road, Shanghai200240, China.",
+        "College of Liberal Arts, Journalism and Communication, Ocean University of China, 238 Songling Road, Laoshan District, Qingdao266100, China.",
+        "Shanghai Verydigit Intelligent Technology, 211 Wenjing Road, Shanghai200240, China.",
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+        "Institute of Medicine and Food Homology & Traditional Chinese Medicine Health, College of Agricultural Engineering and Food Science, Shandong University of Technology, Zibo, Shandong255000, China.",
+        "Shandong Key Laboratory of Biological Preparation and Application Technology for Functional Glycomics, Baolingbao Biology Co., Ltd, Yucheng, Dezhou, Shandong251200, China.",
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+        "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sun, Menghui",
+        "short_name": "Sun M",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Kaimeng",
+        "short_name": "Liu K",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+        ]
+      },
+      {
+        "full_name": "Du, Jiawei",
+        "short_name": "Du J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Yinhua",
+        "short_name": "Lin Y",
+        "identifiers": [],
+        "affiliations": [
+          "Shanghai Verydigit Intelligent Technology, 211 Wenjing Road, Shanghai200240, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xi",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Liberal Arts, Journalism and Communication, Ocean University of China, 238 Songling Road, Laoshan District, Qingdao266100, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Chen",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "Shanghai Verydigit Intelligent Technology, 211 Wenjing Road, Shanghai200240, China."
+        ]
+      },
+      {
+        "full_name": "Mei, Xuanwei",
+        "short_name": "Mei X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China.",
+          "Institute of Medicine and Food Homology & Traditional Chinese Medicine Health, College of Agricultural Engineering and Food Science, Shandong University of Technology, Zibo, Shandong255000, China.",
+          "Shandong Key Laboratory of Biological Preparation and Application Technology for Functional Glycomics, Baolingbao Biology Co., Ltd, Yucheng, Dezhou, Shandong251200, China."
+        ]
+      },
+      {
+        "full_name": "Fan, Chuan",
+        "short_name": "Fan C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+        ]
+      },
+      {
+        "full_name": "Chang, Yaoguang",
+        "short_name": "Chang Y",
+        "identifiers": [
+          "0000-0002-8234-7272"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+        ]
+      },
+      {
+        "full_name": "Xue, Changhu",
+        "short_name": "Xue C",
+        "identifiers": [
+          "0000-0002-6976-2906"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Marine Food Processing & Safety Control, College of Food Science and Engineering, Ocean University of China, 1299 Sansha Road, Qingdao, Shandong266404, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of agricultural and food chemistry"
+    ],
+    "journal_abbrev": [
+      "J Agric Food Chem"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/18 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43049404",
+      "41674225",
+      "39537067",
+      "36395930",
+      "30195003",
+      "29126140",
+      "42980420",
+      "42892030",
+      "25302425",
+      "38677391",
+      "22147693",
+      "19124471",
+      "15501830",
+      "26249702",
+      "22434778",
+      "42905011",
+      "42667714",
+      "33355108",
+      "19908036",
+      "15004011",
+      "16230347",
+      "19788273",
+      "39069041",
+      "34294332",
+      "28827308",
+      "27208171",
+      "40934871",
+      "18507395",
+      "18806261",
+      "15618400",
+      "26588795",
+      "30080990",
+      "41786177",
+      "15192099",
+      "26929175",
+      "35378128",
+      "42475469",
+      "36739021",
+      "38940565",
+      "19422833",
+      "30519283",
+      "37149524",
+      "38805590",
+      "34199200",
+      "36211961",
+      "26558435",
+      "10903951",
+      "41571584",
+      "34817219",
+      "20826814",
+      "41869923",
+      "31467312",
+      "41824966",
+      "11591348",
+      "17850114",
+      "17154353",
+      "39908185",
+      "27536858",
+      "37178990",
+      "16537424",
+      "11327868",
+      "28417364",
+      "26209638",
+      "26801613",
+      "32573768",
+      "15718240",
+      "39103164",
+      "31693302",
+      "9442118",
+      "18752623",
+      "25774984",
+      "10843845",
+      "12928429",
+      "27333274",
+      "27621314",
+      "20739280",
+      "38518929",
+      "29193585",
+      "22339867",
+      "15210353",
+      "26153106",
+      "26223555",
+      "31794092",
+      "10092458",
+      "11884146",
+      "23356867",
+      "38444326",
+      "40215182",
+      "27298375",
+      "25833378",
+      "40523618",
+      "17935619",
+      "25760706",
+      "18775544",
+      "40536253",
+      "40912795",
+      "16204489",
+      "41208766",
+      "24808176",
+      "21803997"
+    ],
+    "review": [
+      "43049404",
+      "38677391",
+      "19908036"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-SERPINA1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-651",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jafcau/article-lookup/doi/10.1021/acs.jafc.6c09480",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

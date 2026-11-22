@@ -1,0 +1,281 @@
+{
+  "identity": {
+    "pmid": "43052270",
+    "doi": "10.1038/s41467-026-79241-x",
+    "title": "Quantum-accurate vibrational and conformational dynamics from small molecules to proteins with machine-learned force fields."
+  },
+  "content": {
+    "abstract": "Biomolecular thermodynamics and spectroscopy depend on relative conformer energies, local curvatures, and collective dipole fluctuations on the potential-energy surface. Conventional molecular mechanics force fields enable large-scale simulations, but their fixed functional forms can misrepresent infrared intensities, mode character, and environment-dependent vibrational response. Here we assess general-purpose machine-learned force fields by using finite-temperature infrared spectra across small molecules, gas-phase peptides, and monomeric, oligomeric, and solvated protein assemblies. To enable this analysis, we introduce QVib, a dataset of 293 molecules and 1366 conformers, together with peptide amide-band benchmarks and p53 oligomerization-domain models, to evaluate vibrational transferability from DFT references to experimental spectra. Across these systems, machine-learned force fields improve over molecular mechanics in reproducing DFT-level forces, vibrational frequencies, densities of states, mode eigenvectors, conformational energetics, and experimental infrared spectra. Among models with explicit long-range electrostatics, SO3LR provides the best accuracy-cost balance of the models tested here. These results show that machine-learned force-field dynamics can recover collective, environment-dependent vibrational landscapes at near-DFT fidelity, enabling spectroscopically validated biomolecular simulations at force-field-like cost.",
+    "keywords": [],
+    "mesh_terms": [
+      "Vibration",
+      "Thermodynamics",
+      "*Proteins/chemistry",
+      "Molecular Dynamics Simulation",
+      "Protein Conformation",
+      "Quantum Mechanics",
+      "Peptides/chemistry",
+      "Spectrophotometry, Infrared",
+      "Quantum Theory"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Suarez-Dou, Sergio",
+        "Gallegos, Miguel",
+        "Han, Kyunghoon",
+        "Brunig, Florian N",
+        "Berryman, Joshua T",
+        "Tkatchenko, Alexandre"
+      ],
+      "short_names": [
+        "Suarez-Dou S",
+        "Gallegos M",
+        "Han K",
+        "Brunig FN",
+        "Berryman JT",
+        "Tkatchenko A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7929-9468",
+        "ORCID: 0000-0001-7472-8158",
+        "ORCID: 0000-0001-7670-300X",
+        "ORCID: 0000-0001-8583-6488",
+        "ORCID: 0000-0002-6959-4607",
+        "ORCID: 0000-0002-1012-4854"
+      ],
+      "affiliations": [
+        "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg.",
+        "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg. alexandre.tkatchenko@uni.lu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Suárez-Dou, Sergio",
+        "short_name": "Suárez-Dou S",
+        "identifiers": [
+          "0000-0002-7929-9468"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Gallegos, Miguel",
+        "short_name": "Gallegos M",
+        "identifiers": [
+          "0000-0001-7472-8158"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Han, Kyunghoon",
+        "short_name": "Han K",
+        "identifiers": [
+          "0000-0001-7670-300X"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Brünig, Florian N",
+        "short_name": "Brünig FN",
+        "identifiers": [
+          "0000-0001-8583-6488"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Berryman, Joshua T",
+        "short_name": "Berryman JT",
+        "identifiers": [
+          "0000-0002-6959-4607"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg."
+        ]
+      },
+      {
+        "full_name": "Tkatchenko, Alexandre",
+        "short_name": "Tkatchenko A",
+        "identifiers": [
+          "0000-0002-1012-4854"
+        ],
+        "affiliations": [
+          "Department of Physics and Materials Science, University of Luxembourg, Luxembourg City, Luxembourg. alexandre.tkatchenko@uni.lu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/19 05:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43052270",
+      "19456096",
+      "43006949",
+      "28068771",
+      "30506159",
+      "42604909",
+      "41160490",
+      "18781711",
+      "15185334",
+      "25098651",
+      "18781720",
+      "17256894",
+      "30506158",
+      "19580300",
+      "39148808",
+      "42013870",
+      "39822899",
+      "11749547",
+      "15638661",
+      "30730746",
+      "27624912",
+      "19814574",
+      "15820864",
+      "23113791",
+      "19012387",
+      "20857992",
+      "26575897",
+      "24328259",
+      "27023758",
+      "42065590",
+      "19754142",
+      "26193890",
+      "18506832",
+      "40397856",
+      "16526746",
+      "22957563",
+      "16872884",
+      "28688107",
+      "22542395",
+      "37431910",
+      "18345673",
+      "17286512",
+      "42083295",
+      "12601796",
+      "24317264",
+      "33604023",
+      "30550274",
+      "11908083",
+      "28098278",
+      "17433767",
+      "25080397",
+      "26575928",
+      "40492673",
+      "24556133",
+      "41927461",
+      "16533616",
+      "20568807",
+      "25459508",
+      "24935826",
+      "19812835",
+      "28448953",
+      "30620582",
+      "40387214",
+      "19435330",
+      "14531054",
+      "41858136",
+      "24620905",
+      "30067028",
+      "29378935",
+      "19326892",
+      "22697538",
+      "19496555",
+      "39949041",
+      "12395421",
+      "22206896",
+      "39506110",
+      "20336243",
+      "15147712",
+      "30096242",
+      "18205486",
+      "23694955",
+      "20575015",
+      "42917463",
+      "42157677",
+      "22488548",
+      "42693555",
+      "23266693",
+      "25195198",
+      "12590563",
+      "22706098",
+      "29314245",
+      "20825228",
+      "41953892",
+      "21138254",
+      "12963442",
+      "23831977",
+      "25233034",
+      "31596287",
+      "42412509",
+      "41644305"
+    ],
+    "review": [
+      "43052270",
+      "30506159",
+      "30506158",
+      "27023758",
+      "30620582"
+    ],
+    "pmc": [
+      "13782516"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79241-x",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TP53-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-951",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

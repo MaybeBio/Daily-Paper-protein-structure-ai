@@ -1,0 +1,34 @@
+{
+  "source": "arxiv",
+  "source_id": "2611.26077v1",
+  "title": "Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation",
+  "doi": "",
+  "abstract": "LLMs are increasingly used as automated evaluators to reduce the cost and time required for human annotation. However, the role of scoring-scheme design in the reliability of LLM-as-a-Judge evaluation remains underexplored. To address this problem, we introduce numerical scoring topology, which characterizes the structural design of a scoring scheme in terms of its scale width, granularity, offset, symmetry, and boundary placement. Building on this definition, we conduct the first systematic study of how numerical scoring topology influences zero-shot LLM-as-a-Judge evaluation across diverse benchmarks and judge models. Our results show that numerical scoring topology systematically affects judge scores, calibration, and robustness, particularly in judgment-intensive evaluations. Shifted and narrow ranges tend to induce some of the largest score deviations across many settings. We further find that stronger and larger judge models generally achieve higher discriminative validity and greater robustness to scoring-topology changes. These findings suggest that numerical scoring topology should be treated as an integral component of LLM-as-a-Judge evaluation and highlight the need for more principled and standardized scoring protocols.",
+  "authors": [
+    "Doyun Kim",
+    "Chanwoo Kim",
+    "Jiwoo Kum",
+    "Minsoo Song",
+    "Chanjun Park"
+  ],
+  "published_date": "2026-11-19T13:17:49Z",
+  "updated_date": "2026-11-19T13:17:49Z",
+  "journal": "",
+  "category": "cs.CL",
+  "landing_url": "https://arxiv.org/abs/2611.26077v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.26077v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.CL"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2611.26077v1",
+    "raw_categories": [
+      "cs.CL"
+    ],
+    "journal_ref": ""
+  }
+}

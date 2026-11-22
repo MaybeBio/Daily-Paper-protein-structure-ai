@@ -1,0 +1,262 @@
+{
+  "identity": {
+    "pmid": "43032223",
+    "doi": "10.1093/bioadv/vbag299",
+    "title": "PRIZM: combining low-N data and zero-shot models to design enhanced protein variants."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Machine learning has repeatedly shown the ability to accelerate protein engineering, but many approaches demand large amounts of robust, high-quality training data as well as substantial computational expertise. While large pre-trained models can function as zero-shot proxies for predicting variant effects, selecting the best model for a given protein property is often non-trivial. RESULTS: Here, we introduce Protein Ranking using Informed Zero-shot Modelling (PRIZM), a two-phase workflow that first uses a high-quality low-N dataset to identify the most suitable pre-trained zero-shot model for a target protein property and then applies that model to rank and prioritize an in silico variant library for experimental testing. Across diverse benchmark datasets spanning multiple protein properties, PRIZM reliably separated low- from high-performing models using datasets of  approximately 20 labelled variants. We further demonstrate PRIZM in enzyme engineering case studies targeting sucrose synthase thermostability and glycosyltransferase activity, where PRIZM-guided selection identified improved variants, including gains of  approximately 3 degrees C in apparent melting temperature and  approximately 20% higher relative activity. PRIZM provides an accessible, data-efficient route to leverage foundation models for protein design while requiring minimal experimental data. AVAILABILITY AND IMPLEMENTATION: PRIZM is publicly available via Zenodo, DOI: 10.5281/zenodo.23035983, and the PRIZM GitHub repository https://github.com/daha-la/PRIZM.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Harding-Larsen, David",
+        "Lax, Brianna M",
+        "Escorial Garcia, Martina",
+        "Mendonca, Catarina",
+        "Mejia-Otalvaro, Felipe",
+        "Welner, Ditte Hededam",
+        "Mazurenko, Stanislav"
+      ],
+      "short_names": [
+        "Harding-Larsen D",
+        "Lax BM",
+        "Escorial Garcia M",
+        "Mendonca C",
+        "Mejia-Otalvaro F",
+        "Welner DH",
+        "Mazurenko S"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3659-4819"
+      ],
+      "affiliations": [
+        "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark.",
+        "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark.",
+        "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark.",
+        "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark.",
+        "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark.",
+        "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark.",
+        "Loschmidt Laboratories, Department of Experimental Biology and RECETOX, Faculty of Science, Masaryk University, Brno 625 00, Czech Republic.",
+        "International Clinical Research Center, St. Anne's University Hospital, Brno 602 00, Czech Republic."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Harding-Larsen, David",
+        "short_name": "Harding-Larsen D",
+        "identifiers": [],
+        "affiliations": [
+          "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark."
+        ]
+      },
+      {
+        "full_name": "Lax, Brianna M",
+        "short_name": "Lax BM",
+        "identifiers": [],
+        "affiliations": [
+          "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark."
+        ]
+      },
+      {
+        "full_name": "Escorial García, Martina",
+        "short_name": "Escorial García M",
+        "identifiers": [],
+        "affiliations": [
+          "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark."
+        ]
+      },
+      {
+        "full_name": "Mendonça, Catarina",
+        "short_name": "Mendonça C",
+        "identifiers": [],
+        "affiliations": [
+          "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark."
+        ]
+      },
+      {
+        "full_name": "Mejia-Otalvaro, Felipe",
+        "short_name": "Mejia-Otalvaro F",
+        "identifiers": [],
+        "affiliations": [
+          "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark."
+        ]
+      },
+      {
+        "full_name": "Welner, Ditte Hededam",
+        "short_name": "Welner DH",
+        "identifiers": [],
+        "affiliations": [
+          "The Novo Nordisk Foundation Biotechnology Research Institute for the Green Transition, Technical University of Denmark, DK-2800 Kongens Lyngby, Denmark."
+        ]
+      },
+      {
+        "full_name": "Mazurenko, Stanislav",
+        "short_name": "Mazurenko S",
+        "identifiers": [
+          "0000-0003-3659-4819"
+        ],
+        "affiliations": [
+          "Loschmidt Laboratories, Department of Experimental Biology and RECETOX, Faculty of Science, Masaryk University, Brno 625 00, Czech Republic.",
+          "International Clinical Research Center, St. Anne's University Hospital, Brno 602 00, Czech Republic."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics advances"
+    ],
+    "journal_abbrev": [
+      "Bioinform Adv"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/15 00:57",
+    "fetched_at": "2026-11-22 09:22:04"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43032223",
+      "42936490",
+      "38048895",
+      "42475469",
+      "42330352",
+      "42172599",
+      "42491247",
+      "41497662",
+      "36321557",
+      "40600900",
+      "43016306",
+      "42952712",
+      "41565015",
+      "38873396",
+      "40991316",
+      "41319624",
+      "40060567",
+      "42751666",
+      "37387133",
+      "40314227",
+      "40233101",
+      "38426310",
+      "41762612",
+      "40825541",
+      "42869909",
+      "41310253",
+      "33036834",
+      "41160492",
+      "41576779",
+      "42057264",
+      "33085409",
+      "39360976",
+      "42422031",
+      "41707467",
+      "36698759",
+      "39772905",
+      "41992491",
+      "42178206",
+      "38587879",
+      "31038685",
+      "39423498",
+      "39869148",
+      "41652996",
+      "42191659",
+      "40180205",
+      "40742755",
+      "42434330",
+      "33074102",
+      "38340729",
+      "40653882",
+      "42329188",
+      "42547887",
+      "41092360",
+      "42008560",
+      "42929772",
+      "40349368",
+      "40829424",
+      "38507682",
+      "42461947",
+      "35735970",
+      "39576695",
+      "42814674",
+      "41883139",
+      "41060255",
+      "41561863",
+      "34415301",
+      "41917282",
+      "33314144",
+      "37549065",
+      "42421200",
+      "41403758",
+      "40397077",
+      "41727101",
+      "41462077",
+      "35758802",
+      "43001940",
+      "39071429",
+      "41890006",
+      "42475522",
+      "42412801",
+      "39565080",
+      "40627556",
+      "39150724",
+      "42406162",
+      "40991335",
+      "42324596",
+      "35758815",
+      "41071611",
+      "42152045",
+      "17386103",
+      "40372465",
+      "42244114",
+      "38309959",
+      "42671311",
+      "38388681",
+      "38106144",
+      "42082549",
+      "40343467",
+      "39413369",
+      "40982522"
+    ],
+    "review": [
+      "43032223",
+      "42491247",
+      "36321557",
+      "38873396",
+      "39150724"
+    ],
+    "pmc": [
+      "13760221"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43032223/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformaticsadvances/article-lookup/doi/10.1093/bioadv/vbag299",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

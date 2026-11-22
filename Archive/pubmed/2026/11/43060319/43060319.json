@@ -1,0 +1,278 @@
+{
+  "identity": {
+    "pmid": "43060319",
+    "doi": "10.64898/2026.10.28.762558",
+    "title": "DEEPNET-LLM: Highly accurate structure prediction of unknown metabolites from mass spectra via their molecular neighborhoods."
+  },
+  "content": {
+    "abstract": "Most molecular features detected by untargeted mass spectrometry-based metabolomics remain unannotated. This so-called \"dark matter\" currently comprises more than 90% and likely holds uncharacterized bioactive chemistry. Structure prediction from fragmentation spectra remains an outstanding challenge, because a spectrum does not uniquely determine a structure and the space of candidate structures is mostly unbounded; correspondingly, existing methods rarely return the correct de novo structure as their top prediction. Here we describe De novo Ego network-Enabled Propagation and Neighborhood Extrapolation of Topology using Large Language Models (DEEPNET-LLM) reasoning approach, which uses Molecular Community Networking (MCN) to restrict the search of a query spectrum to its local neighborhood within the global metabolome, and applies AI reasoning to propagate structural information from neighbors to the query. For a collection of 900 authentic standards (2,249 spectra) that have never been publicly released to exclude possibility of data leakage, DEEPNET-LLM returned the correct structure as its top prediction for 84.7% of spectra. Accuracy was independent of precursor mass across a range over which the number of candidate structures grows by 30 orders of magnitude, and was comparable across ion polarity, adducts and in-source fragmentation. On a random subset of the public MassSpecGym benchmark, DEEPNET-LLM reached 85.9% top-1 accuracy excluding stereochemistry. We showcase the use of DEEPNET-LLM with an example of a discovery of tryptamine amidate of a bile acid in mouse gut, confirmed against a synthetic standard. The DEEPNET-LLM approach is orthogonal to existing in silico methods and can be combined with them. ONE-SENTENCE SUMMARY: Restricting the search to the molecular neighborhoods of the global metabolome enables accurate structure prediction for unknown metabolites from their mass spectra.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Melnik, Alexey V",
+        "Semenov, Alexander",
+        "Roberts, Andrew",
+        "Moradi, Dana",
+        "Coler, Elizabeth A",
+        "Goldstein, Jennifer",
+        "Ojha, Bibhusha",
+        "Swift, Nathan J",
+        "Demirovic, Suada",
+        "Peczuh, Mark",
+        "Horvath, Thomas D",
+        "Engevik, Melinda A",
+        "Boginski, Vladimir",
+        "Aksenov, Alexander A"
+      ],
+      "short_names": [
+        "Melnik AV",
+        "Semenov A",
+        "Roberts A",
+        "Moradi D",
+        "Coler EA",
+        "Goldstein J",
+        "Ojha B",
+        "Swift NJ",
+        "Demirovic S",
+        "Peczuh M",
+        "Horvath TD",
+        "Engevik MA",
+        "Boginski V",
+        "Aksenov AA"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Melnik, Alexey V",
+        "short_name": "Melnik AV",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Semenov, Alexander",
+        "short_name": "Semenov A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Roberts, Andrew",
+        "short_name": "Roberts A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Moradi, Dana",
+        "short_name": "Moradi D",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Coler, Elizabeth A",
+        "short_name": "Coler EA",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Goldstein, Jennifer",
+        "short_name": "Goldstein J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ojha, Bibhusha",
+        "short_name": "Ojha B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Swift, Nathan J",
+        "short_name": "Swift NJ",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Demirovic, Suada",
+        "short_name": "Demirovic S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Peczuh, Mark",
+        "short_name": "Peczuh M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Horvath, Thomas D",
+        "short_name": "Horvath TD",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Engevik, Melinda A",
+        "short_name": "Engevik MA",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Boginski, Vladimir",
+        "short_name": "Boginski V",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Aksenov, Alexander A",
+        "short_name": "Aksenov AA",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43060319",
+      "42608697",
+      "42009661",
+      "34944436",
+      "36156625",
+      "42298320",
+      "26269925",
+      "29342073",
+      "18689839",
+      "37262385",
+      "22612383",
+      "42229419",
+      "28876899",
+      "28499062",
+      "42878765",
+      "28225587",
+      "37493263",
+      "17993219",
+      "31718151",
+      "42395381",
+      "20307295",
+      "28479069",
+      "21678983",
+      "42907998",
+      "42363597",
+      "23912807",
+      "35637304",
+      "39606728",
+      "42282048",
+      "30292308",
+      "34650271",
+      "42133173",
+      "29668671",
+      "40574677",
+      "29139026",
+      "42475469",
+      "42649459",
+      "35050190",
+      "30681830",
+      "40501725",
+      "42990417",
+      "34288660",
+      "30608141",
+      "41450660",
+      "40708037",
+      "41828754",
+      "39903752",
+      "34436864",
+      "30350614",
+      "42012876",
+      "39575121",
+      "36321557",
+      "25887925",
+      "31605112",
+      "31315242",
+      "42451643",
+      "38637034",
+      "42975177",
+      "29411086",
+      "42113637",
+      "41654500",
+      "36871033",
+      "42384603",
+      "39136275",
+      "32896859",
+      "38355930",
+      "26415007",
+      "32997169",
+      "40055306",
+      "28795575",
+      "39397774",
+      "35593869",
+      "28693421",
+      "42924955",
+      "40885726",
+      "40160755",
+      "34711973",
+      "37452839",
+      "35235707",
+      "25157598",
+      "27419259",
+      "32278304",
+      "28221024",
+      "41283193",
+      "40955540",
+      "31953819",
+      "22819051",
+      "28234449",
+      "23272783",
+      "17237061",
+      "41273802",
+      "22489687",
+      "43046437",
+      "42072414",
+      "29380019",
+      "36557313",
+      "37603462",
+      "36333358",
+      "29086039",
+      "38370723"
+    ],
+    "review": [
+      "43060319",
+      "26269925",
+      "41450660",
+      "41828754",
+      "36321557",
+      "42924955"
+    ],
+    "pmc": [
+      "13780521"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

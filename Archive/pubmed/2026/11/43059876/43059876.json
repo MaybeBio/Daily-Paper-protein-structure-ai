@@ -1,0 +1,227 @@
+{
+  "identity": {
+    "pmid": "43059876",
+    "doi": "10.64898/2026.11.12.766036",
+    "title": "Unsupervised Deep Learning for Cryo-EM/ET Particle Classification."
+  },
+  "content": {
+    "abstract": "Cryogenic electron microscopy (cryo-EM) is widely used to determine protein structures from purified samples. With cryogenic electron tomography (cryo-ET), it is possible to image thin sections of cells and directly visualize diverse proteins in their native environment. However, separating the massive mixture of different types of proteins inside cells remains challenging, especially without human intervention. In this work, we present an unsupervised deep learning framework for classifying cryo-EM/ET particle images that jointly optimizes for pose and structure through an autoencoder-based multi-stage pipeline. On single-particle cryo-EM datasets, our framework can capture the continuous variation in particle views and separate images of real particles from contamination. Using in silico mixtures of multiple types of proteins, we demonstrated our method's capability of separating the protein classes without supervision. Finally in a real cryo-ET dataset of algal chloroplast, our deep learning model successfully detected the four main protein complexes of photosynthesis on native thylakoid membranes. Taken together, these results demonstrate that our framework offers a scalable, annotation-free solution for robust structural discovery across diverse cryo-EM and cryo-ET applications.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Uddin, Mostofa Rafid",
+        "Min, Seonghui",
+        "Wu, Qifeng",
+        "Zhan, Xueying",
+        "Chen, Muyuan",
+        "Xu, Min"
+      ],
+      "short_names": [
+        "Uddin MR",
+        "Min S",
+        "Wu Q",
+        "Zhan X",
+        "Chen M",
+        "Xu M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0881-5891"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Uddin, Mostofa Rafid",
+        "short_name": "Uddin MR",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Min, Seonghui",
+        "short_name": "Min S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wu, Qifeng",
+        "short_name": "Wu Q",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhan, Xueying",
+        "short_name": "Zhan X",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Chen, Muyuan",
+        "short_name": "Chen M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xu, Min",
+        "short_name": "Xu M",
+        "identifiers": [
+          "0000-0002-0881-5891"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43059876",
+      "31195977",
+      "33167860",
+      "37176089",
+      "33371884",
+      "41000909",
+      "42248583",
+      "39738945",
+      "41310054",
+      "40390365",
+      "32907544",
+      "36865277",
+      "42463260",
+      "24780590",
+      "40986588",
+      "37349345",
+      "41656209",
+      "41757224",
+      "28732461",
+      "40646021",
+      "37930544",
+      "41756897",
+      "36709787",
+      "35858496",
+      "40686975",
+      "35831370",
+      "33879921",
+      "42878722",
+      "27424268",
+      "31480377",
+      "40894555",
+      "37015394",
+      "33552141",
+      "31584618",
+      "35985012",
+      "42659853",
+      "41282232",
+      "42621759",
+      "36376590",
+      "34592048",
+      "38860738",
+      "28989723",
+      "38459385",
+      "38596739",
+      "38378489",
+      "40068687",
+      "42079087",
+      "42504637",
+      "35134862",
+      "37772199",
+      "37873264",
+      "31726096",
+      "38407301",
+      "37961171",
+      "40631196",
+      "41174029",
+      "40628274",
+      "33954706",
+      "42196370",
+      "36158571",
+      "39710216",
+      "41959693",
+      "35255494",
+      "38496657",
+      "37745569",
+      "38181688",
+      "38510165",
+      "37308646",
+      "30658571",
+      "39044770",
+      "34897387",
+      "35597206",
+      "42517196",
+      "42959064",
+      "39543043",
+      "40165665",
+      "42337080",
+      "36714824",
+      "30299652",
+      "35838357",
+      "34698131",
+      "33744287",
+      "38571546",
+      "32477613",
+      "33676034",
+      "28786986",
+      "39025970",
+      "25449317",
+      "42847083",
+      "36671518",
+      "41547027",
+      "38234823",
+      "38710720",
+      "39576577",
+      "38260535",
+      "42681347",
+      "35901628",
+      "36303800",
+      "37315821",
+      "41727112"
+    ],
+    "review": [
+      "43059876",
+      "39738945",
+      "42463260",
+      "41757224",
+      "37930544",
+      "42659853",
+      "36376590",
+      "34592048",
+      "42504637",
+      "38181688",
+      "37308646",
+      "40165665",
+      "30299652",
+      "33744287",
+      "35901628"
+    ],
+    "pmc": [
+      "13778961"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

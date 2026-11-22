@@ -1,0 +1,235 @@
+{
+  "identity": {
+    "pmid": "43033290",
+    "doi": "10.1007/s11274-026-05392-0",
+    "title": "An AI-designed, recombinantly produced FtsZ-directed peptide with in vitro activity against pan-drug-resistant clinical isolates."
+  },
+  "content": {
+    "abstract": "Antimicrobial resistance is outpacing the antibiotic pipeline, yet antimicrobial peptides (AMPs) - the most-cited alternative class - remain constrained by proteolytic instability, host toxicity, and the cost of solid-phase synthesis. We report an integrated design-to-validation pipeline that addresses these constraints and yields a de novo peptide directed at an intracellular, non-lytic target. Instead of relying on membrane disruption, the design was directed at FtsZ, the essential bacterial cell-division GTPase, at a consensus epitope (residues 60-145) that our alignments show is substantially more conserved across the Gram-positive/Gram-negative divide than FtsZ overall (68.6% versus 50.1% identity between Enterococcus and Klebsiella orthologues) while sharing only approximately 8-24% identity with human tubulin. A sequence-space diffusion model conditioned on the amino-acid composition of experimentally validated AMPs generated ten binders; fusion to 120 cell-penetrating motifs, machine-learning triage, co-folding and replicated molecular dynamics identified a single lead, Combined111. Rather than chemical synthesis, the peptide was produced biologically: the codon-optimised gene was cloned in-house into pHT254 and expressed as an intracellular, C-terminal 8xHis-tagged product in the protease-deficient Bacillus subtilis WB800N host, giving a mean transcript induction of 3.40-fold (SD 2.01, n = 4 biological replicates) and a single band of approximately 11.1 kDa after one-step Ni-NTA purification. Against one pan-drug-resistant clinical isolate of each of seven species, the purified peptide produced larger inhibition zones than a panel of last-resort antibiotics for five of the seven, by a mean of 4.81 mm, although this difference was not statistically significant (95% CI -0.64 to 10.27; t(6) = 2.16, p = 0.074, Cohen's dz = 0.82). Each zone value is a single measurement, so reproducibility was not assessed, and inhibition-zone diameters are not a direct measure of comparative potency. The advantage was consistent in direction but not uniform, the pan-drug-resistant Enterococcus faecalis isolate being the least susceptible. E. faecium FtsZ was the sequence used for the computational design, whereas the Gram-positive organism available for experimental testing was E. faecalis. These findings show that generative design can be coupled to low-cost bacterial expression in one laboratory. FtsZ-directed inhibition is presented here as a hypothesis rather than an established mechanism: target engagement was inferred from alignment, co-folding and molecular dynamics, and no direct binding measurement, FtsZ polymerisation or GTPase assay, or Z-ring localisation experiment was performed. Minimum inhibitory concentrations, resistance selection, haemolysis, mammalian cytotoxicity, and in vivo efficacy all remain to be established.",
+    "keywords": [
+      "de novo protein design",
+      "Antimicrobial peptides",
+      "Antimicrobial resistance",
+      "FtsZ",
+      "Generative deep learning",
+      "Heterologous expression"
+    ],
+    "mesh_terms": [
+      "*Bacterial Proteins/genetics/metabolism/chemistry",
+      "*Cytoskeletal Proteins/genetics/metabolism/chemistry",
+      "Microbial Sensitivity Tests",
+      "*Anti-Bacterial Agents/pharmacology",
+      "Humans",
+      "*Antimicrobial Peptides/pharmacology/genetics/chemistry",
+      "Amino Acid Sequence",
+      "Recombinant Proteins/pharmacology/genetics",
+      "Artificial Intelligence",
+      "Gram-Positive Bacteria/drug effects",
+      "Bacillus subtilis/genetics",
+      "Drug Resistance, Bacterial"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yousif, Yousif I",
+        "Yaseen, Lina Qays",
+        "Suleiman, Ahmed AbdulJabbar"
+      ],
+      "short_names": [
+        "Yousif YI",
+        "Yaseen LQ",
+        "Suleiman AA"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7427-4483"
+      ],
+      "affiliations": [
+        "Ministry of Health, Anbar Directorate, Anbar, Iraq.",
+        "Biology Department, College of Science, Tikrit University, Saladin, Iraq.",
+        "Biotechnology Department, College of Science, University of Anbar, Anbar, Iraq. ahmed.suleiman@uoanbar.edu.iq."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yousif, Yousif I",
+        "short_name": "Yousif YI",
+        "identifiers": [],
+        "affiliations": [
+          "Ministry of Health, Anbar Directorate, Anbar, Iraq."
+        ]
+      },
+      {
+        "full_name": "Yaseen, Lina Qays",
+        "short_name": "Yaseen LQ",
+        "identifiers": [],
+        "affiliations": [
+          "Biology Department, College of Science, Tikrit University, Saladin, Iraq."
+        ]
+      },
+      {
+        "full_name": "Suleiman, Ahmed AbdulJabbar",
+        "short_name": "Suleiman AA",
+        "identifiers": [
+          "0000-0001-7427-4483"
+        ],
+        "affiliations": [
+          "Biotechnology Department, College of Science, University of Anbar, Anbar, Iraq. ahmed.suleiman@uoanbar.edu.iq."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "World journal of microbiology & biotechnology"
+    ],
+    "journal_abbrev": [
+      "World J Microbiol Biotechnol"
+    ],
+    "pub_date": "2026 Nov 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/15 00:57",
+    "fetched_at": "2026-11-22 09:22:04"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43033290",
+      "42734343",
+      "40707007",
+      "28002947",
+      "36321557",
+      "42227973",
+      "17718511",
+      "40183576",
+      "42064251",
+      "42176361",
+      "32605984",
+      "40593394",
+      "41474833",
+      "42999377",
+      "23577149",
+      "33077634",
+      "18284588",
+      "31984664",
+      "37069440",
+      "23841620",
+      "18801997",
+      "30636070",
+      "34477502",
+      "23262214",
+      "39377976",
+      "26258635",
+      "30004427",
+      "42250663",
+      "39389171",
+      "22298780",
+      "23932448",
+      "33907196",
+      "23855511",
+      "26656394",
+      "40936353",
+      "23237472",
+      "24637241",
+      "37851522",
+      "31871036",
+      "42475469",
+      "31932314",
+      "39377597",
+      "42183878",
+      "39637960",
+      "39319609",
+      "34506975",
+      "37295751",
+      "39589395",
+      "42149051",
+      "42871999",
+      "33065440",
+      "42758393",
+      "40049472",
+      "26630542",
+      "41558672",
+      "27872334",
+      "26601800",
+      "23806423",
+      "29566082",
+      "36713210",
+      "32681661",
+      "43021603",
+      "40473134",
+      "39230425",
+      "24824618",
+      "42084406",
+      "40801152",
+      "32648693",
+      "41432371",
+      "31811888",
+      "42349362",
+      "34878337",
+      "36695643",
+      "39293303",
+      "42561563",
+      "19583568",
+      "27411831",
+      "25294259",
+      "41609919",
+      "12952956",
+      "20536175",
+      "42501719",
+      "40540884",
+      "29259134",
+      "30727908",
+      "21969594",
+      "39316254",
+      "17043359",
+      "35763867",
+      "12969278",
+      "41830638",
+      "40043954",
+      "19108792",
+      "23893489",
+      "39735565",
+      "22912848",
+      "28586174",
+      "40184362",
+      "38775995",
+      "27021560"
+    ],
+    "review": [
+      "43033290",
+      "36321557",
+      "42183878",
+      "42871999",
+      "27872334",
+      "32681661"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/antibiotics.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Antibiotics"
+      },
+      {
+        "url": "https://dx.doi.org/10.1007/s11274-026-05392-0",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

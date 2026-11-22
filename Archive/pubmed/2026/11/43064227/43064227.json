@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "pmid": "43064227",
+    "doi": "10.1016/j.biosystems.2026.106010",
+    "title": "A comparative study of quantum-inspired Gaussian Boson Sampling, dynamic programming, and machine learning methods for RNA folding prediction."
+  },
+  "content": {
+    "abstract": "We investigate the feasibility of quantum-inspired methods for the prediction of RNA secondary structure. We further provide a comprehensive comparison and review of three major paradigms for RNA folding prediction, i.e., classical, deep learning-based, and quantum-inspired algorithms. Our results indicate that the quantum-inspired Gaussian boson sampling (GBS) approach achieves competitive structural predictions without any training requirement, exhibiting stable scaling behavior in both matched base pairs and energetic objective value as sequence length increases. While deep learning-based methods generally attain higher absolute pairing accuracy, the GBS-based formulation offers a transparent, interpretable, and data-independent alternative that effectively captures dominant folding patterns. Moreover, its simplicity and modular graph-based representation make it particularly well suited for consensus and ensemble prediction frameworks, where it can complement black-box learning models. These findings demonstrate that quantum-inspired techniques provide a promising and scalable trade-off between simplicity, interpretability, and predictive performance for RNA secondary structure prediction, particularly when used within ensemble or consensus frameworks.",
+    "keywords": [
+      "GBS",
+      "Gaussian Boson Sampling",
+      "Quantum-inspired algorithm",
+      "RNA folding",
+      "RNA secondary structure"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Raghuraman, Sarvesh",
+        "Philip, Noah",
+        "Patwardhan, Aditya",
+        "La Cour, Brian R",
+        "Sodagari, Shabnam"
+      ],
+      "short_names": [
+        "Raghuraman S",
+        "Philip N",
+        "Patwardhan A",
+        "La Cour BR",
+        "Sodagari S"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Applied Research Laboratories, The University of Texas at Austin, Austin, TX, USA. Electronic address: sarvesh.raghuraman@arlut.utexas.edu.",
+        "The University of Texas at Austin, Austin, TX, USA. Electronic address: noahphilip@utexas.edu.",
+        "Applied Research Laboratories, The University of Texas at Austin, Austin, TX, USA. Electronic address: aditya.patwardhan@arlut.utexas.edu.",
+        "Applied Research Laboratories, The University of Texas at Austin, Austin, TX, USA. Electronic address: blacour@arlut.utexas.edu.",
+        "Computer Engineering & Computer Science, California State University, Long Beach, CA, USA. Electronic address: shabnam@csulb.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Raghuraman, Sarvesh",
+        "short_name": "Raghuraman S",
+        "identifiers": [],
+        "affiliations": [
+          "Applied Research Laboratories, The University of Texas at Austin, Austin, TX, USA. Electronic address: sarvesh.raghuraman@arlut.utexas.edu."
+        ]
+      },
+      {
+        "full_name": "Philip, Noah",
+        "short_name": "Philip N",
+        "identifiers": [],
+        "affiliations": [
+          "The University of Texas at Austin, Austin, TX, USA. Electronic address: noahphilip@utexas.edu."
+        ]
+      },
+      {
+        "full_name": "Patwardhan, Aditya",
+        "short_name": "Patwardhan A",
+        "identifiers": [],
+        "affiliations": [
+          "Applied Research Laboratories, The University of Texas at Austin, Austin, TX, USA. Electronic address: aditya.patwardhan@arlut.utexas.edu."
+        ]
+      },
+      {
+        "full_name": "La Cour, Brian R",
+        "short_name": "La Cour BR",
+        "identifiers": [],
+        "affiliations": [
+          "Applied Research Laboratories, The University of Texas at Austin, Austin, TX, USA. Electronic address: blacour@arlut.utexas.edu."
+        ]
+      },
+      {
+        "full_name": "Sodagari, Shabnam",
+        "short_name": "Sodagari S",
+        "identifiers": [],
+        "affiliations": [
+          "Computer Engineering & Computer Science, California State University, Long Beach, CA, USA. Electronic address: shabnam@csulb.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bio Systems"
+    ],
+    "journal_abbrev": [
+      "Biosystems"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 23:38",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43064227",
+      "41310253",
+      "42475469",
+      "35404931",
+      "31191603",
+      "41963527",
+      "22135038",
+      "42286075",
+      "35692094",
+      "41050338",
+      "41427731",
+      "42955676",
+      "36304289",
+      "42705279",
+      "40530692",
+      "43062557",
+      "21507242",
+      "38177757",
+      "22776037",
+      "33384721",
+      "37243651",
+      "40017483",
+      "41577452",
+      "29989089",
+      "31776342",
+      "23617269",
+      "32168584",
+      "34530437",
+      "41311467",
+      "37280185",
+      "42776335",
+      "42955682",
+      "22574904",
+      "42845937",
+      "22035327",
+      "33574226",
+      "40871599",
+      "40400111",
+      "39350066",
+      "31461710",
+      "31829591",
+      "42955675",
+      "39828726",
+      "42955685",
+      "43018840",
+      "38250147",
+      "42380674",
+      "41646131",
+      "32216428",
+      "34418678",
+      "41901583",
+      "41822751",
+      "36705896",
+      "42107420",
+      "42916761",
+      "42955674",
+      "41125605",
+      "39896409",
+      "42784613",
+      "39795988",
+      "40932890",
+      "42798554",
+      "37277767",
+      "37880386",
+      "41419964",
+      "42955681",
+      "39983363",
+      "36659202",
+      "40577645",
+      "42848121",
+      "36977986",
+      "41513406",
+      "35211672",
+      "38326768",
+      "40646042",
+      "42217191",
+      "42955672",
+      "35080972",
+      "30616476",
+      "18586747",
+      "41350345",
+      "40828994",
+      "42362791",
+      "31510672",
+      "35164295",
+      "40225296",
+      "41923428",
+      "41892127",
+      "41516556",
+      "32657379",
+      "40252145",
+      "42989092",
+      "42234843",
+      "42491247",
+      "35109787",
+      "41946801",
+      "16321572",
+      "40981507",
+      "31874602",
+      "41014267"
+    ],
+    "review": [
+      "43064227",
+      "35692094",
+      "41577452",
+      "37280185",
+      "42955682",
+      "39983363",
+      "41513406"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

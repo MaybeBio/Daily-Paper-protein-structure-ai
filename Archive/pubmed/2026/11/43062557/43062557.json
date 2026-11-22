@@ -1,0 +1,210 @@
+{
+  "identity": {
+    "pmid": "43062557",
+    "doi": "10.1007/s10822-026-00979-z",
+    "title": "Augmenting the CATH database: a synthetic protein database for training biophysical-aware inverse folding models."
+  },
+  "content": {
+    "abstract": "The three-dimensional structure of proteins is a fundamental determinant of their functional roles; however, biophysical properties such as stability, flexibility, and solubility are also critical for the experimental applicability of designed proteins. The generation of protein sequences capable of folding into a desired three-dimensional structure is known as the protein inverse folding problem and represents one of the fundamental computational challenges in protein engineering because of the vast search space involved. Current deep learning-based inverse folding models effectively learn structure-sequence relationships; however, these models largely overlook biophysical properties such as solubility and stability. This is primarily because these models are predominantly trained on natural protein datasets, and although natural proteins are highly efficient in cellular processes, they may not necessarily represent suitable candidates for experimental applications. In this study, 21,668 protein sequences from the CATH 4.3 database that passed the quality-filtering criteria were subjected to multi-objective optimization for stability, solubility, and flexibility using the Heuristic Metropolis-Hastings Optimization (HMHO) approach, resulting in the construction of a biophysically enriched synthetic protein dataset. To evaluate the effect of the data-centric approach independently of model architecture, the PiFold architecture was kept unchanged, and the baseline model trained on natural CATH sequences (PiFold) was compared with the model retrained on the optimized training data (PiFoldOPT) using natural CATH test sequences that had not been modified by HMHO. In accordance with the primary objective of the study, an initial set of 200 proteins was selected from the natural CATH test set using proportional stratified sampling that preserved the protein length distribution, with the aim of evaluating the biophysical properties of model-generated sequences on a representative test subset. In paired analyses conducted on 155 common proteins successfully designed by both models, PiFoldOPT designs exhibited markedly lower instability index values and higher predicted solubility than PiFold designs ([Formula: see text] for both comparisons; effect sizes [Formula: see text] and [Formula: see text], respectively). Furthermore, the proportion of designs classified as stable increased from 65% for PiFold to 81% for PiFoldOPT. To evaluate these biophysical gains together with potential changes in inverse folding performance, sequence-level metrics were also compared on the natural test set. PiFoldOPT maintained sequence recovery performance close to that of the baseline model (0.4270 vs. 0.4286), while showing a limited but systematic reduction in prediction confidence (0.3779 vs. 0.3932). ESM-2-based zero-shot sequence scoring, performed to provide an evaluation independent of the biophysical prediction tools used during optimization, further showed that PiFoldOPT designs achieved more favorable protein language model scores for the majority of proteins. Finally, to evaluate whether the biophysical improvements compromised structural integrity, the initial 200-protein test subset selected using proportional stratified sampling that preserved the protein length distribution was used. Within this subset, 161 proteins for which ESMFold structure predictions were successfully obtained for the natural sequence, the PiFold design, and the PiFoldOPT design were included in the paired structural analysis. To minimize method-dependent comparison bias, all sequences across the three groups were evaluated using the same ESMFold structure prediction protocol. Using structures predicted from the natural sequences as references, PiFold and PiFoldOPT designs exhibited mean TM-scores of 0.784 and 0.792, RMSD values of 2.17 and 2.13 A, and pLDDT values of 66.34 and 66.37, respectively. In addition to paired statistical comparisons, equivalence and non-inferiority analyses supported that the biophysical gains achieved with PiFoldOPT were not associated with a meaningful loss of predicted three-dimensional structural integrity. Taken together, these results demonstrate that biophysically guided training data enable the design of more stable and soluble protein sequences without modifying the model architecture. These findings reveal that, in protein inverse folding, not only model architecture but also the biophysical composition of the training data is an important determinant of design behavior, and demonstrate that biophysically enriched datasets represent a complementary data-centric strategy for protein design.",
+    "keywords": [
+      "Functional synthetic protein database",
+      "Graph neural networks",
+      "Heuristic metropolis-hastings optimization"
+    ],
+    "mesh_terms": [
+      "*Protein Folding",
+      "*Databases, Protein",
+      "*Proteins/chemistry",
+      "Solubility",
+      "Protein Conformation",
+      "Models, Molecular",
+      "Protein Stability",
+      "Algorithms",
+      "Protein Engineering",
+      "Amino Acid Sequence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Soyturk Patat, Aysenur",
+        "Nalbantoglu, Ozkan Ufuk",
+        "Uncu, Ali Tevfik"
+      ],
+      "short_names": [
+        "Soyturk Patat A",
+        "Nalbantoglu OU",
+        "Uncu AT"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Artificial Intelligence and Machine Learning, Faculty of Computer and Information Sciences, Kayseri University, Kayseri, Turkey. aysenurpatat@kayseri.edu.tr.",
+        "Department of Computer Engineering, Faculty of Engineering, Dokuz Eylul University, Izmir, Turkey.",
+        "Department of Molecular Biology and Genetics, Necmettin Erbakan University, Konya, Turkey."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Soyturk Patat, Aysenur",
+        "short_name": "Soyturk Patat A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Artificial Intelligence and Machine Learning, Faculty of Computer and Information Sciences, Kayseri University, Kayseri, Turkey. aysenurpatat@kayseri.edu.tr."
+        ]
+      },
+      {
+        "full_name": "Nalbantoglu, Ozkan Ufuk",
+        "short_name": "Nalbantoglu OU",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Engineering, Faculty of Engineering, Dokuz Eylul University, Izmir, Turkey."
+        ]
+      },
+      {
+        "full_name": "Uncu, Ali Tevfik",
+        "short_name": "Uncu AT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology and Genetics, Necmettin Erbakan University, Konya, Turkey."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of computer-aided molecular design"
+    ],
+    "journal_abbrev": [
+      "J Comput Aided Mol Des"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 17:32",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43062557",
+      "36321557",
+      "42475469",
+      "23912807",
+      "41310253",
+      "42218716",
+      "42261813",
+      "39985803",
+      "40448386",
+      "42573394",
+      "41556605",
+      "19003998",
+      "42089695",
+      "38824535",
+      "42814674",
+      "42192491",
+      "40595650",
+      "25436908",
+      "42427317",
+      "42560022",
+      "42818576",
+      "38600663",
+      "42335477",
+      "8229093",
+      "24898915",
+      "42119874",
+      "40251890",
+      "21329699",
+      "40505455",
+      "37131363",
+      "38226524",
+      "41444215",
+      "38940178",
+      "17705837",
+      "42932845",
+      "40465588",
+      "37789284",
+      "24077543",
+      "39150724",
+      "12441379",
+      "42391398",
+      "42521422",
+      "32109854",
+      "40130805",
+      "38505995",
+      "34510309",
+      "41257586",
+      "40662823",
+      "40597628",
+      "41822751",
+      "40314227",
+      "18831774",
+      "19615046",
+      "40483648",
+      "42466941",
+      "17014735",
+      "34904892",
+      "37131375",
+      "42423292",
+      "31847804",
+      "38873396",
+      "26447007",
+      "41505730",
+      "38864690",
+      "19534748",
+      "42247461",
+      "27597167",
+      "25473967",
+      "42944997",
+      "40205854",
+      "33557952",
+      "39038042",
+      "28056090",
+      "24204234",
+      "29783123",
+      "35593869",
+      "16001417",
+      "20186337",
+      "10966779",
+      "31365149",
+      "41614412",
+      "31240912",
+      "41576089",
+      "11790833",
+      "33036834",
+      "35262807",
+      "43035671",
+      "12490450",
+      "42154341",
+      "42065344",
+      "11746708",
+      "10966778",
+      "37165539",
+      "29404850",
+      "24316367",
+      "28710274",
+      "21787302",
+      "42734555",
+      "37883472",
+      "38250147"
+    ],
+    "review": [
+      "43062557",
+      "36321557",
+      "8229093",
+      "40505455",
+      "39150724"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

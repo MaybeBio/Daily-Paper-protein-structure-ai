@@ -1,0 +1,453 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.13.766344",
+  "title": "Know Thy Neighbour: Benchmarking Protein Language Model Embedding-Based Annotation Reveals Anisotropy Substantially Impacts Retrieval",
+  "doi": "10.64898/2026.11.13.766344",
+  "abstract": "Functional annotation using protein language models (‘pLMs’) usually proceeds by transferring the function of a query’s nearest neighbour in a reference database. A major drawback is that embedding-based annotation transfer has no null model, i.e. no accepted way to set a cosine-similarity threshold to control false positives. This contrasts with traditional bioinformatics methods, including sequence- and structure-based alignment tools, which rank hits with E-values derived from explicit null models. Here, we benchmark final-layer, mean-pooled embeddings from twelve models against MMseqs2 and Foldseek for remote-homology retrieval on curated datasets based on Swiss-Prot and SCOPe, fixing per-model thresholds at a 1% false-positive rate and probing the score with a ladder of synthetic decoys. On Swiss-Prot, pLMs without retrieval training recover at most 15% of remote homologs at this operating point, against 85% for MMseqs2, and for the ESM-2 and ESM-C families shuffled decoys have higher cosine similarities to their nearest database hits than real remote homologs do. These two pLM families exhibit extreme anisotropy, using fewer than 15 effective dimensions out of 640–2560, and low effective dimensionality is strongly associated with poor performance across models. Applying ZCA whitening, fit on the reference database, to the embeddings sharply raises threshold-free Top-1 superfamily retrieval, e.g. for ESM-2 650M from 59% to 88% on SCOPe, and generally improves remote homology sensitivity at a fixed false-positive rate. As correcting embedding anisotropy requires only the reference database and is compute cheap, it should be considered and tested for any pLM embedding-based annotation task.",
+  "authors": [
+    "George Bouras",
+    "Robert A. Edwards"
+  ],
+  "published_date": "2026-11-16",
+  "updated_date": "2026-11-16T17:15:19Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766344",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766344.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2026-11-19T00:16:02Z",
+        "timestamp": 1795047362686,
+        "version": "4.10.2"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 52,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                16
+              ]
+            ],
+            "date-time": "2026-11-16T00:00:00Z",
+            "timestamp": 1794787200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  Functional annotation using protein language models (‘pLMs’) usually proceeds by transferring the function of a query’s nearest neighbour in a reference database. A major drawback is that embedding-based annotation transfer has no null model, i.e. no accepted way to set a cosine-similarity threshold to control false positives. This contrasts with traditional bioinformatics methods, including sequence- and structure-based alignment tools, which rank hits with E-values derived from explicit null models. Here, we benchmark final-layer, mean-pooled embeddings from twelve models against MMseqs2 and Foldseek for remote-homology retrieval on curated datasets based on Swiss-Prot and SCOPe, fixing per-model thresholds at a 1% false-positive rate and probing the score with a ladder of synthetic decoys. On Swiss-Prot, pLMs without retrieval training recover at most 15% of remote homologs at this operating point, against 85% for MMseqs2, and for the ESM-2 and ESM-C families shuffled decoys have\n                  <jats:italic>higher</jats:italic>\n                  cosine similarities to their nearest database hits than real remote homologs do. These two pLM families exhibit extreme anisotropy, using fewer than 15 effective dimensions out of 640–2560, and low effective dimensionality is strongly associated with poor performance across models. Applying ZCA whitening, fit on the reference database, to the embeddings sharply raises threshold-free Top-1 superfamily retrieval, e.g. for ESM-2 650M from 59% to 88% on SCOPe, and generally improves remote homology sensitivity at a fixed false-positive rate. As correcting embedding anisotropy requires only the reference database and is compute cheap, it should be considered and tested for any pLM embedding-based annotation task.\n                </jats:p>",
+      "DOI": "10.64898/2026.11.13.766344",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ],
+        "date-time": "2026-11-16T17:15:19Z",
+        "timestamp": 1794849319000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Know Thy Neighbour: Benchmarking Protein Language Model Embedding-Based Annotation Reveals Anisotropy Substantially Impacts Retrieval"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5885-4186",
+          "authenticated-orcid": false,
+          "given": "George",
+          "family": "Bouras",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Medicine, College of Health, Adelaide University, Adelaide, SA 5005"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8383-8949",
+          "authenticated-orcid": false,
+          "given": "Robert A.",
+          "family": "Edwards",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Science and Engineering, Flinders University, Bedford Park, SA 5042"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1990.9999"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/25.17.3389"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.3",
+          "unstructured": "Biswajit Banerjee , Claudia Alvarez-Carreño , and Anton S. Petrov . LEMON-ZEST: Evolution-informed tokenization for efficient protein language modeling, 2026. URL https://arxiv.org/abs/2609.37675."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.4",
+          "unstructured": "Anthony Bell and Terrence Sejnowski. Edges are the ‘independent components’ of natural scenes. In M.C. Mozer , M. Jordan , and T. Petsche s, editors, Advances in Neural Information Processing Systems, volume 9. MIT Press, 1996. URL https://proceedings.neurips.cc/paper_files/paper/1996/file/f9be311e65d81a9ad8150a60844bb94c-Paper.pdf."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/28.1.235"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaf1448"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nmeth.3176"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkh034"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkab1054"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkac1052"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/ismeco/ycae079"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.12",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Andre Cornman , Jacob West-Roberts , Antonio Pedro Camargo , Simon Roux , Martin Beracochea , Milot Mirdita , Sergey Ovchinnikov , and Yunha Hwang . The OMG dataset: An Open MetaGenomic corpus for mixed-modality genomic language modeling. In International Conference on Learning Representations, October 2025. URL https://openreview.net/forum?id=jlzNb1iWs3.",
+          "DOI": "10.1101/2024.08.14.607850"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/advs.77125"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.07.17.665375"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TPAMI.2021.3095381"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.16",
+          "year": "2023",
+          "journal-title": "Ankh: Optimized Protein Language Model Unlocks General-Purpose Modelling"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.17",
+          "unstructured": "ESM Team. ESM Cambrian: Revealing the mysteries of proteins with unsupervised learning. EvolutionaryScale, 2024. URL https://evolutionaryscale.ai/blog/esm-cambrian."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.18653/v1/D19-1006"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.19",
+          "unstructured": "Sheikh Azizul Hakim , Kowshic Roy , and MSaifur Rahman . Isotropy and geometry of pretrained protein LMs, 2025. URL https://arxiv.org/abs/2510.10655."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01917-2"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nargab/lqac043"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nargab/lqae150"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/sciadv.adv5109"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.24",
+          "unstructured": "Roman Joeres , Ilya Senatorov , Anastasia Kolchina , Dietrich Klakow , and Olga V. Kalinina . Task- and dataset-specific information in protein language models, 2026. URL https://arxiv.org/abs/2608.12090."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-021-03819-2"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioadv/vbae119"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btad579"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.87.6.2264"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ade2574"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-020-80786-0"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-46808-5"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.patter.2025.101289"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btae729"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btz265"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/gr.277675.123"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaa913"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioadv/vbab043"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.38",
+          "unstructured": "Jiaqi Mu and Pramod Viswanath . All-but-the-top: Simple and effective postprocessing for word representations. In International Conference on Learning Representations, 2018. URL https://openreview.net/forum?id=HkuGJ3kCb."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioadv/vbaf060"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0969-2126(97)00260-8"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-026-03028-7"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/protein/12.2.85"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1099/mgen.0.000685"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btu153"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmb.2025.168940"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt.3988"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.47",
+          "unstructured": "Jianlin Su , Jiarun Cao , Weijie Liu , and Yangyiwen Ou . Whitening sentence representations for better semantics and faster retrieval, 2021. URL https://arxiv.org/abs/2103.15316."
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btm098"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01773-0"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkad1011"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-025-05674-x"
+        },
+        {
+          "key": "2026111815300932000_2026.11.13.766344v1.52",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2406285121"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.13.766344",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            18
+          ]
+        ],
+        "date-time": "2026-11-18T23:30:20Z",
+        "timestamp": 1795044620000
+      },
+      "score": 47.876205,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.13.766344"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "references-count": 52,
+      "URL": "https://doi.org/10.64898/2026.11.13.766344",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            16
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

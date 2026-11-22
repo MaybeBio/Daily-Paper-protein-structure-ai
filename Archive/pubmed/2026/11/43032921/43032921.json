@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43032921",
+    "doi": "10.1002/pro.70846",
+    "title": "Cerebra: A computationally efficient framework for accurate protein structure prediction."
+  },
+  "content": {
+    "abstract": "Remarkable progress has been made in the field of protein structure prediction. Representative methods like AlphaFold and RoseTTAFold achieve prediction accuracy close to experimental structural determination, but at the cost of heavy computational consumption for model training. In this work, we propose a new framework, Cerebra, for improving the computational efficiency of protein structure prediction. In this network architecture, multiple sets of atomic coordinates are predicted parallelly and their mutual complementarity is leveraged to rapidly improve the quality of predicted structures through a new attention mechanism named path synthesis attention (PSA). Consequently, Cerebra markedly reduces the computational consumption, achieving evident acceleration on both model training and inference, in comparison to OpenFold, the academic version of AlphaFold2. When evaluated on the CAMEO 2025 dataset, the Cerebra model trained on a limited number of GPUs shows comparable performance to the published OpenFold model that has been thoroughly optimized using a plethora of computational resources. Moreover, ablation studies confirm that the PSA mechanism efficiently accelerates the network convergence, suggesting its potential in handling the many-body effects of protein geometries in graph-based models. Finally, the fast inference of Cerebra effectively assists hallucination-based de novo protein backbone design, allowing the production of abundant backbone structures with sufficient designability and novelty.",
+    "keywords": [
+      "attention mechanism",
+      "hallucination-based protein design",
+      "network architecture",
+      "protein structure prediction",
+      "training acceleration"
+    ],
+    "mesh_terms": [
+      "*Proteins/chemistry",
+      "Protein Conformation",
+      "*Computational Biology/methods",
+      "Models, Molecular",
+      "*Software",
+      "Algorithms",
+      "Protein Folding",
+      "Prediction Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hu, Jian",
+        "Wang, Weizhe",
+        "Zhang, Bo",
+        "Cao, Yike",
+        "Gong, Haipeng"
+      ],
+      "short_names": [
+        "Hu J",
+        "Wang W",
+        "Zhang B",
+        "Cao Y",
+        "Gong H"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-8066-3890",
+        "ORCID: 0009-0007-7490-2196",
+        "ORCID: 0009-0004-0873-7493",
+        "ORCID: 0000-0002-5532-1640"
+      ],
+      "affiliations": [
+        "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+        "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+        "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China.",
+        "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+        "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+        "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China.",
+        "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+        "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+        "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China.",
+        "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+        "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+        "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China.",
+        "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+        "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+        "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hu, Jian",
+        "short_name": "Hu J",
+        "identifiers": [],
+        "affiliations": [
+          "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+          "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+          "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Weizhe",
+        "short_name": "Wang W",
+        "identifiers": [
+          "0009-0003-8066-3890"
+        ],
+        "affiliations": [
+          "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+          "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+          "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Bo",
+        "short_name": "Zhang B",
+        "identifiers": [
+          "0009-0007-7490-2196"
+        ],
+        "affiliations": [
+          "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+          "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+          "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Yike",
+        "short_name": "Cao Y",
+        "identifiers": [
+          "0009-0004-0873-7493"
+        ],
+        "affiliations": [
+          "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+          "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+          "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Gong, Haipeng",
+        "short_name": "Gong H",
+        "identifiers": [
+          "0000-0002-5532-1640"
+        ],
+        "affiliations": [
+          "MOE Key Laboratory of Bioinformatics, School of Life Sciences, Tsinghua University, Beijing, China.",
+          "State Key Laboratory of Green Manufacturing, Tsinghua University, Beijing, China.",
+          "Beijing Frontier Research Center for Biological Structure, Tsinghua University, Beijing, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/15 00:57",
+    "fetched_at": "2026-11-22 09:22:04"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43032921",
+      "40134034",
+      "41201924",
+      "42691505",
+      "38744917",
+      "40452318",
+      "42119874",
+      "39191788",
+      "42300078",
+      "40597628",
+      "40622483",
+      "37317619",
+      "39384986",
+      "41614412",
+      "40121710",
+      "31571280",
+      "40527958",
+      "28056090",
+      "38791287",
+      "38226524",
+      "42635198",
+      "42763122",
+      "40973394",
+      "22562230",
+      "40476317",
+      "41047692",
+      "40820259",
+      "36460624",
+      "36736352",
+      "40251890",
+      "34884640",
+      "38824535",
+      "41416920",
+      "42336024",
+      "41652158",
+      "38398585",
+      "39915710",
+      "40067116",
+      "41556605",
+      "31107659",
+      "39848362",
+      "40762404",
+      "41104652",
+      "40823963",
+      "38190097",
+      "26369671",
+      "41170922",
+      "17705837",
+      "42172287",
+      "42048356",
+      "10361096",
+      "40062613",
+      "41047732",
+      "42932845",
+      "39873342",
+      "41839238",
+      "29178137",
+      "41678737",
+      "24564893",
+      "38913733",
+      "38913887",
+      "39223474",
+      "41310253",
+      "28104891",
+      "15609306",
+      "32152330",
+      "42579672",
+      "34265844",
+      "39970826",
+      "21787307",
+      "38917639",
+      "41159381",
+      "42680564",
+      "24898915",
+      "22998498",
+      "39361250",
+      "27911735",
+      "38995544",
+      "34510309",
+      "39313455",
+      "34599769",
+      "27159634",
+      "35842895",
+      "40601249",
+      "33577557",
+      "34074028",
+      "27914058",
+      "41580068",
+      "22069036",
+      "39121059",
+      "29314274",
+      "29136098",
+      "26095680",
+      "40847537",
+      "35034173",
+      "41885376",
+      "34342271",
+      "41088961",
+      "24565020",
+      "40561466"
+    ],
+    "review": [
+      "43032921",
+      "40121710",
+      "42763122",
+      "40973394",
+      "41047692",
+      "41652158",
+      "38398585",
+      "10361096",
+      "41839238",
+      "39970826",
+      "27911735",
+      "39313455",
+      "34074028"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/pro.70846",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-PSAT1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-415",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

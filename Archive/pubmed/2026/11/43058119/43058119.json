@@ -1,0 +1,540 @@
+{
+  "identity": {
+    "pmid": "43058119",
+    "doi": "10.1038/s41467-026-78758-5",
+    "title": "A defence-in-depth strategy for securing AI-driven biological sequence design."
+  },
+  "content": {
+    "abstract": "Generative artificial intelligence can design biological sequences, from proteins to whole genomes, opening opportunities for medicine and biotechnology, but the same capability can be misused. The Wubben Sandpit conference brought together experts in biology, AI, biosecurity, ethics, medicine and policy to ask how the field can capture the benefits while managing the risks. Here we set out a defence-in-depth strategy that builds safeguards into every stage, from the data used to train models, to the models themselves, to the synthesis of physical DNA. We argue that responsible governance is not a brake on progress but a precondition for it.",
+    "keywords": [],
+    "mesh_terms": [
+      "Generative Artificial Intelligence",
+      "DNA/genetics",
+      "*Artificial Intelligence",
+      "Humans"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sprang, Maximilian",
+        "Hassan, Hassan Ahmed",
+        "Ektefaie, Yasha",
+        "Schmieder, Anne",
+        "Wasilenko, Alix",
+        "Hanke, Moritz S",
+        "Martin-Pena, Rosa E",
+        "Harkness, Rachael",
+        "Gotting, Jasper",
+        "Murphy, Alan",
+        "Mayer, Johannes U",
+        "Schafer, Marco",
+        "Friedrich, Andre",
+        "Lenhof, Kerstin",
+        "Rudorf, Sophia",
+        "Gronvall, Gigi",
+        "Kellmann, Jan",
+        "Anders, Simon",
+        "Aysan, Berkan",
+        "Saverschek, Nicole",
+        "Schuldt, Kathrin",
+        "Guell, Marc",
+        "Ladewig, Katharina",
+        "Hattab, Georges"
+      ],
+      "short_names": [
+        "Sprang M",
+        "Hassan HA",
+        "Ektefaie Y",
+        "Schmieder A",
+        "Wasilenko A",
+        "Hanke MS",
+        "Martin-Pena RE",
+        "Harkness R",
+        "Gotting J",
+        "Murphy A",
+        "Mayer JU",
+        "Schafer M",
+        "Friedrich A",
+        "Lenhof K",
+        "Rudorf S",
+        "Gronvall G",
+        "Kellmann J",
+        "Anders S",
+        "Aysan B",
+        "Saverschek N",
+        "Schuldt K",
+        "Guell M",
+        "Ladewig K",
+        "Hattab G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8438-4747",
+        "ORCID: 0000-0002-6492-6932",
+        "ORCID: 0009-0003-9893-8098",
+        "ORCID: 0000-0002-2487-8753",
+        "ORCID: 0000-0003-3854-6415",
+        "ORCID: 0000-0003-1311-0367",
+        "ORCID: 0000-0001-7653-3733",
+        "ORCID: 0000-0003-2514-146X",
+        "ORCID: 0000-0003-4868-1805",
+        "ORCID: 0000-0003-3485-1009",
+        "ORCID: 0000-0003-4000-7912",
+        "ORCID: 0009-0006-7349-4699"
+      ],
+      "affiliations": [
+        "Department of Dermatology, University Medical Centre of the Johannes Gutenberg University Mainz, Mainz, Germany. masprang@uni-mainz.de.",
+        "Institute of Quantitative and Computational Biosciences (IQCB), Johannes Gutenberg University Mainz, Mainz, Germany. masprang@uni-mainz.de.",
+        "Department of Dermatology, University Medical Centre of the Johannes Gutenberg University Mainz, Mainz, Germany.",
+        "DeOxy Tech Ltd, Manchester, UK.",
+        "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA.",
+        "Broad Institute of MIT and Harvard, Cambridge, MA, USA.",
+        "ScaDS.AI Dresden/Leipzig-Center for Scalable Data Analytics and Artificial Intelligence, Dresden/Leipzig, Germany.",
+        "Institute for Drug Discovery, Faculty of Medicine, Leipzig University, Leipzig, Germany.",
+        "Institute of Protestant Theology, Technical University Dresden, Dresden, Germany.",
+        "Institute of Biomedical Ethics and History of Medicine (IBME), University of Zurich, Zurich, Switzerland.",
+        "Center for Health Security, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, MD, USA.",
+        "CAIMed-Lower Saxony Center for Artificial Intelligence and Causal Methods in Medicine, Hannover, Germany.",
+        "CELLS-Centre for Ethics and Law in the Life Sciences, Leibniz University Hannover, Hannover, Germany.",
+        "Baillie-Gifford Pandemic Science Hub, University of Edinburgh, Edinburgh, UK.",
+        "SecureBio, Cambridge, MA, USA.",
+        "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA.",
+        "Department of Dermatology, University Medical Centre of the Johannes Gutenberg University Mainz, Mainz, Germany.",
+        "Institute of Quantitative and Computational Biosciences (IQCB), Johannes Gutenberg University Mainz, Mainz, Germany.",
+        "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute, Berlin, Germany.",
+        "Zentrale Kommission fur Biologische Sicherheit, Bundesministerium fur Verbraucherschutz und Lebensmittel, Berlin, Germany.",
+        "University Medical Center Gottingen, Gottingen, Germany.",
+        "CAIMed-Lower Saxony Center for Artificial Intelligence and Causal Methods in Medicine, Gottingen, Germany.",
+        "Institute for Cell Biology and Biophysics, Leibniz University Hannover, Hannover, Germany.",
+        "Department of Environmental Health and Engineering, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA.",
+        "Zentrale Kommission fur Biologische Sicherheit, Bundesministerium fur Verbraucherschutz und Lebensmittel, Berlin, Germany.",
+        "Center for Synthetic Microbiology (SYNMIKRO), Philipps-Universitat Marburg, Marburg, Germany.",
+        "BioQuant Center, University of Heidelberg, Heidelberg, Germany.",
+        "Stiftung der Deutschen Wirtschaft (sdw) gGmbH, Berlin, Germany.",
+        "Infectious Disease Surveillance and Control Lab, Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg, Germany.",
+        "Department of Experimental and Health Sciences, Universitat Pompeu Fabra, Barcelona, Spain.",
+        "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute, Berlin, Germany.",
+        "Medical University Lausitz-Carl Thiem (MUL-CT), Cottbus, Germany.",
+        "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute, Berlin, Germany.",
+        "Department of Mathematics and Computer Science, Freie Universitat Berlin, Berlin, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sprang, Maximilian",
+        "short_name": "Sprang M",
+        "identifiers": [
+          "0000-0002-8438-4747"
+        ],
+        "affiliations": [
+          "Department of Dermatology, University Medical Centre of the Johannes Gutenberg University Mainz, Mainz, Germany. masprang@uni-mainz.de.",
+          "Institute of Quantitative and Computational Biosciences (IQCB), Johannes Gutenberg University Mainz, Mainz, Germany. masprang@uni-mainz.de."
+        ]
+      },
+      {
+        "full_name": "Hassan, Hassan Ahmed",
+        "short_name": "Hassan HA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Dermatology, University Medical Centre of the Johannes Gutenberg University Mainz, Mainz, Germany.",
+          "DeOxy Tech Ltd, Manchester, UK."
+        ]
+      },
+      {
+        "full_name": "Ektefaie, Yasha",
+        "short_name": "Ektefaie Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA.",
+          "Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Schmieder, Anne",
+        "short_name": "Schmieder A",
+        "identifiers": [],
+        "affiliations": [
+          "ScaDS.AI Dresden/Leipzig-Center for Scalable Data Analytics and Artificial Intelligence, Dresden/Leipzig, Germany.",
+          "Institute for Drug Discovery, Faculty of Medicine, Leipzig University, Leipzig, Germany.",
+          "Institute of Protestant Theology, Technical University Dresden, Dresden, Germany."
+        ]
+      },
+      {
+        "full_name": "Wasilenko, Alix",
+        "short_name": "Wasilenko A",
+        "identifiers": [
+          "0000-0002-6492-6932"
+        ],
+        "affiliations": [
+          "Institute of Biomedical Ethics and History of Medicine (IBME), University of Zurich, Zurich, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Hanke, Moritz S",
+        "short_name": "Hanke MS",
+        "identifiers": [
+          "0009-0003-9893-8098"
+        ],
+        "affiliations": [
+          "Center for Health Security, Bloomberg School of Public Health, Johns Hopkins University, Baltimore, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Martín-Peña, Rosa E",
+        "short_name": "Martín-Peña RE",
+        "identifiers": [],
+        "affiliations": [
+          "CAIMed-Lower Saxony Center for Artificial Intelligence and Causal Methods in Medicine, Hannover, Germany.",
+          "CELLS-Centre for Ethics and Law in the Life Sciences, Leibniz University Hannover, Hannover, Germany."
+        ]
+      },
+      {
+        "full_name": "Harkness, Rachael",
+        "short_name": "Harkness R",
+        "identifiers": [],
+        "affiliations": [
+          "Baillie-Gifford Pandemic Science Hub, University of Edinburgh, Edinburgh, UK."
+        ]
+      },
+      {
+        "full_name": "Götting, Jasper",
+        "short_name": "Götting J",
+        "identifiers": [],
+        "affiliations": [
+          "SecureBio, Cambridge, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Murphy, Alan",
+        "short_name": "Murphy A",
+        "identifiers": [
+          "0000-0002-2487-8753"
+        ],
+        "affiliations": [
+          "Cold Spring Harbor Laboratory, Cold Spring Harbor, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Mayer, Johannes U",
+        "short_name": "Mayer JU",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Dermatology, University Medical Centre of the Johannes Gutenberg University Mainz, Mainz, Germany.",
+          "Institute of Quantitative and Computational Biosciences (IQCB), Johannes Gutenberg University Mainz, Mainz, Germany."
+        ]
+      },
+      {
+        "full_name": "Schäfer, Marco",
+        "short_name": "Schäfer M",
+        "identifiers": [
+          "0000-0003-3854-6415"
+        ],
+        "affiliations": [
+          "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute, Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Friedrich, André",
+        "short_name": "Friedrich A",
+        "identifiers": [],
+        "affiliations": [
+          "Zentrale Kommission für Biologische Sicherheit, Bundesministerium für Verbraucherschutz und Lebensmittel, Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Lenhof, Kerstin",
+        "short_name": "Lenhof K",
+        "identifiers": [
+          "0000-0003-1311-0367"
+        ],
+        "affiliations": [
+          "University Medical Center Göttingen, Göttingen, Germany.",
+          "CAIMed-Lower Saxony Center for Artificial Intelligence and Causal Methods in Medicine, Göttingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Rudorf, Sophia",
+        "short_name": "Rudorf S",
+        "identifiers": [
+          "0000-0001-7653-3733"
+        ],
+        "affiliations": [
+          "Institute for Cell Biology and Biophysics, Leibniz University Hannover, Hannover, Germany."
+        ]
+      },
+      {
+        "full_name": "Gronvall, Gigi",
+        "short_name": "Gronvall G",
+        "identifiers": [
+          "0000-0003-2514-146X"
+        ],
+        "affiliations": [
+          "Department of Environmental Health and Engineering, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Kellmann, Jan",
+        "short_name": "Kellmann J",
+        "identifiers": [],
+        "affiliations": [
+          "Zentrale Kommission für Biologische Sicherheit, Bundesministerium für Verbraucherschutz und Lebensmittel, Berlin, Germany.",
+          "Center for Synthetic Microbiology (SYNMIKRO), Philipps-Universität Marburg, Marburg, Germany."
+        ]
+      },
+      {
+        "full_name": "Anders, Simon",
+        "short_name": "Anders S",
+        "identifiers": [
+          "0000-0003-4868-1805"
+        ],
+        "affiliations": [
+          "BioQuant Center, University of Heidelberg, Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Aysan, Berkan",
+        "short_name": "Aysan B",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Saverschek, Nicole",
+        "short_name": "Saverschek N",
+        "identifiers": [],
+        "affiliations": [
+          "Stiftung der Deutschen Wirtschaft (sdw) gGmbH, Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Schuldt, Kathrin",
+        "short_name": "Schuldt K",
+        "identifiers": [
+          "0000-0003-3485-1009"
+        ],
+        "affiliations": [
+          "Infectious Disease Surveillance and Control Lab, Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg, Germany."
+        ]
+      },
+      {
+        "full_name": "Güell, Marc",
+        "short_name": "Güell M",
+        "identifiers": [
+          "0000-0003-4000-7912"
+        ],
+        "affiliations": [
+          "Department of Experimental and Health Sciences, Universitat Pompeu Fabra, Barcelona, Spain."
+        ]
+      },
+      {
+        "full_name": "Ladewig, Katharina",
+        "short_name": "Ladewig K",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute, Berlin, Germany.",
+          "Medical University Lausitz-Carl Thiem (MUL-CT), Cottbus, Germany."
+        ]
+      },
+      {
+        "full_name": "Hattab, Georges",
+        "short_name": "Hattab G",
+        "identifiers": [
+          "0009-0006-7349-4699"
+        ],
+        "affiliations": [
+          "Centre for Artificial Intelligence in Public Health Research (ZKI-PH), Robert Koch Institute, Berlin, Germany.",
+          "Department of Mathematics and Computer Science, Freie Universität Berlin, Berlin, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 05:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43058119",
+      "41713401",
+      "42180464",
+      "42243854",
+      "41994287",
+      "42221500",
+      "39974189",
+      "42062163",
+      "39689760",
+      "39531100",
+      "38271530",
+      "41761408",
+      "38600621",
+      "42784810",
+      "39303095",
+      "39131179",
+      "42341297",
+      "42603525",
+      "41502075",
+      "41303412",
+      "41202205",
+      "39536966",
+      "42683593",
+      "42655921",
+      "41782364",
+      "40529644",
+      "42993682",
+      "41796330",
+      "38457208",
+      "42178832",
+      "42980879",
+      "41293898",
+      "42582258",
+      "42159493",
+      "42977698",
+      "42526208",
+      "42827901",
+      "40916960",
+      "39343982",
+      "42972332",
+      "42977356",
+      "41661333",
+      "40338934",
+      "42666342",
+      "42353882",
+      "41348127",
+      "39934059",
+      "41955366",
+      "41604597",
+      "42069219",
+      "41664164",
+      "41911537",
+      "41789982",
+      "42958214",
+      "23912807",
+      "42805095",
+      "40812737",
+      "41747768",
+      "42481850",
+      "39629551",
+      "40878571",
+      "42088837",
+      "41515342",
+      "41974113",
+      "43055135",
+      "41512180",
+      "42364829",
+      "42392589",
+      "41658008",
+      "39934984",
+      "41825826",
+      "37801097",
+      "40953442",
+      "41755349",
+      "42846382",
+      "42487578",
+      "41273666",
+      "41546597",
+      "38851934",
+      "39814462",
+      "42400844",
+      "40548090",
+      "39820845",
+      "42444255",
+      "43010037",
+      "40456205",
+      "40977793",
+      "42085672",
+      "41107683",
+      "42855159",
+      "39708405",
+      "40483669",
+      "41668588",
+      "42896100",
+      "42591395",
+      "42592893",
+      "42095951",
+      "42716354",
+      "40829151",
+      "42211230"
+    ],
+    "review": [
+      "43058119",
+      "41713401",
+      "41994287",
+      "39974189",
+      "42062163",
+      "39689760",
+      "39531100",
+      "41761408",
+      "41303412",
+      "39536966",
+      "42683593",
+      "40529644",
+      "42993682",
+      "42178832",
+      "42980879",
+      "41293898",
+      "42582258",
+      "42526208",
+      "40916960",
+      "39343982",
+      "42977356",
+      "41661333",
+      "42353882",
+      "39934059",
+      "41955366",
+      "42069219",
+      "41664164",
+      "41911537",
+      "41789982",
+      "42805095",
+      "42481850",
+      "40878571",
+      "41515342",
+      "41974113",
+      "43055135",
+      "42364829",
+      "37801097",
+      "41755349",
+      "42846382",
+      "42487578",
+      "41273666",
+      "41546597",
+      "38851934",
+      "39814462",
+      "42400844",
+      "42444255",
+      "43010037",
+      "40456205",
+      "41107683",
+      "41668588",
+      "42591395",
+      "42095951",
+      "42716354",
+      "40829151"
+    ],
+    "pmc": [
+      "13785615"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

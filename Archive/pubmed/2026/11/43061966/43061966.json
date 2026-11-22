@@ -1,0 +1,244 @@
+{
+  "identity": {
+    "pmid": "43061966",
+    "doi": "10.1021/acssynbio.6c00466",
+    "title": "AMY-SA-XGBoost: A Machine Learning Model to Predict Amylase Specific Activity."
+  },
+  "content": {
+    "abstract": "Amylase is an important enzyme preparation, and its enzyme activity directly determines its catalytic efficiency in starch hydrolysis. However, current experimental methods for determining amylase specific activity are time-consuming and costly, and experimentally measured specific activity data are sparse and noisy, with limited experimental data currently available. We developed AMY-SA-XGBoost, a machine learning-based approach for predicting amylase specific activity. We systematically constructed a high-quality dataset comprising 178 samples suitable for studying amylase catalytic efficiency by collecting and screening amylase activity data from enzyme databases and literature. The XGBoost-based model exhibited strong predictive performance for amylase activity, with an R2 of 0.9378 and an RMSE of 0.4329. The AMY-SA-XGBoost can capture specific activity changes in mutated enzymes and identify amino acid residues with substantial impact on specific activity. In addition, we screened 14 amylase mutants with the highest predicted increases in specific activity and experimentally validated each mutant. Experimental results confirm that AMY-SA-XGBoost accurately predicts the specific activity of amylase mutants based on their amino acid sequences, successfully identifying variants with higher activity. Among the tested mutants, S359N demonstrated the most significant improvement, achieving a specific activity of 9573 +/- 21.30 U/mg. This work provides both theoretical foundation and practical insights for enhancing the catalytic efficiency of amylase in pharmaceutical and food industry applications.",
+    "keywords": [
+      "amylase mutants",
+      "eXtreme gradient boosting",
+      "enzyme engineering",
+      "machine learning",
+      "specific activity",
+      "structure prediction"
+    ],
+    "mesh_terms": [
+      "*Amylases/metabolism/genetics/chemistry",
+      "Boosting Machine Learning Algorithms",
+      "*Machine Learning",
+      "Predictive Learning Models",
+      "Mutation",
+      "Prediction Algorithms",
+      "Hydrolysis"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yang, Zhonghua",
+        "Qi, Weibo",
+        "Li, Chunxiao",
+        "Jiang, Ao",
+        "Huang, Ying",
+        "Xia, Jiaqi"
+      ],
+      "short_names": [
+        "Yang Z",
+        "Qi W",
+        "Li C",
+        "Jiang A",
+        "Huang Y",
+        "Xia J"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-5764-1585"
+      ],
+      "affiliations": [
+        "School of Basic Medical Sciences, Jiamusi University, Jiamusi154007, China.",
+        "School of Clinical Medical Sciences, Jiamusi University, Jiamusi154007, China.",
+        "School of Basic Medical Sciences, Jiamusi University, Jiamusi154007, China.",
+        "Bio-Fermentation Research Center, Xiamen Yuanzhidao Biotechnology Co., Ltd., EYOSON Group Co., Ltd., Xiamen361028, PR China.",
+        "Bio-Fermentation Research Center, Xiamen Yuanzhidao Biotechnology Co., Ltd., EYOSON Group Co., Ltd., Xiamen361028, PR China.",
+        "School of Basic Medical Sciences, Jiamusi University, Jiamusi154007, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yang, Zhonghua",
+        "short_name": "Yang Z",
+        "identifiers": [
+          "0009-0008-5764-1585"
+        ],
+        "affiliations": [
+          "School of Basic Medical Sciences, Jiamusi University, Jiamusi154007, China."
+        ]
+      },
+      {
+        "full_name": "Qi, Weibo",
+        "short_name": "Qi W",
+        "identifiers": [],
+        "affiliations": [
+          "School of Clinical Medical Sciences, Jiamusi University, Jiamusi154007, China."
+        ]
+      },
+      {
+        "full_name": "Li, Chunxiao",
+        "short_name": "Li C",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical Sciences, Jiamusi University, Jiamusi154007, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Ao",
+        "short_name": "Jiang A",
+        "identifiers": [],
+        "affiliations": [
+          "Bio-Fermentation Research Center, Xiamen Yuanzhidao Biotechnology Co., Ltd., EYOSON Group Co., Ltd., Xiamen361028, PR China."
+        ]
+      },
+      {
+        "full_name": "Huang, Ying",
+        "short_name": "Huang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Bio-Fermentation Research Center, Xiamen Yuanzhidao Biotechnology Co., Ltd., EYOSON Group Co., Ltd., Xiamen361028, PR China."
+        ]
+      },
+      {
+        "full_name": "Xia, Jiaqi",
+        "short_name": "Xia J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical Sciences, Jiamusi University, Jiamusi154007, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS synthetic biology"
+    ],
+    "journal_abbrev": [
+      "ACS Synth Biol"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43061966",
+      "41969262",
+      "41814305",
+      "41789888",
+      "41957161",
+      "41287088",
+      "40133201",
+      "42218408",
+      "42412950",
+      "42324504",
+      "42270687",
+      "41275094",
+      "41772529",
+      "41784346",
+      "42868277",
+      "41564299",
+      "42174524",
+      "41529257",
+      "42475469",
+      "42736119",
+      "41803390",
+      "42897497",
+      "38892439",
+      "42337199",
+      "38943093",
+      "43008270",
+      "41606056",
+      "42712383",
+      "42027941",
+      "41873422",
+      "42481813",
+      "42166718",
+      "41840159",
+      "43004321",
+      "41456007",
+      "28455329",
+      "42512850",
+      "41039229",
+      "41934166",
+      "41609142",
+      "42092096",
+      "41275263",
+      "42710250",
+      "42021134",
+      "41650107",
+      "41661492",
+      "40729554",
+      "42517130",
+      "42959051",
+      "41645159",
+      "42709700",
+      "42735002",
+      "42397047",
+      "41162939",
+      "41904480",
+      "42288527",
+      "42091773",
+      "41670376",
+      "42989277",
+      "43023774",
+      "41521549",
+      "42133599",
+      "42088232",
+      "43045522",
+      "41794467",
+      "42129764",
+      "42246004",
+      "41580311",
+      "42031953",
+      "42184786",
+      "42197817",
+      "42361218",
+      "41690091",
+      "32282466",
+      "42171796",
+      "39917850",
+      "42215604",
+      "42919235",
+      "41687013",
+      "41539622",
+      "38048895",
+      "41544089",
+      "42815965",
+      "42108403",
+      "41422255",
+      "42218459",
+      "42340103",
+      "41826977",
+      "41027349",
+      "41742101",
+      "42321368",
+      "41496073",
+      "42664220",
+      "42947170",
+      "40665285",
+      "41845380",
+      "42538618",
+      "42458903",
+      "41999198",
+      "41617871"
+    ],
+    "review": [
+      "43061966",
+      "42171796"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

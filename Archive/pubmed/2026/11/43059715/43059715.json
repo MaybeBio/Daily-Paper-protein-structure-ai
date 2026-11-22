@@ -1,0 +1,263 @@
+{
+  "identity": {
+    "pmid": "43059715",
+    "doi": "10.64898/2026.11.01.763444",
+    "title": "Learning inhibitor interactions from protein deep mutational scanning data and deep learning models."
+  },
+  "content": {
+    "abstract": "Recent advances in protein language models, geometric deep learning, and structure prediction frameworks have the potential to accelerate computational drug discovery. However, it remains unclear how well these methods generalize beyond their training sets. Mutation-dependent drug responses present a challenge to these methods because there are often large effects from relatively small perturbations. Here, we systematically benchmark diverse mutational effect and drug-target affinity prediction models using deep mutational scanning datasets spanning 11 inhibitor conditions for the MET kinase domain. Across both mutational effect prediction and drug-target affinity tasks, current AI models produce largely ligand-invariant predictions despite experimentally distinct inhibitor-dependent fitness landscapes. Ligand-aware geometric models, including LigandMPNN and LASErMPNN, partially recover experimentally validated resistance-associated hotspots, highlighting the importance of explicitly modeling protein-ligand interactions and local structural flexibility. In contrast, deep learning affinity prediction models underestimate mutation-induced changes in binding affinity. This deficiency likely reflects mutation-invariant structural priors derived from co-folded structure prediction frameworks and the absence of mutation-conditioned supervision in current affinity datasets. Finally, we further extended our analysis to several kinase-inhibitor deep mutational scanning datasets and confirm the overall trends. Our findings suggest that a primary limitation in improving performance on this task lies in the scarcity of mutation-conditioned protein-ligand training data rather than model architecture alone.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zou, Ziyue",
+        "Hazelwood, Isaiah",
+        "Estevam, Gabriella",
+        "Rao, Jingyou",
+        "Chrispens, Karson",
+        "Howard, Matthew K",
+        "Coyote-Maestas, Willow",
+        "Fraser, James S"
+      ],
+      "short_names": [
+        "Zou Z",
+        "Hazelwood I",
+        "Estevam G",
+        "Rao J",
+        "Chrispens K",
+        "Howard MK",
+        "Coyote-Maestas W",
+        "Fraser JS"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-5516-6099",
+        "ORCID: 0000-0003-4199-9765",
+        "ORCID: 0000-0002-9142-7805",
+        "ORCID: 0000-0002-4331-8786",
+        "ORCID: 0000-0002-2115-3132",
+        "ORCID: 0000-0002-2128-2065",
+        "ORCID: 0000-0001-9614-5340",
+        "ORCID: 0000-0002-5080-2859"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Zou, Ziyue",
+        "short_name": "Zou Z",
+        "identifiers": [
+          "0009-0004-5516-6099"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hazelwood, Isaiah",
+        "short_name": "Hazelwood I",
+        "identifiers": [
+          "0000-0003-4199-9765"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Estevam, Gabriella",
+        "short_name": "Estevam G",
+        "identifiers": [
+          "0000-0002-9142-7805"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Rao, Jingyou",
+        "short_name": "Rao J",
+        "identifiers": [
+          "0000-0002-4331-8786"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Chrispens, Karson",
+        "short_name": "Chrispens K",
+        "identifiers": [
+          "0000-0002-2115-3132"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Howard, Matthew K",
+        "short_name": "Howard MK",
+        "identifiers": [
+          "0000-0002-2128-2065"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Coyote-Maestas, Willow",
+        "short_name": "Coyote-Maestas W",
+        "identifiers": [
+          "0000-0001-9614-5340"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Fraser, James S",
+        "short_name": "Fraser JS",
+        "identifiers": [
+          "0000-0002-5080-2859"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 12",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/20 11:30",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43059715",
+      "42475469",
+      "39999605",
+      "39478454",
+      "42572360",
+      "42046069",
+      "39115336",
+      "34293212",
+      "43009998",
+      "42163392",
+      "41958999",
+      "43010092",
+      "42239143",
+      "40195868",
+      "41636346",
+      "41596767",
+      "42015301",
+      "36071406",
+      "40845562",
+      "39424851",
+      "42471645",
+      "41413775",
+      "41174305",
+      "41171689",
+      "36747300",
+      "41071611",
+      "42450193",
+      "40428123",
+      "36430386",
+      "35416807",
+      "41429653",
+      "41750280",
+      "39497201",
+      "38014181",
+      "39905954",
+      "33067636",
+      "41542461",
+      "34749664",
+      "41138893",
+      "39318214",
+      "38501649",
+      "42892932",
+      "41729820",
+      "43053223",
+      "41217078",
+      "41143208",
+      "41910880",
+      "36187180",
+      "42412784",
+      "42021142",
+      "32153730",
+      "36103795",
+      "42468752",
+      "42713223",
+      "38084920",
+      "39881398",
+      "41317487",
+      "41578956",
+      "42767002",
+      "38312732",
+      "42978922",
+      "39455825",
+      "42286075",
+      "34290496",
+      "40119464",
+      "41385420",
+      "38446737",
+      "41601476",
+      "42057604",
+      "41709935",
+      "42653201",
+      "40073710",
+      "42391908",
+      "35471889",
+      "42458575",
+      "40748800",
+      "37096593",
+      "33858485",
+      "42906065",
+      "38213884",
+      "34849569",
+      "38956442",
+      "42906032",
+      "42734525",
+      "31380152",
+      "40811092",
+      "37695922",
+      "39173285",
+      "42779672",
+      "42246481",
+      "41053181",
+      "41540516",
+      "41487137",
+      "38930976",
+      "41992362",
+      "41970654",
+      "40842437",
+      "42479529",
+      "39844277",
+      "40143108"
+    ],
+    "review": [
+      "43059715",
+      "39999605",
+      "42572360",
+      "41171689",
+      "39318214",
+      "41729820",
+      "41910880",
+      "42468752",
+      "41317487",
+      "42978922",
+      "38446737",
+      "41601476",
+      "41709935",
+      "38213884"
+    ],
+    "pmc": [
+      "13778851"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

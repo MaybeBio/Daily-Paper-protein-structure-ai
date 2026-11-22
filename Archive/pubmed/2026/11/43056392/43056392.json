@@ -1,0 +1,205 @@
+{
+  "identity": {
+    "pmid": "43056392",
+    "doi": "10.1371/journal.pcbi.1014981",
+    "title": "AlphaInterp: Revealing how AlphaFold 3 processes structure, confidence, and evolutionary information."
+  },
+  "content": {
+    "abstract": "How does evolutionary information become structural knowledge? AlphaFold 3 predicts protein structures and biomolecular assemblies with remarkable accuracy, yet how it transforms comparative sequence information into three-dimensional structure remains poorly understood. Here, we use mechanistic interpretability to follow this transformation through AlphaFold 3 and identify a computational principle underlying its structural inference. By extracting single- and pair-representations across the model's forward pass and combining representational-geometry analysis, linear probing, activation patching, and perturbation of the multiple-sequence alignment (MSA) and its phylogenetic diversity, we show that AlphaFold 3 does not simply infer structure from raw sequence nor from MSA depth. Instead, a small number of sufficiently divergent homologues provides enough comparative information to largely recover the structure predicted using the full MSA. The pairformer transforms this evolutionary signal into a compact latent space in which residue-pair distances, contacts, fold similarity, and structural confidence become progressively decodable. Removing the MSA disrupts these latent geometries. Replacing it with evolutionarily similar homologues provides substantially less information, while evolutionarily unrelated sequences fail to rescue prediction despite preserving the formal alignment input. In contrast, phylogenetically diverse MSA subsampling largely restores both prediction accuracy and representational coherence. These results suggest that AlphaFold 3 has learned to infer structure by constraining its geometric priors and structural hypotheses by the sequence variation of the MSA. This framework helps explain both the model's remarkable predictive power and its characteristic failure modes, with direct implications for protein design, conformational diversity, out-of-distribution generalization, and the interpretation of model confidence.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Feldman, Jonathan",
+        "Skolnick, Jeffrey"
+      ],
+      "short_names": [
+        "Feldman J",
+        "Skolnick J"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4130-6447",
+        "ORCID: 0000-0002-1877-4958"
+      ],
+      "affiliations": [
+        "College of Computing, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+        "Center for the Study of Systems Biology, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+        "School of Biological Sciences, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+        "Center for the Study of Systems Biology, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+        "School of Biological Sciences, Georgia Institute of Technology, Atlanta, Georgia, United States of America."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Feldman, Jonathan",
+        "short_name": "Feldman J",
+        "identifiers": [
+          "0000-0003-4130-6447"
+        ],
+        "affiliations": [
+          "College of Computing, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+          "Center for the Study of Systems Biology, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+          "School of Biological Sciences, Georgia Institute of Technology, Atlanta, Georgia, United States of America."
+        ]
+      },
+      {
+        "full_name": "Skolnick, Jeffrey",
+        "short_name": "Skolnick J",
+        "identifiers": [
+          "0000-0002-1877-4958"
+        ],
+        "affiliations": [
+          "Center for the Study of Systems Biology, Georgia Institute of Technology, Atlanta, Georgia, United States of America.",
+          "School of Biological Sciences, Georgia Institute of Technology, Atlanta, Georgia, United States of America."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/19 17:33",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43056392",
+      "42079181",
+      "42926731",
+      "42475469",
+      "37321965",
+      "35296230",
+      "42480528",
+      "42906387",
+      "37328552",
+      "39091736",
+      "22163331",
+      "36752285",
+      "31918654",
+      "41257887",
+      "42581579",
+      "22168237",
+      "24170408",
+      "40222265",
+      "42310357",
+      "41055214",
+      "41606170",
+      "32372711",
+      "42734519",
+      "40815964",
+      "37732281",
+      "15281130",
+      "42465297",
+      "10966778",
+      "40092441",
+      "8355272",
+      "40661500",
+      "40585263",
+      "40961942",
+      "38986287",
+      "35593869",
+      "42335477",
+      "28093407",
+      "41509248",
+      "24170409",
+      "41756916",
+      "30298398",
+      "42282134",
+      "43000243",
+      "20334658",
+      "41954434",
+      "37578163",
+      "43032903",
+      "41249430",
+      "33757283",
+      "17014735",
+      "38791287",
+      "42376644",
+      "42304027",
+      "42764831",
+      "41104652",
+      "26992851",
+      "41446059",
+      "16345074",
+      "41950502",
+      "41750280",
+      "34849579",
+      "38545599",
+      "26139831",
+      "35875419",
+      "23912807",
+      "32234211",
+      "27028541",
+      "42763122",
+      "42653488",
+      "36192636",
+      "36321557",
+      "18803867",
+      "20003388",
+      "41325379",
+      "19224393",
+      "41253151",
+      "29953938",
+      "43052745",
+      "43000244",
+      "25618863",
+      "42119874",
+      "41273251",
+      "42027778",
+      "38798650",
+      "43055963",
+      "41666568",
+      "41678488",
+      "38913900",
+      "36539305",
+      "42723829",
+      "38005184",
+      "16269154",
+      "40662823",
+      "18452616",
+      "27377322",
+      "38599417",
+      "40496892",
+      "35272347",
+      "35134816",
+      "35974061"
+    ],
+    "review": [
+      "43056392",
+      "42906387",
+      "38986287",
+      "42763122",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014981",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "identity": {
+    "pmid": "43033664",
+    "doi": "10.1016/j.media.2026.104384",
+    "title": "Tuda: Tucker-parameterized unified dual-stream asymmetric architecture for label-free 3D subcellular structure prediction."
+  },
+  "content": {
+    "abstract": "Label-free prediction of three-dimensional subcellular fluorescence from transmitted-light microscopy enables scalable and less invasive live-cell analysis. However, building a unified subcellular structure prediction (SSP) model remains difficult: each training volume is only partially labeled, target organelles exhibit highly heterogeneous morphologies, and many structures require long-range topological coherence beyond local appearance. We propose TUDA, a unified dual-stream framework in which all components are conditioned on a shared learnable task embedding, enabling organelle-specific specialization throughout the network. The local stream uses a Tucker decomposition-based hypernetwork to synthesize organelle-specific convolutional kernels from the task embedding, achieving compact yet diverse feature extraction within a single shared model. Complementing this, the global stream introduces Flash-TAS (Flash Transformer with Topology-Aware Shift), a Transformer branch that captures long-range structural dependencies while preserving voxel-level spatial correspondence. A Fusion Bridge adaptively integrates both streams for voxel-wise fluorescence regression. On a public benchmark covering 12 subcellular structures, TUDA achieves state-of-the-art SSP performance, improving relative R(2) over RepMode by 3.9% while using 75% fewer parameters, with notable gains on topologically complex targets such as actin filaments and tight junctions.",
+    "keywords": [
+      "Dual-stream architecture",
+      "Subcellular structure prediction",
+      "Tucker decomposition"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Xu, Huangxin",
+        "Liu, Qizhe",
+        "Hou, Jue",
+        "Ding, Yi",
+        "Lei, Long",
+        "Hu, Ying",
+        "Wang, Zenan"
+      ],
+      "short_names": [
+        "Xu H",
+        "Liu Q",
+        "Hou J",
+        "Ding Y",
+        "Lei L",
+        "Hu Y",
+        "Wang Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, Guangdong, China; Shenzhen University of Advanced Technology, Shenzhen, Guangdong, China; Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: 2410833005@mails.szu.edu.cn.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: liuqizhe24@mails.ucas.ac.cn.",
+        "Southern University of Science and Technology, Shenzhen, Guangdong, China. Electronic address: 12433301@mail.sustech.edu.cn.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China; State Key Laboratory of Crystal Materials, Shandong University, Jinan, Shandong, China. Electronic address: yi.ding3@siat.ac.cn.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: long.lei@siat.ac.cn.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: ying.hu@siat.ac.cn.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: zn.wang1@siat.ac.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Xu, Huangxin",
+        "short_name": "Xu H",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computer Science and Software Engineering, Shenzhen University, Shenzhen, Guangdong, China; Shenzhen University of Advanced Technology, Shenzhen, Guangdong, China; Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: 2410833005@mails.szu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Liu, Qizhe",
+        "short_name": "Liu Q",
+        "identifiers": [],
+        "affiliations": [
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: liuqizhe24@mails.ucas.ac.cn."
+        ]
+      },
+      {
+        "full_name": "Hou, Jue",
+        "short_name": "Hou J",
+        "identifiers": [],
+        "affiliations": [
+          "Southern University of Science and Technology, Shenzhen, Guangdong, China. Electronic address: 12433301@mail.sustech.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Ding, Yi",
+        "short_name": "Ding Y",
+        "identifiers": [],
+        "affiliations": [
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China; State Key Laboratory of Crystal Materials, Shandong University, Jinan, Shandong, China. Electronic address: yi.ding3@siat.ac.cn."
+        ]
+      },
+      {
+        "full_name": "Lei, Long",
+        "short_name": "Lei L",
+        "identifiers": [],
+        "affiliations": [
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: long.lei@siat.ac.cn."
+        ]
+      },
+      {
+        "full_name": "Hu, Ying",
+        "short_name": "Hu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: ying.hu@siat.ac.cn."
+        ]
+      },
+      {
+        "full_name": "Wang, Zenan",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China. Electronic address: zn.wang1@siat.ac.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Medical image analysis"
+    ],
+    "journal_abbrev": [
+      "Med Image Anal"
+    ],
+    "pub_date": "2026 Nov 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/15 00:57",
+    "fetched_at": "2026-11-22 09:22:04"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43033664",
+      "42475469",
+      "42115651",
+      "42862867",
+      "36386823",
+      "41308087",
+      "42956504",
+      "41034439",
+      "42185919",
+      "38475109",
+      "42970060",
+      "42949277",
+      "38203136",
+      "42916601",
+      "40808010",
+      "42883205",
+      "42451471",
+      "40727355",
+      "42076548",
+      "42765504",
+      "40032937",
+      "41813686",
+      "42057902",
+      "35867366",
+      "40681570",
+      "42945587",
+      "40259039",
+      "40423013",
+      "36892155",
+      "41540516",
+      "33326386",
+      "42658893",
+      "41576554",
+      "42566374",
+      "41140694",
+      "42477206",
+      "41816083",
+      "40968933",
+      "37631634",
+      "42628175",
+      "41564068",
+      "39929951",
+      "42870860",
+      "41755271",
+      "42999060",
+      "41762798",
+      "42341831",
+      "41675960",
+      "38765869",
+      "43029869",
+      "40095833",
+      "42455878",
+      "41729823",
+      "35349836",
+      "42140144",
+      "41679913",
+      "39773093",
+      "42030191",
+      "41883492",
+      "42006873",
+      "42740021",
+      "42673935",
+      "41115091",
+      "41436386",
+      "39489606",
+      "42451241",
+      "40285304",
+      "36788560",
+      "41903440",
+      "41981038",
+      "41359747",
+      "41422356",
+      "42718854",
+      "42243656",
+      "42224789",
+      "42286060",
+      "42133173",
+      "42791843",
+      "42972189",
+      "42590482",
+      "40101555",
+      "41380177",
+      "40129091",
+      "42523658",
+      "42666253",
+      "42847780",
+      "42925679",
+      "41772146",
+      "41399733",
+      "42114557",
+      "40956705",
+      "42060647",
+      "42832358",
+      "42989370",
+      "42603925",
+      "41139312",
+      "42320192",
+      "42930123",
+      "41745423",
+      "39991463"
+    ],
+    "review": [
+      "43033664"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1361-8415(26)00453-6",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

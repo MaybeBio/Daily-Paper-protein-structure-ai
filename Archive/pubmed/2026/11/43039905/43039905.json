@@ -1,0 +1,345 @@
+{
+  "identity": {
+    "pmid": "43039905",
+    "doi": "10.1038/s41467-026-78764-7",
+    "title": "Rapid assessment of chemical complementarity of ligands for protein design."
+  },
+  "content": {
+    "abstract": "Driven by deep-learning methods, computational protein design can now rapidly generate de novo structures, opening new frontiers for creating proteins that bind small molecules tightly and specifically, although achieving predictable and tunable binding remains challenging. Here we address this with a rapid physics-based computational method to generate isosteric and chemically complementary binding pockets for small-molecule targets in de novo designed proteins. We test this experimentally by constructing and characterizing binding proteins for several synthetic and natural chromophores. By evaluating only single-digit numbers of designs, the pipeline delivers stable proteins with pre-organised binding sites in apo structures confirmed by X-ray crystallography, which bind the targets with micromolar affinities or better. To illustrate the scope and applications of this approach, we incorporate selective and coupled chromophore-binding sites in a two-domain de novo protein enabling controlled energy transfer between the two sites, and we develop a small de novo binding protein that can be used in live mammalian cells to visualise sub-cellular structures.",
+    "keywords": [],
+    "mesh_terms": [
+      "Ligands",
+      "Crystallography, X-Ray",
+      "Binding Sites",
+      "Protein Binding",
+      "*Protein Engineering/methods",
+      "*Proteins/chemistry/metabolism",
+      "Models, Molecular",
+      "Humans",
+      "Animals",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Petrenas, Rokas",
+        "Ozga, Katarzyna",
+        "Chubb, Joel J",
+        "Romanyuk, Andrey V",
+        "Alibhai, Dominic",
+        "McManus, Jennifer J",
+        "Leggett, Graham J",
+        "Scrutton, Nigel S",
+        "Oliver, Thomas A A",
+        "Woolfson, Derek N"
+      ],
+      "short_names": [
+        "Petrenas R",
+        "Ozga K",
+        "Chubb JJ",
+        "Romanyuk AV",
+        "Alibhai D",
+        "McManus JJ",
+        "Leggett GJ",
+        "Scrutton NS",
+        "Oliver TAA",
+        "Woolfson DN"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2997-7187",
+        "ORCID: 0000-0002-4526-3598",
+        "ORCID: 0000-0001-5421-4424",
+        "ORCID: 0000-0003-3630-5108",
+        "ORCID: 0000-0002-4182-3500",
+        "ORCID: 0000-0003-3979-7857",
+        "ORCID: 0000-0002-0394-3202"
+      ],
+      "affiliations": [
+        "School of Chemistry, University of Bristol, Bristol, UK.",
+        "School of Chemistry, University of Bristol, Bristol, UK.",
+        "NNF Center for Protein Design, University of Copenhagen, Copenhagen, Denmark.",
+        "School of Chemistry, University of Bristol, Bristol, UK.",
+        "School of Chemistry, University of Bristol, Bristol, UK.",
+        "Max Planck-Bristol Centre for Minimal Biology, University of Bristol, Bristol, UK.",
+        "Wolfson Bioimaging Facility, University of Bristol, Bristol, UK.",
+        "HH Wills Physics Laboratory, University of Bristol, Bristol, UK.",
+        "Department of Chemistry, University of Sheffield, Sheffield, UK.",
+        "Manchester Institute of Biotechnology, University of Manchester, Manchester, UK.",
+        "Department of Chemistry, University of Manchester, Manchester, UK.",
+        "School of Chemistry, University of Bristol, Bristol, UK.",
+        "School of Chemistry, University of Bristol, Bristol, UK. d.n.woolfson@bristol.ac.uk.",
+        "NNF Center for Protein Design, University of Copenhagen, Copenhagen, Denmark. d.n.woolfson@bristol.ac.uk.",
+        "Max Planck-Bristol Centre for Minimal Biology, University of Bristol, Bristol, UK. d.n.woolfson@bristol.ac.uk.",
+        "School of Biochemistry, University of Bristol, Medical Sciences Building, Bristol, UK. d.n.woolfson@bristol.ac.uk."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Petrenas, Rokas",
+        "short_name": "Petrenas R",
+        "identifiers": [
+          "0000-0002-2997-7187"
+        ],
+        "affiliations": [
+          "School of Chemistry, University of Bristol, Bristol, UK."
+        ]
+      },
+      {
+        "full_name": "Ożga, Katarzyna",
+        "short_name": "Ożga K",
+        "identifiers": [],
+        "affiliations": [
+          "School of Chemistry, University of Bristol, Bristol, UK.",
+          "NNF Center for Protein Design, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Chubb, Joel J",
+        "short_name": "Chubb JJ",
+        "identifiers": [],
+        "affiliations": [
+          "School of Chemistry, University of Bristol, Bristol, UK."
+        ]
+      },
+      {
+        "full_name": "Romanyuk, Andrey V",
+        "short_name": "Romanyuk AV",
+        "identifiers": [
+          "0000-0002-4526-3598"
+        ],
+        "affiliations": [
+          "School of Chemistry, University of Bristol, Bristol, UK.",
+          "Max Planck-Bristol Centre for Minimal Biology, University of Bristol, Bristol, UK."
+        ]
+      },
+      {
+        "full_name": "Alibhai, Dominic",
+        "short_name": "Alibhai D",
+        "identifiers": [
+          "0000-0001-5421-4424"
+        ],
+        "affiliations": [
+          "Wolfson Bioimaging Facility, University of Bristol, Bristol, UK."
+        ]
+      },
+      {
+        "full_name": "McManus, Jennifer J",
+        "short_name": "McManus JJ",
+        "identifiers": [
+          "0000-0003-3630-5108"
+        ],
+        "affiliations": [
+          "HH Wills Physics Laboratory, University of Bristol, Bristol, UK."
+        ]
+      },
+      {
+        "full_name": "Leggett, Graham J",
+        "short_name": "Leggett GJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Sheffield, Sheffield, UK."
+        ]
+      },
+      {
+        "full_name": "Scrutton, Nigel S",
+        "short_name": "Scrutton NS",
+        "identifiers": [
+          "0000-0002-4182-3500"
+        ],
+        "affiliations": [
+          "Manchester Institute of Biotechnology, University of Manchester, Manchester, UK.",
+          "Department of Chemistry, University of Manchester, Manchester, UK."
+        ]
+      },
+      {
+        "full_name": "Oliver, Thomas A A",
+        "short_name": "Oliver TAA",
+        "identifiers": [
+          "0000-0003-3979-7857"
+        ],
+        "affiliations": [
+          "School of Chemistry, University of Bristol, Bristol, UK."
+        ]
+      },
+      {
+        "full_name": "Woolfson, Derek N",
+        "short_name": "Woolfson DN",
+        "identifiers": [
+          "0000-0002-0394-3202"
+        ],
+        "affiliations": [
+          "School of Chemistry, University of Bristol, Bristol, UK. d.n.woolfson@bristol.ac.uk.",
+          "NNF Center for Protein Design, University of Copenhagen, Copenhagen, Denmark. d.n.woolfson@bristol.ac.uk.",
+          "Max Planck-Bristol Centre for Minimal Biology, University of Bristol, Bristol, UK. d.n.woolfson@bristol.ac.uk.",
+          "School of Biochemistry, University of Bristol, Medical Sciences Building, Bristol, UK. d.n.woolfson@bristol.ac.uk."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Oct 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/17 05:32",
+    "fetched_at": "2026-11-22 09:21:13"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43039905",
+      "38574125",
+      "39972138",
+      "41904144",
+      "33017412",
+      "33398169",
+      "24005320",
+      "38306980",
+      "32041676",
+      "38723111",
+      "27914062",
+      "21328630",
+      "40403060",
+      "41477902",
+      "15706489",
+      "38816644",
+      "35171604",
+      "23651114",
+      "37961294",
+      "30973707",
+      "31336332",
+      "19552372",
+      "41074781",
+      "42343133",
+      "9630949",
+      "41570866",
+      "20140189",
+      "31754004",
+      "8768903",
+      "41047202",
+      "23662606",
+      "25451037",
+      "37405652",
+      "39446959",
+      "27358168",
+      "24466576",
+      "38187746",
+      "33203677",
+      "39266056",
+      "28082595",
+      "31810712",
+      "40897171",
+      "38194962",
+      "24046439",
+      "41570088",
+      "16257571",
+      "31385643",
+      "31854299",
+      "24204237",
+      "27571536",
+      "40542165",
+      "25941465",
+      "35862457",
+      "32883865",
+      "23300688",
+      "39982408",
+      "29054096",
+      "22538812",
+      "28291759",
+      "40155723",
+      "36108050",
+      "37368504",
+      "20175916",
+      "31294888",
+      "39197011",
+      "19927322",
+      "41759349",
+      "37100904",
+      "23912807",
+      "26655740",
+      "40674483",
+      "41519838",
+      "23505538",
+      "32133841",
+      "24506795",
+      "41818153",
+      "39283165",
+      "32839327",
+      "11472012",
+      "42860052",
+      "22417279",
+      "39407556",
+      "17004702",
+      "41350440",
+      "23558036",
+      "16555306",
+      "15562988",
+      "42619090",
+      "22978550",
+      "39565312",
+      "37020023",
+      "42821008",
+      "26556173",
+      "25724101",
+      "15953616",
+      "42056544",
+      "34807909",
+      "39484820",
+      "27389009",
+      "38187589"
+    ],
+    "review": [
+      "43039905",
+      "38306980",
+      "32041676",
+      "31336332",
+      "9630949",
+      "41570866",
+      "8768903",
+      "24466576",
+      "40897171",
+      "16257571",
+      "41759349",
+      "24506795",
+      "11472012",
+      "39407556",
+      "23558036",
+      "42821008"
+    ],
+    "pmc": [
+      "13774475"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-78764-7",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43039905/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
