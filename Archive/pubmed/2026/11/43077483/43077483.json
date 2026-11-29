@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "pmid": "43077483",
+    "doi": "10.1371/journal.pcbi.1014994",
+    "title": "Beyond profiles: Supervised repeat annotation using protein embeddings."
+  },
+  "content": {
+    "abstract": "Protein repeats give rise to diverse protein structures and functions, yet their sequence-based detection is often challenging because individual repeat units can diverge substantially in sequence while retaining similar structures. Most sensitive approaches rely on sequence information directly represented by alignments or derived profiles, thereby limiting flexibility and scalability. Here, we introduce TREAD (Transfer learning-based REpeat Annotation using Protein EmbeDdings), a supervised framework that reformulates repeat detection as a residue-level annotation problem and operates directly on embeddings from protein language models. Instead of constructing explicit probabilistic profiles, TREAD learns repeat-specific features implicitly, enabling residue-resolved scoring and flexible repeat segment extraction. Across complementary benchmarks based on RepeatsDB and Pfam, TREAD consistently matches or outperforms the widely used profile-based tool HMMER, particularly in low-data and high-divergence settings. The model exhibits robustness to score thresholding and demonstrates better generalization to independent test sets, including those containing remotely related families. To illustrate the practical utility of TREAD, we applied it to survey beta-propeller proteins across the AlphaFold Database and representative proteomes to generate a comprehensive census of this fold. This analysis highlights extensive propeller diversity, identifies lineage-specific expansion patterns across the tree of life, and suggests previously unrecognized relationships between propellers and other repeat folds. Together, TREAD provides a flexible and scalable alternative to profile-based repeat annotation and establishes a general motif-centric framework for protein sequence annotation.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qiu, Kaiyu",
+        "Ludwiczak, Jan",
+        "Lupas, Andrei N",
+        "Dunin-Horkawicz, Stanislaw"
+      ],
+      "short_names": [
+        "Qiu K",
+        "Ludwiczak J",
+        "Lupas AN",
+        "Dunin-Horkawicz S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0676-850X"
+      ],
+      "affiliations": [
+        "Department of Protein Evolution, Max Planck Institute for Biology Tubingen, Tubingen, Germany.",
+        "Institute of Evolutionary Biology, Faculty of Biology, Biological and Chemical Research Centre, University of Warsaw, Warsaw, Poland.",
+        "Department of Protein Evolution, Max Planck Institute for Biology Tubingen, Tubingen, Germany.",
+        "Department of Protein Evolution, Max Planck Institute for Biology Tubingen, Tubingen, Germany.",
+        "Institute of Evolutionary Biology, Faculty of Biology, Biological and Chemical Research Centre, University of Warsaw, Warsaw, Poland."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qiu, Kaiyu",
+        "short_name": "Qiu K",
+        "identifiers": [
+          "0000-0002-0676-850X"
+        ],
+        "affiliations": [
+          "Department of Protein Evolution, Max Planck Institute for Biology Tübingen, Tübingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Ludwiczak, Jan",
+        "short_name": "Ludwiczak J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Evolutionary Biology, Faculty of Biology, Biological and Chemical Research Centre, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Lupas, Andrei N",
+        "short_name": "Lupas AN",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Protein Evolution, Max Planck Institute for Biology Tübingen, Tübingen, Germany."
+        ]
+      },
+      {
+        "full_name": "Dunin-Horkawicz, Stanislaw",
+        "short_name": "Dunin-Horkawicz S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Protein Evolution, Max Planck Institute for Biology Tübingen, Tübingen, Germany.",
+          "Institute of Evolutionary Biology, Faculty of Biology, Biological and Chemical Research Centre, University of Warsaw, Warsaw, Poland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 17:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43077483",
+      "42475469",
+      "41021316",
+      "41786230",
+      "41944583",
+      "42335477",
+      "27899671",
+      "42248581",
+      "25547411",
+      "33237313",
+      "41206398",
+      "42574376",
+      "24311564",
+      "35593869",
+      "33641184",
+      "41867810",
+      "19961575",
+      "19594936",
+      "42119874",
+      "36321557",
+      "42730944",
+      "26898549",
+      "42015301",
+      "13678422",
+      "26517890",
+      "27021623",
+      "11752317",
+      "35702380",
+      "24316367",
+      "30298401",
+      "43000244",
+      "43000243",
+      "43010092",
+      "42471645",
+      "42312747",
+      "41768824",
+      "15059245",
+      "29017817",
+      "42455075",
+      "20980272",
+      "41495893",
+      "31317184",
+      "17445272",
+      "41633121",
+      "41858112",
+      "42068288",
+      "26228544",
+      "42378434",
+      "40662775",
+      "38706315",
+      "20470364",
+      "42688152",
+      "39896534",
+      "41959221",
+      "41325379",
+      "42752891",
+      "31847804",
+      "42665446",
+      "19371430",
+      "40027840",
+      "40833413",
+      "42157243",
+      "40806269",
+      "43053223",
+      "42517630",
+      "40561575",
+      "37905033",
+      "42423292",
+      "17428323",
+      "39657158",
+      "33711918",
+      "39475178",
+      "26269925",
+      "16597248",
+      "37100781",
+      "41578956",
+      "42823192",
+      "26892257",
+      "18925367",
+      "22434827",
+      "38488154",
+      "37467824",
+      "37964216",
+      "41677811",
+      "42201463",
+      "42635213",
+      "10966778",
+      "15009198",
+      "11734060",
+      "9223186",
+      "16108083",
+      "40261770",
+      "41292907",
+      "42826574",
+      "38664627",
+      "25853125",
+      "17681373",
+      "8909296",
+      "30725667",
+      "38775729"
+    ],
+    "review": [
+      "43077483",
+      "36321557",
+      "26517890",
+      "26269925",
+      "18925367"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014994",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

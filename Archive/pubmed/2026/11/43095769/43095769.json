@@ -1,0 +1,340 @@
+{
+  "identity": {
+    "pmid": "43095769",
+    "doi": "10.1080/10826068.2026.2766985",
+    "title": "From molecular dynamics to generative design: Engineering enzymes for predictive, programmable, and sustainable biocatalysis."
+  },
+  "content": {
+    "abstract": "Enzyme engineering is evolving from empirical mutation-screening toward predictive, AI-enabled biocatalyst design, offering new opportunities to overcome the interdependent tradeoffs governing catalytic efficiency, thermostability, substrate specificity, and process tolerance. This review critically examines advances in structure-guided redesign, active-site and loop engineering, conformational dynamics, allosteric-network modulation, and computational thermostabilization. It integrates insights from X-ray crystallography, cryo-electron microscopy, molecular dynamics, and quantum mechanics/molecular mechanics simulations to elucidate the structural and dynamic determinants of enzyme function. Particular attention is given to machine-learning-guided mutation prediction, protein language models, and generative protein design, highlighting their complementary roles in navigating sequence space and identifying functionally optimized variants. A central contribution is the integration of generative design with ensemble-based molecular dynamics as a conformational validation strategy, illustrated through an engineered cytochrome P450 case study. Industrial translation is critically assessed across pharmaceutical synthesis, CO(2) valorization, biomass conversion, and biofuel production, distinguishing molecular-level performance gains from process-level sustainability, including enzyme manufacture, cofactor requirements, and downstream processing. Persistent barriers involving data quality, epistasis, model generalizability, experimental reproducibility, and scale-up are evaluated. Finally, a closed-loop framework integrating computational prediction, experimental validation, and process engineering is proposed to accelerate the development of robust, manufacturable, and sustainable industrial biocatalysts.",
+    "keywords": [
+      "Enzyme engineering",
+      "active-site remodeling",
+      "biocatalysis",
+      "directed evolution",
+      "protein language models",
+      "structural biology",
+      "sustainability"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Subbiah, Ganesan",
+        "David, Roshita",
+        "Molvi, Imran",
+        "Mariswamy, Madhusudhan",
+        "Nayak, Praveen Priyaranjan",
+        "Faujdar, Manu",
+        "Mishra, Ruby",
+        "Smerat, Aseel",
+        "Kumar, Kamakshi Priya"
+      ],
+      "short_names": [
+        "Subbiah G",
+        "David R",
+        "Molvi I",
+        "Mariswamy M",
+        "Nayak PP",
+        "Faujdar M",
+        "Mishra R",
+        "Smerat A",
+        "Kumar KP"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Mechanical Engineering, Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu, India.",
+        "Department of Civil Engineering, Faculty of Engineering and Technology, JAIN (Deemed-to-be University), Bangalore, Karnataka, India.",
+        "Department of Mechanical Engineering, Faculty of Engineering and Technology, Parul Institute of Engineering and Technology, Parul University, Vadodara, Gujarat, India.",
+        "Department of Mechanical Engineering, Presidency University, Bengaluru, India.",
+        "Department of Electronics and Communication Engineering, Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India.",
+        "Department of Physics, Vivekananda Global University, Jaipur, India.",
+        "School of Mechanical Engineering, Kalinga Institute of Industrial Technology (KIIT) Deemed to be University, Bhubaneswar, Odisha, India.",
+        "Hourani Center for Applied Scientific Research, Al-Ahliyya Amman University, Amman, Jordan.",
+        "Department of Physics, Saveetha School of Engineering, SIMATS, Saveetha University, Chennai, Tamil Nadu, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Subbiah, Ganesan",
+        "short_name": "Subbiah G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Mechanical Engineering, Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu, India."
+        ]
+      },
+      {
+        "full_name": "David, Roshita",
+        "short_name": "David R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Civil Engineering, Faculty of Engineering and Technology, JAIN (Deemed-to-be University), Bangalore, Karnataka, India."
+        ]
+      },
+      {
+        "full_name": "Molvi, Imran",
+        "short_name": "Molvi I",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Mechanical Engineering, Faculty of Engineering and Technology, Parul Institute of Engineering and Technology, Parul University, Vadodara, Gujarat, India."
+        ]
+      },
+      {
+        "full_name": "Mariswamy, Madhusudhan",
+        "short_name": "Mariswamy M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Mechanical Engineering, Presidency University, Bengaluru, India."
+        ]
+      },
+      {
+        "full_name": "Nayak, Praveen Priyaranjan",
+        "short_name": "Nayak PP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronics and Communication Engineering, Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India."
+        ]
+      },
+      {
+        "full_name": "Faujdar, Manu",
+        "short_name": "Faujdar M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Vivekananda Global University, Jaipur, India."
+        ]
+      },
+      {
+        "full_name": "Mishra, Ruby",
+        "short_name": "Mishra R",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mechanical Engineering, Kalinga Institute of Industrial Technology (KIIT) Deemed to be University, Bhubaneswar, Odisha, India."
+        ]
+      },
+      {
+        "full_name": "Smerat, Aseel",
+        "short_name": "Smerat A",
+        "identifiers": [],
+        "affiliations": [
+          "Hourani Center for Applied Scientific Research, Al-Ahliyya Amman University, Amman, Jordan."
+        ]
+      },
+      {
+        "full_name": "Kumar, Kamakshi Priya",
+        "short_name": "Kumar KP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Saveetha School of Engineering, SIMATS, Saveetha University, Chennai, Tamil Nadu, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Preparative biochemistry & biotechnology"
+    ],
+    "journal_abbrev": [
+      "Prep Biochem Biotechnol"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:32",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095769",
+      "42475469",
+      "42616438",
+      "42419186",
+      "41763370",
+      "43084021",
+      "38990263",
+      "40464989",
+      "42372484",
+      "21920322",
+      "43016801",
+      "40454510",
+      "43092409",
+      "42884031",
+      "41851020",
+      "42430107",
+      "42776794",
+      "42697290",
+      "41443357",
+      "41060484",
+      "42871668",
+      "43098906",
+      "41641521",
+      "38944066",
+      "41083092",
+      "41985824",
+      "33450638",
+      "42935835",
+      "42203117",
+      "39588805",
+      "25738880",
+      "41515342",
+      "43095117",
+      "30817963",
+      "42605681",
+      "43053214",
+      "34813066",
+      "42022779",
+      "42850317",
+      "42002010",
+      "41240286",
+      "42640835",
+      "38912509",
+      "39705058",
+      "42357559",
+      "40885347",
+      "23912807",
+      "42565866",
+      "43009074",
+      "23647554",
+      "41996874",
+      "42915616",
+      "42759849",
+      "42322907",
+      "42242019",
+      "41603735",
+      "42491247",
+      "41342083",
+      "38836699",
+      "43086577",
+      "40553855",
+      "28822812",
+      "38864627",
+      "41619320",
+      "40344219",
+      "42623864",
+      "40650823",
+      "35041385",
+      "42118388",
+      "43010092",
+      "42160739",
+      "39273672",
+      "42916608",
+      "41822751",
+      "42792750",
+      "42714670",
+      "42411005",
+      "42677653",
+      "43093557",
+      "42501842",
+      "42557892",
+      "41206951",
+      "42173379",
+      "42275634",
+      "42937653",
+      "42883645",
+      "29102791",
+      "33513434",
+      "29181567",
+      "39904435",
+      "42624264",
+      "43038836",
+      "42793149",
+      "42229670",
+      "42990603",
+      "40962240",
+      "43082102",
+      "29109284",
+      "43061962",
+      "35727454"
+    ],
+    "review": [
+      "43095769",
+      "42616438",
+      "42419186",
+      "41763370",
+      "43084021",
+      "38990263",
+      "40464989",
+      "42372484",
+      "21920322",
+      "43016801",
+      "40454510",
+      "43092409",
+      "42884031",
+      "41851020",
+      "42430107",
+      "42776794",
+      "42697290",
+      "41443357",
+      "41060484",
+      "42871668",
+      "43098906",
+      "41641521",
+      "41985824",
+      "33450638",
+      "42935835",
+      "41515342",
+      "43095117",
+      "30817963",
+      "42605681",
+      "42002010",
+      "42640835",
+      "38912509",
+      "42357559",
+      "40885347",
+      "42565866",
+      "43009074",
+      "23647554",
+      "41996874",
+      "42915616",
+      "42759849",
+      "42242019",
+      "42491247",
+      "41342083",
+      "43086577",
+      "28822812",
+      "40344219",
+      "40650823",
+      "35041385",
+      "42160739",
+      "39273672",
+      "42792750",
+      "42714670",
+      "42411005",
+      "43093557",
+      "42557892",
+      "42883645",
+      "29102791",
+      "33513434",
+      "29181567",
+      "39904435",
+      "43038836",
+      "42793149",
+      "42229670",
+      "40962240",
+      "43061962",
+      "35727454"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.tandfonline.com/doi/10.1080/10826068.2026.2766985?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

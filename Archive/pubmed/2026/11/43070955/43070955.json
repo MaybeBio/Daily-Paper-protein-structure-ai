@@ -1,0 +1,282 @@
+{
+  "identity": {
+    "pmid": "43070955",
+    "doi": "10.1021/acs.jcim.6c02340",
+    "title": "Long-Timescale Molecular Dynamics Reveal a Coordination-Biased Conformational Selection Mechanism for Sorcin Activation."
+  },
+  "content": {
+    "abstract": "Sorcin is a dimeric penta-EF-hand Ca2+-binding protein that regulates intracellular Ca2+ homeostasis through Ca2+-dependent conformational activation and target recognition, and it has also been implicated in multidrug resistance in cancer. Although crystal structures have defined the apo inactive and Ca2+-bound active states of Sorcin, the transition pathways connecting these states and the conformational ensembles populated under each condition remain poorly understood. Here, we performed nine 10-mus all-atom molecular dynamics simulations ( approximately 90 mus in total) on the special-purpose supercomputer Anton 3 to define the Ca2+-coupled conformational dynamics of dimeric human Sorcin. Starting from the Ca2+-bound structure, we directly observed the transition from the active to the inactive state following Ca2+ removal, indicating that loss of Ca2+ coordination is sufficient to drive inactivation on the microsecond timescale. Simulations initiated from the Ca2+-bound crystal structure with retained ions revealed ultrafast Ca2+ dissociation and rebinding at all EF-hand sites, indicating weak intrinsic Ca2+ affinity and highly dynamic ion exchange. In complementary simulations initiated from the apo structure, Sorcin spontaneously sampled active-like conformations even in the absence of stable Ca2+ binding, supporting a conformational selection mechanism in which Ca2+ shifts the population toward preexisting active states rather than inducing the transition de novo. Across all conditions, we observed pronounced and persistent structural asymmetry between the two protomers, revealing that the Sorcin homodimer is dynamically heterogeneous. Together, these results support a coordination-biased conformational selection model for Sorcin activation, in which weak and rapidly exchanging Ca2+ binding stabilizes, rather than induces, the active state. This work provides a dynamic framework for understanding Sorcin function as a fast Ca2+ sensor and offers broader mechanistic insight into activation principles of EF-hand Ca2+-binding proteins.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Calcium-Binding Proteins/chemistry/metabolism",
+      "Humans",
+      "Calcium/metabolism",
+      "Protein Conformation",
+      "Time Factors",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ye, Qiushi",
+        "Boyenle, Ibrahim D",
+        "Hemesath, Holly",
+        "Carillo, Kathleen Joyce",
+        "Manssuri, Mithras",
+        "Zhang, Lei",
+        "Liu, Yanxin"
+      ],
+      "short_names": [
+        "Ye Q",
+        "Boyenle ID",
+        "Hemesath H",
+        "Carillo KJ",
+        "Manssuri M",
+        "Zhang L",
+        "Liu Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1759-0620",
+        "ORCID: 0000-0002-4880-824X",
+        "ORCID: 0000-0002-2253-3698"
+      ],
+      "affiliations": [
+        "School of Physics, Xi'an Jiaotong University, Xi'an, Shaanxi710049, China.",
+        "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+        "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+        "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA.",
+        "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+        "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA.",
+        "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+        "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+        "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA.",
+        "School of Physics, Xi'an Jiaotong University, Xi'an, Shaanxi710049, China.",
+        "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+        "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ye, Qiushi",
+        "short_name": "Ye Q",
+        "identifiers": [],
+        "affiliations": [
+          "School of Physics, Xi'an Jiaotong University, Xi'an, Shaanxi710049, China.",
+          "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA."
+        ]
+      },
+      {
+        "full_name": "Boyenle, Ibrahim D",
+        "short_name": "Boyenle ID",
+        "identifiers": [
+          "0000-0002-1759-0620"
+        ],
+        "affiliations": [
+          "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+          "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA."
+        ]
+      },
+      {
+        "full_name": "Hemesath, Holly",
+        "short_name": "Hemesath H",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+          "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA."
+        ]
+      },
+      {
+        "full_name": "Carillo, Kathleen Joyce",
+        "short_name": "Carillo KJ",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA."
+        ]
+      },
+      {
+        "full_name": "Manssuri, Mithras",
+        "short_name": "Manssuri M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+          "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lei",
+        "short_name": "Zhang L",
+        "identifiers": [
+          "0000-0002-4880-824X"
+        ],
+        "affiliations": [
+          "School of Physics, Xi'an Jiaotong University, Xi'an, Shaanxi710049, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yanxin",
+        "short_name": "Liu Y",
+        "identifiers": [
+          "0000-0002-2253-3698"
+        ],
+        "affiliations": [
+          "Institute for Bioscience and Biotechnology Research, University of Maryland, Rockville, Maryland20850, USA.",
+          "Department of Chemistry and Biochemistry, University of Maryland, College Park, Maryland20740, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070955",
+      "42465327",
+      "11922676",
+      "12711611",
+      "26577048",
+      "41133884",
+      "11714909",
+      "39215797",
+      "37098805",
+      "10543974",
+      "34509085",
+      "10651630",
+      "11980481",
+      "16678204",
+      "14500879",
+      "31482888",
+      "30321208",
+      "12824171",
+      "10591109",
+      "21314091",
+      "8389885",
+      "31103949",
+      "12754254",
+      "17699613",
+      "23912807",
+      "42475469",
+      "38523266",
+      "15452116",
+      "15355355",
+      "16227209",
+      "9199492",
+      "11375509",
+      "41685776",
+      "11525164",
+      "42912924",
+      "11472012",
+      "17029407",
+      "33155532",
+      "12686556",
+      "25058677",
+      "29614072",
+      "40806711",
+      "7876221",
+      "14992593",
+      "42604571",
+      "38501487",
+      "9585577",
+      "16147998",
+      "33723285",
+      "41638268",
+      "28582391",
+      "24760008",
+      "39684679",
+      "36591700",
+      "9268363",
+      "38910447",
+      "9131994",
+      "23798674",
+      "10700285",
+      "39169808",
+      "26001899",
+      "9665701",
+      "42800887",
+      "17130302",
+      "39586446",
+      "41144873",
+      "18175325",
+      "15709688",
+      "7873602",
+      "10360980",
+      "11087403",
+      "32305337",
+      "20483344",
+      "30810317",
+      "42604684",
+      "21766860",
+      "9245425",
+      "16411764",
+      "41471815",
+      "27219646",
+      "18638482",
+      "42533714",
+      "30372027",
+      "15665135",
+      "35652973",
+      "31397067",
+      "42130234",
+      "12034713",
+      "42050969",
+      "29243286",
+      "9438870",
+      "17590154",
+      "30957116",
+      "24427308",
+      "7806504",
+      "4052373",
+      "25794108",
+      "41711053",
+      "33603117",
+      "25197934"
+    ],
+    "review": [
+      "43070955",
+      "16678204",
+      "10591109",
+      "11472012",
+      "17590154"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-177",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02340",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "identity": {
+    "pmid": "43084639",
+    "doi": "10.1371/journal.pcbi.1014969",
+    "title": "Protein sequence domain annotation using a language model."
+  },
+  "content": {
+    "abstract": "Protein domain annotation underlies large-scale functional inference and is commonly performed by scanning sequences against libraries of profile hidden Markov models (profile HMMs). We describe PSALM, a protein domain annotation method that combines (i) a pretrained protein language model (ESM-2) with (ii) a per-residue domain-state classifier and (iii) a structured probabilistic decoder that produces a single, non-overlapping set of domain calls with explicit boundaries and scores. On a benchmark of 76.9M protein sequences with 107M annotated domains, PSALM attains a domain-detection sensitivity-specificity tradeoff comparable to HMMER. We characterize sequence and residue-level coverage on UniProtKB, observing higher coverage for HMMER at stringent expected false positive counts (E-values) and higher coverage for PSALM at relaxed E-values. We release code for data processing, training, and inference, along with the model weights and datasets used for training, validation, and benchmarking.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sarkar, Arpan",
+        "Krishnan, Kumaresh",
+        "Eddy, Sean R"
+      ],
+      "short_names": [
+        "Sarkar A",
+        "Krishnan K",
+        "Eddy SR"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0362-2123",
+        "ORCID: 0000-0001-6676-4706"
+      ],
+      "affiliations": [
+        "Department of Molecular and Cellular Biology, Harvard University, Cambridge, Massachusetts, United States of America.",
+        "Department of Biostatistics, Harvard University, Boston, Massachusetts, United States of America.",
+        "Department of Molecular and Cellular Biology, Harvard University, Cambridge, Massachusetts, United States of America.",
+        "Department of Molecular and Cellular Biology, Harvard University, Cambridge, Massachusetts, United States of America."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sarkar, Arpan",
+        "short_name": "Sarkar A",
+        "identifiers": [
+          "0000-0003-0362-2123"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cellular Biology, Harvard University, Cambridge, Massachusetts, United States of America.",
+          "Department of Biostatistics, Harvard University, Boston, Massachusetts, United States of America."
+        ]
+      },
+      {
+        "full_name": "Krishnan, Kumaresh",
+        "short_name": "Krishnan K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular and Cellular Biology, Harvard University, Cambridge, Massachusetts, United States of America."
+        ]
+      },
+      {
+        "full_name": "Eddy, Sean R",
+        "short_name": "Eddy SR",
+        "identifiers": [
+          "0000-0001-6676-4706"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cellular Biology, Harvard University, Cambridge, Massachusetts, United States of America."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 17:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43084639",
+      "27894340",
+      "17425790",
+      "26228544",
+      "22548871",
+      "40455157",
+      "25073805",
+      "12538263",
+      "17389042",
+      "14734305",
+      "41786230",
+      "41633121",
+      "17596268",
+      "21423752",
+      "30298404",
+      "42574376",
+      "15478601",
+      "42842900",
+      "27472895",
+      "28453653",
+      "20686689",
+      "36321557",
+      "29220076",
+      "34459919",
+      "19173309",
+      "42959430",
+      "24901648",
+      "20180275",
+      "38706315",
+      "15531603",
+      "42398027",
+      "42516413",
+      "25943547",
+      "42849899",
+      "12364612",
+      "26578585",
+      "17445272",
+      "21609463",
+      "30153857",
+      "21328712",
+      "36208126",
+      "21622657",
+      "37399105",
+      "42133937",
+      "41889978",
+      "23514627",
+      "36648327",
+      "25887563",
+      "29072140",
+      "42914107",
+      "38352323",
+      "19558651",
+      "39499733",
+      "37961157",
+      "22174282",
+      "22244925",
+      "35746800",
+      "34023906",
+      "43060224",
+      "35854211",
+      "15691723",
+      "43000244",
+      "27153729",
+      "43062557",
+      "21210966",
+      "10547299",
+      "15009198",
+      "42730944",
+      "42688340",
+      "39131267",
+      "42467985",
+      "20979641",
+      "38298181",
+      "8107089",
+      "12386002",
+      "41292907",
+      "36699417",
+      "42865011",
+      "37964216",
+      "18052539",
+      "38757367",
+      "23842809",
+      "17379694",
+      "18447951",
+      "11917143",
+      "22536960",
+      "42517630",
+      "28185571",
+      "29905871",
+      "23514411",
+      "42845650",
+      "20118117",
+      "39540736",
+      "41800389",
+      "40662775",
+      "39121174",
+      "22790981",
+      "9918945",
+      "14642655",
+      "42809845"
+    ],
+    "review": [
+      "43084639",
+      "36321557",
+      "42467985"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014969",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

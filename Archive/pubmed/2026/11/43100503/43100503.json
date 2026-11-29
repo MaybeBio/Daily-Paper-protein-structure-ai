@@ -1,0 +1,216 @@
+{
+  "identity": {
+    "pmid": "43100503",
+    "doi": "10.64898/2026.11.16.767046",
+    "title": "S-PLM-TM enables fast and accurate sequence-based search for remote homologs."
+  },
+  "content": {
+    "abstract": "Protein structures and functions can remain conserved after extensive sequence divergence, but detecting these distant relationships across large databases remains challenging. Here we present S-PLM-TM, a sequence-only remote homology search tool based on a structure-aware protein language model. Cross-modal flow matching and contrastive learning incorporate structural information into sequence representations. A lightweight calibration head enables structural-similarity search with the frozen encoder, while a residue-level alignment head generates structural alignments directly from sequence. S-PLM-TM outperforms the tested sequence-based methods in remote homology detection, rivals structure-based methods in structural classification and retrieves the most functionally consistent neighbors. It also retrieves distantly related enzymes with shared catalytic functions at a level comparable to the best-performing structure-based methods. In large-scale database search, S-PLM-TM achieves the highest average precision among both sequence-based and alignment-free methods, with speed approaching the fastest sequence-alignment tools. Together, these results establish S-PLM-TM as a practical tool that combines sensitive and biologically informative remote homology search with the speed required for database-scale retrieval.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Duolin",
+        "Zhang, Yichuan",
+        "Zeng, Shuai",
+        "Jiang, Yuexu",
+        "Shao, Qing",
+        "Xu, Dong"
+      ],
+      "short_names": [
+        "Wang D",
+        "Zhang Y",
+        "Zeng S",
+        "Jiang Y",
+        "Shao Q",
+        "Xu D"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1649-460X",
+        "ORCID: 0000-0001-8330-1113"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Duolin",
+        "short_name": "Wang D",
+        "identifiers": [
+          "0000-0003-1649-460X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhang, Yichuan",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zeng, Shuai",
+        "short_name": "Zeng S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Jiang, Yuexu",
+        "short_name": "Jiang Y",
+        "identifiers": [
+          "0000-0001-8330-1113"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Shao, Qing",
+        "short_name": "Shao Q",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xu, Dong",
+        "short_name": "Xu D",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100503",
+      "39665266",
+      "37609352",
+      "40640710",
+      "42826574",
+      "41104652",
+      "41944583",
+      "40601261",
+      "39123049",
+      "32802276",
+      "38555371",
+      "11159310",
+      "39896534",
+      "40662775",
+      "40601249",
+      "42475469",
+      "42458582",
+      "37725369",
+      "37679542",
+      "26038555",
+      "20470364",
+      "42929763",
+      "41224841",
+      "18287115",
+      "42335477",
+      "25080993",
+      "42885203",
+      "10813826",
+      "40889693",
+      "14643665",
+      "23601347",
+      "15059245",
+      "27578239",
+      "38488154",
+      "42146638",
+      "42146588",
+      "17716377",
+      "17488755",
+      "40789827",
+      "41703447",
+      "40439671",
+      "17059594",
+      "31197318",
+      "42378434",
+      "33372607",
+      "41021316",
+      "21918617",
+      "19417074",
+      "23039758",
+      "21998567",
+      "28083762",
+      "17725841",
+      "33659566",
+      "28970546",
+      "31622328",
+      "10786313",
+      "26178143",
+      "33458852",
+      "19014591",
+      "39383002",
+      "27028541",
+      "11967367",
+      "19497935",
+      "21729312",
+      "20796320",
+      "41867810",
+      "26732380",
+      "35593869",
+      "35411388",
+      "24316367",
+      "26059715",
+      "2017436",
+      "40889305",
+      "42814775",
+      "40093062",
+      "31870277",
+      "39852593",
+      "10966778",
+      "1409565",
+      "31317184",
+      "26454279",
+      "34170287",
+      "17883866",
+      "11391013",
+      "35134113",
+      "15849316",
+      "23865810",
+      "18546486",
+      "41446059",
+      "37847775",
+      "19422056",
+      "27307635",
+      "41662462",
+      "42546201",
+      "41786230",
+      "41947423",
+      "41542461",
+      "38270339",
+      "19795568",
+      "31878100"
+    ],
+    "review": [
+      "43100503"
+    ],
+    "pmc": [
+      "13803301"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

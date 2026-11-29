@@ -1,0 +1,228 @@
+{
+  "identity": {
+    "pmid": "43076262",
+    "doi": "10.1021/acs.jctc.6c01477",
+    "title": "Transferable Machine Learning of Electronic Hamiltonians with Superposition-of-Atomic-Potentials Features."
+  },
+  "content": {
+    "abstract": "Machine learning of electronic Hamiltonians offers a unified route to electronic wave functions and physical observables. We introduce a Hamiltonian learning framework built on electronic features derived from the superposition-of-atomic-potentials (SAP) approximation, an efficient self-consistent-field initial guess that captures essential electron-electron screening. SAP quantities define a symmetry-adapted intrinsic atomic orbital learning basis and provide physics-informed inputs to an orbital-based graph neural network that predicts converged Kohn-Sham Fock matrices. To extend the approach to larger basis sets, we further develop a downfolding scheme that predicts large-basis electronic structure from minimal-basis features. On the QM9 data set, the model accurately reproduces frontier and core orbital energies, dipole moments, and the full density of states. For organic charge-transport materials, it yields accurate intermolecular transfer integrals for benzene, tetracyanoquinodimethane (TCNQ), and tetrathiafulvalene (TTF) dimers. The model also generalizes to unseen substituted-benzene heterodimers, with a mean absolute error of 4.8 meV. These results establish SAP-based Hamiltonian learning as a transferable and scalable tool for high-throughput electronic-structure prediction.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Chaoqun",
+        "Venturella, Christian",
+        "Chen, Enzhi",
+        "Zhu, Tianyu"
+      ],
+      "short_names": [
+        "Zhang C",
+        "Venturella C",
+        "Chen E",
+        "Zhu T"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1348-6797",
+        "ORCID: 0009-0005-0355-8485",
+        "ORCID: 0000-0003-2061-3237"
+      ],
+      "affiliations": [
+        "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States.",
+        "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States.",
+        "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States.",
+        "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Chaoqun",
+        "short_name": "Zhang C",
+        "identifiers": [
+          "0000-0002-1348-6797"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States."
+        ]
+      },
+      {
+        "full_name": "Venturella, Christian",
+        "short_name": "Venturella C",
+        "identifiers": [
+          "0009-0005-0355-8485"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States."
+        ]
+      },
+      {
+        "full_name": "Chen, Enzhi",
+        "short_name": "Chen E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States."
+        ]
+      },
+      {
+        "full_name": "Zhu, Tianyu",
+        "short_name": "Zhu T",
+        "identifiers": [
+          "0000-0003-2061-3237"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Yale University, New Haven, Connecticut06520, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 11:32",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43076262",
+      "30653322",
+      "43006956",
+      "42051323",
+      "32295364",
+      "42475469",
+      "37003744",
+      "39668647",
+      "42467483",
+      "40881398",
+      "38227222",
+      "38150268",
+      "42827407",
+      "41482975",
+      "26254642",
+      "36109219",
+      "33003742",
+      "36453538",
+      "42867710",
+      "42627649",
+      "33629839",
+      "41269771",
+      "37805614",
+      "42268043",
+      "42690472",
+      "39750024",
+      "42223099",
+      "27497535",
+      "32752707",
+      "43076230",
+      "31368702",
+      "16460149",
+      "39117916",
+      "34314186",
+      "42819276",
+      "32752663",
+      "38581699",
+      "34998321",
+      "28198471",
+      "33291929",
+      "36269857",
+      "33739834",
+      "42222991",
+      "36988574",
+      "42808351",
+      "26596602",
+      "37877480",
+      "15268064",
+      "24761749",
+      "42768791",
+      "32101419",
+      "41568796",
+      "42048668",
+      "42212372",
+      "17994810",
+      "30693325",
+      "32053367",
+      "41719212",
+      "40749103",
+      "33398014",
+      "40556546",
+      "25747070",
+      "41263655",
+      "41427731",
+      "39363113",
+      "41711197",
+      "40588763",
+      "36735906",
+      "42101242",
+      "31465216",
+      "38048895",
+      "42852692",
+      "30817150",
+      "41427569",
+      "37368284",
+      "34165895",
+      "37385014",
+      "30351008",
+      "36098806",
+      "33138363",
+      "22519309",
+      "40420147",
+      "27232159",
+      "28700231",
+      "40856241",
+      "26575759",
+      "36122312",
+      "43033280",
+      "28636358",
+      "41269783",
+      "33715355",
+      "38557853",
+      "34340379",
+      "21992295",
+      "25338878",
+      "25903872",
+      "42806008",
+      "35422122",
+      "24320393",
+      "35558035"
+    ],
+    "review": [
+      "43076262",
+      "42808351"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3671",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01477",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

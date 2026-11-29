@@ -1,0 +1,260 @@
+{
+  "identity": {
+    "pmid": "43093509",
+    "doi": "10.3390/molecules31224109",
+    "title": "Hybrid BiLSTM-Graph Neural Networks Learn Efficient Secondary Structure Representations for Protein-Protein Interface Prediction."
+  },
+  "content": {
+    "abstract": "Protein-protein interfaces (PPIs) are essential for numerous biological processes and represent attractive targets for drug discovery and protein engineering. Although recent protein language models have enabled powerful sequence representations for downstream structural prediction tasks, they require substantial computational resources and produce general-purpose embeddings that are not optimized for specific applications. In this work, we investigate whether task-specific representation learning can provide a computationally efficient alternative for PPI prediction. Proteins are represented as graphs of secondary structure elements (SSEs), where each node corresponds to an SSE described by its ordered amino acid sequence and edges encode spatial relationships between neighboring SSEs. We propose an approach based on a hybrid Bidirectional Long Short-Term Memory-Graph Neural Network (BiLSTM-GNN) architecture that learns SSE embeddings directly from residue-level physicochemical descriptors and optimizes them jointly with a downstream graph neural network. The proposed approach is compared with an alternative pipeline based on pretrained ESM2 embeddings while keeping the graph representation and GNN architecture unchanged. Experimental results show that the task-specific BiLSTM encoder achieves competitive predictive performance with respect to the pretrained protein language model, in almost all the considered metrics, in the most challenging evaluation setting while requiring a lower computational effort. These findings suggest that end-to-end task-specific representation learning constitutes an effective and efficient alternative to pretrained protein language models for PPI prediction.",
+    "keywords": [
+      "ESM2",
+      "bidirectional LSTM",
+      "bioinformatics",
+      "graph neural networks",
+      "machine learning",
+      "protein language models",
+      "protein-protein interfaces",
+      "secondary structure elements"
+    ],
+    "mesh_terms": [
+      "Graph Neural Networks",
+      "*Proteins/chemistry",
+      "Long Short Term Memory",
+      "Protein Structure, Secondary",
+      "*Computational Biology/methods",
+      "Algorithms",
+      "Prediction Algorithms",
+      "*Protein Interaction Mapping/methods"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pancino, Niccolo",
+        "Romagnoli, Fiamma",
+        "Ceroni, Elia Giuseppe",
+        "Gallegati, Caterina",
+        "Bianchini, Monica"
+      ],
+      "short_names": [
+        "Pancino N",
+        "Romagnoli F",
+        "Ceroni EG",
+        "Gallegati C",
+        "Bianchini M"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2212-4728",
+        "ORCID: 0000-0002-4121-2304",
+        "ORCID: 0009-0002-4301-240X",
+        "ORCID: 0009-0008-9975-5038",
+        "ORCID: 0000-0002-8206-8142"
+      ],
+      "affiliations": [
+        "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy.",
+        "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy.",
+        "Institute of Informatics and Telematics (IIT), National Research Council of Italy (CNR), 56127 Pisa, Italy.",
+        "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy.",
+        "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pancino, Niccolò",
+        "short_name": "Pancino N",
+        "identifiers": [
+          "0000-0003-2212-4728"
+        ],
+        "affiliations": [
+          "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy."
+        ]
+      },
+      {
+        "full_name": "Romagnoli, Fiamma",
+        "short_name": "Romagnoli F",
+        "identifiers": [
+          "0000-0002-4121-2304"
+        ],
+        "affiliations": [
+          "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy."
+        ]
+      },
+      {
+        "full_name": "Ceroni, Elia Giuseppe",
+        "short_name": "Ceroni EG",
+        "identifiers": [
+          "0009-0002-4301-240X"
+        ],
+        "affiliations": [
+          "Institute of Informatics and Telematics (IIT), National Research Council of Italy (CNR), 56127 Pisa, Italy."
+        ]
+      },
+      {
+        "full_name": "Gallegati, Caterina",
+        "short_name": "Gallegati C",
+        "identifiers": [
+          "0009-0008-9975-5038"
+        ],
+        "affiliations": [
+          "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy."
+        ]
+      },
+      {
+        "full_name": "Bianchini, Monica",
+        "short_name": "Bianchini M",
+        "identifiers": [
+          "0000-0002-8206-8142"
+        ],
+        "affiliations": [
+          "Department of Information Engineering and Mathematics (DIISM), University of Siena, 53100 Siena, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecules (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Molecules"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093509",
+      "38833802",
+      "41199760",
+      "39446541",
+      "38892057",
+      "41564724",
+      "41276805",
+      "42288985",
+      "42341701",
+      "38564358",
+      "40705403",
+      "42319252",
+      "40728607",
+      "41864877",
+      "42478599",
+      "42455078",
+      "32970681",
+      "40174317",
+      "39457474",
+      "41495146",
+      "40811188",
+      "41759455",
+      "42849164",
+      "39848362",
+      "32693790",
+      "41257586",
+      "41875143",
+      "41441912",
+      "40588070",
+      "32321421",
+      "40097269",
+      "39776277",
+      "41031876",
+      "40742755",
+      "42123672",
+      "39511202",
+      "33323115",
+      "42636031",
+      "40362328",
+      "40784875",
+      "42404811",
+      "39497043",
+      "41023600",
+      "40602636",
+      "41896911",
+      "29982330",
+      "41233669",
+      "42955675",
+      "41762162",
+      "41911141",
+      "40279083",
+      "41945943",
+      "41633121",
+      "42268774",
+      "41094395",
+      "30419785",
+      "37448360",
+      "31787089",
+      "40524427",
+      "42476249",
+      "40601251",
+      "41491543",
+      "42119874",
+      "41750401",
+      "42955685",
+      "42088442",
+      "34142824",
+      "35313247",
+      "39930351",
+      "42772210",
+      "41329588",
+      "42166265",
+      "38963311",
+      "40554978",
+      "36416536",
+      "41134148",
+      "42635198",
+      "38365583",
+      "42556017",
+      "42154341",
+      "40943585",
+      "40625100",
+      "40919912",
+      "42906045",
+      "41206398",
+      "42738668",
+      "41285097",
+      "42450121",
+      "42567082",
+      "41032018",
+      "42752891",
+      "35275993",
+      "41429076",
+      "41662558",
+      "39511478",
+      "40119464",
+      "43002939",
+      "38640481",
+      "42709528",
+      "34706640"
+    ],
+    "review": [
+      "43093509",
+      "40728607",
+      "42123672",
+      "41750401"
+    ],
+    "pmc": [
+      "13807246"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=molecules31224109",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

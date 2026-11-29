@@ -1,0 +1,265 @@
+{
+  "identity": {
+    "pmid": "43097140",
+    "doi": "10.1007/s00239-026-10369-6",
+    "title": "Modeling Protein Evolution with Generative Models: From Extant Sequence Data to Evolutionary Dynamics."
+  },
+  "content": {
+    "abstract": "Protein sequences carry a record of evolutionary history shaped by mutation, selection, drift, and epistasis. Recent generative models trained on homologous sequence families offer a new way to read this record: they define probabilistic landscapes that score sequences, generate viable variants, and capture constraints that are difficult to measure experimentally. In this review, we discuss how such landscapes can be used not only for protein design or mutation-effect prediction, but also for modeling evolutionary dynamics. We focus particularly on Direct Coupling Analysis as an interpretable and experimentally validated framework, while placing it in the broader context of generative sequence modeling. We first describe how generative sequence landscapes are inferred and assessed, then review how they can be coupled to population-genetic or substitution-model dynamics to simulate protein evolution across experimental and phylogenetic timescales. Applications include viral evolution, laboratory drift experiments, historical contingency, entrenchment, epistatic drift over time, and long-term sequence-space exploration. We conclude by discussing open challenges, including score-fitness calibration, phylogenetic structure, codon-level mutation biases, indels, and the integration of experimental data.",
+    "keywords": [
+      "Epistasis",
+      "Generative models",
+      "Protein evolution",
+      "Protein fitness",
+      "Sequence landscapes"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bisardi, Matteo",
+        "Di Bari, Leonardo",
+        "Rossi, Saverio",
+        "Buda, Karol",
+        "Zamponi, Francesco",
+        "Weigt, Martin"
+      ],
+      "short_names": [
+        "Bisardi M",
+        "Di Bari L",
+        "Rossi S",
+        "Buda K",
+        "Zamponi F",
+        "Weigt M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0492-3684"
+      ],
+      "affiliations": [
+        "Michael Smith Laboratories, University of British Columbia, Vancouver, BC, Canada.",
+        "DISAT, Politecnico di Torino, Corso Duca degli Abruzzi, 24, 10129, Torino, Italy.",
+        "Computational, Quantitative and Synthetic Biology, Sorbonne Universite, CNRS, 75005, Paris, France.",
+        "Dipartimento di Fisica, Sapienza Universita di Roma, Piazzale Aldo Moro 5, 00185, Rome, Italy.",
+        "Institute for Biological Physics, University of Cologne, 50937, Cologne, Germany.",
+        "Michael Smith Laboratories, University of British Columbia, Vancouver, BC, Canada.",
+        "Dipartimento di Fisica, Sapienza Universita di Roma, Piazzale Aldo Moro 5, 00185, Rome, Italy. francesco.zamponi@uniroma1.it.",
+        "Computational, Quantitative and Synthetic Biology, Sorbonne Universite, CNRS, 75005, Paris, France. martin.weigt@sorbonne-universite.fr.",
+        "Institut Universitaire de France (IUF), Paris, France. martin.weigt@sorbonne-universite.fr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bisardi, Matteo",
+        "short_name": "Bisardi M",
+        "identifiers": [],
+        "affiliations": [
+          "Michael Smith Laboratories, University of British Columbia, Vancouver, BC, Canada."
+        ]
+      },
+      {
+        "full_name": "Di Bari, Leonardo",
+        "short_name": "Di Bari L",
+        "identifiers": [],
+        "affiliations": [
+          "DISAT, Politecnico di Torino, Corso Duca degli Abruzzi, 24, 10129, Torino, Italy.",
+          "Computational, Quantitative and Synthetic Biology, Sorbonne Université, CNRS, 75005, Paris, France."
+        ]
+      },
+      {
+        "full_name": "Rossi, Saverio",
+        "short_name": "Rossi S",
+        "identifiers": [],
+        "affiliations": [
+          "Dipartimento di Fisica, Sapienza Università di Roma, Piazzale Aldo Moro 5, 00185, Rome, Italy.",
+          "Institute for Biological Physics, University of Cologne, 50937, Cologne, Germany."
+        ]
+      },
+      {
+        "full_name": "Buda, Karol",
+        "short_name": "Buda K",
+        "identifiers": [],
+        "affiliations": [
+          "Michael Smith Laboratories, University of British Columbia, Vancouver, BC, Canada."
+        ]
+      },
+      {
+        "full_name": "Zamponi, Francesco",
+        "short_name": "Zamponi F",
+        "identifiers": [],
+        "affiliations": [
+          "Dipartimento di Fisica, Sapienza Università di Roma, Piazzale Aldo Moro 5, 00185, Rome, Italy. francesco.zamponi@uniroma1.it."
+        ]
+      },
+      {
+        "full_name": "Weigt, Martin",
+        "short_name": "Weigt M",
+        "identifiers": [
+          "0000-0002-0492-3684"
+        ],
+        "affiliations": [
+          "Computational, Quantitative and Synthetic Biology, Sorbonne Université, CNRS, 75005, Paris, France. martin.weigt@sorbonne-universite.fr.",
+          "Institut Universitaire de France (IUF), Paris, France. martin.weigt@sorbonne-universite.fr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular evolution"
+    ],
+    "journal_abbrev": [
+      "J Mol Evol"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 17:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43097140",
+      "42475469",
+      "39325427",
+      "38285950",
+      "43041169",
+      "34751386",
+      "37292895",
+      "41757065",
+      "42478686",
+      "34061027",
+      "36857380",
+      "32897316",
+      "28453724",
+      "42990283",
+      "42605681",
+      "35587978",
+      "40672211",
+      "26833806",
+      "25438718",
+      "38043588",
+      "30833289",
+      "38113257",
+      "29626131",
+      "42826131",
+      "20639542",
+      "37076519",
+      "20176949",
+      "32123092",
+      "40139916",
+      "42304410",
+      "31605706",
+      "42817818",
+      "42820733",
+      "34191010",
+      "32876050",
+      "42546185",
+      "39868204",
+      "36734516",
+      "40592352",
+      "42928083",
+      "31822668",
+      "42716354",
+      "32770229",
+      "34364910",
+      "41212071",
+      "41915737",
+      "25395665",
+      "36493468",
+      "41719088",
+      "42395394",
+      "34728624",
+      "42492189",
+      "36377311",
+      "42831628",
+      "41223789",
+      "31406981",
+      "37580126",
+      "38889151",
+      "34681569",
+      "42211230",
+      "36130322",
+      "42586769",
+      "42043210",
+      "11050933",
+      "23912807",
+      "37873334",
+      "34616884",
+      "30873519",
+      "31014191",
+      "39239703",
+      "24290990",
+      "32423531",
+      "15093835",
+      "41446059",
+      "15780137",
+      "17923137",
+      "39074291",
+      "17158778",
+      "42752860",
+      "27770037",
+      "31400199",
+      "31029927",
+      "27028897",
+      "27391790",
+      "31278672",
+      "42992201",
+      "21408208",
+      "36377483",
+      "38157379",
+      "29054926",
+      "38299119",
+      "26370471",
+      "39133844",
+      "41844643",
+      "10736218",
+      "24843135",
+      "35413604",
+      "38014077",
+      "27315797",
+      "20334658"
+    ],
+    "review": [
+      "43097140",
+      "42605681",
+      "26833806",
+      "25438718",
+      "42817818",
+      "42716354",
+      "42492189",
+      "41223789",
+      "42211230",
+      "11050933",
+      "24290990",
+      "15093835",
+      "31029927",
+      "29054926",
+      "38299119",
+      "26370471"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s00239-026-10369-6",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

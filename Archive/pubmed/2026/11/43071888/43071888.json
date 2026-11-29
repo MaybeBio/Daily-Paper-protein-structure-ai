@@ -1,0 +1,271 @@
+{
+  "identity": {
+    "pmid": "43071888",
+    "doi": "10.1073/pnas.2621340123",
+    "title": "A chromatin biology assessment of AlphaFold3."
+  },
+  "content": {
+    "abstract": "Biomolecular structure prediction tools such as AlphaFold have achieved remarkable success in predicting structures of single proteins and multiprotein complexes. AlphaFold3 now incorporates the capability to model complexes containing nucleic acids and chemically modified side chains. Investigators can now predict structures of proteins bound to chromatin, where interactions with nucleosomal DNA and histone posttranslational modifications (PTMs) converge to control genome function. To evaluate its robustness in modeling chromatin complexes, we benchmarked AlphaFold3 on 115 structures containing nucleosomes whose coordinates were released by the Protein Data Bank after the training set cutoff date. We find that AlphaFold3 excels at predicting interactions with the histone octamer core and with PTMs. By contrast, AlphaFold3 struggles to predict structures of chromatin factors that primarily engage nucleosomal DNA, notably transcription factors and chromatin remodelers. We also show that AlphaFold3 can faithfully recapitulate known PTM recognition patterns, matching experimentally determined specificity profiles. This assessment of the capabilities and limitations of AlphaFold3 in chromatin structural biology provides a roadmap for its effective application to studies of chromatin regulation and PTM readout, while identifying key areas for future refinement of algorithms for predicting interactions between proteins and nucleic acids.",
+    "keywords": [
+      "AlphaFold3",
+      "chromatin",
+      "nucleosome",
+      "structure prediction"
+    ],
+    "mesh_terms": [
+      "*Chromatin/chemistry/metabolism",
+      "Nucleosomes/chemistry/metabolism",
+      "Histones/chemistry/metabolism",
+      "Models, Molecular",
+      "Protein Processing, Post-Translational",
+      "Algorithms",
+      "*Software",
+      "*Computational Biology/methods",
+      "DNA/chemistry/metabolism",
+      "Databases, Protein"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bhargava, Yash",
+        "Rahman, Sanim",
+        "Wolberger, Cynthia"
+      ],
+      "short_names": [
+        "Bhargava Y",
+        "Rahman S",
+        "Wolberger C"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7144-4600",
+        "ORCID: 0000-0001-8578-2969"
+      ],
+      "affiliations": [
+        "Department of Biophysics and Biophysical Chemistry, Johns Hopkins University School of Medicine, Baltimore, MD 21205. ROR: https://ror.org/00za53h95",
+        "Department of Biophysics and Biophysical Chemistry, Johns Hopkins University School of Medicine, Baltimore, MD 21205. ROR: https://ror.org/00za53h95",
+        "Department of Biophysics and Biophysical Chemistry, Johns Hopkins University School of Medicine, Baltimore, MD 21205. ROR: https://ror.org/00za53h95"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bhargava, Yash",
+        "short_name": "Bhargava Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biophysics and Biophysical Chemistry, Johns Hopkins University School of Medicine, Baltimore, MD 21205."
+        ]
+      },
+      {
+        "full_name": "Rahman, Sanim",
+        "short_name": "Rahman S",
+        "identifiers": [
+          "0000-0001-7144-4600"
+        ],
+        "affiliations": [
+          "Department of Biophysics and Biophysical Chemistry, Johns Hopkins University School of Medicine, Baltimore, MD 21205."
+        ]
+      },
+      {
+        "full_name": "Wolberger, Cynthia",
+        "short_name": "Wolberger C",
+        "identifiers": [
+          "0000-0001-8578-2969"
+        ],
+        "affiliations": [
+          "Department of Biophysics and Biophysical Chemistry, Johns Hopkins University School of Medicine, Baltimore, MD 21205."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proceedings of the National Academy of Sciences of the United States of America"
+    ],
+    "journal_abbrev": [
+      "Proc Natl Acad Sci U S A"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 17:32",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43071888",
+      "42395432",
+      "29548294",
+      "21768347",
+      "12581654",
+      "23739170",
+      "16209651",
+      "21812398",
+      "22722606",
+      "38778762",
+      "33823458",
+      "24561803",
+      "16717183",
+      "32017651",
+      "34553920",
+      "41313605",
+      "33309853",
+      "33888707",
+      "40029962",
+      "29626188",
+      "28973435",
+      "42190662",
+      "12697747",
+      "29643509",
+      "40815652",
+      "17142268",
+      "16351741",
+      "23150245",
+      "17984965",
+      "16469925",
+      "17996059",
+      "26872330",
+      "33567070",
+      "42650847",
+      "20862720",
+      "12666179",
+      "24681439",
+      "16506092",
+      "11879731",
+      "24727128",
+      "42475469",
+      "14739929",
+      "39936575",
+      "10710716",
+      "31015385",
+      "41274550",
+      "33460684",
+      "40058308",
+      "28104838",
+      "9519294",
+      "39596203",
+      "38908785",
+      "21243718",
+      "25315270",
+      "16714106",
+      "24768924",
+      "34001913",
+      "29018282",
+      "30287617",
+      "32766790",
+      "25122771",
+      "28353152",
+      "22982194",
+      "22897906",
+      "17027853",
+      "15567842",
+      "41786717",
+      "30350439",
+      "41478913",
+      "30968131",
+      "31805213",
+      "26699921",
+      "39757199",
+      "28475873",
+      "30188887",
+      "33181171",
+      "39843143",
+      "16094450",
+      "23511541",
+      "12228709",
+      "20534568",
+      "12370299",
+      "33080019",
+      "18794842",
+      "27262190",
+      "27272618",
+      "37225990",
+      "40690673",
+      "30883217",
+      "28028239",
+      "38870940",
+      "29729078",
+      "39293192",
+      "30529788",
+      "25564155",
+      "42789093",
+      "26750377",
+      "27219518",
+      "23181513",
+      "32958761"
+    ],
+    "review": [
+      "43071888",
+      "12581654",
+      "16209651",
+      "22722606",
+      "38778762",
+      "33823458",
+      "32017651",
+      "34553920",
+      "33309853",
+      "42190662",
+      "23150245",
+      "17984965",
+      "26872330",
+      "33567070",
+      "42650847",
+      "20862720",
+      "24681439",
+      "16506092",
+      "11879731",
+      "24727128",
+      "39936575",
+      "10710716",
+      "31015385",
+      "33460684",
+      "40058308",
+      "9519294",
+      "21243718",
+      "25315270",
+      "16714106",
+      "24768924",
+      "29018282",
+      "22982194",
+      "30350439",
+      "31805213",
+      "39757199",
+      "39843143",
+      "16094450",
+      "12228709",
+      "27262190",
+      "30883217",
+      "29729078",
+      "39293192",
+      "30529788"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2621340123?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1532",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

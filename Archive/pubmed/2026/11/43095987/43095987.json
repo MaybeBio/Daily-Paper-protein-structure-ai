@@ -1,0 +1,315 @@
+{
+  "identity": {
+    "pmid": "43095987",
+    "doi": "10.1021/acs.jmedchem.6c02191",
+    "title": "Design of High-Affinity Mini-Protein Drug Conjugates Targeting TROP2."
+  },
+  "content": {
+    "abstract": "Accurate and effective treatment of solid tumors has long been a core issue in cancer therapy. Antibody-drug conjugates (ADCs) represent a crucial breakthrough in precision oncology. Traditional ADCs rely on monoclonal antibodies generated through animal immunization, followed by screening, sequencing, and recombinant expressiona process that is experimentally complex and costly. In this study, we employed deep learning-based computational design methods to design mini-protein binders targeting the tumor-associated antigen TROP2. The designed TROP2 mini-protein binder exhibited high specificity and thermal stability. The binding affinity was optimized from 40.4 nM to 628 pM through partial diffusion. On this basis, we engineered the mini-protein binder by conjugating it with the microtubule inhibitor VcMMAE, thereby constructing mini-protein drug conjugates (MPDCs) that can specifically target and kill TROP2-positive tumor cells. A comprehensive assessment of the anti-tumor efficacy of these MPDCs was performed using cancer cell lines, organoid models, and mouse xenograft models.",
+    "keywords": [
+      "MPDCs",
+      "RFdiffusion",
+      "TROP2",
+      "VcMMAE",
+      "computational protein design",
+      "mini-protein"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Animals",
+      "*Antigens, Neoplasm/metabolism/chemistry",
+      "*Cell Adhesion Molecules/metabolism",
+      "*Drug Design",
+      "Mice",
+      "*Antineoplastic Agents/pharmacology/chemistry/therapeutic use",
+      "Cell Line, Tumor",
+      "*Immunoconjugates/chemistry/pharmacology",
+      "Xenograft Model Antitumor Assays",
+      "Mice, Nude"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Xue, Tianshui",
+        "Li, Na",
+        "Yang, Zhizhou",
+        "Tang, Jinbao",
+        "Ding, Yanhong",
+        "Pan, Jinheng",
+        "Ju, Zhenyu",
+        "Wang, Ningning",
+        "Yu, Bowen"
+      ],
+      "short_names": [
+        "Xue T",
+        "Li N",
+        "Yang Z",
+        "Tang J",
+        "Ding Y",
+        "Pan J",
+        "Ju Z",
+        "Wang N",
+        "Yu B"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0852-6280"
+      ],
+      "affiliations": [
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang261053, China.",
+        "Department of Biochemical Drugs, School of Pharmacy, Shandong Second Medical University, Weifang261053, China.",
+        "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang261041, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang261053, China.",
+        "Department of Biochemical Drugs, School of Pharmacy, Shandong Second Medical University, Weifang261053, China.",
+        "Department of Biochemical Drugs, School of Pharmacy, Shandong Second Medical University, Weifang261053, China.",
+        "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang261041, China.",
+        "Biomedical Research Core Facilities, Westlake University, Hangzhou310024, China.",
+        "Key Laboratory of Regenerative Medicine of Ministry of Education, Institute of Aging and Regenerative Medicine, Department of Developmental & Regenerative Medicine, College of Life Science and Technology, Jinan University, Guangzhou, Guangdong510632, China.",
+        "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang261041, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang261053, China.",
+        "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang261053, China.",
+        "School of Life Sciences, Westlake University, Hangzhou310024, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Xue, Tianshui",
+        "short_name": "Xue T",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang261053, China.",
+          "Department of Biochemical Drugs, School of Pharmacy, Shandong Second Medical University, Weifang261053, China."
+        ]
+      },
+      {
+        "full_name": "Li, Na",
+        "short_name": "Li N",
+        "identifiers": [],
+        "affiliations": [
+          "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang261041, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Zhizhou",
+        "short_name": "Yang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang261053, China.",
+          "Department of Biochemical Drugs, School of Pharmacy, Shandong Second Medical University, Weifang261053, China."
+        ]
+      },
+      {
+        "full_name": "Tang, Jinbao",
+        "short_name": "Tang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemical Drugs, School of Pharmacy, Shandong Second Medical University, Weifang261053, China."
+        ]
+      },
+      {
+        "full_name": "Ding, Yanhong",
+        "short_name": "Ding Y",
+        "identifiers": [],
+        "affiliations": [
+          "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang261041, China."
+        ]
+      },
+      {
+        "full_name": "Pan, Jinheng",
+        "short_name": "Pan J",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Research Core Facilities, Westlake University, Hangzhou310024, China."
+        ]
+      },
+      {
+        "full_name": "Ju, Zhenyu",
+        "short_name": "Ju Z",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Regenerative Medicine of Ministry of Education, Institute of Aging and Regenerative Medicine, Department of Developmental & Regenerative Medicine, College of Life Science and Technology, Jinan University, Guangzhou, Guangdong510632, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ningning",
+        "short_name": "Wang N",
+        "identifiers": [],
+        "affiliations": [
+          "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang261041, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Bowen",
+        "short_name": "Yu B",
+        "identifiers": [
+          "0000-0002-0852-6280"
+        ],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang261053, China.",
+          "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang261053, China.",
+          "School of Life Sciences, Westlake University, Hangzhou310024, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of medicinal chemistry"
+    ],
+    "journal_abbrev": [
+      "J Med Chem"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095987",
+      "38981219",
+      "39564769",
+      "41326355",
+      "41856115",
+      "39786401",
+      "40253026",
+      "39878898",
+      "39418963",
+      "31674732",
+      "42303884",
+      "38755613",
+      "42409324",
+      "40517574",
+      "40762432",
+      "40862536",
+      "36276654",
+      "38981151",
+      "42476483",
+      "40779128",
+      "39585341",
+      "40920095",
+      "42055153",
+      "42604889",
+      "30048860",
+      "41101697",
+      "41055771",
+      "42740940",
+      "39732148",
+      "41138655",
+      "42601637",
+      "30986472",
+      "40903191",
+      "41670877",
+      "40680453",
+      "42636059",
+      "27582525",
+      "31686001",
+      "43013672",
+      "27207778",
+      "42308036",
+      "40907200",
+      "21372224",
+      "35658441",
+      "28245132",
+      "42969724",
+      "40344963",
+      "29316337",
+      "33382956",
+      "30346741",
+      "38030799",
+      "40299780",
+      "42862216",
+      "41587589",
+      "40082588",
+      "33962559",
+      "34413126",
+      "22457476",
+      "28522587",
+      "30246298",
+      "41978640",
+      "40850054",
+      "37932752",
+      "24606732",
+      "42205867",
+      "41635855",
+      "31519211",
+      "33677351",
+      "39837982",
+      "40051166",
+      "41173824",
+      "42096614",
+      "33503070",
+      "41105928",
+      "41932810",
+      "29933102",
+      "28841157",
+      "34326410",
+      "42670667",
+      "41387314",
+      "38179054",
+      "30843650",
+      "41100061",
+      "27327768",
+      "42386981",
+      "42521344",
+      "31891442",
+      "27013195",
+      "40158720",
+      "41592520",
+      "32879051",
+      "35764367",
+      "34280931",
+      "40116097",
+      "39250993",
+      "42656367",
+      "26132162",
+      "42314666",
+      "37769779",
+      "41201395"
+    ],
+    "review": [
+      "43095987",
+      "40517574",
+      "41670877",
+      "42862216",
+      "41587589",
+      "38179054"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-TACSTD2-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1510",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jmcmar/article-lookup/doi/10.1021/acs.jmedchem.6c02191",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

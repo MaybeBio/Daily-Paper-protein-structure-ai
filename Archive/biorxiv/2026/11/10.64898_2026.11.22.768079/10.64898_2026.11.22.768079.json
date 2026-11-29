@@ -1,0 +1,434 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.22.768079",
+  "title": "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction",
+  "doi": "10.64898/2026.11.22.768079",
+  "abstract": "Antibiotic resistance poses a major global health threat, underscoring the need for faster approaches to antimicrobial discovery. Antimicrobial peptides (AMPs) are promising therapeutic candidates, but experimental activity screening remains costly and time-consuming. We introduce TW-GMProt, a trust-weighted semi-supervised gated modulation protein language model for quantitative AMP activity prediction. It integrates pretrained protein language model representations with convolutional neural networks through a gated modulation strategy, complemented by biophysical priors. To address the scarcity of experimental data, the framework further employs trust-weighted semi-supervised learning to leverage a large collection of unlabeled antimicrobial peptides through pseudo-labeling. For minimum inhibitory concentration (MIC) prediction against Escherichia coli, TW-GMProt achieved an RMSE of 0.434, Kendall’s τ of 0.582, R 2 of 0.622, and Pearson’s r of 0.792. Compared with MSCMamba, these results correspond to a significant reduction of over 17% lower RMSE ( p = 1.95 × 10 − 3 ), over 25% higher Kendall’s τ , over 30% higher R 2 , and more than 15% higher Pearson correlation. Comparable predictive performance was observed for Staphylococcus aureus, supporting the applicability of the framework across Gram-negative and Gram-positive bacteria. These results demonstrate that combining gated multimodal representation learning with trust-weighted semi-supervised training provides an effective strategy for AMP activity prediction.",
+  "authors": [
+    "Prem Singh Bist",
+    "Jagath C. Rajapakse"
+  ],
+  "published_date": "2026-11-25",
+  "updated_date": "2026-11-25T23:15:17Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768079",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768079.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T13:10:33Z",
+        "timestamp": 1795871433829,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 33,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                25
+              ]
+            ],
+            "date-time": "2026-11-25T00:00:00Z",
+            "timestamp": 1795564800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Ministry of Education, Singapore",
+          "award": [
+            "MOE-T2EP20224-0004"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "MOE-T2EP20224-0004"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01kcva023",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  Antibiotic resistance poses a major global health threat, underscoring the need for faster approaches to antimicrobial discovery. Antimicrobial peptides (AMPs) are promising therapeutic candidates, but experimental activity screening remains costly and time-consuming. We introduce TW-GMProt, a trust-weighted semi-supervised gated modulation protein language model for quantitative AMP activity prediction. It integrates pretrained protein language model representations with convolutional neural networks through a gated modulation strategy, complemented by biophysical priors. To address the scarcity of experimental data, the framework further employs trust-weighted semi-supervised learning to leverage a large collection of unlabeled antimicrobial peptides through pseudo-labeling. For minimum inhibitory concentration (MIC) prediction against Escherichia coli, TW-GMProt achieved an RMSE of 0.434, Kendall’s\n                  <jats:italic>τ</jats:italic>\n                  of 0.582,\n                  <jats:italic>R</jats:italic>\n                  <jats:sup>2</jats:sup>\n                  of 0.622, and Pearson’s\n                  <jats:italic>r</jats:italic>\n                  of 0.792. Compared with MSCMamba, these results correspond to a significant reduction of over 17% lower RMSE (\n                  <jats:italic>p</jats:italic>\n                  = 1.95\n                  <jats:italic>×</jats:italic>\n                  10\n                  <jats:sup>\n                    <jats:italic>−</jats:italic>\n                    3\n                  </jats:sup>\n                  ), over 25% higher Kendall’s\n                  <jats:italic>τ</jats:italic>\n                  , over 30% higher\n                  <jats:italic>R</jats:italic>\n                  <jats:sup>2</jats:sup>\n                  , and more than 15% higher Pearson correlation. Comparable predictive performance was observed for Staphylococcus aureus, supporting the applicability of the framework across Gram-negative and Gram-positive bacteria. These results demonstrate that combining gated multimodal representation learning with trust-weighted semi-supervised training provides an effective strategy for AMP activity prediction.\n                </jats:p>",
+      "DOI": "10.64898/2026.11.22.768079",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T23:15:17Z",
+        "timestamp": 1795648517000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0551-9106",
+          "authenticated-orcid": false,
+          "given": "Prem Singh",
+          "family": "Bist",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7944-1658",
+          "authenticated-orcid": false,
+          "given": "Jagath C.",
+          "family": "Rajapakse",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.1",
+          "doi-asserted-by": "crossref",
+          "unstructured": "M. Alzain , H. Daghistani , T. Shamrani , Y. Almoghrabi , Y. Daghistani , O. S. Alharbi , A. M. Sait , M. Mufrrih , W. Alhazmi , M. A. Alqarni , et al. Antimicrobial peptides: Mechanisms, applications, and therapeutic potential. Infection and Drug Resistance, pages 4385–4426, 2025.",
+          "DOI": "10.2147/IDR.S514825"
+        },
+        {
+          "issue": "11",
+          "key": "2026112804301158000_2026.11.22.768079v1.2",
+          "doi-asserted-by": "crossref",
+          "first-page": "281",
+          "DOI": "10.1007/s00203-025-04464-3",
+          "article-title": "A comprehensive review of advanced strategies to combat antimicrobial resistance",
+          "volume": "207",
+          "year": "2025",
+          "journal-title": "Archives of Microbiology"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.3",
+          "doi-asserted-by": "crossref",
+          "first-page": "105390",
+          "DOI": "10.1016/j.chemolab.2025.105390",
+          "article-title": "Gan-ml: Advancing anticancer peptide prediction through innovative deep convolution generative adversarial network data augmentation technique",
+          "volume": "262",
+          "year": "2025",
+          "journal-title": "Chemometrics and Intelligent Laboratory Systems"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.4",
+          "doi-asserted-by": "crossref",
+          "unstructured": "P. S. Bist , H. Tayara , and K. T. Chong . Generative ai in the advancement of viral therapeutics for predicting and targeting immune-evasive sars-cov-2 mutations. IEEE Journal of Biomedical and Health Informatics, 2024.",
+          "DOI": "10.1109/JBHI.2024.3432649"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.5",
+          "doi-asserted-by": "crossref",
+          "unstructured": "S. Bist , K. T. Chong , and H. Tayara . Unveiling viral escape mechanisms with machine learning: A transformative approach to mutation analysis for sars-cov-2 and beyond. IEEE Transactions on Computational Biology and Bioinformatics, 2026.",
+          "DOI": "10.1109/TCBBIO.2026.3695225"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bib/bbad058"
+        },
+        {
+          "issue": "1",
+          "key": "2026112804301158000_2026.11.22.768079v1.7",
+          "doi-asserted-by": "crossref",
+          "first-page": "10",
+          "DOI": "10.1186/s12859-025-06033-3",
+          "article-title": "Uniamp: enhancing amp prediction using deep neural networks with inferred information of peptides",
+          "volume": "26",
+          "year": "2025",
+          "journal-title": "BMC bioinformatics"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt0804-1035"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/srep24482"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1134/s221811721905002x"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jpcb.4c07752"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.89.22.10915"
+        },
+        {
+          "issue": "7",
+          "key": "2026112804301158000_2026.11.22.768079v1.13",
+          "first-page": "2393",
+          "article-title": "Amppred-mfa: an interpretable antimicrobial peptide predictor with a stacking architecture, multiple features, and multihead attention",
+          "volume": "64",
+          "year": "2023",
+          "journal-title": "Journal of Chemical Information and Modeling"
+        },
+        {
+          "issue": "6",
+          "key": "2026112804301158000_2026.11.22.768079v1.14",
+          "first-page": "e00299",
+          "article-title": "Ai4amp: an antimicrobial peptide predictor using physicochemical property-based encoding method and deep learning",
+          "volume": "6",
+          "year": "2021",
+          "journal-title": "Msystems"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ade2574"
+        },
+        {
+          "issue": "9",
+          "key": "2026112804301158000_2026.11.22.768079v1.16",
+          "doi-asserted-by": "crossref",
+          "first-page": "794",
+          "DOI": "10.3390/antibiotics13090794",
+          "article-title": "Antimicrobial peptides and their biomedical applications: A review",
+          "volume": "13",
+          "year": "2024",
+          "journal-title": "Antibiotics"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btx285"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/bts141"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btac711"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ijantimicag.2011.12.003"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkv1174"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.22",
+          "doi-asserted-by": "crossref",
+          "unstructured": "R. M. Rao , J. Liu , R. Verkuil , J. Meier , J. Canny , P. Abbeel , T. Sercu , and A. Rives . Msa transformer. In International conference on machine learning, pages 8844–8856. PMLR, 2021.",
+          "DOI": "10.1101/2021.02.12.430858"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.23",
+          "article-title": "Technical note on transcription factor motif discovery from importance scores (tfmodisco) version 0.5. 6.5",
+          "year": "2018",
+          "journal-title": "arXiv preprint"
+        },
+        {
+          "issue": "3",
+          "key": "2026112804301158000_2026.11.22.768079v1.24",
+          "first-page": "bbad140",
+          "article-title": "Sars-escape network for escape prediction of sars-cov-2",
+          "volume": "24",
+          "year": "2023",
+          "journal-title": "Bioinformatics"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.25",
+          "unstructured": "M. Sundararajan , A. Taly , and Q. Yan . Axiomatic attribution for deep networks. In International conference on machine learning, pages 3319–3328. PMLR, 2017."
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.26",
+          "unstructured": "A. Vaswani , N. Shazeer , N. Parmar , J. Uszkoreit , L. Jones , A. N. Gomez , L. Kaiser , and I. Polosukhin . Attention is all you need. In Advances in Neural Information Processing Systems, volume 30, 2017."
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.27",
+          "doi-asserted-by": "crossref",
+          "unstructured": "K. Vercauteren , P. Meysman , and K. Laukens . Tcrblosum: An amino acid substitution matrix for sensitive alignment of distant epitope-specific tcrs. BRIEFINGS IN BIOINFORMATICS, 26(1), 2024.",
+          "DOI": "10.1093/bib/bbae602"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkv1278"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.29",
+          "article-title": "Sgac: A graph neural network framework for imbalanced and structure-aware amp classification",
+          "year": "2024",
+          "journal-title": "arXiv preprint"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.30",
+          "doi-asserted-by": "crossref",
+          "unstructured": "J. Witten and Z. Witten . Deep learning regression model for antimicrobial peptide design. BioRxiv, page 692681, 2019.",
+          "DOI": "10.1101/692681"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.31",
+          "doi-asserted-by": "crossref",
+          "unstructured": "W. Xing , J. Zhang , C. Li , Y. Huo , and G. Dong . iampattenpred: a novel antimicrobial peptide predictor based on bert feature extraction method and cnn-bilstm-attention combination model. Briefings in bioinformatics, 25(1), 2023.",
+          "DOI": "10.1093/bib/bbad443"
+        },
+        {
+          "key": "2026112804301158000_2026.11.22.768079v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bib/bbad240"
+        },
+        {
+          "issue": "1",
+          "key": "2026112804301158000_2026.11.22.768079v1.33",
+          "doi-asserted-by": "crossref",
+          "first-page": "48",
+          "DOI": "10.1186/s40779-021-00343-2",
+          "article-title": "Antimicrobial peptides: mechanism of action, activity and clinical potential",
+          "volume": "8",
+          "year": "2021",
+          "journal-title": "Military Medical Research"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.22.768079",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ],
+        "date-time": "2026-11-28T12:30:21Z",
+        "timestamp": 1795869021000
+      },
+      "score": 52.579254,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.22.768079"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "references-count": 33,
+      "URL": "https://doi.org/10.64898/2026.11.22.768079",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "identity": {
+    "pmid": "43100366",
+    "doi": "10.64898/2026.11.17.767325",
+    "title": "Accurate and interpretable protein complex stoichiometry prediction through agentic AI with StoiAgent."
+  },
+  "content": {
+    "abstract": "Accurate protein complex structure modeling requires knowledge of complex stoichiometry, yet the copy numbers of individual subunits are often unknown. Consequently, predicting protein complex stoichiometry has emerged as a major challenge in recent years. Here, we present StoiAgent, a large language model (LLM)-powered AI agent that automates the retrieval and integration of sequence, structural, and literature evidence to predict stoichiometry while preserving interpretable reasoning traces (chain of thoughts) of its evidence assessment and ranking decision. An open-weight LLM model, Qwen3.6-27B, is used by StoiAgent as the LLM backbone to combine sequences, structural templates, AlphaFold3 structure predictions, and literature evidence, and perform stoichiometry candidate generation and ranking. On 56 CASP17 protein complex targets, it achieves top-1 accuracy of 75.0%, which represents a 23.2 percentage-point improvement over PreStoi with AlphaFold3 ranking (51.8%) and matches the top-1 accuracy of StoPred. Moreover, StoiAgent has a higher top-3 and top-5 accuracy than StoPred (85.7% versus 80.4% and 87.5% versus 85.7%, respectively). Furthermore, it outperforms general-purpose frontier LLMs, including ChatGPT and Gemini, in stoichiometry prediction. Case studies further illustrate how StoiAgent evaluates competing assembly hypotheses by integrating complementary evidence, with recorded reasoning traces documenting its decision-making process. Overall, StoiAgent demonstrates the potential of LLM-powered AI agents to improve protein complex stoichiometry prediction through the automated integration of diverse sources of evidence while providing interpretable explanations to guide downstream structure modeling.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Jian",
+        "Neupane, Pawan",
+        "Cheng, Jianlin"
+      ],
+      "short_names": [
+        "Liu J",
+        "Neupane P",
+        "Cheng J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7570-8690",
+        "ORCID: 0009-0008-5283-4951",
+        "ORCID: 0000-0003-0305-2853"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Jian",
+        "short_name": "Liu J",
+        "identifiers": [
+          "0000-0002-7570-8690"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Neupane, Pawan",
+        "short_name": "Neupane P",
+        "identifiers": [
+          "0009-0008-5283-4951"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Cheng, Jianlin",
+        "short_name": "Cheng J",
+        "identifiers": [
+          "0000-0003-0305-2853"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43100366",
+      "42475469",
+      "42045661",
+      "39975926",
+      "39868088",
+      "41170922",
+      "40161604",
+      "41728283",
+      "40452318",
+      "41282093",
+      "41279950",
+      "40501681",
+      "41813328",
+      "39521391",
+      "41446897",
+      "43066929",
+      "42608697",
+      "43003299",
+      "38349725",
+      "42918836",
+      "43063670",
+      "42040550",
+      "42104391",
+      "42498040",
+      "42368619",
+      "40661500",
+      "40585263",
+      "41237352",
+      "42182443",
+      "41814991",
+      "40840437",
+      "41463641",
+      "42579838",
+      "43002664",
+      "41843765",
+      "41249430",
+      "41213118",
+      "40945783",
+      "41420084",
+      "42459769",
+      "40305085",
+      "42226236",
+      "42348732",
+      "41725781",
+      "40510193",
+      "42428062",
+      "42004487",
+      "41513919",
+      "41722332",
+      "41875403",
+      "42861221",
+      "40297237",
+      "40301283",
+      "42172616",
+      "42623484",
+      "41950794",
+      "41070713",
+      "41168327",
+      "42580688",
+      "42750251",
+      "43010075",
+      "42848569",
+      "43100312",
+      "41559613",
+      "40785818",
+      "41911537",
+      "42202198",
+      "42623180",
+      "39993309",
+      "41182676",
+      "40713064",
+      "42013028",
+      "42166792",
+      "42211683",
+      "40650735",
+      "42764831",
+      "42753254",
+      "41662220",
+      "40597031",
+      "40499132",
+      "40961357",
+      "41313605",
+      "42311928",
+      "38986287",
+      "41370789",
+      "42113882",
+      "41877128",
+      "41288474",
+      "43083916",
+      "41362614",
+      "39307562",
+      "42688813",
+      "34162922",
+      "41812361",
+      "41758164",
+      "40532199",
+      "42881802",
+      "42932681",
+      "42875608",
+      "41246764"
+    ],
+    "review": [
+      "43100366",
+      "42368619",
+      "40305085",
+      "41911537",
+      "42753254",
+      "38986287",
+      "39307562"
+    ],
+    "pmc": [
+      "13803294"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

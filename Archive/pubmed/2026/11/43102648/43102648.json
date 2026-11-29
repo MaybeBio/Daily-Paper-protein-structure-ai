@@ -1,0 +1,265 @@
+{
+  "identity": {
+    "pmid": "43102648",
+    "doi": "10.1007/s00894-026-07078-8",
+    "title": "A multiscale computational workflow for predicting D-peptide binding modes: integrating coarse-grained screening and all-atom annealing."
+  },
+  "content": {
+    "abstract": "CONTEXT: Accurate prediction of D-peptide binding poses remains a significant challenge in computational chemistry due to insufficient conformational sampling and the lack of specialized force field parameters. This limitation hinders the rational design of mirror-image therapeutics, particularly for flexible linear peptides targeting ion channels such as the alpha7 nicotinic acetylcholine receptor (alpha7 nAChR). Current AI-driven tools often lack coverage of non-canonical residues, creating a methodological gap for predicting the non-mirror-image binding modes observed experimentally. This study develops a generalized computational pipeline to predict these low-energy poses. METHODS: We present a pragmatic multiscale workflow integrating molecular docking (Schrodinger Glide XP) with k-means clustering, microsecond-scale coarse-grained molecular dynamics (Martini 3, GROMACS) for stability screening, and targeted all-atom annealing simulations (Amber24, Amber-ff19SB force field). The protocol employs a controlled thermal cycle (heating to 350 K, cooling, and equilibration) to overcome kinetic traps. Binding free energies are calculated via MM-PBSA, and interaction fingerprints are analyzed using MDAnalysis. The methodology is validated on the alpha7 nAChR-(DR)KP1794 system.",
+    "keywords": [
+      "d-peptide",
+      "Binding free energy",
+      "Computational workflow",
+      "Molecular docking",
+      "Multiscale simulation",
+      "alpha7 nAChR"
+    ],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Molecular Docking Simulation",
+      "Protein Binding",
+      "*alpha7 Nicotinic Acetylcholine Receptor/chemistry/metabolism",
+      "*Peptides/chemistry/metabolism",
+      "Thermodynamics",
+      "Binding Sites",
+      "Workflow",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Tianqi",
+        "Sun, Demeng",
+        "Zhang, Mengge",
+        "Zhang, Junmin",
+        "Liu, Sanling",
+        "Tian, Changlin",
+        "Liu, Qing"
+      ],
+      "short_names": [
+        "Liu T",
+        "Sun D",
+        "Zhang M",
+        "Zhang J",
+        "Liu S",
+        "Tian C",
+        "Liu Q"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China.",
+        "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China.",
+        "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China.",
+        "Suzhou Institute for Advanced Research, University of Science and Technology of China, Suzhou, 215123, China.",
+        "School of Pharmacy, and State Key Laboratory of Natural Product Chemistry, Lanzhou University, Lanzhou, 730000, China.",
+        "Beijing Life Science Academy, Beijing, 102200, China.",
+        "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China.",
+        "Suzhou Institute for Advanced Research, University of Science and Technology of China, Suzhou, 215123, China.",
+        "School of Chemistry and Chemical Engineering and Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+        "Beijing Life Science Academy, Beijing, 102200, China.",
+        "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China. liuqingxj@ustc.edu.cn.",
+        "Suzhou Institute for Advanced Research, University of Science and Technology of China, Suzhou, 215123, China. liuqingxj@ustc.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Tianqi",
+        "short_name": "Liu T",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Demeng",
+        "short_name": "Sun D",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Mengge",
+        "short_name": "Zhang M",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China.",
+          "Suzhou Institute for Advanced Research, University of Science and Technology of China, Suzhou, 215123, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Junmin",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, and State Key Laboratory of Natural Product Chemistry, Lanzhou University, Lanzhou, 730000, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Sanling",
+        "short_name": "Liu S",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing Life Science Academy, Beijing, 102200, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Changlin",
+        "short_name": "Tian C",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China.",
+          "Suzhou Institute for Advanced Research, University of Science and Technology of China, Suzhou, 215123, China.",
+          "School of Chemistry and Chemical Engineering and Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+          "Beijing Life Science Academy, Beijing, 102200, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Qing",
+        "short_name": "Liu Q",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering, Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, 230026, China. liuqingxj@ustc.edu.cn.",
+          "Suzhou Institute for Advanced Research, University of Science and Technology of China, Suzhou, 215123, China. liuqingxj@ustc.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular modeling"
+    ],
+    "journal_abbrev": [
+      "J Mol Model"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 17:35",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43102648",
+      "41017765",
+      "25963024",
+      "38380973",
+      "33668529",
+      "39480515",
+      "32867140",
+      "29363414",
+      "17181149",
+      "43066817",
+      "24506488",
+      "38937296",
+      "41493642",
+      "41325725",
+      "23086458",
+      "39041172",
+      "42895685",
+      "27711412",
+      "27721068",
+      "21390272",
+      "26244344",
+      "31228282",
+      "24384062",
+      "34070778",
+      "41592286",
+      "41071887",
+      "31062799",
+      "41890755",
+      "27166787",
+      "23092444",
+      "30009834",
+      "36282990",
+      "42201327",
+      "42418033",
+      "40223692",
+      "30944209",
+      "23954208",
+      "18478580",
+      "38928405",
+      "32000651",
+      "17609418",
+      "29237730",
+      "28874590",
+      "30359518",
+      "39954776",
+      "21986237",
+      "41468893",
+      "10842335",
+      "34596658",
+      "34437426",
+      "17870536",
+      "25424654",
+      "30987002",
+      "40211540",
+      "31306865",
+      "29557723",
+      "42794687",
+      "42730777",
+      "32621231",
+      "33010233",
+      "28770361",
+      "39424796",
+      "42118388",
+      "23951139",
+      "41266036",
+      "43097175",
+      "41447508",
+      "17949219",
+      "42144504",
+      "42561603",
+      "42966145",
+      "34067314",
+      "34577114",
+      "28221788",
+      "31330438",
+      "42136682",
+      "27796788",
+      "39014286",
+      "32947868",
+      "39859178",
+      "41115115",
+      "38501198",
+      "21294583",
+      "32245032",
+      "30218199",
+      "29704625",
+      "30422726",
+      "33687876",
+      "42043606",
+      "20166738",
+      "41030196",
+      "35020351",
+      "38731411",
+      "37462607",
+      "30025921",
+      "26111167",
+      "42419186",
+      "41045314",
+      "27333362",
+      "32474444"
+    ],
+    "review": [
+      "43102648",
+      "32000651",
+      "27796788",
+      "42419186"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

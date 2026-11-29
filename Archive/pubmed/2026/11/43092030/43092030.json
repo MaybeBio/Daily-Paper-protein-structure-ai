@@ -1,0 +1,322 @@
+{
+  "identity": {
+    "pmid": "43092030",
+    "doi": "10.3390/ijms272210409",
+    "title": "Computational Analysis of SLC15A4 Nonsynonymous Variants: Potential Implications for Immune Signaling in Systemic Lupus Erythematosus."
+  },
+  "content": {
+    "abstract": "Systemic Lupus Erythematosus (SLE) is a multifactorial autoimmune disease with impaired regulation of innate immune response and interferon signaling. SLC15A4 is an endolysosomal transporter playing a crucial role in Toll-like receptor signaling, and mutations of SLC15A4 coding variants might affect its function and influence disease predisposition. We performed an integrated bioinformatics analysis of SLC15A4 nonsynonymous single nucleotide polymorphisms (nsSNPs) using multiple pathogenicity prediction tools, including SIFT, PolyPhen-2, PROVEAN, META-SNP, ESNPs & GO, and AlphaMissense. Predicted nsSNPs were further evaluated for their effect on protein stability using I-Mutant 2.0, MUpro, and DDMut tools. Next, conservation analysis and 3D protein modeling were performed using ConSurf and AlphaFold-based prediction, with visualization by UCSF ChimeraX. Per-Residue Calpha Coordinate Displacement was examined using bio3d methods. Population frequencies and interactions within the functional network were assessed using gnomAD and STRING analyses. From 14,927 SLC15A4 SNPs, four missense variants (rs1955878827, rs182703912, rs375529962, and rs202110778) were found to be deleterious and affecting the protein stability and conformation with increased flexibility in the regions of interest. Rs375529962 was the most deleterious nsSNP with the highest overall pathogenicity and instability of protein structure, followed by rs1955878827 and rs182703912, with rs202110778 being the least deleterious variant. Four pathogenic nsSNPs in the SLC15A4 gene were identified. These mutations may affect the structure and function of SLC15A4 with the potential to impair immune regulation and contribute to the aberrant innate and adaptive immune activation characteristic of SLE.",
+    "keywords": [
+      "bioinformatics",
+      "immune activation",
+      "nonsynonymous single nucleotide polymorphisms",
+      "protein structure",
+      "systemic lupus erythematosus"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Lupus Erythematosus, Systemic/genetics/immunology/metabolism",
+      "*Polymorphism, Single Nucleotide",
+      "*Computational Biology/methods",
+      "*Signal Transduction/genetics",
+      "Genetic Predisposition to Disease",
+      "*Membrane Transport Proteins/genetics/chemistry",
+      "Models, Molecular",
+      "Protein Stability",
+      "Protein Conformation",
+      "Nerve Tissue Proteins"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Aldoseri, Mobarak Mahfod",
+        "Aldoseri, Ghanem Mahfod",
+        "Alwabran, Arwa Ibrahim",
+        "Aldoseri, Ghalia Mahfod",
+        "Mohager, Samah O",
+        "Ahmed, Mehad",
+        "Bedewi, Mohamed Abdelmohsen",
+        "Moglad, Ehssan",
+        "Koura, Hussein",
+        "Kamal, Ebtihal"
+      ],
+      "short_names": [
+        "Aldoseri MM",
+        "Aldoseri GM",
+        "Alwabran AI",
+        "Aldoseri GM",
+        "Mohager SO",
+        "Ahmed M",
+        "Bedewi MA",
+        "Moglad E",
+        "Koura H",
+        "Kamal E"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-1549-6114",
+        "ORCID: 0000-0002-6038-8903",
+        "ORCID: 0009-0008-6906-1553",
+        "ORCID: 0000-0001-6723-0749",
+        "ORCID: 0009-0000-6081-2615"
+      ],
+      "affiliations": [
+        "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "Department of Basic Medical Sciences, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "Department of Basic Medical Sciences, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "Department of Internal Medicine, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "Department of Pharmaceutics, College of Pharmacy, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "Department of Pediatrics, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia.",
+        "Department of Basic Medical Sciences, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Aldoseri, Mobarak Mahfod",
+        "short_name": "Aldoseri MM",
+        "identifiers": [],
+        "affiliations": [
+          "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Aldoseri, Ghanem Mahfod",
+        "short_name": "Aldoseri GM",
+        "identifiers": [],
+        "affiliations": [
+          "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Alwabran, Arwa Ibrahim",
+        "short_name": "Alwabran AI",
+        "identifiers": [],
+        "affiliations": [
+          "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Aldoseri, Ghalia Mahfod",
+        "short_name": "Aldoseri GM",
+        "identifiers": [
+          "0009-0004-1549-6114"
+        ],
+        "affiliations": [
+          "College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Mohager, Samah O",
+        "short_name": "Mohager SO",
+        "identifiers": [
+          "0000-0002-6038-8903"
+        ],
+        "affiliations": [
+          "Department of Basic Medical Sciences, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Ahmed, Mehad",
+        "short_name": "Ahmed M",
+        "identifiers": [
+          "0009-0008-6906-1553"
+        ],
+        "affiliations": [
+          "Department of Basic Medical Sciences, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Bedewi, Mohamed Abdelmohsen",
+        "short_name": "Bedewi MA",
+        "identifiers": [
+          "0000-0001-6723-0749"
+        ],
+        "affiliations": [
+          "Department of Internal Medicine, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Moglad, Ehssan",
+        "short_name": "Moglad E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmaceutics, College of Pharmacy, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Koura, Hussein",
+        "short_name": "Koura H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pediatrics, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Kamal, Ebtihal",
+        "short_name": "Kamal E",
+        "identifiers": [
+          "0009-0000-6081-2615"
+        ],
+        "affiliations": [
+          "Department of Basic Medical Sciences, College of Medicine, Prince Sattam Bin Abdulaziz University, Al-Kharj 16273, Saudi Arabia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43092030",
+      "42166461",
+      "40149454",
+      "40981192",
+      "42694451",
+      "27362648",
+      "38656135",
+      "41120341",
+      "32433612",
+      "30676783",
+      "37527038",
+      "39715225",
+      "40370698",
+      "40375073",
+      "31871931",
+      "40255205",
+      "39590603",
+      "40571049",
+      "42679023",
+      "41785731",
+      "24091983",
+      "40855915",
+      "38858637",
+      "42455633",
+      "39167281",
+      "31673979",
+      "31935276",
+      "41401744",
+      "33444326",
+      "42170779",
+      "42309611",
+      "27294143",
+      "40129965",
+      "42398308",
+      "35776277",
+      "39854591",
+      "33560415",
+      "33945048",
+      "32801061",
+      "38994097",
+      "34793541",
+      "28388287",
+      "35727487",
+      "26306152",
+      "30884445",
+      "34971346",
+      "41342182",
+      "40892789",
+      "23056176",
+      "24886912",
+      "38630598",
+      "30619325",
+      "36598356",
+      "31272062",
+      "39021990",
+      "42196261",
+      "37860678",
+      "32867672",
+      "36443461",
+      "41028104",
+      "41039863",
+      "36995110",
+      "40149458",
+      "31976320",
+      "23561625",
+      "40892044",
+      "31364806",
+      "37278385",
+      "27840822",
+      "41231851",
+      "24578721",
+      "31583691",
+      "26236721",
+      "42691045",
+      "42443733",
+      "22555822",
+      "34827731",
+      "37189338",
+      "34234628",
+      "34440442",
+      "38369936",
+      "20516000",
+      "42393402",
+      "31398194",
+      "42657169",
+      "33058752",
+      "40478193",
+      "40389825",
+      "39856038",
+      "38191941",
+      "42322085",
+      "34187970",
+      "35092861",
+      "35706533",
+      "38317862",
+      "18204447",
+      "37863876",
+      "38132435",
+      "24378235",
+      "20112363"
+    ],
+    "review": [
+      "43092030",
+      "40255205",
+      "42455633",
+      "37189338"
+    ],
+    "pmc": [
+      "13805132"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210409",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/lupus.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Lupus"
+      }
+    ],
+    "text_mined": []
+  }
+}

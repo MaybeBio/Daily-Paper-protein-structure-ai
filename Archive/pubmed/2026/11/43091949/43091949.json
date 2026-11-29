@@ -1,0 +1,239 @@
+{
+  "identity": {
+    "pmid": "43091949",
+    "doi": "10.3390/ijms272210326",
+    "title": "Prot2motif: Prediction of Transcription Factor DNA-Binding Motifs from Amino Acid Sequences Using a Generative LSTM Model with Attention."
+  },
+  "content": {
+    "abstract": "The binding of transcription factors (TFs) to specific DNA sites plays a key role in regulating gene expression. Although experimental methods characterize binding motifs, their computational prediction directly from protein amino acid sequences remains an underexplored challenge. We developed prot2motif, a generative LSTM encoder-decoder model with additive attention that predicts a position probability matrix of the TF binding motif directly from the amino acid sequence and also generates an explicit \"no motif\" signal for non-TF proteins. The model was trained and evaluated on 3110 protein-motif pairs (1518 HOCOMOCO v13 TFs and 1592 length-matched non-TF proteins) partitioned using MMseqs2 clustering. Prot2motif successfully reconstructs binding motifs, substantially outperforming uniform baselines (SWscore 0.832 versus 0.625 on the TF subset); its generated output also enables reliable discrimination between TFs and non-TF proteins (F1 = 0.924), while shuffling amino acid residues within protein sequences reduced the classification F1-score to 0.647. Negative-control experiments confirmed that the model relies on the linear order of amino acid residues rather than composition alone, and that the learned motif signal strictly depends on correct protein-motif associations. Ablation analysis showed that the attention mechanism makes an important contribution to prediction quality, while non-autoregressive decoding is a viable alternative. Thus, in its current form, prot2motif provides reliable TF detection and motif generation for TFs.",
+    "keywords": [
+      "LSTM",
+      "attention mechanism",
+      "binding motifs",
+      "generative model",
+      "negative controls",
+      "prot2motif",
+      "recurrent neural network",
+      "transcription factor"
+    ],
+    "mesh_terms": [
+      "*Transcription Factors/metabolism/chemistry/genetics",
+      "Amino Acid Motifs",
+      "Binding Sites",
+      "Long Short Term Memory",
+      "Amino Acid Sequence",
+      "*Computational Biology/methods",
+      "*DNA/metabolism",
+      "Protein Binding",
+      "Generative Artificial Intelligence",
+      "Prediction Algorithms",
+      "Humans"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sheludyakov, Nikita A",
+        "Ivanisenko, Vladimir A",
+        "Demenkov, Pavel S"
+      ],
+      "short_names": [
+        "Sheludyakov NA",
+        "Ivanisenko VA",
+        "Demenkov PS"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1859-4631",
+        "ORCID: 0000-0001-9433-8341"
+      ],
+      "affiliations": [
+        "The Artificial Intelligence Research Center, Novosibirsk State University, Pirogova Street 1, 630090 Novosibirsk, Russia.",
+        "The Artificial Intelligence Research Center, Novosibirsk State University, Pirogova Street 1, 630090 Novosibirsk, Russia.",
+        "The Artificial Intelligence Research Center, Novosibirsk State University, Pirogova Street 1, 630090 Novosibirsk, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sheludyakov, Nikita A",
+        "short_name": "Sheludyakov NA",
+        "identifiers": [],
+        "affiliations": [
+          "The Artificial Intelligence Research Center, Novosibirsk State University, Pirogova Street 1, 630090 Novosibirsk, Russia."
+        ]
+      },
+      {
+        "full_name": "Ivanisenko, Vladimir A",
+        "short_name": "Ivanisenko VA",
+        "identifiers": [
+          "0000-0002-1859-4631"
+        ],
+        "affiliations": [
+          "The Artificial Intelligence Research Center, Novosibirsk State University, Pirogova Street 1, 630090 Novosibirsk, Russia."
+        ]
+      },
+      {
+        "full_name": "Demenkov, Pavel S",
+        "short_name": "Demenkov PS",
+        "identifiers": [
+          "0000-0001-9433-8341"
+        ],
+        "affiliations": [
+          "The Artificial Intelligence Research Center, Novosibirsk State University, Pirogova Street 1, 630090 Novosibirsk, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of molecular sciences"
+    ],
+    "journal_abbrev": [
+      "Int J Mol Sci"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43091949",
+      "27567672",
+      "34272562",
+      "42099803",
+      "39796242",
+      "31742324",
+      "32770026",
+      "22189060",
+      "26291518",
+      "17397256",
+      "32825662",
+      "40102719",
+      "20838582",
+      "34073774",
+      "35240993",
+      "34465294",
+      "26285121",
+      "16873495",
+      "24039567",
+      "16873497",
+      "24349230",
+      "28750606",
+      "19956545",
+      "41035197",
+      "20870645",
+      "41536793",
+      "31881936",
+      "31372637",
+      "26160164",
+      "18922190",
+      "34486522",
+      "37919990",
+      "33372147",
+      "26550823",
+      "21059262",
+      "38848239",
+      "28957653",
+      "22534400",
+      "17646310",
+      "25428352",
+      "31931434",
+      "37805453",
+      "21152420",
+      "26089389",
+      "17488755",
+      "25905672",
+      "18371204",
+      "25158938",
+      "31481462",
+      "20579334",
+      "19652015",
+      "15961468",
+      "22955984",
+      "23847101",
+      "31133749",
+      "28240320",
+      "21124945",
+      "25722376",
+      "37099664",
+      "28359978",
+      "41782896",
+      "40848288",
+      "25428367",
+      "28753602",
+      "23272209",
+      "38654130",
+      "23936309",
+      "19091030",
+      "39413205",
+      "36057196",
+      "23919388",
+      "42043940",
+      "38940155",
+      "25957350",
+      "39270885",
+      "27803259",
+      "31723409",
+      "33498086",
+      "28591841",
+      "31406384",
+      "18426580",
+      "28849563",
+      "15817698",
+      "23181585",
+      "28718849",
+      "40914877",
+      "42134988",
+      "19884168",
+      "17683637",
+      "22467907",
+      "36155619",
+      "25070602",
+      "25762553",
+      "23805837",
+      "19158363",
+      "41203846",
+      "41159612",
+      "36322688",
+      "22165960",
+      "16267080"
+    ],
+    "review": [
+      "43091949",
+      "31742324",
+      "37099664",
+      "28359978"
+    ],
+    "pmc": [
+      "13802117"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=ijms272210326",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

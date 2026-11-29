@@ -1,0 +1,204 @@
+{
+  "identity": {
+    "pmid": "43088776",
+    "doi": "10.3390/biology15222136",
+    "title": "Hierarchy-Aware Protein Domain Similarity Learning Through Ranking and Distance Supervision."
+  },
+  "content": {
+    "abstract": "Accurately distinguishing protein-domain relationships across multiple hierarchical levels, from broad structural similarities to close homologous relationships, remains challenging. We propose hierarchical ranking and distance learning (HRD), a framework that translates nested domain classifications into coordinated sampling and geometric supervision. Its central idea is to use five ordered relationship groups both to construct informative training batches and to organize a unified similarity space. Specifically, relation-covering sampling exposes coarse-to-fine comparisons, while joint ranking and distance supervision enforces hierarchical ordering and provides consistent geometric references across queries. Learned-query attention aggregates frozen ProtT5 residue features into compact 512-dimensional embeddings for multilevel comparison. On CATH and SCOPe, HRD achieves the highest mean across all 24 dataset-level-metric comparisons against nine official-weight configurations and four retrained baselines, with average improvements of 14.42 and 5.80 percentage points, respectively. Ablations substantiate the contributions of learned aggregation, relationship coverage, and geometric supervision. HRD hence provides an effective approach to preserving graded protein-domain relationships in a shared embedding space.",
+    "keywords": [
+      "hierarchical metric learning",
+      "protein language models",
+      "protein-domainsimilarity",
+      "ranking and distance supervision",
+      "relation-aware sampling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gao, Yuanbo",
+        "Cai, Weiran"
+      ],
+      "short_names": [
+        "Gao Y",
+        "Cai W"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-9966-0954",
+        "ORCID: 0000-0002-9791-1657"
+      ],
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou 215006, China.",
+        "School of Computer Science and Technology, Soochow University, Suzhou 215006, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gao, Yuanbo",
+        "short_name": "Gao Y",
+        "identifiers": [
+          "0009-0000-9966-0954"
+        ],
+        "affiliations": [
+          "School of Computer Science and Technology, Soochow University, Suzhou 215006, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Weiran",
+        "short_name": "Cai W",
+        "identifiers": [
+          "0000-0002-9791-1657"
+        ],
+        "affiliations": [
+          "School of Computer Science and Technology, Soochow University, Suzhou 215006, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biology"
+    ],
+    "journal_abbrev": [
+      "Biology (Basel)"
+    ],
+    "pub_date": "2026 Nov 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43088776",
+      "42475469",
+      "42248581",
+      "43022256",
+      "24564500",
+      "43062557",
+      "41413631",
+      "41691828",
+      "42912528",
+      "42837851",
+      "43033253",
+      "42260062",
+      "42673935",
+      "42453691",
+      "42887549",
+      "35702380",
+      "43073648",
+      "42455615",
+      "29089288",
+      "41565697",
+      "37440401",
+      "42398027",
+      "42804521",
+      "33953216",
+      "42097608",
+      "42930668",
+      "42664256",
+      "42574404",
+      "42523938",
+      "23912807",
+      "42510425",
+      "36321557",
+      "39294145",
+      "41286354",
+      "42897455",
+      "40594429",
+      "42858995",
+      "30217670",
+      "42945058",
+      "42943749",
+      "37310844",
+      "26923212",
+      "42842513",
+      "43077391",
+      "32439386",
+      "42467573",
+      "41977812",
+      "42746528",
+      "42855451",
+      "42304057",
+      "42282808",
+      "38315588",
+      "42956631",
+      "42826574",
+      "42534799",
+      "42972189",
+      "42351452",
+      "38422836",
+      "41965182",
+      "42794577",
+      "19325884",
+      "34965205",
+      "41681030",
+      "42213557",
+      "42439477",
+      "42635221",
+      "43025064",
+      "39476994",
+      "41596049",
+      "42649636",
+      "41318360",
+      "43047851",
+      "41780274",
+      "42506124",
+      "19926897",
+      "41529595",
+      "41421972",
+      "40460017",
+      "42647719",
+      "41929874",
+      "42301825",
+      "43022220",
+      "43060224",
+      "30951466",
+      "40126970",
+      "42875690",
+      "41812360",
+      "42941928",
+      "27448362",
+      "37178780",
+      "42196370",
+      "39454371",
+      "42727116",
+      "42057902",
+      "42335477",
+      "42612329",
+      "35030084",
+      "43006887",
+      "42730944",
+      "35981230"
+    ],
+    "review": [
+      "43088776",
+      "36321557"
+    ],
+    "pmc": [
+      "13799460"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=biology15222136",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

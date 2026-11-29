@@ -1,0 +1,352 @@
+{
+  "identity": {
+    "pmid": "43070185",
+    "doi": "10.1242/bio.062829",
+    "title": "Gonadal PIP-seq reveals genes with enriched expression during germ cell development and sexual differentiation in sea lamprey (Petromyzon marinus Linnaeus)."
+  },
+  "content": {
+    "abstract": "The sea lamprey (Petromyzon marinus Linnaeus) is an extant jawless vertebrate that remains sexually labile in larval stage. Their gonad contains bipotential, female, and male germ cells before metamorphosis. To examine the genetic programs during germ cell development and differentiation, we profiled transcriptomes of dissociated gonadal cells from larvae and metamorphosed transformers (sex-determined) using fluorescence-activated cell sorting (BD FACS Aria IIu) and PIPseqTM (Fluent BioSciences/Illumina). The detected primordial germ cells exhibited genes enriched in cell fate commitment, cellular response to lipopolysaccharide, protein folding, and regulation of gene expression and RNA splicing. The female germ cells we assessed differentially expressed aep1, cuzd1, s100a1, and zp genes from multiple loci. Pseudotime trajectory and Gene Ontology analyses of genes changing along the female differentiation pathway revealed enrichment in genes involved in binding of sperm to zona pellucida, egg coat formation, prevention of polyspermy, and positive regulation of acrosome reaction. On the other hand, genes enriched in a male differentiation pathway were involved in cell cycle, DNA replication and repair, transcription and mRNA splicing and rRNA maturation, ribosome assembly and translation, and protein folding, modification and catabolism. Sea lamprey germ cell development likely requires numerous genes that regulate germ cell specification and differentiation.",
+    "keywords": [
+      "Oocyte",
+      "Primordial germ cell",
+      "Sex determination",
+      "Single-cell RNA-seq",
+      "Spermatocyte"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chung-Davidson, Yu-Wen",
+        "Hickey, Stephanie L",
+        "Bernard, Matthew P",
+        "Sarasamma, Sreeja",
+        "Amato, Ciro",
+        "Estermann, Martin",
+        "Kimmel, Jacob",
+        "Gorman, Lily",
+        "Buchinger, Tyler J",
+        "Idalski, Braden A",
+        "Johnson, Nicholas S",
+        "Yao, Humphrey Hung-Chang",
+        "Li, Weiming"
+      ],
+      "short_names": [
+        "Chung-Davidson YW",
+        "Hickey SL",
+        "Bernard MP",
+        "Sarasamma S",
+        "Amato C",
+        "Estermann M",
+        "Kimmel J",
+        "Gorman L",
+        "Buchinger TJ",
+        "Idalski BA",
+        "Johnson NS",
+        "Yao HH",
+        "Li W"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5784-2653",
+        "ORCID: 0000-0002-9768-786X",
+        "ORCID: 0000-0002-5950-3580",
+        "ORCID: 0000-0002-8576-0097",
+        "ORCID: 0000-0002-8623-2720",
+        "ORCID: 0009-0005-0188-8675",
+        "ORCID: 0009-0000-8158-5562",
+        "ORCID: 0000-0002-4590-341X",
+        "ORCID: 0000-0003-2944-8469"
+      ],
+      "affiliations": [
+        "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA.",
+        "Bioinformatics Core Facility, Michigan State University, East Lansing, MI 48824, USA.",
+        "Department of Pharmacology and Toxicology, Michigan State University, East Lansing, MI 48824, USA.",
+        "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA.",
+        "Reproductive Developmental Biology Group, National Institute of Environmental Health Sciences, Research Triangle Park, NC 27709, USA.",
+        "Reproductive Developmental Biology Group, National Institute of Environmental Health Sciences, Research Triangle Park, NC 27709, USA.",
+        "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA.",
+        "Program of Environmental Biology and Plant Biology, Michigan State University, East Lansing, MI 48824, USA.",
+        "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA.",
+        "U.S. Geological Survey, Hammond Bay Biological Station, Great Lakes Science Center, Millersburg, MI 49759, USA.",
+        "U.S. Geological Survey, Hammond Bay Biological Station, Great Lakes Science Center, Millersburg, MI 49759, USA.",
+        "Reproductive Developmental Biology Group, National Institute of Environmental Health Sciences, Research Triangle Park, NC 27709, USA.",
+        "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chung-Davidson, Yu-Wen",
+        "short_name": "Chung-Davidson YW",
+        "identifiers": [
+          "0000-0001-5784-2653"
+        ],
+        "affiliations": [
+          "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Hickey, Stephanie L",
+        "short_name": "Hickey SL",
+        "identifiers": [
+          "0000-0002-9768-786X"
+        ],
+        "affiliations": [
+          "Bioinformatics Core Facility, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Bernard, Matthew P",
+        "short_name": "Bernard MP",
+        "identifiers": [
+          "0000-0002-5950-3580"
+        ],
+        "affiliations": [
+          "Department of Pharmacology and Toxicology, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Sarasamma, Sreeja",
+        "short_name": "Sarasamma S",
+        "identifiers": [
+          "0000-0002-8576-0097"
+        ],
+        "affiliations": [
+          "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Amato, Ciro",
+        "short_name": "Amato C",
+        "identifiers": [],
+        "affiliations": [
+          "Reproductive Developmental Biology Group, National Institute of Environmental Health Sciences, Research Triangle Park, NC 27709, USA."
+        ]
+      },
+      {
+        "full_name": "Estermann, Martin",
+        "short_name": "Estermann M",
+        "identifiers": [
+          "0000-0002-8623-2720"
+        ],
+        "affiliations": [
+          "Reproductive Developmental Biology Group, National Institute of Environmental Health Sciences, Research Triangle Park, NC 27709, USA."
+        ]
+      },
+      {
+        "full_name": "Kimmel, Jacob",
+        "short_name": "Kimmel J",
+        "identifiers": [
+          "0009-0005-0188-8675"
+        ],
+        "affiliations": [
+          "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Gorman, Lily",
+        "short_name": "Gorman L",
+        "identifiers": [
+          "0009-0000-8158-5562"
+        ],
+        "affiliations": [
+          "Program of Environmental Biology and Plant Biology, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Buchinger, Tyler J",
+        "short_name": "Buchinger TJ",
+        "identifiers": [
+          "0000-0002-4590-341X"
+        ],
+        "affiliations": [
+          "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      },
+      {
+        "full_name": "Idalski, Braden A",
+        "short_name": "Idalski BA",
+        "identifiers": [],
+        "affiliations": [
+          "U.S. Geological Survey, Hammond Bay Biological Station, Great Lakes Science Center, Millersburg, MI 49759, USA."
+        ]
+      },
+      {
+        "full_name": "Johnson, Nicholas S",
+        "short_name": "Johnson NS",
+        "identifiers": [],
+        "affiliations": [
+          "U.S. Geological Survey, Hammond Bay Biological Station, Great Lakes Science Center, Millersburg, MI 49759, USA."
+        ]
+      },
+      {
+        "full_name": "Yao, Humphrey Hung-Chang",
+        "short_name": "Yao HH",
+        "identifiers": [
+          "0000-0003-2944-8469"
+        ],
+        "affiliations": [
+          "Reproductive Developmental Biology Group, National Institute of Environmental Health Sciences, Research Triangle Park, NC 27709, USA."
+        ]
+      },
+      {
+        "full_name": "Li, Weiming",
+        "short_name": "Li W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Fisheries and Wildlife, Michigan State University, East Lansing, MI 48824, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biology open"
+    ],
+    "journal_abbrev": [
+      "Biol Open"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070185",
+      "33576778",
+      "40063068",
+      "29187591",
+      "26965070",
+      "28760667",
+      "24907629",
+      "25863144",
+      "39386556",
+      "26810479",
+      "41109371",
+      "34358577",
+      "22824426",
+      "39427857",
+      "38926883",
+      "41284187",
+      "42335766",
+      "29616430",
+      "39667089",
+      "23216630",
+      "26497144",
+      "25078651",
+      "20440302",
+      "22438826",
+      "25586786",
+      "34174788",
+      "25683803",
+      "26700643",
+      "32957956",
+      "27497665",
+      "35377977",
+      "27558222",
+      "27288344",
+      "23445120",
+      "25623147",
+      "40024498",
+      "41444822",
+      "33749946",
+      "41131497",
+      "22296229",
+      "35538209",
+      "19770126",
+      "37659214",
+      "29129619",
+      "25828361",
+      "39388236",
+      "34585602",
+      "26047617",
+      "32412604",
+      "31788912",
+      "41635537",
+      "25405766",
+      "34662611",
+      "12617817",
+      "20463354",
+      "9362474",
+      "33287701",
+      "23804672",
+      "29409886",
+      "30753444",
+      "28533820",
+      "27056417",
+      "8948583",
+      "35978076",
+      "15475659",
+      "24040125",
+      "25372763",
+      "34372770",
+      "37831064",
+      "37190060",
+      "33608506",
+      "36161944",
+      "42526861",
+      "32590948",
+      "28526652",
+      "42313239",
+      "23935508",
+      "25708429",
+      "25794557",
+      "25658587",
+      "36283107",
+      "2487105",
+      "33351795",
+      "23315064",
+      "36371882",
+      "26595369",
+      "34065391",
+      "28928204",
+      "17494999",
+      "33050652",
+      "35128450",
+      "33691331",
+      "27606421",
+      "28364347",
+      "30571963",
+      "25984292",
+      "29157942",
+      "41665013",
+      "26627605",
+      "41629966"
+    ],
+    "review": [
+      "43070185",
+      "29409886",
+      "25372763"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1452",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://journals.biologists.com/bio/article-lookup/doi/10.1242/bio.062829",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

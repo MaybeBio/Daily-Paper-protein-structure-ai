@@ -1,0 +1,432 @@
+{
+  "identity": {
+    "pmid": "43070966",
+    "doi": "10.1021/acs.jcim.6c02555",
+    "title": "Deep-Learning Predictions of Biomolecular Structures: Persistent Limitations and New Horizons Extended by Explicit Ion Addition."
+  },
+  "content": {
+    "abstract": "The advent of deep-learning-driven tools such as AlphaFold has revolutionized the prediction of biomolecular structures, offering unprecedented accuracy and accessibility for proteins, RNA, and their complexes. While these tools have demonstrated remarkable success in benchmarking competitions and enabled experimentalists to generate models with ease, their widespread use has also highlighted persistent challenges. These include difficulties in assessing model confidence, limitations in predicting transmembrane domains, nucleic acids, conformational diversity, and interactions with ions or ligands, as well as the tendency to misfold intrinsically disordered regions (IDRs). In this perspective, we critically evaluate the strengths and limitations of current AI-based structure prediction tools through illustrative examples with a particular emphasis on the impact of explicit ion modeling. We notably report that the explicit addition of a few potassium cations to the prediction of IDRs or G-quadruplexes can substantially shift AF3's predicted conformation compared to \"dry\" predictions. On this basis, we suggest modeling sequences both \"dry\" and in the presence of explicit potassium cations as a simple, practical way to sample alternative conformations and to expose disordered regions that current predictors tend to overfold. We discuss the importance of reporting confidence metrics in publications to avoid overinterpretation. Furthermore, we address the unique challenges of RNA structure prediction, where data scarcity and structural complexity limit the performance of both classical and deep learning methods. Our analysis underscores the need for continued methodological advancements, integration of complementary computational tools, and expansion of high-quality experimental data sets.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Deep Learning",
+      "RNA/chemistry",
+      "Models, Molecular",
+      "Potassium/chemistry",
+      "Protein Conformation",
+      "Nucleic Acid Conformation",
+      "*Proteins/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Marien, Jules",
+        "Sritharan, Sujith",
+        "Caviglia, Beatrice",
+        "Versini, Raphaelle",
+        "Auclair, Lucas",
+        "Barraud, Pierre",
+        "Tisne, Carine",
+        "Reguei, Alaa",
+        "Murail, Samuel",
+        "Leclerc, Fabrice",
+        "Duboue Dijon, Elise",
+        "Tao, JianJun",
+        "Basdevant, Nathalie",
+        "Baaden, Marc",
+        "Prevost, Chantal",
+        "Sacquin-Mora, Sophie",
+        "Taly, Antoine"
+      ],
+      "short_names": [
+        "Marien J",
+        "Sritharan S",
+        "Caviglia B",
+        "Versini R",
+        "Auclair L",
+        "Barraud P",
+        "Tisne C",
+        "Reguei A",
+        "Murail S",
+        "Leclerc F",
+        "Duboue Dijon E",
+        "Tao J",
+        "Basdevant N",
+        "Baaden M",
+        "Prevost C",
+        "Sacquin-Mora S",
+        "Taly A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3563-6637",
+        "ORCID: 0009-0005-6055-1765",
+        "ORCID: 0000-0001-5534-4650",
+        "ORCID: 0009-0006-1718-4864",
+        "ORCID: 0000-0002-5641-1525",
+        "ORCID: 0000-0003-0871-5177",
+        "ORCID: 0000-0002-6775-2907",
+        "ORCID: 0000-0001-6472-0486",
+        "ORCID: 0000-0003-3516-6687",
+        "ORCID: 0000-0002-2781-4333",
+        "ORCID: 0000-0001-5109-0091"
+      ],
+      "affiliations": [
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Expression Genetique Microbienne, Universite Paris Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Expression Genetique Microbienne, Universite Paris Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Universite Paris Cite , CNRS UMR 8251, Inserm ERL U1133, Unite de Biologie Fonctionnelle Et Adaptative, RPBS, ParisF-75013, France.",
+        "Universite Paris Cite , CNRS UMR 8251, Inserm ERL U1133, Unite de Biologie Fonctionnelle Et Adaptative, RPBS, ParisF-75013, France.",
+        "CNRS UMR9187, INSERM U1196, Universite Paris-Saclay , OrsayF-91405, France.",
+        "CNRS UMR9187, INSERM U1196, Institut Curie, PSL Research University, OrsayF-91405, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Universite Paris-Saclay, Universite Evry, CY Cergy Paris Universite, CNRS, Lambe , Evry-CourcouronnesF-91025, France.",
+        "Universite Paris-Saclay, Universite Evry, CY Cergy Paris Universite, CNRS, Lambe , Evry-CourcouronnesF-91025, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France.",
+        "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Marien, Jules",
+        "short_name": "Marien J",
+        "identifiers": [
+          "0000-0002-3563-6637"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Sritharan, Sujith",
+        "short_name": "Sritharan S",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Caviglia, Beatrice",
+        "short_name": "Caviglia B",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Versini, Raphaelle",
+        "short_name": "Versini R",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Auclair, Lucas",
+        "short_name": "Auclair L",
+        "identifiers": [
+          "0009-0005-6055-1765"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Barraud, Pierre",
+        "short_name": "Barraud P",
+        "identifiers": [],
+        "affiliations": [
+          "Expression Genetique Microbienne, Universite Paris Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Tisné, Carine",
+        "short_name": "Tisné C",
+        "identifiers": [
+          "0000-0001-5534-4650"
+        ],
+        "affiliations": [
+          "Expression Genetique Microbienne, Universite Paris Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Reguei, Alaa",
+        "short_name": "Reguei A",
+        "identifiers": [
+          "0009-0006-1718-4864"
+        ],
+        "affiliations": [
+          "Université Paris Cité , CNRS UMR 8251, Inserm ERL U1133, Unité de Biologie Fonctionnelle Et Adaptative, RPBS, ParisF-75013, France."
+        ]
+      },
+      {
+        "full_name": "Murail, Samuel",
+        "short_name": "Murail S",
+        "identifiers": [],
+        "affiliations": [
+          "Université Paris Cité , CNRS UMR 8251, Inserm ERL U1133, Unité de Biologie Fonctionnelle Et Adaptative, RPBS, ParisF-75013, France."
+        ]
+      },
+      {
+        "full_name": "Leclerc, Fabrice",
+        "short_name": "Leclerc F",
+        "identifiers": [
+          "0000-0002-5641-1525"
+        ],
+        "affiliations": [
+          "CNRS UMR9187, INSERM U1196, Université Paris-Saclay , OrsayF-91405, France.",
+          "CNRS UMR9187, INSERM U1196, Institut Curie, PSL Research University, OrsayF-91405, France."
+        ]
+      },
+      {
+        "full_name": "Duboué Dijon, Elise",
+        "short_name": "Duboué Dijon E",
+        "identifiers": [
+          "0000-0003-0871-5177"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Tao, JianJun",
+        "short_name": "Tao J",
+        "identifiers": [],
+        "affiliations": [
+          "Universite Paris-Saclay, Universite Evry, CY Cergy Paris Universite, CNRS, Lambe , Evry-CourcouronnesF-91025, France."
+        ]
+      },
+      {
+        "full_name": "Basdevant, Nathalie",
+        "short_name": "Basdevant N",
+        "identifiers": [
+          "0000-0002-6775-2907"
+        ],
+        "affiliations": [
+          "Universite Paris-Saclay, Universite Evry, CY Cergy Paris Universite, CNRS, Lambe , Evry-CourcouronnesF-91025, France."
+        ]
+      },
+      {
+        "full_name": "Baaden, Marc",
+        "short_name": "Baaden M",
+        "identifiers": [
+          "0000-0001-6472-0486"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Prévost, Chantal",
+        "short_name": "Prévost C",
+        "identifiers": [
+          "0000-0003-3516-6687"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Sacquin-Mora, Sophie",
+        "short_name": "Sacquin-Mora S",
+        "identifiers": [
+          "0000-0002-2781-4333"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      },
+      {
+        "full_name": "Taly, Antoine",
+        "short_name": "Taly A",
+        "identifiers": [
+          "0000-0001-5109-0091"
+        ],
+        "affiliations": [
+          "Laboratoire de Biochimie Theorique, Universite Paris-Cite, CNRS, Institut de Biologie Physico-Chimique, IBPC, ParisF-75005, France."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070966",
+      "42475469",
+      "40121710",
+      "42862223",
+      "41478913",
+      "40987097",
+      "40762404",
+      "34418423",
+      "41345395",
+      "41014267",
+      "41088961",
+      "41313605",
+      "40610378",
+      "40398752",
+      "41650708",
+      "41310253",
+      "38718835",
+      "42955676",
+      "40778521",
+      "40332289",
+      "23912807",
+      "34905768",
+      "39722452",
+      "41147497",
+      "40663654",
+      "39125995",
+      "40233800",
+      "38577892",
+      "39484820",
+      "38986287",
+      "36576775",
+      "38552946",
+      "19754142",
+      "39775239",
+      "41454828",
+      "42763122",
+      "42691505",
+      "30985027",
+      "41178755",
+      "41326937",
+      "39922965",
+      "43002601",
+      "40402396",
+      "41053908",
+      "41863177",
+      "40961942",
+      "40530692",
+      "43069579",
+      "40905273",
+      "28301768",
+      "39933218",
+      "41047732",
+      "39313455",
+      "42584949",
+      "42680564",
+      "39936575",
+      "37485822",
+      "41534519",
+      "38987470",
+      "39522439",
+      "41614412",
+      "40221640",
+      "39868559",
+      "40440630",
+      "38648189",
+      "40476317",
+      "41209584",
+      "38124369",
+      "41882507",
+      "36851914",
+      "40663537",
+      "40106150",
+      "38979954",
+      "39952928",
+      "41311232",
+      "11131562",
+      "41513406",
+      "40823963",
+      "30530227",
+      "36008992",
+      "42635124",
+      "41839238",
+      "42955683",
+      "41739924",
+      "41910880",
+      "37702120",
+      "41053181",
+      "39983363",
+      "36807079",
+      "41986008",
+      "40661027",
+      "41142756",
+      "38883239",
+      "18831774",
+      "39833102",
+      "40980933",
+      "36641210",
+      "39456178",
+      "34050498",
+      "40327448"
+    ],
+    "review": [
+      "43070966",
+      "40121710",
+      "40987097",
+      "34418423",
+      "41088961",
+      "40398752",
+      "41650708",
+      "40332289",
+      "40663654",
+      "39125995",
+      "40233800",
+      "38577892",
+      "38986287",
+      "42763122",
+      "41326937",
+      "40402396",
+      "41863177",
+      "28301768",
+      "39933218",
+      "39313455",
+      "39936575",
+      "39522439",
+      "41209584",
+      "38124369",
+      "36851914",
+      "41311232",
+      "11131562",
+      "41513406",
+      "41839238",
+      "41910880",
+      "39983363",
+      "36807079",
+      "41986008",
+      "39833102",
+      "39456178",
+      "34050498"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02555",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

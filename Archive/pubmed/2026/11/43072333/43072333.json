@@ -1,0 +1,282 @@
+{
+  "identity": {
+    "pmid": "43072333",
+    "doi": "10.1016/j.ijbiomac.2026.155397",
+    "title": "Design of mini-protein binders targeting CD46 to enhance complement-dependent cytotoxicity."
+  },
+  "content": {
+    "abstract": "The complement system exhibits a typical dual regulatory role. Aberrant activation of the complement system contributes to the development of autoimmune diseases, whereas excessive suppression of complement facilitates tumor progression. Cancer cells evade complement-mediated killing by overexpressing three key complement regulatory proteins, CD46, CD55, and CD59. Among them, CD46 has attracted substantial research attention owing to its marked overexpression in a range of hematological malignancies and solid tumors. By overexpressing CD46, cancer cells promote the degradation of C3b and C4b, thereby escaping complement-dependent cytotoxicity (CDC). CD46 ectodomain consists of four small complement control protein (CCP) domains, which provide a limited interfacial area for molecular interaction, posing certain challenges for binder design. In this study, we integrated deep learning-based backbone generation, sequence design, and complex structure prediction to design and screen a panel of mini-protein binders targeting the complement-binding domain of CD46. We further optimized the binding affinity of the lead mini-protein binder via the partial diffusion strategy, achieving a final affinity of 287.5 pM. CDC assays showed that the monomeric mini-protein binder and the trimeric affinity-optimized viral ligand Ad35K++ exhibit similar potency for enhancing rituximab (RTX)-mediated CDC effect. Biochemical experiments confirmed that the engineered mini-protein binder exhibits high binding specificity for CD46 and good thermal stability. In conclusion, these newly designed mini-protein binders show promise for further pharmaceutical development and clinical translation.",
+    "keywords": [
+      "CD46",
+      "Complement-dependent cytotoxicity",
+      "Computational protein design",
+      "Mini-protein",
+      "RFdiffusion"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wei, Gege",
+        "Wang, Ningning",
+        "Xiao, Weiling",
+        "Jian, Zhaocheng",
+        "Li, Min",
+        "Fu, Xiaoyan",
+        "Wang, Hongyun",
+        "Liang, Shujuan",
+        "Yu, Bowen"
+      ],
+      "short_names": [
+        "Wei G",
+        "Wang N",
+        "Xiao W",
+        "Jian Z",
+        "Li M",
+        "Fu X",
+        "Wang H",
+        "Liang S",
+        "Yu B"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang, 261053, China; Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China.",
+        "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang, 261041, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China.",
+        "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang, 261053, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China.",
+        "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China. Electronic address: liangshj@sdsmu.edu.cn.",
+        "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang, 261053, China; Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China; School of Life Sciences, Westlake University, Hangzhou, 310024, China. Electronic address: yubowen@sdsmu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wei, Gege",
+        "short_name": "Wei G",
+        "identifiers": [],
+        "affiliations": [
+          "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang, 261053, China; Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Ningning",
+        "short_name": "Wang N",
+        "identifiers": [],
+        "affiliations": [
+          "First Affiliated Hospital, Weifang People's Hospital, Shandong Second Medical University, Weifang, 261041, China."
+        ]
+      },
+      {
+        "full_name": "Xiao, Weiling",
+        "short_name": "Xiao W",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China."
+        ]
+      },
+      {
+        "full_name": "Jian, Zhaocheng",
+        "short_name": "Jian Z",
+        "identifiers": [],
+        "affiliations": [
+          "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang, 261053, China."
+        ]
+      },
+      {
+        "full_name": "Li, Min",
+        "short_name": "Li M",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China."
+        ]
+      },
+      {
+        "full_name": "Fu, Xiaoyan",
+        "short_name": "Fu X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Hongyun",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China."
+        ]
+      },
+      {
+        "full_name": "Liang, Shujuan",
+        "short_name": "Liang S",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China. Electronic address: liangshj@sdsmu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Yu, Bowen",
+        "short_name": "Yu B",
+        "identifiers": [],
+        "affiliations": [
+          "Interventional Vascular Surgery Center, Affiliated Hospital of Shandong Second Medical University, Weifang, 261053, China; Key Laboratory of Immune Microenvironment and Inflammatory Disease Research in Universities of Shandong Province, School of Basic Medical Sciences, Shandong Second Medical University, Weifang, 261053, China; School of Life Sciences, Westlake University, Hangzhou, 310024, China. Electronic address: yubowen@sdsmu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of biological macromolecules"
+    ],
+    "journal_abbrev": [
+      "Int J Biol Macromol"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 23:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43072333",
+      "22531721",
+      "20879979",
+      "11520782",
+      "25241923",
+      "17234541",
+      "29447841",
+      "25917932",
+      "25949896",
+      "8667608",
+      "38361357",
+      "17903221",
+      "20574151",
+      "11971006",
+      "35563599",
+      "7526538",
+      "35725455",
+      "19662541",
+      "19965652",
+      "40040710",
+      "27069950",
+      "27183614",
+      "24915776",
+      "12914817",
+      "23474221",
+      "9808413",
+      "11757799",
+      "25251258",
+      "19457998",
+      "33505398",
+      "17699108",
+      "15971270",
+      "22293503",
+      "16999828",
+      "19501411",
+      "8759358",
+      "24973443",
+      "9121154",
+      "31258526",
+      "17094920",
+      "20941397",
+      "41819546",
+      "8644856",
+      "24763553",
+      "10849376",
+      "36571232",
+      "41813685",
+      "23089733",
+      "9266986",
+      "23760402",
+      "24120647",
+      "42475469",
+      "7692919",
+      "36575233",
+      "15151618",
+      "7534417",
+      "21665888",
+      "31307477",
+      "42321642",
+      "19535640",
+      "25395366",
+      "36446233",
+      "20956343",
+      "11275254",
+      "40723265",
+      "18502181",
+      "10845926",
+      "29693588",
+      "16585216",
+      "10211099",
+      "9869079",
+      "7541036",
+      "41377064",
+      "12055245",
+      "7518800",
+      "12914757",
+      "30958843",
+      "18455798",
+      "11719378",
+      "21918174",
+      "32922390",
+      "7594501",
+      "41526546",
+      "10744069",
+      "10820293",
+      "10408345",
+      "10762218",
+      "12791098",
+      "7514955",
+      "33529836",
+      "8569195",
+      "16160165",
+      "10960475",
+      "23555976",
+      "15096630",
+      "15846490",
+      "9238658",
+      "28940198",
+      "7687635",
+      "14712499"
+    ],
+    "review": [
+      "43072333",
+      "12914817",
+      "11757799",
+      "17094920",
+      "41819546"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0141-8130(26)05351-1",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3972",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

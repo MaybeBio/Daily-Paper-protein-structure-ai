@@ -1,0 +1,264 @@
+{
+  "identity": {
+    "pmid": "43069322",
+    "doi": "10.1038/s41597-026-07984-9",
+    "title": "Multi-solvent conformational ensembles for predicting cyclic peptide permeability."
+  },
+  "content": {
+    "abstract": "Cyclic peptides are a promising therapeutic modality, offering the potential to target challenging intracellular protein-protein interactions involved in cancer and other diseases. However, their clinical utility is frequently restricted by poor membrane permeability. While deep learning offers new methodologies to predict permeability, current models are limited by a reliance on 2D molecular representations that fail to capture the conformational flexibility inherent to macrocycles. Existing 3D resources also lack physics-based sampling of conformational dynamics across solvent environments that are critical for membrane permeability. To bridge this gap, we present CycPeptMPDB-4D, a comprehensive dataset comprising atomistic molecular dynamics trajectories for 5,160 structurally diverse cyclic peptides, including unnatural, N-methylated, and D-residues in circle and lariat topologies. Each peptide was simulated using the AMBER14SB force field in both explicit water and hexane environments for 50 nanoseconds to generate conformational ensembles in aqueous and membrane-mimicking phases. The trajectories capture the \"chameleon-like\" property, evidenced by markedly reduced conformational flexibility and polar surface area in the hydrophobic phase. Technical validation demonstrates that the simulated ensembles are in high agreement with experimental NMR data, covering NMR conformers within an RMSD of 1.6 A. The dataset provides clustered ensembles, representative structures, and specialized descriptors such as desolvation free energy. This resource is designed to facilitate the development of deep learning models that incorporate 3D or 4D (trajectory- or ensemble-based) information to improve the prediction of cyclic peptide membrane permeability.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Peptides, Cyclic/chemistry",
+      "Molecular Dynamics Simulation",
+      "Solvents/chemistry",
+      "Protein Conformation",
+      "Permeability",
+      "Cell Membrane Permeability"
+    ],
+    "pub_types": [
+      "Dataset",
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Wei",
+        "Pham, Nguyen Hung",
+        "Verma, Chandra S",
+        "Lee, Hwee Kuan",
+        "Li, Jianguo"
+      ],
+      "short_names": [
+        "Liu W",
+        "Pham NH",
+        "Verma CS",
+        "Lee HK",
+        "Li J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore.",
+        "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore.",
+        "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore.",
+        "Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore, Singapore.",
+        "School of Biological Sciences, Nanyang Technological University, 60 Nanyang Drive, 637551, Singapore, Singapore.",
+        "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore.",
+        "School of Biological Sciences, Nanyang Technological University, 60 Nanyang Drive, 637551, Singapore, Singapore.",
+        "School of Computing, National University of Singapore, 13 Computing Drive, 117417, Singapore, Singapore.",
+        "International Research Laboratory on Artificial Intelligence, Agency for Science, Technology and Research, 1 Fusionopolis Way, 138632, Singapore, Singapore.",
+        "Centre for Frontier AI Research, Agency for Science, Technology and Research, 1 Fusionopolis Way, 138671, Singapore, Singapore.",
+        "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore. lijg@a-star.edu.sg.",
+        "Singapore Eye Research Institute, 20 College Rd, 169856, Singapore, Singapore. lijg@a-star.edu.sg."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Wei",
+        "short_name": "Liu W",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore."
+        ]
+      },
+      {
+        "full_name": "Pham, Nguyen Hung",
+        "short_name": "Pham NH",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore."
+        ]
+      },
+      {
+        "full_name": "Verma, Chandra S",
+        "short_name": "Verma CS",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore.",
+          "Department of Biological Sciences, National University of Singapore, 16 Science Drive 4, 117558, Singapore, Singapore.",
+          "School of Biological Sciences, Nanyang Technological University, 60 Nanyang Drive, 637551, Singapore, Singapore."
+        ]
+      },
+      {
+        "full_name": "Lee, Hwee Kuan",
+        "short_name": "Lee HK",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore.",
+          "School of Biological Sciences, Nanyang Technological University, 60 Nanyang Drive, 637551, Singapore, Singapore.",
+          "School of Computing, National University of Singapore, 13 Computing Drive, 117417, Singapore, Singapore.",
+          "International Research Laboratory on Artificial Intelligence, Agency for Science, Technology and Research, 1 Fusionopolis Way, 138632, Singapore, Singapore.",
+          "Centre for Frontier AI Research, Agency for Science, Technology and Research, 1 Fusionopolis Way, 138671, Singapore, Singapore."
+        ]
+      },
+      {
+        "full_name": "Li, Jianguo",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute, Agency for Science, Technology and Research, 30 Biopolis Street, 138671, Singapore, Singapore. lijg@a-star.edu.sg.",
+          "Singapore Eye Research Institute, 20 College Rd, 169856, Singapore, Singapore. lijg@a-star.edu.sg."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Scientific data"
+    ],
+    "journal_abbrev": [
+      "Sci Data"
+    ],
+    "pub_date": "2026 Aug 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Dataset",
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43069322",
+      "42406990",
+      "31042375",
+      "41231651",
+      "42015308",
+      "38341162",
+      "42475469",
+      "42518385",
+      "35168356",
+      "17061890",
+      "39210505",
+      "41003655",
+      "38652734",
+      "29400464",
+      "40016695",
+      "36930969",
+      "41818615",
+      "34820109",
+      "34406766",
+      "32027758",
+      "30605335",
+      "40877984",
+      "34236179",
+      "42076870",
+      "8808738",
+      "30661666",
+      "42917262",
+      "39122750",
+      "36932083",
+      "15959866",
+      "36053061",
+      "33129836",
+      "33185961",
+      "26336864",
+      "29589926",
+      "40489790",
+      "32902550",
+      "38270541",
+      "37236147",
+      "16625657",
+      "25974856",
+      "41379908",
+      "40140127",
+      "41404123",
+      "12833263",
+      "27387150",
+      "31265293",
+      "42525940",
+      "31045298",
+      "37178478",
+      "29652495",
+      "35424539",
+      "41420604",
+      "40305587",
+      "27878880",
+      "1472655",
+      "35840132",
+      "28155950",
+      "32551643",
+      "26263302",
+      "34136079",
+      "40350698",
+      "41645422",
+      "38785765",
+      "42901043",
+      "27543388",
+      "40223692",
+      "11455544",
+      "34072121",
+      "42380637",
+      "34038796",
+      "31241933",
+      "23811057",
+      "10406218",
+      "41975608",
+      "41797579",
+      "29744489",
+      "39031123",
+      "16425239",
+      "35687524",
+      "30840442",
+      "40782270",
+      "40052878",
+      "23912807",
+      "27128113",
+      "39801200",
+      "43056942",
+      "42485570",
+      "30457855",
+      "41410485",
+      "42396675",
+      "41493642",
+      "42521172",
+      "22079210",
+      "37903231",
+      "33426882",
+      "27878168",
+      "29925019",
+      "11427046",
+      "31054028"
+    ],
+    "review": [
+      "43069322",
+      "42015308",
+      "37178478",
+      "34072121",
+      "30840442"
+    ],
+    "pmc": [
+      "13789847"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41597-026-07984-9",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43069322/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "identity": {
+    "pmid": "43101341",
+    "doi": "10.1021/acsomega.6c09062",
+    "title": "TRACE-Net: A Physics-Inspired Geometric Deep Learning Framework for Antibody-Antigen Docking Ranking."
+  },
+  "content": {
+    "abstract": "Elucidating antibody-antigen interactions at atomic resolution is fundamental for therapeutic antibody design. However, accurately discriminating near-native conformations from massive decoy pools remains a critical bottleneck for current high-accuracy structure prediction, as existing scoring functions often fail to capture complex interfacial interactions and monomeric deformation. To address this challenge, we present TRACE-Net, a physics-inspired geometric deep learning framework. TRACE-Net introduces three innovative modules: Context-Aware Edge Feature Recalibration (CEER), Internal Deformation-Aware Gated Fusion (IDGF), and Top-Weighted Combined Ranking Loss (TWCRL). Trained on a comprehensive data set of 1442 complexes, the model effectively reduces geometric noise and quantifies spatial divergence as a structural indicator of localized geometric deformation forced during flexible interface adaptation. Experimental results demonstrate that TRACE-Net effectively mitigates the severe ranking inversion of near-native decoys, yielding a competitive improvement in the Top-1 success rate, particularly on challenging targets. Overall, this framework offers a sensitive and informative scoring strategy for assessing predicted structures and advancing computational immunology.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gong, An",
+        "Bai, Peidong",
+        "Yu, Bing",
+        "Zhan, Yuyang",
+        "Liu, Yong",
+        "Wu, Shuhui"
+      ],
+      "short_names": [
+        "Gong A",
+        "Bai P",
+        "Yu B",
+        "Zhan Y",
+        "Liu Y",
+        "Wu S"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-2992-7818"
+      ],
+      "affiliations": [
+        "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China. RINGGOLD: 71136",
+        "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China. RINGGOLD: 74591",
+        "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China. RINGGOLD: 71136",
+        "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China. RINGGOLD: 74591",
+        "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China. RINGGOLD: 71136",
+        "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China. RINGGOLD: 74591",
+        "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China. RINGGOLD: 71136",
+        "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China. RINGGOLD: 74591",
+        "Department of Pain Rehabilitation, The Second Affiliated Hospital of Army Medical University (Xinqiao Hospital), Chongqing 400037, China.",
+        "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China. RINGGOLD: 71136",
+        "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China. RINGGOLD: 74591"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gong, An",
+        "short_name": "Gong A",
+        "identifiers": [],
+        "affiliations": [
+          "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China.",
+          "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China."
+        ]
+      },
+      {
+        "full_name": "Bai, Peidong",
+        "short_name": "Bai P",
+        "identifiers": [
+          "0009-0008-2992-7818"
+        ],
+        "affiliations": [
+          "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China.",
+          "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Bing",
+        "short_name": "Yu B",
+        "identifiers": [],
+        "affiliations": [
+          "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China.",
+          "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China."
+        ]
+      },
+      {
+        "full_name": "Zhan, Yuyang",
+        "short_name": "Zhan Y",
+        "identifiers": [],
+        "affiliations": [
+          "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China.",
+          "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Yong",
+        "short_name": "Liu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pain Rehabilitation, The Second Affiliated Hospital of Army Medical University (Xinqiao Hospital), Chongqing 400037, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Shuhui",
+        "short_name": "Wu S",
+        "identifiers": [],
+        "affiliations": [
+          "Qingdao Institute of Software, College of Computer Science and Technology, China University of Petroleum (East China), Qingdao 266580, China.",
+          "Shandong Key Laboratory of Intelligent Oil & Gas Industrial Software, Qingdao 266580, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS omega"
+    ],
+    "journal_abbrev": [
+      "ACS Omega"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43101341",
+      "42855451",
+      "42475469",
+      "42230751",
+      "32144844",
+      "41830611",
+      "40980933",
+      "42670838",
+      "18831053",
+      "42648458",
+      "42573393",
+      "42693924",
+      "41667775",
+      "36641210",
+      "42212070",
+      "25521441",
+      "35199137",
+      "41712687",
+      "36671507",
+      "35900023",
+      "20642859",
+      "42713223",
+      "42853673",
+      "35704640",
+      "41548135",
+      "42949277",
+      "39928910",
+      "29495922",
+      "41692975",
+      "42925410",
+      "41896666",
+      "41527511",
+      "42670854",
+      "41954804",
+      "40966105",
+      "41326808",
+      "42072649",
+      "22581643",
+      "20941737",
+      "17894343",
+      "37159314",
+      "23873600",
+      "41436386",
+      "40483648",
+      "41392472",
+      "39361651",
+      "29506237",
+      "39497201",
+      "29943545",
+      "24079540",
+      "39844036",
+      "42957427",
+      "42083067",
+      "41403223",
+      "40727355",
+      "36303778",
+      "32657412",
+      "28811664",
+      "41835581",
+      "41843981",
+      "31199455",
+      "39026849",
+      "36828844",
+      "37538816",
+      "42905190",
+      "41863324",
+      "42582654",
+      "42887549",
+      "42011127",
+      "42048634",
+      "27618247",
+      "41566646",
+      "40927012",
+      "41527065",
+      "41178755",
+      "39574325",
+      "41138893",
+      "26846813",
+      "40428123",
+      "17540496",
+      "29702641",
+      "37606194",
+      "15163185",
+      "42734528",
+      "42523485",
+      "42814775",
+      "41034399",
+      "41842534",
+      "42260967",
+      "20098500",
+      "41803602",
+      "15207004",
+      "17678526",
+      "40183298",
+      "41054115",
+      "20003235",
+      "41822751",
+      "38148272",
+      "42782675",
+      "38577892"
+    ],
+    "review": [
+      "43101341",
+      "36303778"
+    ],
+    "pmc": [
+      "13810622"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

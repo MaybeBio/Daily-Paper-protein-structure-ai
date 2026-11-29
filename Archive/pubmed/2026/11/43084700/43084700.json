@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "pmid": "43084700",
+    "doi": "10.1371/journal.pcbi.1014485",
+    "title": "A structure-derived contact-network responsiveness atlas of human proteins."
+  },
+  "content": {
+    "abstract": "Protein structures encode non-local contact organization, but static coordinates do not directly quantify how a contact network responds when effective stabilizing interactions are strengthened or weakened. Here we introduce Contact-Network Responsiveness (CNR), a structure-derived framework that converts residue-level protein coordinates into density-controlled and topology-corrected response descriptors. The method is structure-source agnostic and can be applied to experimentally determined PDB structures, AlphaFold models, or other predicted structures; here, human AlphaFold models serve as the high-coverage structural substrate. Across 22,167 valid human protein models, hydrophobic non-local contact density defined a nearly exact Bethe mean-field baseline for the conformational susceptibility threshold. A graph-aware residue-level extension then revealed systematic graph-dependent deviations from this density-only prediction. We define a topology correction ratio, Rtopo=lambdafGraph/lambdafBethe, which provides an operational comparison of the two response models; empirical atlas tails define topology-facilitated, density-dominated and topology-suppressed regimes. CNR descriptors were associated with curated DisProt disorder annotations and broad-coverage UniProt/MobiDB-lite disorder fractions, supporting the interpretation that CNR captures a structural organization axis related to non-local contact availability and responsiveness.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Proteins/chemistry/metabolism",
+      "Protein Conformation",
+      "Models, Molecular",
+      "Computational Biology/methods",
+      "Databases, Protein",
+      "Hydrophobic and Hydrophilic Interactions"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Huang, Ran",
+        "Ma, Xin",
+        "Ta, Dean"
+      ],
+      "short_names": [
+        "Huang R",
+        "Ma X",
+        "Ta D"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7778-0920"
+      ],
+      "affiliations": [
+        "Centre of Biomedical Engineering and Technology & Provincial Skin Health Proof of Concept Center, Yiwu Research Institute of Fudan University, Yiwu, China.",
+        "Centre of Biomedical Engineering and Technology & Provincial Skin Health Proof of Concept Center, Yiwu Research Institute of Fudan University, Yiwu, China.",
+        "Shanghai Sixth People's Hospital, Shanghai Jiao Tong University, Shanghai, China.",
+        "Centre of Biomedical Engineering and Technology & Provincial Skin Health Proof of Concept Center, Yiwu Research Institute of Fudan University, Yiwu, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Huang, Ran",
+        "short_name": "Huang R",
+        "identifiers": [
+          "0000-0001-7778-0920"
+        ],
+        "affiliations": [
+          "Centre of Biomedical Engineering and Technology & Provincial Skin Health Proof of Concept Center, Yiwu Research Institute of Fudan University, Yiwu, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Xin",
+        "short_name": "Ma X",
+        "identifiers": [],
+        "affiliations": [
+          "Centre of Biomedical Engineering and Technology & Provincial Skin Health Proof of Concept Center, Yiwu Research Institute of Fudan University, Yiwu, China.",
+          "Shanghai Sixth People's Hospital, Shanghai Jiao Tong University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Ta, Dean",
+        "short_name": "Ta D",
+        "identifiers": [],
+        "affiliations": [
+          "Centre of Biomedical Engineering and Technology & Provincial Skin Health Proof of Concept Center, Yiwu Research Institute of Fudan University, Yiwu, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 17:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43084700",
+      "42475469",
+      "42691127",
+      "42119874",
+      "43079968",
+      "42336024",
+      "27159634",
+      "42615564",
+      "39223474",
+      "42508035",
+      "38791287",
+      "40347452",
+      "40852847",
+      "41874397",
+      "22720789",
+      "19224393",
+      "20585542",
+      "28968795",
+      "36321557",
+      "42635230",
+      "37850517",
+      "16477624",
+      "43043961",
+      "16573808",
+      "40601249",
+      "23900763",
+      "19183478",
+      "23912807",
+      "29673311",
+      "27115648",
+      "25974172",
+      "20225257",
+      "42412800",
+      "25524593",
+      "26412790",
+      "42691505",
+      "40815964",
+      "28056090",
+      "26320412",
+      "39432675",
+      "29275173",
+      "20170534",
+      "39187507",
+      "22661649",
+      "42579672",
+      "38058245",
+      "38824535",
+      "38160287",
+      "27639380",
+      "24139526",
+      "31622328",
+      "43035671",
+      "38979621",
+      "40570050",
+      "39848362",
+      "26675422",
+      "43052745",
+      "19025980",
+      "31756092",
+      "40233800",
+      "42335477",
+      "42711316",
+      "41273079",
+      "32599863",
+      "38857126",
+      "34834140",
+      "15534701",
+      "42854309",
+      "38955920",
+      "42599200",
+      "38597878",
+      "36738985",
+      "30530227",
+      "25361972",
+      "38508305",
+      "38833802",
+      "19875862",
+      "41478603",
+      "16689689",
+      "15647112",
+      "41902842",
+      "41219581",
+      "40375059",
+      "33315221",
+      "22002096",
+      "41774792",
+      "27259540",
+      "41666568",
+      "18767158",
+      "28472263",
+      "21365008",
+      "42241776",
+      "28263393",
+      "31268315",
+      "16948162",
+      "40327458",
+      "41766644",
+      "40561466",
+      "41662462",
+      "39607707"
+    ],
+    "review": [
+      "43084700",
+      "36321557",
+      "26320412",
+      "40233800"
+    ],
+    "pmc": [
+      "13805975"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014485",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43084700/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "identity": {
+    "pmid": "43101183",
+    "doi": "10.1016/j.patter.2026.101713",
+    "title": "FLAb2: Benchmarking reveals that protein AI models cannot yet consistently predict developability properties."
+  },
+  "content": {
+    "abstract": "We introduce the Fitness Landscape for Antibodies (FLAb2), the largest public benchmark for therapeutic antibody design, comprising developability data for over 4 million antibodies across 32 studies and covering 7 properties: thermostability, expression, aggregation, binding affinity, pharmacokinetics, polyreactivity, and immunogenicity. Evaluating 30 AI and biophysical models, we find that most (80%) fail to produce statistically significant correlations. No model performs well across all properties. Some pretrained models (IgLM, ProGen2, Chai-1, ESM2, ISM, and IgFold) show significant zero-shot correlations for select properties. Fine-tuning with >/=10(2) points helps for thermostability, aggregation, and binding though polyreactivity and pharmacokinetics lack sufficient data. With enough data (10(3) points), a fine-tuned one-hot encoding model matches billion-parameter models. Training data matters more than architecture, and intrinsic properties (thermostability) are predicted more readily than extrinsic ones (immunogenicity and pharmacokinetics). Partial correlation analysis shows that germline distance accounts for  approximately 37% of language models' apparent predictive power.",
+    "keywords": [
+      "antibody design",
+      "antibody engineering",
+      "developability",
+      "generative models",
+      "in silico screening",
+      "machine learning",
+      "protein design",
+      "protein fitness prediction",
+      "protein language models",
+      "therapeutic antibodies"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chungyoun, Michael",
+        "Gray, Jeffrey J"
+      ],
+      "short_names": [
+        "Chungyoun M",
+        "Gray JJ"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, MD 21287, USA.",
+        "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, MD 21287, USA.",
+        "Program in Molecular Biophysics, Institute for Nanobiotechnology, and Center for Computational Biology, Johns Hopkins University, Baltimore, MD 21287, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chungyoun, Michael",
+        "short_name": "Chungyoun M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, MD 21287, USA."
+        ]
+      },
+      {
+        "full_name": "Gray, Jeffrey J",
+        "short_name": "Gray JJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, MD 21287, USA.",
+          "Program in Molecular Biophysics, Institute for Nanobiotechnology, and Center for Computational Biology, Johns Hopkins University, Baltimore, MD 21287, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Patterns (New York, N.Y.)"
+    ],
+    "journal_abbrev": [
+      "Patterns (N Y)"
+    ],
+    "pub_date": "2026 Nov 13",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 11:30",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43101183",
+      "41497662",
+      "41328470",
+      "41450859",
+      "41860336",
+      "39036071",
+      "41124613",
+      "38853585",
+      "40042626",
+      "33103593",
+      "42824780",
+      "37909045",
+      "41082689",
+      "42776794",
+      "42200306",
+      "41724677",
+      "40736745",
+      "41004127",
+      "42475469",
+      "38627249",
+      "36471239",
+      "40038849",
+      "39085379",
+      "42343673",
+      "32249670",
+      "38899735",
+      "42906056",
+      "37698932",
+      "42034905",
+      "42753254",
+      "42749679",
+      "41801982",
+      "37909046",
+      "43062557",
+      "39851074",
+      "39606945",
+      "36477674",
+      "43001940",
+      "42028833",
+      "35104168",
+      "40693434",
+      "36683173",
+      "34478132",
+      "41905520",
+      "38600621",
+      "33169668",
+      "42974732",
+      "33928235",
+      "41576089",
+      "41542461",
+      "39164492",
+      "37405660",
+      "40060567",
+      "35771588",
+      "41847928",
+      "42662288",
+      "42836566",
+      "41422228",
+      "38797969",
+      "33500170",
+      "39464109",
+      "42875268",
+      "43032223",
+      "39177261",
+      "41092067",
+      "35377271",
+      "38496411",
+      "43057076",
+      "38603308",
+      "42437533",
+      "42152045",
+      "42290698",
+      "42478703",
+      "41344271",
+      "43060550",
+      "32954930",
+      "36991534",
+      "39772905",
+      "42215857",
+      "42420197",
+      "42317504",
+      "31254774",
+      "42623408",
+      "42721858",
+      "34731481",
+      "41310253",
+      "38979193",
+      "37599441",
+      "37610144",
+      "36471025",
+      "30523762",
+      "23912807",
+      "40973400",
+      "26361227",
+      "42013456",
+      "41060255",
+      "40458889",
+      "42605681",
+      "37242577",
+      "36433737"
+    ],
+    "review": [
+      "43101183",
+      "42824780",
+      "42776794",
+      "42753254",
+      "35104168",
+      "33928235",
+      "33500170",
+      "32954930",
+      "40973400"
+    ],
+    "pmc": [
+      "13810281"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

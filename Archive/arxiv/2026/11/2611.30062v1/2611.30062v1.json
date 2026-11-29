@@ -1,0 +1,34 @@
+{
+  "source": "arxiv",
+  "source_id": "2611.30062v1",
+  "title": "What Do Co-Folding Models Learn? Insights from Enhanced Transition Path Sampling",
+  "doi": "",
+  "abstract": "Co-folding models are diffusion-based generative models that sample biomolecular complexes from distributions learned on a large corpus of experimental data. Although these models are powerful for structure prediction, it remains unclear whether the conformational ensembles they learn resemble physically meaningful statistical ensembles. To understand what these models learn, we introduce transition path sampling (TPS), which uses Markov chain Monte Carlo over denoising trajectories to sample the learned distribution. Because its Monte Carlo trajectories resemble biomolecular dynamics, TPS couples directly with enhanced-sampling techniques to recover the full conformational ensemble. Applied to Boltz-2, enhanced TPS reveals physical conformational changes biased toward crystal-like states near the training data, indicating both learned physics and memorization. These results suggest new ways to evaluate and improve co-folding models by jointly assessing structural recovery, proximity to training data, and conformational ensembles.",
+  "authors": [
+    "Muhammad R. Hasyim"
+  ],
+  "published_date": "2026-11-23T05:11:08Z",
+  "updated_date": "2026-11-23T05:11:08Z",
+  "journal": "",
+  "category": "physics.chem-ph, cs.LG, q-bio.BM",
+  "landing_url": "https://arxiv.org/abs/2611.30062v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.30062v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "physics.chem-ph",
+    "cs.LG",
+    "q-bio.BM"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2611.30062v1",
+    "raw_categories": [
+      "physics.chem-ph",
+      "cs.LG",
+      "q-bio.BM"
+    ],
+    "journal_ref": ""
+  }
+}

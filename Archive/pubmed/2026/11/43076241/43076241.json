@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "pmid": "43076241",
+    "doi": "10.1021/acs.jctc.6c01098",
+    "title": "Free Energy Landscape Perturbation for Estimating Mutation-Induced Population Shifts from Reference Molecular Dynamics Ensembles."
+  },
+  "content": {
+    "abstract": "Mutations can alter protein function by redistributing probability among conformational states, even when structural changes are modest. Directly estimating a perturbed conformational free energy landscape with molecular dynamics is expensive because each mutation requires a new converged simulation. Here, we introduce Free Energy Landscape Perturbation (FELP), a state-local reweighting framework that estimates mutation-induced population shifts from a reference ensemble. FELP partitions a reference trajectory into discrete microstates, evaluates restrained reference-to-perturbed energy differences for configurations sampled within each state, and combines spatially regularized state-local Zwanzig factors with the reference state probabilities to estimate the perturbed state distribution. FELP estimates how a perturbation changes the relative probabilities of conformational basins and reports effective-sample and overlap diagnostics that identify when the predicted shift lacks support in the sampled reference ensemble. We describe the FELP estimator, its implementation, and its performance on capped dipeptides, chignolin, T4 lysozyme, and the EGFR kinase domain. FELP is intended for perturbations that reshape populations within a sufficiently sampled reference landscape, providing a practical bridge between local alchemical energy evaluation and ensemble-level mechanistic interpretation.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Mutation",
+      "Thermodynamics",
+      "*Muramidase/chemistry/genetics/metabolism",
+      "ErbB Receptors/chemistry/genetics/metabolism",
+      "*Dipeptides/chemistry/genetics",
+      "Oligopeptides/chemistry/genetics",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Murdock, Tatum E",
+        "Brown, Benjamin P"
+      ],
+      "short_names": [
+        "Murdock TE",
+        "Brown BP"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5296-087X"
+      ],
+      "affiliations": [
+        "Chemical and Physical Biology Program, Vanderbilt University, Nashville, Tennessee37232, United States.",
+        "Center for AI in Protein Dynamics, Vanderbilt University, Nashville, Tennessee37232, United States.",
+        "Center for AI in Protein Dynamics, Vanderbilt University, Nashville, Tennessee37232, United States.",
+        "Department of Pharmacology, Vanderbilt University, Nashville, Tennessee37232, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Murdock, Tatum E",
+        "short_name": "Murdock TE",
+        "identifiers": [],
+        "affiliations": [
+          "Chemical and Physical Biology Program, Vanderbilt University, Nashville, Tennessee37232, United States.",
+          "Center for AI in Protein Dynamics, Vanderbilt University, Nashville, Tennessee37232, United States."
+        ]
+      },
+      {
+        "full_name": "Brown, Benjamin P",
+        "short_name": "Brown BP",
+        "identifiers": [
+          "0000-0001-5296-087X"
+        ],
+        "affiliations": [
+          "Center for AI in Protein Dynamics, Vanderbilt University, Nashville, Tennessee37232, United States.",
+          "Department of Pharmacology, Vanderbilt University, Nashville, Tennessee37232, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 11:32",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43076241",
+      "42917552",
+      "42912898",
+      "42906037",
+      "21648487",
+      "23754386",
+      "41931571",
+      "33844328",
+      "23721224",
+      "42268730",
+      "40053865",
+      "22128922",
+      "42130234",
+      "29927237",
+      "39485490",
+      "27760351",
+      "24445437",
+      "28510433",
+      "29708338",
+      "25564860",
+      "41263648",
+      "42007551",
+      "42223122",
+      "39589162",
+      "42430724",
+      "39076021",
+      "39952524",
+      "31536605",
+      "41317969",
+      "23081811",
+      "30134671",
+      "30958596",
+      "42523073",
+      "23448349",
+      "39772594",
+      "29780987",
+      "40650000",
+      "38662196",
+      "28425708",
+      "23883057",
+      "27552057",
+      "19714203",
+      "19778072",
+      "25691321",
+      "39337567",
+      "32510498",
+      "41389037",
+      "29539393",
+      "26611770",
+      "39177248",
+      "42981135",
+      "39085770",
+      "30253098",
+      "17636570",
+      "28034750",
+      "31411882",
+      "31702853",
+      "28430432",
+      "26057625",
+      "42815272",
+      "40492561",
+      "31092325",
+      "38502682",
+      "39331379",
+      "25918400",
+      "26337549",
+      "25994596",
+      "42734533",
+      "38291966",
+      "27459426",
+      "8577695",
+      "19731366",
+      "40456681",
+      "39287954",
+      "30481018",
+      "39753544",
+      "19504588",
+      "42278376",
+      "8460110",
+      "41633276",
+      "37531558",
+      "30255791",
+      "30104348",
+      "33938761",
+      "21541965",
+      "39588651",
+      "40841914",
+      "42657169",
+      "31362509",
+      "40328725",
+      "41343234",
+      "42993735",
+      "8720127",
+      "42852553",
+      "42912943",
+      "23656113",
+      "30175503",
+      "31539245",
+      "24090448",
+      "32497425"
+    ],
+    "review": [
+      "43076241",
+      "29780987"
+    ],
+    "pmc": [
+      "13811414"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-EGFR-12",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-802",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01098",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

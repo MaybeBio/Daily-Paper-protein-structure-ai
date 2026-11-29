@@ -1,0 +1,237 @@
+{
+  "identity": {
+    "pmid": "43074476",
+    "doi": "10.1002/jcc.70590",
+    "title": "Deep Learning Structural Ensembles as Proxies for Protein Flexibility."
+  },
+  "content": {
+    "abstract": "While deep learning algorithms like AlphaFold3, AlphaFold2, and RosettaFold have transformed structural biology, their capacity to capture dynamic properties remains unanswered. This study presents a computational framework to evaluate deep learning structural ensembles as proxies for protein flexibility. Using residue-level Mean Squared Fluctuations (MSF) subjected to robust ranksort normalization, we directly benchmark predicted structural variations against four extensive datasets derived from NMR, X-ray crystallography, high-resolution cryo-EM, and molecular dynamics (MD) simulations. Primary similarity assessment via cosine and Spearman metrics reveals consistent rank agreement across datasets. Among the three predictors examined, AlphaFold3 ensembles most frequently showed the closest similarity to the reference fluctuation profiles. This work confirms that accuracy scales beneficially up to 15 models. Robustness was verified for terminal cropping and data shuffling effects. Ultimately, this framework indicates that existing structure prediction tools can effectively provide an initial estimate for protein dynamics without compute-intensive simulations, offering an immediate, biophysically sound baseline for analyzing protein flexibilities.",
+    "keywords": [
+      "conformational ensembles",
+      "deep learning structure prediction",
+      "mean squared fluctuations",
+      "protein dynamics",
+      "protein flexibility"
+    ],
+    "mesh_terms": [
+      "*Deep Learning",
+      "*Proteins/chemistry",
+      "Molecular Dynamics Simulation",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tunc, Mehmet Tahir",
+        "Tekpinar, Ayten Dizkirici",
+        "Tekpinar, Mustafa"
+      ],
+      "short_names": [
+        "Tunc MT",
+        "Tekpinar AD",
+        "Tekpinar M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0578-5092",
+        "ORCID: 0000-0002-0207-0446"
+      ],
+      "affiliations": [
+        "Department of Molecular Biology and Genetics, Van Yuzuncu Yil University, Kampus, Van, Turkiye.",
+        "Department of Molecular Biology and Genetics, Van Yuzuncu Yil University, Kampus, Van, Turkiye.",
+        "Department of Physics, Van Yuzuncu Yil University, Kampus, Van, Turkiye."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tunc, Mehmet Tahir",
+        "short_name": "Tunc MT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology and Genetics, Van Yuzuncu Yil University, Kampus, Van, Türkiye."
+        ]
+      },
+      {
+        "full_name": "Tekpinar, Ayten Dizkirici",
+        "short_name": "Tekpinar AD",
+        "identifiers": [
+          "0000-0002-0578-5092"
+        ],
+        "affiliations": [
+          "Department of Molecular Biology and Genetics, Van Yuzuncu Yil University, Kampus, Van, Türkiye."
+        ]
+      },
+      {
+        "full_name": "Tekpinar, Mustafa",
+        "short_name": "Tekpinar M",
+        "identifiers": [
+          "0000-0002-0207-0446"
+        ],
+        "affiliations": [
+          "Department of Physics, Van Yuzuncu Yil University, Kampus, Van, Türkiye."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of computational chemistry"
+    ],
+    "journal_abbrev": [
+      "J Comput Chem"
+    ],
+    "pub_date": "2026 Dec 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074476",
+      "42475469",
+      "42691505",
+      "40121710",
+      "42412831",
+      "41644540",
+      "39332396",
+      "35705565",
+      "39273672",
+      "41014267",
+      "39484820",
+      "41201924",
+      "38956032",
+      "38996889",
+      "30840442",
+      "39952928",
+      "30617833",
+      "40663537",
+      "42766632",
+      "39647695",
+      "40460619",
+      "27787827",
+      "41529119",
+      "42450193",
+      "41326937",
+      "42581579",
+      "43062557",
+      "38124369",
+      "26723616",
+      "36961997",
+      "41478913",
+      "42132949",
+      "40671366",
+      "41678734",
+      "42711316",
+      "40638710",
+      "41839238",
+      "40410405",
+      "39684679",
+      "41005302",
+      "41349516",
+      "42583324",
+      "37920879",
+      "42196370",
+      "36641210",
+      "41410897",
+      "24735558",
+      "37418278",
+      "41337576",
+      "38496243",
+      "38869513",
+      "41898756",
+      "41254899",
+      "41147497",
+      "42734541",
+      "42149955",
+      "40938899",
+      "31031199",
+      "35152277",
+      "42119874",
+      "42657169",
+      "41592446",
+      "41073429",
+      "42599200",
+      "38104241",
+      "41576089",
+      "39923288",
+      "20865158",
+      "40789363",
+      "41614412",
+      "36671518",
+      "41851975",
+      "42205032",
+      "10373009",
+      "22314705",
+      "38781245",
+      "42071121",
+      "41432299",
+      "41188090",
+      "40980933",
+      "41310253",
+      "40663654",
+      "26579739",
+      "41571144",
+      "40920534",
+      "41954434",
+      "38816696",
+      "41570305",
+      "29605935",
+      "39125995",
+      "33803249",
+      "39349594",
+      "39163334",
+      "43010092",
+      "21287616",
+      "41204761",
+      "38190097",
+      "29218557",
+      "41051642",
+      "41053908"
+    ],
+    "review": [
+      "43074476",
+      "40121710",
+      "39273672",
+      "30840442",
+      "30617833",
+      "41326937",
+      "38124369",
+      "41839238",
+      "41410897",
+      "42149955",
+      "39923288",
+      "40789363",
+      "42071121",
+      "40663654"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/jcc.70590",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3938",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

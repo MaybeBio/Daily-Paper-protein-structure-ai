@@ -1,0 +1,275 @@
+{
+  "identity": {
+    "pmid": "43093843",
+    "doi": "10.3390/v18111226",
+    "title": "In Silico Analysis of Structural Compatibility Between Histo-Blood Group Antigen-Associated Glycans and VP1 P Domains of Human and Animal Noroviruses."
+  },
+  "content": {
+    "abstract": "Noroviruses are leading causes of acute gastroenteritis worldwide, with host susceptibility and viral attachment influenced by interactions between the VP1 protruding (P) domain and histo-blood group antigens (HBGAs). Although HBGA recognition has been extensively investigated in human noroviruses, the structural capacity of animal-associated genotypes to accommodate HBGA-related glycans remains comparatively underexplored. In this study, we performed a comparative in silico analysis of the structural compatibility of VP1 P domains with six HBGA-related glycans: lacto-N-biose (LNB), H type 1, antigen A, antigen B, Lewis A, and Lewis Y. Human and animal-associated norovirus genotypes were evaluated using structural modeling, CB-Dock2/AutoDock Vina docking, Vina score-derived ligand efficiency, residue-contact mapping, and three independent 100 ns molecular dynamics simulations of the GII.4 P-domain-H type 1 complex. Site-informed selection of CB-Dock2 cavity-based poses yielded heavy-atom RMSD values of 0.327-1.895 A for four crystallographic complexes, although only two selected poses were top-ranked among cavity-based outputs. Complementary carbohydrate-aware redocking with Vina-Carb recovered a crystallographically similar pose (<2 A) among the top ten solutions for two of the four complexes, indicating complex-dependent pose-recovery performance. Score-derived ligand-efficiency distributions broadly overlapped between the analyzed human and animal-associated datasets. Analysis of selected docking configurations, guided by the literature, identified geometrically plausible glycan arrangements and recurrent polar and aromatic contact environments, with genotype-dependent variation in pocket organization. However, the automatically top-ranked blind-docking solutions were spatially separated from targeted P2 configurations in the four representative H type 1 complexes, indicating that P2-associated accommodation was dependent on site-directed sampling rather than independently identified by blind docking. In the replicated molecular dynamics simulations, the P-domain remained globally stable, whereas H type 1 displayed substantial positional mobility, intermittent increases in protein-ligand distance, and variable hydrogen-bond formation, indicating that the initial docking pose was not continuously maintained. Overall, the findings support a hypothesis-generating framework of structural compatibility and genotype-dependent topological variability under sampling conditions that are guided by the literature, without establishing biological glycan binding or quantitative binding affinity.",
+    "keywords": [
+      "histo-blood group antigens",
+      "in silico",
+      "norovirus"
+    ],
+    "mesh_terms": [
+      "*Polysaccharides/chemistry/metabolism",
+      "Humans",
+      "*Norovirus/chemistry/genetics/metabolism",
+      "Animals",
+      "*Blood Group Antigens/chemistry/metabolism",
+      "Molecular Dynamics Simulation",
+      "Computer Simulation",
+      "*Capsid Proteins/chemistry/metabolism",
+      "Molecular Docking Simulation",
+      "Protein Binding",
+      "Protein Domains",
+      "Genotype",
+      "Models, Molecular",
+      "Caliciviridae Infections/virology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Moreira, Glenda Maria Santos",
+        "Pimenta, Yan Cardoso",
+        "Xavier, Maria da Penha Trindade Pinheiro",
+        "Silva, Leonardo Luiz Pimenta da",
+        "Moraes, Marcia Terezinha Baroni de"
+      ],
+      "short_names": [
+        "Moreira GMS",
+        "Pimenta YC",
+        "Xavier MDPTP",
+        "Silva LLPD",
+        "Moraes MTB"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5000-9842",
+        "ORCID: 0000-0002-7357-9813"
+      ],
+      "affiliations": [
+        "University Hospital of Piaui, Federal University of Piaui, Ministro Petronio Portella University Campus, Avenida Universitaria, Ininga, Teresina 64049-550, PI, Brazil.",
+        "Post-Graduate Program in Tropical Medicine, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Post-Graduate Program in Tropical Medicine, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Multiuser Analytical Center, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Post-Graduate Program in Tropical Medicine, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+        "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Moreira, Glenda Maria Santos",
+        "short_name": "Moreira GMS",
+        "identifiers": [],
+        "affiliations": [
+          "University Hospital of Piauí, Federal University of Piauí, Ministro Petrônio Portella University Campus, Avenida Universitária, Iningá, Teresina 64049-550, PI, Brazil.",
+          "Post-Graduate Program in Tropical Medicine, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil."
+        ]
+      },
+      {
+        "full_name": "Pimenta, Yan Cardoso",
+        "short_name": "Pimenta YC",
+        "identifiers": [
+          "0000-0002-5000-9842"
+        ],
+        "affiliations": [
+          "Post-Graduate Program in Tropical Medicine, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+          "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+          "Multiuser Analytical Center, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil."
+        ]
+      },
+      {
+        "full_name": "Xavier, Maria da Penha Trindade Pinheiro",
+        "short_name": "Xavier MDPTP",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil."
+        ]
+      },
+      {
+        "full_name": "Silva, Leonardo Luiz Pimenta da",
+        "short_name": "Silva LLPD",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil."
+        ]
+      },
+      {
+        "full_name": "Moraes, Marcia Terezinha Baroni de",
+        "short_name": "Moraes MTB",
+        "identifiers": [
+          "0000-0002-7357-9813"
+        ],
+        "affiliations": [
+          "Post-Graduate Program in Tropical Medicine, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil.",
+          "Laboratory of Comparative and Environmental Virology, Oswaldo Cruz Institute, Oswaldo Cruz Foundation, Fiocruz, Rio de Janeiro 21040-360, RJ, Brazil."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Viruses"
+    ],
+    "journal_abbrev": [
+      "Viruses"
+    ],
+    "pub_date": "2026 Nov 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:39",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43093843",
+      "42788732",
+      "41600892",
+      "25428879",
+      "21525337",
+      "30143876",
+      "28823097",
+      "30333166",
+      "27521750",
+      "24648450",
+      "31711377",
+      "42189049",
+      "23894462",
+      "22589081",
+      "36971561",
+      "25008923",
+      "29789360",
+      "35658530",
+      "22031945",
+      "38953655",
+      "35038379",
+      "26329854",
+      "40169405",
+      "33917179",
+      "21715503",
+      "36216242",
+      "21345963",
+      "25505081",
+      "43056942",
+      "29095961",
+      "34940787",
+      "31118252",
+      "42328878",
+      "18271619",
+      "28219831",
+      "30355683",
+      "28754559",
+      "39251865",
+      "27647885",
+      "28505592",
+      "22532688",
+      "30899001",
+      "41032521",
+      "34696500",
+      "27421712",
+      "30541855",
+      "31781987",
+      "14610179",
+      "21752978",
+      "28973640",
+      "34252166",
+      "25591173",
+      "19337380",
+      "32208455",
+      "30968211",
+      "33115870",
+      "34262046",
+      "25547362",
+      "35711036",
+      "34696487",
+      "30725444",
+      "42684943",
+      "23118206",
+      "25497351",
+      "38857640",
+      "21811409",
+      "40753875",
+      "20592096",
+      "40872855",
+      "30284922",
+      "15890909",
+      "42627869",
+      "20721592",
+      "19522218",
+      "29563286",
+      "41468551",
+      "33807801",
+      "37909470",
+      "17392366",
+      "38590172",
+      "21705222",
+      "37845211",
+      "18692213",
+      "29593033",
+      "26164942",
+      "32927119",
+      "15163716",
+      "22438544",
+      "30602609",
+      "36121297",
+      "18599458",
+      "19759138",
+      "24606759",
+      "38353537",
+      "39470287",
+      "22090110",
+      "43066817",
+      "29562255",
+      "30542329",
+      "30102614"
+    ],
+    "review": [
+      "43093843",
+      "34696500",
+      "27421712",
+      "19522218",
+      "24606759"
+    ],
+    "pmc": [
+      "13808121"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=v18111226",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/norovirusinfections.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Norovirus Infections"
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-964",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

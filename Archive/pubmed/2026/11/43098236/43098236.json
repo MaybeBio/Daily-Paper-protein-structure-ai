@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "pmid": "43098236",
+    "doi": "10.1016/j.ijbiomac.2026.155416",
+    "title": "ProSIA: Progressive integration of protein sequence and structural representations for multi-task prediction of lysine post-translational modification sites."
+  },
+  "content": {
+    "abstract": "Lysine post-translational modifications (PTMs) play important roles in regulating protein properties and diverse cellular processes. Lysine modification is influenced by both the local amino-acid sequence and the three-dimensional structural environment of the target residue. Although computational methods have been widely developed for lysine PTM site prediction, most existing approaches focus on individual PTM types or mainly rely on sequence-derived information. Effectively integrating complementary sequence and structural representations for prediction across multiple lysine PTM types therefore remains a challenge. To address this issue, we propose ProSIA, a progressive representation integration framework for multi-task prediction of ten lysine PTM types. ProSIA first integrates complementary ESM2 and ProtT5 representations through feature-wise gated fusion and then incorporates structural representations derived from sequence-matched AlphaFold models and DSSP. The structural descriptors characterize protein-level structural properties, residue-level spatial neighborhoods, and local atomic environments. On the fixed test benchmark, ProSIA achieved macro-average ACC, F1, MCC, ROC-AUC, and PR-AUC values of 0.7133, 0.7164, 0.4284, 0.7850, and 0.7703, respectively, outperforming three representative comparison methods. Development-set validation analyses indicated that ESM2 provided the main predictive signal, ProtT5 contributed complementary sequence information, and structural representations showed a smaller and more PTM-dependent contribution. These findings support progressive representation integration as a practical framework for multi-task prediction of lysine PTM sites.",
+    "keywords": [
+      "Protein language models",
+      "Protein lysine post-translational modifications",
+      "Protein structure"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Taigang",
+        "Zheng, Ranran",
+        "Wang, Chunhua"
+      ],
+      "short_names": [
+        "Liu T",
+        "Zheng R",
+        "Wang C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "College of Information Technology, Shanghai Ocean University, Shanghai, 201306, China.",
+        "College of Information Technology, Shanghai Ocean University, Shanghai, 201306, China.",
+        "College of Information Technology, Shanghai Ocean University, Shanghai, 201306, China. Electronic address: chhwang@shou.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Taigang",
+        "short_name": "Liu T",
+        "identifiers": [],
+        "affiliations": [
+          "College of Information Technology, Shanghai Ocean University, Shanghai, 201306, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Ranran",
+        "short_name": "Zheng R",
+        "identifiers": [],
+        "affiliations": [
+          "College of Information Technology, Shanghai Ocean University, Shanghai, 201306, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Chunhua",
+        "short_name": "Wang C",
+        "identifiers": [],
+        "affiliations": [
+          "College of Information Technology, Shanghai Ocean University, Shanghai, 201306, China. Electronic address: chhwang@shou.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "International journal of biological macromolecules"
+    ],
+    "journal_abbrev": [
+      "Int J Biol Macromol"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 23:35",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43098236",
+      "42157243",
+      "42727443",
+      "40563483",
+      "41662532",
+      "30285084",
+      "42862881",
+      "42869297",
+      "41197438",
+      "42475469",
+      "41639617",
+      "38066710",
+      "39566793",
+      "40601266",
+      "29989096",
+      "42849671",
+      "40854916",
+      "42243656",
+      "41066820",
+      "42308422",
+      "41198716",
+      "29876573",
+      "42669100",
+      "41566208",
+      "27334473",
+      "42119874",
+      "41484842",
+      "42548048",
+      "33789579",
+      "41376296",
+      "32949607",
+      "42341701",
+      "42599970",
+      "42335477",
+      "33260770",
+      "42854309",
+      "35696083",
+      "24888500",
+      "34220299",
+      "41679678",
+      "34556767",
+      "43080756",
+      "35953081",
+      "42234353",
+      "26344496",
+      "42190366",
+      "29322920",
+      "40811205",
+      "43040224",
+      "43002939",
+      "42849164",
+      "42002968",
+      "41399733",
+      "33297954",
+      "42094496",
+      "30351377",
+      "42450039",
+      "35762552",
+      "40917651",
+      "40620770",
+      "39436947",
+      "38082413",
+      "40285360",
+      "42282608",
+      "29761520",
+      "34546927",
+      "42847460",
+      "42336024",
+      "42613746",
+      "42990189",
+      "30649184",
+      "43052708",
+      "31161204",
+      "33419274",
+      "17406417",
+      "28363440",
+      "39316944",
+      "43070972",
+      "28292250",
+      "42115319",
+      "34030700",
+      "42466405",
+      "35929355",
+      "41259418",
+      "41762162",
+      "28396891",
+      "42723829",
+      "30717650",
+      "36781207",
+      "21267749",
+      "37958983",
+      "42286075",
+      "42140942",
+      "26283093",
+      "28462053",
+      "42923537",
+      "31856704",
+      "42386167",
+      "41406781",
+      "42634172"
+    ],
+    "review": [
+      "43098236",
+      "30285084",
+      "40601266",
+      "35762552"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0141-8130(26)05370-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-PGR-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1532",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

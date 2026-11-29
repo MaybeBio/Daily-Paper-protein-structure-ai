@@ -1,0 +1,374 @@
+{
+  "identity": {
+    "pmid": "43084021",
+    "doi": "10.1007/s11427-026-3498-8",
+    "title": "Reconstructing enzyme engineering: an AI-driven paradigm shift in discovery, optimization, and creation."
+  },
+  "content": {
+    "abstract": "Enzyme engineering is undergoing a fundamental transformation driven by advances in artificial intelligence, shifting from labor-intensive experimental campaigns toward data-driven, computationally guided workflows. Traditional approaches-directed evolution and rational design-have achieved landmark successes but remain constrained by the vastness of protein sequence space, the ruggedness of fitness landscapes, and the limited throughput of experimental screening cycles. This review systematically deconstructs the AI-driven methodological revolution across three core tasks of enzyme engineering: discovery, optimization, and creation. For enzyme discovery, we trace the evolution from homology-based sequence alignment (e.g., BLAST) to function-aware semantic retrieval powered by protein language models (PLMs), highlighting how contextual embeddings and multimodal representations (sequence-structure-text) enable the mining of remote homologs and functionally convergent enzymes invisible to traditional tools. For enzyme optimization, we examine how zero-shot evolutionary predictions, few-shot active learning, and machine learning-guided directed evolution are replacing blind mutagenesis with predictive, fitness landscape-navigating strategies that dramatically reduce experimental burden. For de novo enzyme creation, we survey the transition from physics-based computational design to generative AI paradigms-including autoregressive models, inverse folding networks, diffusion models, and multi-track joint generation frameworks-that enable the design of functional enzymes with no natural templates. Throughout, we critically assess persistent bottlenecks, including the paucity of standardized, high-quality training data, the fidelity gap between computational scoring functions and true catalytic fitness, and the challenge of capturing protein conformational dynamics. Finally, we project future directions toward semantic-driven autonomous enzyme engineering, where natural language interfaces, AI agents, and fully automated experimental platforms converge to enable closed-loop, self-optimizing enzyme design with minimal human intervention.",
+    "keywords": [
+      "enzyme engineering",
+      "fitness landscape",
+      "generative protein design",
+      "laboratory automation",
+      "protein language models"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cheng, Xiaoran",
+        "Bian, Jiahao",
+        "Zheng, Yaqin",
+        "Yu, Yuanxi",
+        "Liu, Qian",
+        "Yang, Guang-Yu",
+        "Hong, Liang"
+      ],
+      "short_names": [
+        "Cheng X",
+        "Bian J",
+        "Zheng Y",
+        "Yu Y",
+        "Liu Q",
+        "Yang GY",
+        "Hong L"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+        "School of Physics and Astronomy & Institute of Natural Sciences, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+        "Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 201203, China.",
+        "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+        "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China.",
+        "Joint International Research Laboratory of Metabolic and Developmental Sciences, Shanghai, 200240, China.",
+        "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+        "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China.",
+        "School of Physics and Astronomy & Institute of Natural Sciences, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+        "Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 201203, China.",
+        "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China. liuqian1018@sjtu.edu.cn.",
+        "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China. liuqian1018@sjtu.edu.cn.",
+        "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China. yanggy@sjtu.edu.cn.",
+        "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China. yanggy@sjtu.edu.cn.",
+        "Joint International Research Laboratory of Metabolic and Developmental Sciences, Shanghai, 200240, China. yanggy@sjtu.edu.cn.",
+        "Institute of Key Biological Raw Material, Shanghai Academy of Experimental Medicine, Shanghai, 201401, China. yanggy@sjtu.edu.cn.",
+        "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China. hongl3liang@sjtu.edu.cn.",
+        "School of Physics and Astronomy & Institute of Natural Sciences, Shanghai Jiao Tong University, Shanghai, 200240, China. hongl3liang@sjtu.edu.cn.",
+        "Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 201203, China. hongl3liang@sjtu.edu.cn.",
+        "Shanghai Artificial Intelligence Laboratory, Shanghai, 200232, China. hongl3liang@sjtu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cheng, Xiaoran",
+        "short_name": "Cheng X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+          "School of Physics and Astronomy & Institute of Natural Sciences, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+          "Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 201203, China."
+        ]
+      },
+      {
+        "full_name": "Bian, Jiahao",
+        "short_name": "Bian J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+          "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China.",
+          "Joint International Research Laboratory of Metabolic and Developmental Sciences, Shanghai, 200240, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Yaqin",
+        "short_name": "Zheng Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+          "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Yuanxi",
+        "short_name": "Yu Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Physics and Astronomy & Institute of Natural Sciences, Shanghai Jiao Tong University, Shanghai, 200240, China.",
+          "Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 201203, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Qian",
+        "short_name": "Liu Q",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China. liuqian1018@sjtu.edu.cn.",
+          "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China. liuqian1018@sjtu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Yang, Guang-Yu",
+        "short_name": "Yang GY",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China. yanggy@sjtu.edu.cn.",
+          "State Key Laboratory of Microbial Metabolism, Shanghai, 200240, China. yanggy@sjtu.edu.cn.",
+          "Joint International Research Laboratory of Metabolic and Developmental Sciences, Shanghai, 200240, China. yanggy@sjtu.edu.cn.",
+          "Institute of Key Biological Raw Material, Shanghai Academy of Experimental Medicine, Shanghai, 201401, China. yanggy@sjtu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Hong, Liang",
+        "short_name": "Hong L",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, 200240, China. hongl3liang@sjtu.edu.cn.",
+          "School of Physics and Astronomy & Institute of Natural Sciences, Shanghai Jiao Tong University, Shanghai, 200240, China. hongl3liang@sjtu.edu.cn.",
+          "Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, Shanghai, 201203, China. hongl3liang@sjtu.edu.cn.",
+          "Shanghai Artificial Intelligence Laboratory, Shanghai, 200232, China. hongl3liang@sjtu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Science China. Life sciences"
+    ],
+    "journal_abbrev": [
+      "Sci China Life Sci"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 17:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43084021",
+      "42616438",
+      "42430107",
+      "41515342",
+      "42159544",
+      "42475469",
+      "41443357",
+      "41851020",
+      "42419186",
+      "41253282",
+      "42776794",
+      "42123473",
+      "42038007",
+      "42736693",
+      "42372484",
+      "42007884",
+      "42874941",
+      "42134581",
+      "42918514",
+      "42605681",
+      "42584105",
+      "40454510",
+      "42453397",
+      "42508541",
+      "41758998",
+      "42565648",
+      "41889171",
+      "42638493",
+      "42289772",
+      "42364829",
+      "43062557",
+      "42915616",
+      "42817087",
+      "43095769",
+      "41729820",
+      "42780543",
+      "41763370",
+      "41317521",
+      "40368118",
+      "33835131",
+      "42915614",
+      "42264145",
+      "40740484",
+      "42052042",
+      "42153634",
+      "41985824",
+      "41750280",
+      "41665230",
+      "41730503",
+      "41778675",
+      "42002010",
+      "42198231",
+      "42978922",
+      "42805095",
+      "43046257",
+      "42359840",
+      "41763131",
+      "40313979",
+      "34833853",
+      "38299119",
+      "42885069",
+      "41839238",
+      "41373598",
+      "42438781",
+      "41658008",
+      "42741751",
+      "42470596",
+      "40711807",
+      "40346589",
+      "42716354",
+      "42994288",
+      "32896285",
+      "41463765",
+      "42871999",
+      "41456696",
+      "40155269",
+      "42187387",
+      "41768702",
+      "42491247",
+      "42952149",
+      "42461270",
+      "34260225",
+      "41570866",
+      "40781031",
+      "37864295",
+      "41951835",
+      "37873334",
+      "42535626",
+      "41753681",
+      "41770426",
+      "42044246",
+      "23912807",
+      "41683417",
+      "42565866",
+      "42190040",
+      "41175605",
+      "42700158",
+      "41996874",
+      "40887563",
+      "42153319"
+    ],
+    "review": [
+      "43084021",
+      "42616438",
+      "42430107",
+      "41515342",
+      "42159544",
+      "41443357",
+      "41851020",
+      "42419186",
+      "41253282",
+      "42776794",
+      "42123473",
+      "42038007",
+      "42372484",
+      "42007884",
+      "42874941",
+      "42134581",
+      "42918514",
+      "42605681",
+      "40454510",
+      "42453397",
+      "42508541",
+      "42565648",
+      "41889171",
+      "42638493",
+      "42289772",
+      "42364829",
+      "42915616",
+      "43095769",
+      "41729820",
+      "42780543",
+      "41763370",
+      "41317521",
+      "40368118",
+      "42915614",
+      "42264145",
+      "40740484",
+      "42052042",
+      "42153634",
+      "41985824",
+      "41665230",
+      "41730503",
+      "41778675",
+      "42002010",
+      "42198231",
+      "42978922",
+      "42805095",
+      "43046257",
+      "42359840",
+      "41763131",
+      "40313979",
+      "34833853",
+      "38299119",
+      "42885069",
+      "41839238",
+      "41373598",
+      "42438781",
+      "42741751",
+      "40711807",
+      "40346589",
+      "42716354",
+      "42994288",
+      "32896285",
+      "41463765",
+      "42871999",
+      "41456696",
+      "40155269",
+      "42187387",
+      "41768702",
+      "42491247",
+      "42952149",
+      "42461270",
+      "41570866",
+      "40781031",
+      "37864295",
+      "41951835",
+      "42535626",
+      "41753681",
+      "41770426",
+      "41683417",
+      "42565866",
+      "41175605",
+      "42700158",
+      "41996874",
+      "40887563"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.doi.org/10.1007/s11427-026-3498-8",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD48-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

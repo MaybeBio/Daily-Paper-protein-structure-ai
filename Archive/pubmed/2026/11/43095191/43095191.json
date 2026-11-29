@@ -1,0 +1,235 @@
+{
+  "identity": {
+    "pmid": "43095191",
+    "doi": "10.1177/11769343261507495",
+    "title": "Detecting Local Structural Conservation in Flavonoid Biosynthesis Enzymes Using Convex Hull-Based Geometric Similarity."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Proteins often perform multiple distinct functions through conserved structural domains and motifs. While sequence based methods such as PROSITE are effective at identifying known functional domains, they are limited in detecting structurally conserved regions with low sequence conservation. A reliable method for identifying conserved local structural topologies from 3D protein structures is therefore required to predict potential functional domains. RESULTS: The convex hull algorithm was used to identify potential flavonoid backbone recognition domains in enzymes of the flavonoid/anthocyanin biosynthesis pathway. The structures of ten enzymes from this pathway were predicted with AlphaFold2, and their structural quality and binding stability were validated using Ramachandran analysis and molecular docking analysis of 100 ns. The convex hull algorithm was then applied to build polyhedrons from 30-residue peptide segments using a sliding window approach. Polyhedrons are represented as triangular facets defined by three vertex residues. Two metrics, Shared Triangles (ST) and Adjacent Shared Triangles (AST), were calculated from these facets between two polyhedrons to assess structural similarity. Seven of the ten enzymes showed fully conserved topological similarity in two peptide segments. One segment falls within PROSITE pattern PS51471, and the other lies approximately 40-50 residues upstream. Both segments are hypothesized to be responsible for flavonoid backbone recognition. The upstream segment was not identified by PROSITE pattern matching, suggesting it represents a structurally conserved region without sequence conservation, demonstrating the importance of incorporating structural information into functional annotation. CONCLUSIONS: The convex hull method identifies conserved local structural topologies by comparing polyhedrons. It is particularly suitable for analyzing exonized protein isoforms and detecting potentially novel functional domains.",
+    "keywords": [
+      "AlphaFold2",
+      "convex hull algorithm",
+      "flavonoid/anthocyanin biosynthesis pathway",
+      "local structural",
+      "polyhedron",
+      "recognition domain",
+      "structural similarity"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Guan-Yu",
+        "Liu, Li-Yu Daisy",
+        "Wu, Steven Hung-Hsi",
+        "Charng, Yuh-Chyang"
+      ],
+      "short_names": [
+        "Chen GY",
+        "Liu LD",
+        "Wu SH",
+        "Charng YC"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7685-8009"
+      ],
+      "affiliations": [
+        "Department of Agronomy, National Taiwan University, Taipei, Taiwan. RINGGOLD: 33561",
+        "Department of Agronomy, National Taiwan University, Taipei, Taiwan. RINGGOLD: 33561",
+        "Department of Agronomy, National Taiwan University, Taipei, Taiwan. RINGGOLD: 33561",
+        "Department of Agronomy, National Taiwan University, Taipei, Taiwan. RINGGOLD: 33561"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Guan-Yu",
+        "short_name": "Chen GY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Agronomy, National Taiwan University, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Liu, Li-Yu Daisy",
+        "short_name": "Liu LD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Agronomy, National Taiwan University, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Wu, Steven Hung-Hsi",
+        "short_name": "Wu SH",
+        "identifiers": [
+          "0000-0002-7685-8009"
+        ],
+        "affiliations": [
+          "Department of Agronomy, National Taiwan University, Taipei, Taiwan."
+        ]
+      },
+      {
+        "full_name": "Charng, Yuh-Chyang",
+        "short_name": "Charng YC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Agronomy, National Taiwan University, Taipei, Taiwan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Evolutionary bioinformatics online"
+    ],
+    "journal_abbrev": [
+      "Evol Bioinform Online"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095191",
+      "21635786",
+      "42475469",
+      "15119965",
+      "36321557",
+      "26956673",
+      "8601843",
+      "16800897",
+      "42068288",
+      "21423752",
+      "20796320",
+      "11292355",
+      "24148833",
+      "20420695",
+      "18629081",
+      "11206052",
+      "18461181",
+      "16220690",
+      "40437407",
+      "22424103",
+      "18252738",
+      "11524371",
+      "18670595",
+      "10521532",
+      "11771130",
+      "38298181",
+      "18547401",
+      "30762422",
+      "41872407",
+      "40816705",
+      "21817171",
+      "15103629",
+      "12064940",
+      "29546478",
+      "16646807",
+      "26073648",
+      "41251348",
+      "10966778",
+      "7966343",
+      "37445918",
+      "20028539",
+      "20525797",
+      "18190718",
+      "17570144",
+      "27710940",
+      "24565061",
+      "11838236",
+      "12118081",
+      "20132552",
+      "33436046",
+      "10704319",
+      "17407161",
+      "31053072",
+      "38254720",
+      "18387204",
+      "40228037",
+      "29310678",
+      "29052279",
+      "19178743",
+      "33375937",
+      "10860757",
+      "21445259",
+      "40973623",
+      "12835271",
+      "31323070",
+      "24062097",
+      "27803181",
+      "18564434",
+      "22163002",
+      "39392124",
+      "29058576",
+      "11463336",
+      "19823588",
+      "20529921",
+      "21596786",
+      "29024246",
+      "42243666",
+      "23617634",
+      "15904486",
+      "24564762",
+      "41055214",
+      "21143803",
+      "22431979",
+      "19454035",
+      "40854634",
+      "17490476",
+      "7518075",
+      "19700370",
+      "12079361",
+      "12553882",
+      "31793290",
+      "1374562",
+      "39536149",
+      "11746708",
+      "31168320",
+      "17570148",
+      "42563495",
+      "26892257",
+      "18190694",
+      "27578239"
+    ],
+    "review": [
+      "43095191",
+      "36321557",
+      "10521532",
+      "11838236",
+      "40228037"
+    ],
+    "pmc": [
+      "13797133"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/11769343261507495?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

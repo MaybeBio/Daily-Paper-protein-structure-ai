@@ -1,0 +1,243 @@
+{
+  "identity": {
+    "pmid": "43070950",
+    "doi": "10.1021/acs.jcim.6c03837",
+    "title": "Artificial Intelligence-Aided Design of Peptides with Custom Secondary Structure Motifs and Reduced Amino Acid Alphabets."
+  },
+  "content": {
+    "abstract": "Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Peptides/chemistry",
+      "Protein Structure, Secondary",
+      "*Artificial Intelligence",
+      "*Amino Acids/chemistry",
+      "Amino Acid Motifs",
+      "*Protein Engineering/methods",
+      "Models, Molecular",
+      "Generative Artificial Intelligence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Brown, Sean M",
+        "Cohen, Ashley B",
+        "Dean, Scott N"
+      ],
+      "short_names": [
+        "Brown SM",
+        "Cohen AB",
+        "Dean SN"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7452-127X"
+      ],
+      "affiliations": [
+        "Center for Bio/Molecular Science and Engineering, US Naval Research Laboratory, Washington, District of Columbia20375, United States.",
+        "National Academies of Sciences, Engineering and Medicine, National Research Council Research Associateship Program at US Naval Research Laboratory, Washington, District of Columbia20375, United States.",
+        "Center for Bio/Molecular Science and Engineering, US Naval Research Laboratory, Washington, District of Columbia20375, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Brown, Sean M",
+        "short_name": "Brown SM",
+        "identifiers": [
+          "0000-0001-7452-127X"
+        ],
+        "affiliations": [
+          "Center for Bio/Molecular Science and Engineering, US Naval Research Laboratory, Washington, District of Columbia20375, United States."
+        ]
+      },
+      {
+        "full_name": "Cohen, Ashley B",
+        "short_name": "Cohen AB",
+        "identifiers": [],
+        "affiliations": [
+          "National Academies of Sciences, Engineering and Medicine, National Research Council Research Associateship Program at US Naval Research Laboratory, Washington, District of Columbia20375, United States."
+        ]
+      },
+      {
+        "full_name": "Dean, Scott N",
+        "short_name": "Dean SN",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Bio/Molecular Science and Engineering, US Naval Research Laboratory, Washington, District of Columbia20375, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070950",
+      "42094372",
+      "40645892",
+      "42475469",
+      "41955366",
+      "18642934",
+      "42902938",
+      "42665456",
+      "16506243",
+      "42400844",
+      "38310333",
+      "42412802",
+      "27836620",
+      "38297834",
+      "22987348",
+      "25473967",
+      "20652881",
+      "26407535",
+      "20865493",
+      "42776794",
+      "42808650",
+      "33937764",
+      "43062557",
+      "31802128",
+      "33876751",
+      "31362700",
+      "31240912",
+      "19126227",
+      "16345074",
+      "42763122",
+      "22519540",
+      "10517154",
+      "38505995",
+      "42939699",
+      "33844136",
+      "39260761",
+      "40505455",
+      "35860409",
+      "23384000",
+      "41693001",
+      "39407556",
+      "9565754",
+      "18847485",
+      "19003998",
+      "40848287",
+      "23828247",
+      "35875501",
+      "17609897",
+      "25641420",
+      "8811733",
+      "17014735",
+      "23738436",
+      "33801827",
+      "42235103",
+      "18218100",
+      "22224407",
+      "24204234",
+      "17662112",
+      "7584324",
+      "41795657",
+      "14741017",
+      "17570843",
+      "40553326",
+      "10517156",
+      "41556605",
+      "12473459",
+      "41020926",
+      "19351620",
+      "23386227",
+      "12163066",
+      "27494258",
+      "41961293",
+      "42101708",
+      "23788466",
+      "39169047",
+      "22486618",
+      "10449370",
+      "23517638",
+      "28832117",
+      "38925317",
+      "25269778",
+      "11373623",
+      "40465588",
+      "17061924",
+      "16174845",
+      "33156866",
+      "9342142",
+      "19089980",
+      "35129957",
+      "20887256",
+      "8811732",
+      "37022727",
+      "26396255",
+      "17389049",
+      "7849600",
+      "42153319",
+      "30536158",
+      "42546051",
+      "37399411",
+      "39020005"
+    ],
+    "review": [
+      "43070950",
+      "41955366",
+      "42902938",
+      "42665456",
+      "42400844",
+      "42776794",
+      "42763122",
+      "10517154",
+      "42939699",
+      "33844136",
+      "40505455",
+      "35860409",
+      "39407556",
+      "35875501",
+      "23738436",
+      "33801827",
+      "42235103",
+      "10517156",
+      "12163066",
+      "41961293",
+      "10449370",
+      "38925317",
+      "42153319"
+    ],
+    "pmc": [
+      "13799288"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43070950/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03837",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

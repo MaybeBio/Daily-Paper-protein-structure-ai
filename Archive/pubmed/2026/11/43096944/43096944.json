@@ -1,0 +1,191 @@
+{
+  "identity": {
+    "pmid": "43096944",
+    "doi": "10.1021/acs.jpclett.6c03678",
+    "title": "EscalNet: Learning Isotropic Representation Space for Biomolecular Dynamics Based on Effective Energy."
+  },
+  "content": {
+    "abstract": "Deep learning has substantially advanced the analysis of biomolecular simulation data by providing compact yet informative representations that capture the essential dynamics of a system and expose the underlying mechanisms. Here we combine a neural network with Fourier analysis of trajectory data toward two objectives: preserving the biologically relevant low-frequency components of the motion and constructing an isotropic representation space in which conformational transitions are described by a Markov model. Applied to two Chignolin folding trajectories, the EscalNet (Effective Energy rescale net) representation space consistently gives better clustering and produces a Markov transition matrix that passes a Chapman-Kolmogorov test. Saliency scores further identify the structural determinants that govern the effective-energy landscape underlying the dynamics. Coupling neural-network representations with physical order parameters thus offers a promising framework for biomolecular trajectory analysis.",
+    "keywords": [],
+    "mesh_terms": [
+      "Markov Chains",
+      "*Molecular Dynamics Simulation",
+      "Fourier Analysis",
+      "*Oligopeptides/chemistry",
+      "Neural Networks, Computer",
+      "Thermodynamics",
+      "Protein Folding",
+      "*Deep Learning"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zuo, Guanghong"
+      ],
+      "short_names": [
+        "Zuo G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7822-5969"
+      ],
+      "affiliations": [
+        "Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, Zhejiang325001, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zuo, Guanghong",
+        "short_name": "Zuo G",
+        "identifiers": [
+          "0000-0002-7822-5969"
+        ],
+        "affiliations": [
+          "Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, Zhejiang325001, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry letters"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem Lett"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43096944",
+      "42906037",
+      "34800961",
+      "32019409",
+      "41252524",
+      "35568532",
+      "38151233",
+      "38972499",
+      "26429000",
+      "25240340",
+      "21648487",
+      "39374435",
+      "25691321",
+      "42475469",
+      "40521689",
+      "29295994",
+      "24320303",
+      "20949993",
+      "37219922",
+      "41790944",
+      "33195438",
+      "19071948",
+      "42917443",
+      "40335286",
+      "39753544",
+      "31809040",
+      "35462186",
+      "39809573",
+      "37167425",
+      "23754431",
+      "34985469",
+      "41986548",
+      "30577777",
+      "16709409",
+      "42906022",
+      "38506664",
+      "19731366",
+      "21171681",
+      "30468705",
+      "35257580",
+      "24490961",
+      "41925825",
+      "35352898",
+      "41650239",
+      "35167755",
+      "42080348",
+      "41780347",
+      "20166738",
+      "42007551",
+      "36013367",
+      "40495006",
+      "21553833",
+      "40105797",
+      "20082384",
+      "30849879",
+      "23721224",
+      "32145946",
+      "8422350",
+      "20942558",
+      "18601386",
+      "22641605",
+      "31539245",
+      "19557191",
+      "21685101",
+      "29526100",
+      "28716931",
+      "29338243",
+      "39509176",
+      "30180164",
+      "24446356",
+      "39301626",
+      "29723137",
+      "19334897",
+      "28749969",
+      "28195713",
+      "24472872",
+      "30134671",
+      "26636477",
+      "28369106",
+      "43018840",
+      "36472885",
+      "23621790",
+      "36928104",
+      "34753115",
+      "31772168",
+      "38394691",
+      "24738580",
+      "23034754",
+      "29740018",
+      "35883496",
+      "42813590",
+      "37947833",
+      "41386156",
+      "27875868",
+      "18361622",
+      "41522694",
+      "25924808",
+      "42537673",
+      "41739971",
+      "42497286"
+    ],
+    "review": [
+      "43096944",
+      "34753115"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpclcd/article-lookup/doi/10.1021/acs.jpclett.6c03678",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

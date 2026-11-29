@@ -1,0 +1,32 @@
+{
+  "source": "arxiv",
+  "source_id": "2611.32418v1",
+  "title": "Sequences for Flat-Top Beams",
+  "doi": "",
+  "abstract": "Flat-top beams have numerous applications in radar and communication systems. Sequences with diverging merit factors can approach the ideal omnidirectional beams but do not directly apply to flat-top beams, which require simultaneous control of passband ripple and stopband leakage. To bridge this gap, we study the asymptotic behavior of both quantities of flat-top beams by using tools of Fourier analysis. We establish contrasting results for sequences with finite or infinite alphabets. For sequences with finite alphabet, including binary and quaternary ones, their passband ripple and stopband leakage cannot simultaneously vanish as the sequence length grows to infinity. For sequences with infinite alphabet, however, both requirements are satisfied simultaneously by the generalized step-chirp (GSC) sequences if and only if the length-bandwidth product $Nγ$ goes to infinity and the distance of the step size $a$ from $\\{0,1,\\tfrac12,\\tfrac13,\\ldots\\}$ goes to zero. Besides, both quantities vanish at rate $O((Nγ)^{-1/2})$ if $a\\in \\{1,\\tfrac12,\\tfrac13,\\ldots\\}$.These results broaden the scope of classical sequence design beyond full-band spectral flatness and provide a theoretical foundation for flat-top beam synthesis.",
+  "authors": [
+    "Cheng Du"
+  ],
+  "published_date": "2026-11-24T11:21:57Z",
+  "updated_date": "2026-11-24T11:21:57Z",
+  "journal": "",
+  "category": "cs.IT, eess.SP",
+  "landing_url": "https://arxiv.org/abs/2611.32418v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.32418v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.IT",
+    "eess.SP"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2611.32418v1",
+    "raw_categories": [
+      "cs.IT",
+      "eess.SP"
+    ],
+    "journal_ref": ""
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "identity": {
+    "pmid": "43070949",
+    "doi": "10.1021/acs.jcim.6c03187",
+    "title": "BlindDDG: A Blind Evaluation-Based Method for Protein Mutation Stability Prediction."
+  },
+  "content": {
+    "abstract": "Protein thermodynamic stability changes upon mutation profoundly affect protein structure and biological function. Recent advances in deep learning and protein language models have provided powerful tools for computational analysis of mutation-induced stability changes. However, most existing methods focus on quantitative regression of free-energy changes, which places strong dependence on precise experimentally measured DeltaDeltaG values, although reliably determining the direction of stability change is itself an important objective in many practical applications. Here, we propose BlindDDG, a novel framework that reformulates protein mutation stability prediction from quantitative DeltaDeltaG estimation to direction-oriented stability change classification. First, we introduce a blind-evaluation strategy that models mutation-induced changes by learning the representation difference between wild-type and mutant proteins, rather than relying solely on their individual intrinsic properties. This formulation focuses on the direction of stability changes and reduces the dependence on precise quantitative DeltaDeltaG measurements. Second, a Siamese architecture with shared parameters is employed to encode the wild-type and mutant states and capture subtle mutation-associated differences. Third, a local structure-aware cross-attention mechanism is developed to integrate mutation-centered structural information with global protein language model representations, enabling effective multimodal feature interaction. Experimental results on the independent S669 benchmark demonstrate that BlindDDG achieves strong classification performance, obtaining an F1 score of 0.5449, an MCC of 0.3929, an accuracy of 0.7721, and a recall of 0.5417 for stabilizing mutation identification. BlindDDG outperforms all evaluated methods in F1 score, MCC, accuracy, and recall, highlighting its effectiveness in capturing mutation-induced stability changes, particularly for imbalanced stability classification.",
+    "keywords": [],
+    "mesh_terms": [
+      "Protein Stability",
+      "*Mutation",
+      "*Proteins/genetics/chemistry",
+      "Thermodynamics",
+      "*Computational Biology/methods",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhao, Xin",
+        "Song, Zhuoran",
+        "Cao, Yahui",
+        "Zhang, Tao",
+        "Chen, Haoshu",
+        "Li, Kang",
+        "Li, Bingzhi",
+        "Zheng, Shuo"
+      ],
+      "short_names": [
+        "Zhao X",
+        "Song Z",
+        "Cao Y",
+        "Zhang T",
+        "Chen H",
+        "Li K",
+        "Li B",
+        "Zheng S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1621-2337",
+        "ORCID: 0000-0001-5324-9254",
+        "ORCID: 0000-0003-2317-644X",
+        "ORCID: 0000-0003-4121-3048"
+      ],
+      "affiliations": [
+        "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China.",
+        "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China.",
+        "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China.",
+        "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China.",
+        "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China.",
+        "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China.",
+        "School of Synthetic Biology and Biomanufacturing, Tianjin University, Tianjin300072, China.",
+        "National Key Laboratory of Synthetic Biology, Tianjin University, Tianjin300072, China.",
+        "College of Chemistry and Molecular Sciences, Wuhan University, Wuhan430072, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhao, Xin",
+        "short_name": "Zhao X",
+        "identifiers": [
+          "0000-0002-1621-2337"
+        ],
+        "affiliations": [
+          "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Song, Zhuoran",
+        "short_name": "Song Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Yahui",
+        "short_name": "Cao Y",
+        "identifiers": [
+          "0000-0001-5324-9254"
+        ],
+        "affiliations": [
+          "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Tao",
+        "short_name": "Zhang T",
+        "identifiers": [
+          "0000-0003-2317-644X"
+        ],
+        "affiliations": [
+          "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Haoshu",
+        "short_name": "Chen H",
+        "identifiers": [],
+        "affiliations": [
+          "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Li, Kang",
+        "short_name": "Li K",
+        "identifiers": [],
+        "affiliations": [
+          "School of Electrical and Information Engineering, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Li, Bingzhi",
+        "short_name": "Li B",
+        "identifiers": [
+          "0000-0003-4121-3048"
+        ],
+        "affiliations": [
+          "School of Synthetic Biology and Biomanufacturing, Tianjin University, Tianjin300072, China.",
+          "National Key Laboratory of Synthetic Biology, Tianjin University, Tianjin300072, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Shuo",
+        "short_name": "Zheng S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Chemistry and Molecular Sciences, Wuhan University, Wuhan430072, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070949",
+      "42475469",
+      "41021316",
+      "43070972",
+      "43070959",
+      "34058752",
+      "41634166",
+      "40375059",
+      "42350672",
+      "42057285",
+      "40273428",
+      "27318206",
+      "42428996",
+      "19561092",
+      "42554450",
+      "42734555",
+      "31243847",
+      "39198740",
+      "41795656",
+      "40806259",
+      "18632749",
+      "17113702",
+      "42962663",
+      "33632133",
+      "42567082",
+      "18387208",
+      "40641045",
+      "40252373",
+      "41359544",
+      "42762885",
+      "38130113",
+      "42412784",
+      "22038697",
+      "26540565",
+      "43010092",
+      "41902842",
+      "23912807",
+      "26988870",
+      "42223122",
+      "34546056",
+      "39125949",
+      "39043654",
+      "24564514",
+      "41352986",
+      "38166383",
+      "25057121",
+      "42845937",
+      "42154341",
+      "42669106",
+      "38677012",
+      "12866050",
+      "19535532",
+      "34826524",
+      "41422228",
+      "33253214",
+      "39455825",
+      "42336024",
+      "30417935",
+      "41206398",
+      "31693276",
+      "36142614",
+      "42734528",
+      "42427317",
+      "41690307",
+      "40483648",
+      "42929549",
+      "29036440",
+      "40302345",
+      "40662839",
+      "42248581",
+      "40197028",
+      "35189634",
+      "41845179",
+      "37740312",
+      "11579219",
+      "42503799",
+      "40563483",
+      "40684093",
+      "21998155",
+      "42423292",
+      "26804571",
+      "31266447",
+      "42670852",
+      "42727443",
+      "23064876",
+      "42653156",
+      "40277391",
+      "42682825",
+      "35922751",
+      "43001926",
+      "39576667",
+      "32375024",
+      "41257586",
+      "40111004",
+      "30329016",
+      "21569468",
+      "42743923",
+      "27356511",
+      "42583835",
+      "42464502"
+    ],
+    "review": [
+      "43070949",
+      "42653156"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03187",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

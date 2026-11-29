@@ -1,0 +1,36 @@
+{
+  "source": "arxiv",
+  "source_id": "2611.31856v1",
+  "title": "Start Where the Data Are: Statistical Priors for One-Step Generation on Manifolds",
+  "doi": "",
+  "abstract": "Fast generation on manifolds is important for scientific applications such as protein design, yet existing one-step generators often produce spurious samples in low-density gaps between data modes. Our analysis highlights the mismatch between uniform noise and concentrated data, motivating a statistical prior that captures the data's coarse structure. We first estimate this prior by fitting mixtures of tangent-space Gaussians through geometry-aware moment matching. However, independent noise-data pairing can still connect different modes and weaken the benefit of the fitted prior. We therefore introduce posterior coupling, which samples a latent component conditioned on each data point and draws its paired noise from that component. To extend this approach to long torsion-angle chains, where full-covariance mixtures become costly, we use a hidden Markov prior to model sequential dependence with shared parameters. The resulting framework plugs into existing one-step training pipelines while retaining the generator architecture, training objective, and single network evaluation at inference. Experiments on spheres, tori, and SO(3) demonstrate substantial improvements across multiple generators, reducing distributional error by up to $125\\times$ and the protein Ramachandran outlier rate from 12.1% to 0.55%.",
+  "authors": [
+    "Yuyao Wang",
+    "Haoliang Sun",
+    "Xiankai Lu",
+    "Xinxin Zhang",
+    "Yongshun Gong"
+  ],
+  "published_date": "2026-11-24T02:51:37Z",
+  "updated_date": "2026-11-24T02:51:37Z",
+  "journal": "",
+  "category": "cs.LG, cs.CV",
+  "landing_url": "https://arxiv.org/abs/2611.31856v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.31856v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.LG",
+    "cs.CV"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2611.31856v1",
+    "raw_categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "journal_ref": ""
+  }
+}

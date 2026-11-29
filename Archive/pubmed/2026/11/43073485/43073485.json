@@ -1,0 +1,393 @@
+{
+  "identity": {
+    "pmid": "43073485",
+    "doi": "10.1186/s41181-026-00492-6",
+    "title": "Current status and prospects of molecular docking in PET probe development."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Positron emission tomography (PET) is an advanced imaging modality that enables visualization of molecular and cellular processes, with PET probes serving as its critical core component. Molecular docking is a computational technique that predicts binding modes and interactions between ligands and their biological targets. Driven by breakthroughs in structural biology and computational technology, molecular docking has evolved into an indispensable auxiliary tool for modern PET probe development. MAIN BODY: This review introduces the fundamental principles of molecular docking, including core algorithms, scoring functions, and commonly used software packages. It then comprehensively examines its applications across the entire PET probe development pipeline: virtual screening for lead compound discovery; rational structural optimization along three complementary dimensions (reinforcing favorable interactions, eliminating unfavorable factors, and rational design of radiolabeling sites); and widespread retrospective analysis of binding modes. Furthermore, it addresses the application of molecular docking in systematic evaluation of existing probes, with a focus on tau-targeted tracers, where it has been used to compare binding sites, subtype selectivity, and off-target mechanisms across multiple probes and distinct tau fibril isoforms. CONCLUSIONS: This review illustrates the utility of molecular docking as a comprehensive tool in PET probe development. Although current applications remain predominantly retrospective analysis, with continuous breakthroughs and deep integration of technologies such as high‑precision structure prediction and GPU‑accelerated ultra‑large‑scale screening, molecular docking is poised to become a key enabler for the rational development of PET probes.",
+    "keywords": [
+      "Computer-aided drug design",
+      "Molecular docking",
+      "PET",
+      "Probe development",
+      "Virtual screening"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Yuanjie",
+        "Jin, Chentao",
+        "Hong, Lu",
+        "Fang, Ziyun",
+        "Zhang, Hang",
+        "Chen, Yuhan",
+        "Chen, Lin",
+        "Wang, Jing",
+        "Zhong, Yan",
+        "Tian, Mei",
+        "Zhang, Hong"
+      ],
+      "short_names": [
+        "Chen Y",
+        "Jin C",
+        "Hong L",
+        "Fang Z",
+        "Zhang H",
+        "Chen Y",
+        "Chen L",
+        "Wang J",
+        "Zhong Y",
+        "Tian M",
+        "Zhang H"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4084-5150"
+      ],
+      "affiliations": [
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+        "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China. yanzhong@zju.edu.cn.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China. yanzhong@zju.edu.cn.",
+        "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China. yanzhong@zju.edu.cn.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China. tianmei@fudan.edu.cn.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China. tianmei@fudan.edu.cn.",
+        "Human Phenome Institute, Fudan University, Shanghai, 201203, China. tianmei@fudan.edu.cn.",
+        "Department of Nuclear Medicine and PET Center, The Second Affiliated Hospital of Zhejiang University School of Medicine, Hangzhou, 310009, Zhejiang, China. tianmei@fudan.edu.cn.",
+        "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China. hzhang21@zju.edu.cn.",
+        "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China. hzhang21@zju.edu.cn.",
+        "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China. hzhang21@zju.edu.cn.",
+        "Key Laboratory for Biomedical Engineering of Ministry of Education, Zhejiang University, Hangzhou, 310014, Zhejiang, China. hzhang21@zju.edu.cn.",
+        "College of Biomedical Engineering & Instrument Science, Zhejiang University, Hangzhou, 310027, Zhejiang, China. hzhang21@zju.edu.cn.",
+        "Department of Nuclear Medicine and PET Center, The Second Affiliated Hospital of Zhejiang University School of Medicine, Hangzhou, 310009, Zhejiang, China. hzhang21@zju.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Yuanjie",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Jin, Chentao",
+        "short_name": "Jin C",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+          "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China."
+        ]
+      },
+      {
+        "full_name": "Hong, Lu",
+        "short_name": "Hong L",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Fang, Ziyun",
+        "short_name": "Fang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Hang",
+        "short_name": "Zhang H",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yuhan",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Lin",
+        "short_name": "Chen L",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jing",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China.",
+          "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China."
+        ]
+      },
+      {
+        "full_name": "Zhong, Yan",
+        "short_name": "Zhong Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China. yanzhong@zju.edu.cn.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China. yanzhong@zju.edu.cn.",
+          "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China. yanzhong@zju.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Tian, Mei",
+        "short_name": "Tian M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China. tianmei@fudan.edu.cn.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China. tianmei@fudan.edu.cn.",
+          "Human Phenome Institute, Fudan University, Shanghai, 201203, China. tianmei@fudan.edu.cn.",
+          "Department of Nuclear Medicine and PET Center, The Second Affiliated Hospital of Zhejiang University School of Medicine, Hangzhou, 310009, Zhejiang, China. tianmei@fudan.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Zhang, Hong",
+        "short_name": "Zhang H",
+        "identifiers": [
+          "0000-0002-4084-5150"
+        ],
+        "affiliations": [
+          "Institute of Nuclear Medicine and Molecular, Imaging of Zhejiang University, Hangzhou, 310009, Zhejiang, China. hzhang21@zju.edu.cn.",
+          "Key Laboratory of Medical Molecular Imaging of Zhejiang Province, Hangzhou, 310009, Zhejiang, China. hzhang21@zju.edu.cn.",
+          "Department of Nuclear Medicine, Zhejiang Cancer Hospital, Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, 310014, China. hzhang21@zju.edu.cn.",
+          "Key Laboratory for Biomedical Engineering of Ministry of Education, Zhejiang University, Hangzhou, 310014, Zhejiang, China. hzhang21@zju.edu.cn.",
+          "College of Biomedical Engineering & Instrument Science, Zhejiang University, Hangzhou, 310027, Zhejiang, China. hzhang21@zju.edu.cn.",
+          "Department of Nuclear Medicine and PET Center, The Second Affiliated Hospital of Zhejiang University School of Medicine, Hangzhou, 310009, Zhejiang, China. hzhang21@zju.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "EJNMMI radiopharmacy and chemistry"
+    ],
+    "journal_abbrev": [
+      "EJNMMI Radiopharm Chem"
+    ],
+    "pub_date": "2026 Aug 31",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43073485",
+      "42475469",
+      "33396273",
+      "35593869",
+      "32069017",
+      "17935268",
+      "42906387",
+      "42697675",
+      "30360721",
+      "41758998",
+      "42796516",
+      "28738772",
+      "34907092",
+      "33155894",
+      "29630333",
+      "30843003",
+      "40454510",
+      "26266837",
+      "39655528",
+      "42246097",
+      "41133842",
+      "38577892",
+      "26269925",
+      "42136460",
+      "28509958",
+      "37676590",
+      "38308972",
+      "25724101",
+      "38594926",
+      "20851156",
+      "41832735",
+      "25732787",
+      "29600755",
+      "41977480",
+      "27104528",
+      "41470049",
+      "15564146",
+      "25247893",
+      "17004707",
+      "42637961",
+      "40175038",
+      "34152739",
+      "40853597",
+      "28334282",
+      "29594781",
+      "36764832",
+      "31412600",
+      "21362517",
+      "15723628",
+      "30919054",
+      "40973406",
+      "39337622",
+      "29482137",
+      "42198259",
+      "33844136",
+      "41774209",
+      "42437450",
+      "33759121",
+      "41895301",
+      "24358939",
+      "38570453",
+      "15211508",
+      "40332446",
+      "23642085",
+      "42223532",
+      "40883440",
+      "41495278",
+      "39873346",
+      "12363215",
+      "35039800",
+      "36633073",
+      "41916034",
+      "43064277",
+      "42864797",
+      "42118388",
+      "18446297",
+      "32660789",
+      "41399412",
+      "22232010",
+      "42664088",
+      "42667474",
+      "17696867",
+      "40117728",
+      "41992616",
+      "41471305",
+      "12613177",
+      "40696555",
+      "15520816",
+      "39237203",
+      "26082804",
+      "41671243",
+      "25808539",
+      "37357516",
+      "12798390",
+      "17696866",
+      "42421348",
+      "38031798",
+      "33143025",
+      "40900115",
+      "29381047"
+    ],
+    "review": [
+      "43073485",
+      "17935268",
+      "42906387",
+      "42697675",
+      "42796516",
+      "28738772",
+      "34907092",
+      "33155894",
+      "40454510",
+      "41133842",
+      "38577892",
+      "26269925",
+      "28509958",
+      "37676590",
+      "38594926",
+      "20851156",
+      "41832735",
+      "25732787",
+      "41977480",
+      "41470049",
+      "25247893",
+      "42637961",
+      "40175038",
+      "40853597",
+      "21362517",
+      "15723628",
+      "40973406",
+      "42198259",
+      "33844136",
+      "41774209",
+      "42437450",
+      "41895301",
+      "40332446",
+      "23642085",
+      "42223532",
+      "41495278",
+      "39873346",
+      "12363215",
+      "36633073",
+      "43064277",
+      "32660789",
+      "41399412",
+      "17696867",
+      "41992616",
+      "12613177",
+      "15520816",
+      "41671243",
+      "25808539",
+      "37357516",
+      "17696866",
+      "38031798",
+      "33143025",
+      "40900115"
+    ],
+    "pmc": [
+      "13793501"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43073485/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

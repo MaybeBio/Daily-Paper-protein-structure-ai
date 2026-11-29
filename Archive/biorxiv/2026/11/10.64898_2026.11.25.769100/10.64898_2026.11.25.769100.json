@@ -1,0 +1,91 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.25.769100",
+  "title": "GlycoBind: a general toolkit for protein-glycan binding prediction",
+  "doi": "10.64898/2026.11.25.769100",
+  "abstract": "Protein-glycan recognition controls immune responses, host-pathogen adhesion, cell signalling and the functional organization of the glycocalyx. Computational models can predict protein binding to monosaccharides or short oligosaccharides, but predicting binding to structurally diverse intact glycans remains challenging. Here we present GlycoBind, a general toolkit that accepts a protein structure in Protein Data Bank (PDB) format and an International Union of Pure and Applied Chemistry (IUPAC)-condensed glycan, and returns a binding score without requiring a protein-glycan complex or a docking pose. GlycoBind adopts the frozen residue-state representation of DeepGlycanSite, a carbohydrate-binding-site predictor, and combines this protein representation with frozen GlycanGT graph representations through a compact trainable classifier. Across five protein-grouped holdouts, GlycoBind achieved a mean area under the receiver operating characteristic curve (AUROC) of 0.767. On six external glycan-array datasets after exact protein and glycan cleaning for both models, GlycoBind showed higher aggregate binding-strength ranking performance and stronger recovery of high-intensity binding pairs than the existing models. By prioritizing high-intensity pairs for experimental follow-up, GlycoBind may support mechanistic studies of protein-glycan recognition and the rational development of glycan-targeted therapeutics.",
+  "authors": [
+    "Huang X",
+    "Tian Z"
+  ],
+  "published_date": "2026-11-26",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769100",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769100.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1379189",
+    "raw_record": {
+      "id": "PPR1379189",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.25.769100",
+      "title": "GlycoBind: a general toolkit for protein-glycan binding prediction",
+      "authorString": "Huang X, Tian Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Huang X",
+            "lastName": "Huang",
+            "firstName": "Xirui",
+            "initials": "X"
+          },
+          {
+            "fullName": "Tian Z",
+            "lastName": "Tian",
+            "firstName": "Zhixin",
+            "initials": "Z"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Protein-glycan recognition controls immune responses, host-pathogen adhesion, cell signalling and the functional organization of the glycocalyx. Computational models can predict protein binding to monosaccharides or short oligosaccharides, but predicting binding to structurally diverse intact glycans remains challenging. Here we present GlycoBind, a general toolkit that accepts a protein structure in Protein Data Bank (PDB) format and an International Union of Pure and Applied Chemistry (IUPAC)-condensed glycan, and returns a binding score without requiring a protein-glycan complex or a docking pose. GlycoBind adopts the frozen residue-state representation of DeepGlycanSite, a carbohydrate-binding-site predictor, and combines this protein representation with frozen GlycanGT graph representations through a compact trainable classifier. Across five protein-grouped holdouts, GlycoBind achieved a mean area under the receiver operating characteristic curve (AUROC) of 0.767. On six external glycan-array datasets after exact protein and glycan cleaning for both models, GlycoBind showed higher aggregate binding-strength ranking performance and stronger recovery of high-intensity binding pairs than the existing models. By prioritizing high-intensity pairs for experimental follow-up, GlycoBind may support mechanistic studies of protein-glycan recognition and the rational development of glycan-targeted therapeutics.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.25.769100"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-27",
+      "firstPublicationDate": "2026-11-26",
+      "firstIndexDate": "2026-11-27",
+      "hasEvaluations": "N"
+    }
+  }
+}

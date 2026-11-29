@@ -1,0 +1,258 @@
+{
+  "identity": {
+    "pmid": "43069455",
+    "doi": "10.1093/bioinformatics/btag847",
+    "title": "ARCADE: Controllable Codon Design from Foundation Models via Activation Engineering."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Coding sequence design requires optimizing multiple biological properties, which may be either aligned or in trade-off, and are typically measured as continuous-valued metrics. However, existing codon design methods lack explicit control over these objectives. Moreover, current controllable generation techniques are largely developed for discrete, human-interpretable attributes, leaving a gap in controllably steering continuous biological properties in genomic sequence design. RESULTS: We introduce ARCADE (Activation engineeRing for ControllAble coDon dEsign), a machine learning framework for flexible and controllable multi-objective codon design. ARCADE leverages pretrained genomic language models and extends activation engineering from discrete attribute control to continuous-valued biological metrics. By deriving biologically meaningful semantic steering vectors in the model's activation space, ARCADE enables direct control over properties such as Codon Adaptation Index, minimum free energy, GC content, as well as their combinations. Comprehensive evaluations demonstrate that ARCADE supports robust single- and multi-objective steering, enabling simultaneous modulation of multiple properties without retraining model parameters. AVAILABILITY: Source code for the method and to reproduce the results is available at https://github.com/Kingsford-Group/arcade and archived on Zenodo (DOI: 10.5281/zenodo.21140668). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+    "keywords": [
+      "activation engineering",
+      "controllable sequence generation",
+      "genomic language model (gLM)",
+      "mRNA design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Jiayi",
+        "Lai, Hong-Sheng",
+        "Liang, Litian",
+        "Du, Shiyi",
+        "Tang, Shijie",
+        "Kingsford, Carl"
+      ],
+      "short_names": [
+        "Li J",
+        "Lai HS",
+        "Liang L",
+        "Du S",
+        "Tang S",
+        "Kingsford C"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-7196-2331",
+        "ORCID: 0009-0006-1528-6218",
+        "ORCID: 0009-0006-3445-2437",
+        "ORCID: 0000-0002-0118-5516"
+      ],
+      "affiliations": [
+        "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA.",
+        "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA.",
+        "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA.",
+        "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA.",
+        "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA.",
+        "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Jiayi",
+        "short_name": "Li J",
+        "identifiers": [
+          "0009-0009-7196-2331"
+        ],
+        "affiliations": [
+          "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Lai, Hong-Sheng",
+        "short_name": "Lai HS",
+        "identifiers": [],
+        "affiliations": [
+          "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Liang, Litian",
+        "short_name": "Liang L",
+        "identifiers": [
+          "0009-0006-1528-6218"
+        ],
+        "affiliations": [
+          "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Du, Shiyi",
+        "short_name": "Du S",
+        "identifiers": [
+          "0009-0006-3445-2437"
+        ],
+        "affiliations": [
+          "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Tang, Shijie",
+        "short_name": "Tang S",
+        "identifiers": [],
+        "affiliations": [
+          "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Kingsford, Carl",
+        "short_name": "Kingsford C",
+        "identifiers": [
+          "0000-0002-0118-5516"
+        ],
+        "affiliations": [
+          "Ray and Stephanie Lane Computational Biology Department, Carnegie Mellon University, 5000 Forbes Ave., 15213, PA, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43069455",
+      "40894773",
+      "42475469",
+      "42720943",
+      "40306261",
+      "42901509",
+      "36698759",
+      "43015612",
+      "36124801",
+      "42635224",
+      "42412801",
+      "42841737",
+      "41902842",
+      "36321557",
+      "43070671",
+      "42108565",
+      "41992497",
+      "42929764",
+      "42412804",
+      "41896185",
+      "42635533",
+      "42423294",
+      "41726877",
+      "42705098",
+      "42492189",
+      "35561207",
+      "42842388",
+      "40845158",
+      "39230708",
+      "41889834",
+      "34260697",
+      "41993269",
+      "35020807",
+      "42289035",
+      "24728853",
+      "35060608",
+      "42635216",
+      "42751666",
+      "42927291",
+      "36700108",
+      "42599200",
+      "41310253",
+      "29584811",
+      "35639661",
+      "43046625",
+      "43016306",
+      "43023426",
+      "43006921",
+      "38048895",
+      "42024616",
+      "28449031",
+      "40358526",
+      "28881998",
+      "41877480",
+      "43033253",
+      "42865011",
+      "35997560",
+      "35595245",
+      "41782685",
+      "40279264",
+      "42241229",
+      "28082455",
+      "35451453",
+      "36699385",
+      "38388681",
+      "41580967",
+      "42412827",
+      "42678364",
+      "35603231",
+      "33538820",
+      "43033644",
+      "31778140",
+      "42184281",
+      "42895817",
+      "41352986",
+      "41740096",
+      "41890006",
+      "34908121",
+      "35324435",
+      "41992491",
+      "40857396",
+      "40929136",
+      "41324558",
+      "35604077",
+      "42867153",
+      "32176271",
+      "41808445",
+      "40694460",
+      "42421200",
+      "31233136",
+      "29617944",
+      "34028557",
+      "41337470",
+      "41736545",
+      "24398007",
+      "37524064",
+      "40509866",
+      "40981507",
+      "41278851",
+      "36699399"
+    ],
+    "review": [
+      "43069455",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3321",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag847",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

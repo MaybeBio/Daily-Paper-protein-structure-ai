@@ -1,0 +1,210 @@
+{
+  "identity": {
+    "pmid": "43095325",
+    "doi": "10.3389/fphar.2026.1934514",
+    "title": "A reproducibility-audited, gate-based framework for early translational pharmacology: native-scale evidence, identifiability, and a 12-domain reporting checklist."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Early translational pharmacology often combines docking scores, machine-learning structure predictions, and physiologically based pharmacokinetic (PBPK) simulations as if they formed a single evidentiary scale. This can create precise-looking but uncalibrated biological and clinical claims. METHODS: We applied a four-class provenance framework to the deposited erinacine A package. Vina records were re-executed where complete inputs existed; DiffDock-L and Boltz-2 outputs were audited on their native scales; PBPK project identity, executable content, and exported profiles were inspected; and conditional free-CNS calculations were recomputed over joint fu x Kp,uu,brain assumptions. A prospective G0-G8 gate-based decision architecture was then specified, separating identity control, decoy topology, docking, replicated MD, direct biophysical binding to purified molecular targets under assay conditions, optional mechanistic QM/MM analysis, unbound exposure, and pharmacodynamics. Erinacine A serves as a worked example and stress test of the framework rather than as evidence of validated molecular efficacy. RESULTS: The archived 8TKL value of -3.221 was compatible with more than one scoring/receptor footing and therefore had no unique recoverable origin. The direct 31-heavy-atom RMSD between archived and re-executed poses was 3.974 A. All three complete Vina re-executions failed the prespecified protocol-specific 5 A geometric adequacy rule. DiffDock top poses retained steric conflicts, and Vina versus Boltz-2 showed no global rank concordance (rho = 0.00, exact p = 1.00). The deposited PK-Sim files encoded a human individual, not porcine physiology, and lacked the observed calibration dataset and a populated compound-reaction block; their numerical exports were internally reproducible but were not qualified as a pig PBPK reconstruction. Conditional CNS-band attainment ranged from 0% to 80.2%, whereas lower-bound attainment ranged from 0% to 100% across versioned sensitivity anchors. CONCLUSION: The transferable result is a gate-based governance protocol for translational computational evidence, combining provenance classification, native-scale constraints, structural-identifiability controls, and prespecified resource-allocation decisions. It preserves negative findings and missing provenance. The deposited outputs support prioritization and falsification tests, not proof of affinity, target engagement, porcine or human exposure, efficacy, formulation viability or clinical dosing. Progression through the prospective decision architecture requires a distinct evidentiary pass at each gate.",
+    "keywords": [
+      "PBPK",
+      "computational pharmacology",
+      "docking",
+      "gate-based decision architecture",
+      "provenance",
+      "reproducibility",
+      "structural identifiability",
+      "translational modeling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Troisi, Marco"
+      ],
+      "short_names": [
+        "Troisi M"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Independent Researcher, Milan, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Troisi, Marco",
+        "short_name": "Troisi M",
+        "identifiers": [],
+        "affiliations": [
+          "Independent Researcher, Milan, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in pharmacology"
+    ],
+    "journal_abbrev": [
+      "Front Pharmacol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 11:32",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43095325",
+      "42475469",
+      "36321557",
+      "42785137",
+      "43056942",
+      "38309959",
+      "42196328",
+      "42713223",
+      "42785537",
+      "41734155",
+      "42753477",
+      "43067740",
+      "32282466",
+      "41713662",
+      "42964955",
+      "41934490",
+      "38873396",
+      "37851522",
+      "42192906",
+      "42956499",
+      "42344111",
+      "42118388",
+      "39930309",
+      "41619699",
+      "42653002",
+      "41617209",
+      "42113694",
+      "43044991",
+      "39150724",
+      "42685901",
+      "42419186",
+      "42443634",
+      "42969733",
+      "42860478",
+      "34904892",
+      "33147873",
+      "23912807",
+      "43093843",
+      "41498233",
+      "11838236",
+      "33115543",
+      "42534164",
+      "42445524",
+      "42589321",
+      "42282079",
+      "42974179",
+      "33085409",
+      "29495922",
+      "42902867",
+      "26269925",
+      "41310253",
+      "30173397",
+      "43089910",
+      "35972685",
+      "29262162",
+      "42571641",
+      "23074401",
+      "42496772",
+      "34426410",
+      "35593869",
+      "42925763",
+      "42159758",
+      "42993904",
+      "41796820",
+      "39145086",
+      "31305969",
+      "41181589",
+      "42198259",
+      "41720062",
+      "42604385",
+      "38811156",
+      "42251334",
+      "33036834",
+      "42088578",
+      "41471059",
+      "42693542",
+      "42941928",
+      "30676661",
+      "42737784",
+      "42023479",
+      "40464176",
+      "42809841",
+      "42597673",
+      "35476457",
+      "32129963",
+      "42754780",
+      "42938953",
+      "42443933",
+      "42920763",
+      "43067541",
+      "32123034",
+      "33946131",
+      "26447007",
+      "42641698",
+      "42483425",
+      "30725667",
+      "38260445",
+      "42863366",
+      "43083738",
+      "42924488"
+    ],
+    "review": [
+      "43095325",
+      "36321557",
+      "42196328",
+      "42964955",
+      "38873396",
+      "42192906",
+      "43044991",
+      "39150724",
+      "42419186",
+      "42860478",
+      "11838236",
+      "42282079",
+      "42902867",
+      "26269925",
+      "42571641",
+      "31305969",
+      "42198259",
+      "42604385",
+      "42251334",
+      "42088578",
+      "32129963",
+      "42443933",
+      "42920763"
+    ],
+    "pmc": [
+      "13797347"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.3389/fphar.2026.1934514",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "identity": {
+    "pmid": "43069579",
+    "doi": "10.1002/pro.70881",
+    "title": "Peptide docking methods underperform for binding pockets that are intrinsically disordered."
+  },
+  "content": {
+    "abstract": "Deep learning-based approaches, including AlphaFold, have transformed protein structure prediction. However, they face challenges in key application areas, including predicting protein-peptide complexes. Studies have shown that AlphaFold struggles to accurately model intrinsically disordered regions, which frequently occur at peptide-binding sites. We benchmarked three state-of-the-art structure prediction methods for peptide docking, including AlphaFold-Multimer, DistPepFold, and AlphaFold3, to assess whether their predictive performance is affected by the presence of disorder in binding sites. Using a recently published benchmark dataset of 222 protein-peptide complexes, we found that prediction accuracy is high for fully structured interaction sites but drops significantly for disordered binding interfaces, irrespective of the docking tool used, even when sequence-based predictions are used to detect intrinsic disorder. We evaluated two distinct and popular disorder predictors and found that both can be used to identify lower-performing predictions of protein-peptide interactions, facilitating this analysis across all protein sequences. Stratified analyses showed that the association between predicted interface disorder and lower docking accuracy persists across single-chain and multichain substrates, complexes involving short and long peptide ligands, and both low- and high-contact-density interactions. Importantly, while docking accuracy declines, the confidence scores produced by the evaluated methods remain relatively high, indicating overconfidence in cases with substantial (putative) disorder and potentially misinforming end users. These results show the value of disorder predictions in flagging potentially low-quality predictions of protein-peptide complexes and highlight the need to develop improved approaches to protein-peptide complex modeling, potentially through the explicit treatment of disordered regions.",
+    "keywords": [
+      "AlphaFold",
+      "deep learning",
+      "disordered binding sites",
+      "intrinsic disorder",
+      "protein-peptide docking"
+    ],
+    "mesh_terms": [
+      "Binding Sites",
+      "*Intrinsically Disordered Proteins/chemistry/metabolism",
+      "*Molecular Docking Simulation",
+      "*Peptides/chemistry",
+      "Protein Binding",
+      "Deep Learning"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Basu, Sushmita",
+        "Zhang, Zicong",
+        "Wuyun, Qiqige",
+        "Kihara, Daisuke",
+        "Kurgan, Lukasz"
+      ],
+      "short_names": [
+        "Basu S",
+        "Zhang Z",
+        "Wuyun Q",
+        "Kihara D",
+        "Kurgan L"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9182-1191",
+        "ORCID: 0000-0003-4091-6614",
+        "ORCID: 0000-0002-7749-0314"
+      ],
+      "affiliations": [
+        "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA.",
+        "Department of Biological Sciences, Birla Institute of Technology and Science - Pilani, Pilani, India.",
+        "Department of Computer Science, Purdue University, West Lafayette, Indiana, USA.",
+        "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA.",
+        "Department of Computer Science, Purdue University, West Lafayette, Indiana, USA.",
+        "Department of Biological Sciences, Purdue University, West Lafayette, Indiana, USA.",
+        "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Basu, Sushmita",
+        "short_name": "Basu S",
+        "identifiers": [
+          "0000-0002-9182-1191"
+        ],
+        "affiliations": [
+          "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA.",
+          "Department of Biological Sciences, Birla Institute of Technology and Science - Pilani, Pilani, India."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zicong",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Purdue University, West Lafayette, Indiana, USA."
+        ]
+      },
+      {
+        "full_name": "Wuyun, Qiqige",
+        "short_name": "Wuyun Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA."
+        ]
+      },
+      {
+        "full_name": "Kihara, Daisuke",
+        "short_name": "Kihara D",
+        "identifiers": [
+          "0000-0003-4091-6614"
+        ],
+        "affiliations": [
+          "Department of Computer Science, Purdue University, West Lafayette, Indiana, USA.",
+          "Department of Biological Sciences, Purdue University, West Lafayette, Indiana, USA."
+        ]
+      },
+      {
+        "full_name": "Kurgan, Lukasz",
+        "short_name": "Kurgan L",
+        "identifiers": [
+          "0000-0002-7749-0314"
+        ],
+        "affiliations": [
+          "Department of Computer Science, Virginia Commonwealth University, Richmond, Virginia, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43069579",
+      "41534519",
+      "39446390",
+      "39763873",
+      "33291838",
+      "40285358",
+      "41088767",
+      "41084281",
+      "42509551",
+      "35609776",
+      "31207240",
+      "32621228",
+      "36304330",
+      "24019881",
+      "42769622",
+      "41873490",
+      "41885376",
+      "40476317",
+      "18831774",
+      "35883444",
+      "38987470",
+      "33122085",
+      "28002650",
+      "28236233",
+      "38106114",
+      "40980933",
+      "31616935",
+      "41454828",
+      "40944448",
+      "33693482",
+      "37633550",
+      "41034399",
+      "31886916",
+      "37709009",
+      "28394890",
+      "41429653",
+      "34905768",
+      "42989483",
+      "39740355",
+      "41548135",
+      "42732698",
+      "42635213",
+      "33875885",
+      "36458437",
+      "35900023",
+      "42598852",
+      "31746034",
+      "35507260",
+      "40728620",
+      "38213902",
+      "38166858",
+      "40305228",
+      "42425235",
+      "41310253",
+      "40166350",
+      "28830545",
+      "40532196",
+      "40062613",
+      "42000821",
+      "41053908",
+      "41578956",
+      "28589442",
+      "41313605",
+      "40650026",
+      "41174305",
+      "40620935",
+      "31062799",
+      "41570036",
+      "24138780",
+      "39522439",
+      "42585785",
+      "34290238",
+      "40244295",
+      "40401693",
+      "41689628",
+      "26297830",
+      "43032903",
+      "37167566",
+      "28934129",
+      "30866736",
+      "38718835",
+      "40867524",
+      "32173600",
+      "27287023",
+      "41882507",
+      "32483825",
+      "38048333",
+      "32933064",
+      "34418423",
+      "40674483",
+      "42475469",
+      "36851914",
+      "40728621",
+      "37626310",
+      "40851418",
+      "41667775",
+      "40225296",
+      "40133781",
+      "39510344",
+      "42288727"
+    ],
+    "review": [
+      "43069579",
+      "33291838",
+      "41873490",
+      "31616935",
+      "39740355",
+      "40305228",
+      "42425235",
+      "28589442",
+      "40650026",
+      "24138780",
+      "39522439",
+      "41689628",
+      "34418423"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/pro.70881",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15012755/v1",
+  "title": "Evaluating cofolding methods for protein–macrocycle structure prediction",
+  "doi": "10.26434/chemrxiv.15012755/v1",
+  "abstract": "The accuracy of general-purpose cofolding models in predicting binding poses for novel protein–macrocycle complexes with little experimental structural precedent remains poorly characterized. We developed MacroCycle-Benchmark, which links chemically verified ligand structures to their experimental binding poses and protein environments across 1,861 cases. We evaluated six general-purpose cofolding models on a common set of 1,772 cases. With ligand SMILES as input, 22.7–30.8% of top-ranked predictions had a ligand heavy-atom root-mean-square deviation (RMSD) <2 Å after binding-site superposition and a local distance difference test score for protein–ligand interactions (LDDT-PLI) >0.8. Success rates were 10.7–16.5 percentage points lower for complexes released after each model’s training cutoff than for those released earlier. Among post-cutoff cases with evaluable similarity to pre-cutoff benchmark structures, all six models had success rates below 8% in the lowest-similarity group. In paired comparisons of cyclic peptides that could be represented by residue sequences and covalent linkages, Boltz-2 and RoseTTAFold 3 each recovered more experimental binding poses with sequence input than with SMILES. For macrocycles with 30–40 ring atoms, 97.5–100% of each model’s failed top-ranked SMILES predictions had a ligand heavy-atom RMSD of at least 2 Å even after ligand-only superposition. In these cases, the models failed to recover the bound conformation of the ligand itself, limiting their ability to reproduce the experimental binding mode. These findings indicate that current cofolding models have limited ability to generalize to macrocycle binding modes with little structural precedent in the benchmark. Predicted poses for such complexes should be used cautiously in structure-guided macrocycle design.",
+  "authors": [
+    "Yanqing Yang",
+    "Zhanfeng Wang",
+    "Wangzixi Zhang",
+    "Hang Zheng",
+    "Rongfeng Zou"
+  ],
+  "published_date": "2026-11-25",
+  "updated_date": "2026-11-25T09:37:14Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15012755/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012755/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T10:14:42Z",
+        "timestamp": 1795601682507,
+        "version": "4.11.0"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>The accuracy of general-purpose cofolding models in predicting binding poses for novel protein–macrocycle complexes with little experimental structural precedent remains poorly characterized. We developed MacroCycle-Benchmark, which links chemically verified ligand structures to their experimental binding poses and protein environments across 1,861 cases. We evaluated six general-purpose cofolding models on a common set of 1,772 cases. With ligand SMILES as input, 22.7–30.8% of top-ranked predictions had a ligand heavy-atom root-mean-square deviation (RMSD) &lt;2 Å after binding-site superposition and a local distance difference test score for protein–ligand interactions (LDDT-PLI) &gt;0.8. Success rates were 10.7–16.5 percentage points lower for complexes released after each model’s training cutoff than for those released earlier. Among post-cutoff cases with evaluable similarity to pre-cutoff benchmark structures, all six models had success rates below 8% in the lowest-similarity group. In paired comparisons of cyclic peptides that could be represented by residue sequences and covalent linkages, Boltz-2 and RoseTTAFold 3 each recovered more experimental binding poses with sequence input than with SMILES. For macrocycles with 30–40 ring atoms, 97.5–100% of each model’s failed top-ranked SMILES predictions had a ligand heavy-atom RMSD of at least 2 Å even after ligand-only superposition. In these cases, the models failed to recover the bound conformation of the ligand itself, limiting their ability to reproduce the experimental binding mode. These findings indicate that current cofolding models have limited ability to generalize to macrocycle binding modes with little structural precedent in the benchmark. Predicted poses for such complexes should be used cautiously in structure-guided macrocycle design.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15012755/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T09:37:14Z",
+        "timestamp": 1795599434000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Evaluating cofolding methods for protein–macrocycle structure prediction"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "given": "Yanqing",
+          "family": "Yang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "DP Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhanfeng",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DP Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wangzixi",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DP Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hang",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DP Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-3235-336X",
+          "authenticated-orcid": true,
+          "given": "Rongfeng",
+          "family": "Zou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DP Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012755/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ],
+        "date-time": "2026-11-25T09:37:14Z",
+        "timestamp": 1795599434000
+      },
+      "score": 52.457333,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012755/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15012755/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            25
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

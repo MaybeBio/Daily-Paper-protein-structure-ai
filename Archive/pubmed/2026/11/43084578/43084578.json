@@ -1,0 +1,266 @@
+{
+  "identity": {
+    "pmid": "43084578",
+    "doi": "10.1093/bib/bbag646",
+    "title": "BERTE: hierarchical classification of transposable elements via multi-scale BERT-based representations."
+  },
+  "content": {
+    "abstract": "Transposable elements (TEs) are major components of eukaryotic genomes and play important roles in genome evolution and regulation, yet their accurate classification remains difficult because TE categories are hierarchically organized and many sequences are highly redundant or homologous. This redundancy can inflate reported performance if closely related elements are shared across data partitions, making reliable generalization assessment a central challenge in TE classification. To address these challenges, we propose BERTE, a hierarchical TE classification framework designed for robust prediction under similarity-controlled evaluation. BERTE combines multi-scale contextual sequence representations with protein-domain evidence and performs taxonomy-consistent prediction through a hierarchical classifier. Using a large curated benchmark constructed from 13 public TE databases with similarity-aware clustered splitting, BERTE achieves strong performance among the evaluated TE-specific, general-purpose sequence-modeling, machine-learning, and homology-based methods across hierarchical and level-specific metrics and demonstrates strong generalization on multiple independent test datasets. Overall, BERTE establishes a robust and generalizable framework for hierarchical TE classification, providing a principled solution for accurate and reliable TE classification in large-scale genomic studies.",
+    "keywords": [
+      "BERT",
+      "deep learning",
+      "hierarchical classification",
+      "transposable elements"
+    ],
+    "mesh_terms": [
+      "*DNA Transposable Elements",
+      "Classification Algorithms",
+      "Genomics/methods",
+      "Databases, Genetic",
+      "*Software",
+      "*Computational Biology/methods"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Yiqi",
+        "Qi, Yang",
+        "Wu, Yingfu",
+        "Zhang, Fuhao",
+        "Li, Xingyi",
+        "Liao, Xingyu",
+        "Shang, Xuequn"
+      ],
+      "short_names": [
+        "Chen Y",
+        "Qi Y",
+        "Wu Y",
+        "Zhang F",
+        "Li X",
+        "Liao X",
+        "Shang X"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China.",
+        "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China.",
+        "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China.",
+        "College of Information Engineering, Northwest A&F University, 3 Taicheng Road, Yangling 712100, China.",
+        "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China.",
+        "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China.",
+        "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Yiqi",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+        ]
+      },
+      {
+        "full_name": "Qi, Yang",
+        "short_name": "Qi Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Yingfu",
+        "short_name": "Wu Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Fuhao",
+        "short_name": "Zhang F",
+        "identifiers": [],
+        "affiliations": [
+          "College of Information Engineering, Northwest A&F University, 3 Taicheng Road, Yangling 712100, China."
+        ]
+      },
+      {
+        "full_name": "Li, Xingyi",
+        "short_name": "Li X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+        ]
+      },
+      {
+        "full_name": "Liao, Xingyu",
+        "short_name": "Liao X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+        ]
+      },
+      {
+        "full_name": "Shang, Xuequn",
+        "short_name": "Shang X",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, Northwestern Polytechnical University, 1 Dongxiang Road, Xi'an 710129, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 17:33",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43084578",
+      "41241820",
+      "21850457",
+      "41612176",
+      "42475469",
+      "41514900",
+      "41376169",
+      "29783941",
+      "33682878",
+      "41616024",
+      "31390781",
+      "18343092",
+      "41171653",
+      "35997258",
+      "34517763",
+      "22703977",
+      "41996583",
+      "34020551",
+      "24786468",
+      "41421972",
+      "31843001",
+      "40998822",
+      "29684010",
+      "38349152",
+      "28637810",
+      "38577785",
+      "16752418",
+      "39237452",
+      "22917906",
+      "23171245",
+      "42716909",
+      "23883295",
+      "31012843",
+      "29072141",
+      "42351902",
+      "27173524",
+      "30802553",
+      "27566762",
+      "27486221",
+      "41552871",
+      "33125294",
+      "23918438",
+      "22800764",
+      "32300014",
+      "42351452",
+      "30719103",
+      "33591319",
+      "41028367",
+      "41450215",
+      "19349283",
+      "18036258",
+      "20880995",
+      "36418944",
+      "42587290",
+      "18976482",
+      "42248581",
+      "42348933",
+      "25797922",
+      "30943897",
+      "31381222",
+      "34424154",
+      "39558574",
+      "18032588",
+      "31479576",
+      "42267589",
+      "38486291",
+      "27821059",
+      "41193979",
+      "39653419",
+      "37365567",
+      "37733731",
+      "17157332",
+      "33900604",
+      "33900591",
+      "41805929",
+      "37608271",
+      "32435866",
+      "25577199",
+      "32955438",
+      "35035898",
+      "42475681",
+      "25644271",
+      "41372941",
+      "31278665",
+      "35485457",
+      "39921398",
+      "14734305",
+      "30232369",
+      "34407282",
+      "41654859",
+      "41296555",
+      "42568590",
+      "35725016",
+      "31064091",
+      "43093855",
+      "21304975",
+      "34154643",
+      "28985298",
+      "20798934",
+      "40597591"
+    ],
+    "review": [
+      "43084578",
+      "31390781",
+      "34020551",
+      "39237452",
+      "22917906",
+      "25797922",
+      "42267589",
+      "17157332",
+      "30232369",
+      "35725016"
+    ],
+    "pmc": [
+      "13801336"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bib/article-lookup/doi/10.1093/bib/bbag646",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "pmid": "43077480",
+    "doi": "10.1371/journal.pcbi.1014968",
+    "title": "CoEVFold suite: User friendly pipelines to visually represent protein coevolution."
+  },
+  "content": {
+    "abstract": "Multiple sequence alignment (MSA) data underlies current principles in protein folding and protein-protein interaction prediction, from which deep-learning models trained on protein sequence and structure datasets can predict protein structure. However, what is missing are user-friendly tools that enable researchers to identify and visualise coevolution, the principal signal that these MSAs encode. Here we present tools to identify and visualize coevolution, through a pipeline (CoEVFold) that uses basic direct coupling algorithms derived from GREMLIN and an input alignment of sequences from MMseqs2. We also provide notebooks to calculate coevolution with alternative methods such as CCMpred or plmc. The pipeline generates a visual representation of coevolution for a single protein but can also represent coevolution of homomeric or heteromeric protein complexes, as well as coevolution within protein networks. The input for this pipeline can be an amino acid sequence, or protein structures from AlphaFold/RoseTTAFold, the user's own files or the PDB. Using proteins from well-studied prokaryotic and eukaryotic model systems (Bacillus subtilis, Escherichia coli and Saccharomyces cerevisiae), as well as phage proteins, we show that CoEVFold detects coevolution between proteins known to interact, between protomers of known oligomers, and within known protein complexes. Benchmarked against 18 heteromeric complexes of known structure, the top-ranked inter-protein couplings identified interface contacts with a precision of 0.8 or more in 7 complexes, and CoEVMapper rankings agreed with STRING associations for an Escherichia coli cell-wall synthesis network (ROC AUC 0.72-0.74). For homo-oligomers, the top-ranked coevolution pairs not explained by the monomer structure were protomer-protomer contacts in 25% (SpoIIIE) and 47% (MlaD) of cases, against 2% or less expected by chance. The coupling calculation for a ~ 950-residue complex took 114 s with GREMLIN, compared with 116 s for CCMpred and 2,060 s for plmc. Collectively, this suite of tools, named 'CoEVFold suite', has broad applicability and provide a useful toolkit to those interested in dissecting protein-protein interactions and networks.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Graham, Chris L B",
+        "Cremona, Liam",
+        "Little, Robin",
+        "Rodrigues, Christopher D A"
+      ],
+      "short_names": [
+        "Graham CLB",
+        "Cremona L",
+        "Little R",
+        "Rodrigues CDA"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4271-6731",
+        "ORCID: 0000-0003-4541-0145"
+      ],
+      "affiliations": [
+        "Department of Life Sciences, University of Warwick, Coventry, United Kingdom.",
+        "Department of Life Sciences, University of Warwick, Coventry, United Kingdom.",
+        "Department of Life Sciences, University of Warwick, Coventry, United Kingdom.",
+        "Department of Life Sciences, University of Warwick, Coventry, United Kingdom."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Graham, Chris L B",
+        "short_name": "Graham CLB",
+        "identifiers": [
+          "0000-0002-4271-6731"
+        ],
+        "affiliations": [
+          "Department of Life Sciences, University of Warwick, Coventry, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Cremona, Liam",
+        "short_name": "Cremona L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, University of Warwick, Coventry, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Little, Robin",
+        "short_name": "Little R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, University of Warwick, Coventry, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Rodrigues, Christopher D A",
+        "short_name": "Rodrigues CDA",
+        "identifiers": [
+          "0000-0003-4541-0145"
+        ],
+        "affiliations": [
+          "Department of Life Sciences, University of Warwick, Coventry, United Kingdom."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 17:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43077480",
+      "35955594",
+      "38913900",
+      "42475469",
+      "34112907",
+      "29047157",
+      "35881696",
+      "31918654",
+      "36576775",
+      "31583631",
+      "36440949",
+      "31693112",
+      "27729520",
+      "31407406",
+      "35653713",
+      "33693482",
+      "26157620",
+      "30298393",
+      "43055963",
+      "23912807",
+      "28289198",
+      "18402697",
+      "31296772",
+      "37321965",
+      "34382712",
+      "34762488",
+      "25431331",
+      "34418678",
+      "23091608",
+      "36752285",
+      "35134816",
+      "28056090",
+      "35328772",
+      "26503808",
+      "30871477",
+      "41666568",
+      "25064567",
+      "22279560",
+      "28430779",
+      "28166227",
+      "39576574",
+      "38501649",
+      "29718112",
+      "28980349",
+      "43062557",
+      "33961009",
+      "31738385",
+      "34497831",
+      "12824333",
+      "30422978",
+      "31504181",
+      "33334319",
+      "37789284",
+      "18056067",
+      "27965389",
+      "42024027",
+      "41279950",
+      "41282093",
+      "32663598",
+      "26677056",
+      "31070716",
+      "37582780",
+      "28845538",
+      "27112569",
+      "22192482",
+      "43032903",
+      "31303974",
+      "22106262",
+      "37748220",
+      "36759333",
+      "32511362",
+      "35900023",
+      "19276150",
+      "22574904",
+      "32580303",
+      "33828153",
+      "33465950",
+      "35634768",
+      "42508035",
+      "23281936",
+      "23139761",
+      "24009338",
+      "35073170",
+      "28093407",
+      "41257586",
+      "29790960",
+      "25255213",
+      "27663738",
+      "32853212",
+      "38870521",
+      "9223650",
+      "34849579",
+      "28073761",
+      "31365149",
+      "19696150",
+      "43079968",
+      "27172383",
+      "38532297",
+      "38167654",
+      "33111403"
+    ],
+    "review": [
+      "43077480",
+      "43055963"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014968",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

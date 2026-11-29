@@ -1,0 +1,226 @@
+{
+  "identity": {
+    "pmid": "43070947",
+    "doi": "10.1021/acs.jcim.6c02430",
+    "title": "Benchmarking Machine Learning Models for Viral Nanobody Epitope Prediction."
+  },
+  "content": {
+    "abstract": "Rapid development of therapeutics against emerging viral pathogens increasingly depends on machine learning (ML), both to generate candidate binders and for structural validation. Nanobodies (Nbs), or single-domain antibodies, are promising antiviral therapeutics, but accurate in silico prediction of viral epitopes remains challenging. Here we benchmark three ML-based structure prediction models, Boltz-2, Chai-1 and AlphaFold3 (AF3), against a curated data set of viral antigen-nanobody complexes deposited after the AF3 training cutoff. AF3 outperformed the other models: success (interface DockQ > 0.23) rose from 33% with a single seed to 50% and 65% with 10 and 100 seeds-per-target, respectively, compared with 18% for Boltz-2 and 30% for Chai-1. Using an expanded data set, we evaluated confidence metrics and found that a strict ipTM cutoff of 0.8, or a combination of ipTM >/= 0.6 with a CDR3 loop pLDDT >/= 60, reliably excluded incorrect predictions while retaining most successful ones. We further establish best practices for two AF3-specific capabilities, the choice of antigen multimeric state and the inclusion of N-glycosylation, both of which can be decisive for epitope success depending on the target. Finally, we apply these guidelines to two design problems: ranking a library of VEEV-neutralizing nanobodies and mapping the epitope of the broadly neutralizing nanobody CC3 across homologous alphavirus antigens. These results provide a practical framework for ML-based viral nanobody epitope prediction and design.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Epitopes/immunology/chemistry",
+      "*Machine Learning",
+      "*Single-Domain Antibodies/immunology/chemistry",
+      "Benchmarking",
+      "Predictive Learning Models",
+      "Prediction Algorithms",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Penhallurick, Ryan W",
+        "Dean, Scott"
+      ],
+      "short_names": [
+        "Penhallurick RW",
+        "Dean S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0037-0955"
+      ],
+      "affiliations": [
+        "Center for Biomolecular Science and Engineering, Code 6900, U.S. Naval Research Laboratory, Washington, District of Columbia20375, United States.",
+        "Center for Biomolecular Science and Engineering, Code 6900, U.S. Naval Research Laboratory, Washington, District of Columbia20375, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Penhallurick, Ryan W",
+        "short_name": "Penhallurick RW",
+        "identifiers": [
+          "0000-0002-0037-0955"
+        ],
+        "affiliations": [
+          "Center for Biomolecular Science and Engineering, Code 6900, U.S. Naval Research Laboratory, Washington, District of Columbia20375, United States."
+        ]
+      },
+      {
+        "full_name": "Dean, Scott",
+        "short_name": "Dean S",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Biomolecular Science and Engineering, Code 6900, U.S. Naval Research Laboratory, Washington, District of Columbia20375, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070947",
+      "42252708",
+      "40814020",
+      "39927847",
+      "42558420",
+      "42734515",
+      "42151077",
+      "42565482",
+      "23911607",
+      "38423996",
+      "42753519",
+      "40973412",
+      "43018143",
+      "42030385",
+      "39218023",
+      "40409557",
+      "38515052",
+      "42855451",
+      "39447570",
+      "23300419",
+      "38956618",
+      "42568581",
+      "42939733",
+      "39154093",
+      "42635303",
+      "42769622",
+      "41670246",
+      "42824475",
+      "42530330",
+      "23553604",
+      "40609945",
+      "41072002",
+      "42862171",
+      "42749679",
+      "37367229",
+      "42617741",
+      "41310253",
+      "29950421",
+      "26192995",
+      "42489170",
+      "41341577",
+      "34344900",
+      "40799906",
+      "42638051",
+      "39356775",
+      "40792461",
+      "30205092",
+      "41259535",
+      "33130376",
+      "33531570",
+      "40215243",
+      "39955548",
+      "27741319",
+      "33542302",
+      "39975279",
+      "41885290",
+      "40593425",
+      "42734500",
+      "42467983",
+      "38709106",
+      "41750375",
+      "38271227",
+      "39403389",
+      "40903574",
+      "39883514",
+      "36971561",
+      "40172217",
+      "40192291",
+      "40285358",
+      "42547263",
+      "40257976",
+      "42620702",
+      "42274212",
+      "33539768",
+      "41400357",
+      "32453790",
+      "41903187",
+      "41525315",
+      "41533656",
+      "32321816",
+      "25043744",
+      "25275138",
+      "42778504",
+      "40544359",
+      "37376552",
+      "30408041",
+      "36700149",
+      "41506506",
+      "35930411",
+      "35561658",
+      "40067891",
+      "36641210",
+      "41935279",
+      "42186224",
+      "31626803",
+      "39772905",
+      "38177393",
+      "42872796",
+      "41170922",
+      "24465459"
+    ],
+    "review": [
+      "43070947",
+      "42939733",
+      "42824475",
+      "42467983"
+    ],
+    "pmc": [
+      "13799291"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43070947/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-NBN-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-934",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02430",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

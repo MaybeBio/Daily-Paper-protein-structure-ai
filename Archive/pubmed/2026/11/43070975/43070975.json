@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "pmid": "43070975",
+    "doi": "10.1021/acs.jcim.6c02507",
+    "title": "CPPainter: Painting Cell-Penetrating Peptides for Identification and Generation through Reinforcement Learning."
+  },
+  "content": {
+    "abstract": "Cell-penetrating peptides (CPPs) are promising intracellular delivery vectors, but computational CPP identification, sequence optimization, and candidate generation are often studied as separate tasks. This study aimed to develop an integrated framework for CPP prediction and reward-guided sequence design. We developed CPPainter, a computational framework that couples a protein language model ensemble classifier with a reinforcement-learning-guided generator. CPPainter-Classifier outputs a continuous CPP probability score for CPP identification and sequence-level reward assignment. The CPPainter-Generator selects mutation sites with a trainable policy network, proposes amino acid substitutions using a masked language model, and updates the policy through REINFORCE. CPPainter-Classifier achieved a Matthews correlation coefficient (MCC) of 0.9482 on the internal CPPainter-Bench and scores of 0.9002, 0.9348, and 0.7339 on the external CPPCGM-Bench, SiameseCPP-Bench, and MLCPP2-Bench, respectively, outperforming previously reported methods by 1.2 to 7.0 percentage points. Starting from three seed pools, including known CPPs, bacterial signal peptides, and random sequences, the CPPainter-Generator produced 924 high-confidence, strictly novel CPP candidates. The generated candidates successfully reproduced canonical CPP amino acid patterns and physicochemical profiles, achieving Pearson correlations against the positive reference of 0.97 for molecular weight, 0.86 for the Eisenberg hydrophobic moment, and 0.80 for GRAVY hydropathy. CPPainter provides a unified computational framework for CPP identification, sequence optimization, and candidate generation. The generated sequences should be regarded as computationally prioritized CPP candidates and require further experimental validation.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Cell-Penetrating Peptides/chemistry",
+      "Reinforcement Machine Learning",
+      "Amino Acid Sequence",
+      "*Computational Biology/methods"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shang, Hongyu",
+        "Zhang, Zilong"
+      ],
+      "short_names": [
+        "Shang H",
+        "Zhang Z"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-1818-5695",
+        "ORCID: 0009-0007-0915-0856"
+      ],
+      "affiliations": [
+        "Zhejiang University , Hangzhou, Zhejiang310058, China.",
+        "Zhejiang University , Hangzhou, Zhejiang310058, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shang, Hongyu",
+        "short_name": "Shang H",
+        "identifiers": [
+          "0009-0008-1818-5695"
+        ],
+        "affiliations": [
+          "Zhejiang University , Hangzhou, Zhejiang310058, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zilong",
+        "short_name": "Zhang Z",
+        "identifiers": [
+          "0009-0007-0915-0856"
+        ],
+        "affiliations": [
+          "Zhejiang University , Hangzhou, Zhejiang310058, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/23 11:31",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43070975",
+      "42441732",
+      "40105337",
+      "39714579",
+      "40543267",
+      "42719545",
+      "32180124",
+      "30317992",
+      "29513192",
+      "42429095",
+      "40930190",
+      "34347603",
+      "39878455",
+      "42567568",
+      "29893128",
+      "30032609",
+      "30251610",
+      "33828175",
+      "36979457",
+      "35662468",
+      "38999985",
+      "42906051",
+      "42421200",
+      "26202262",
+      "33186582",
+      "32712315",
+      "33606823",
+      "21779156",
+      "42475469",
+      "34713805",
+      "41859462",
+      "39839972",
+      "22171592",
+      "38365724",
+      "29721534",
+      "39568115",
+      "36562719",
+      "31352350",
+      "36552778",
+      "29172443",
+      "33313751",
+      "23306408",
+      "25960231",
+      "26114640",
+      "30649170",
+      "25112216",
+      "43021603",
+      "42912902",
+      "42366251",
+      "25524829",
+      "23517638",
+      "33874824",
+      "24064418",
+      "40940628",
+      "23843291",
+      "42212626",
+      "23585561",
+      "30100904",
+      "42916603",
+      "38079575",
+      "31779220",
+      "25562654",
+      "37195405",
+      "37672879",
+      "30108593",
+      "41854299",
+      "40975372",
+      "26840305",
+      "38950972",
+      "41709632",
+      "33615648",
+      "39705787",
+      "41364690",
+      "26942714",
+      "37985456",
+      "29653223",
+      "35054898",
+      "41588770",
+      "28436664",
+      "43053137",
+      "31298779",
+      "42485874",
+      "21538329",
+      "39573886",
+      "29997382",
+      "37170980",
+      "26580613",
+      "24706763",
+      "25611217",
+      "31583914",
+      "34544332",
+      "30887171",
+      "38305405",
+      "24294979",
+      "30866424",
+      "28910080",
+      "23600610",
+      "40371895",
+      "22150630",
+      "32374475"
+    ],
+    "review": [
+      "43070975",
+      "30317992",
+      "39839972",
+      "36552778",
+      "23306408",
+      "30649170",
+      "25112216",
+      "33874824",
+      "23843291",
+      "38079575",
+      "37195405",
+      "26840305",
+      "33615648",
+      "39705787",
+      "31583914"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c02507",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

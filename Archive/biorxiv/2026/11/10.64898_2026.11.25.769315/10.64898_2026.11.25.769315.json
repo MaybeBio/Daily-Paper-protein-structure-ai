@@ -1,0 +1,387 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.25.769315",
+  "title": "ProFORGE: a composable sequence structure dynamics workflow validated by mechanoprotein design",
+  "doi": "10.64898/2026.11.25.769315",
+  "abstract": "Designing a protein to resist tension requires identifying the contacts that bear the load. We developed ProFORGE to track residues as a scaffold changes length and to select designs by steered molecular dynamics. Starting with the 56-residue GB1 domain, we generated 14,542 candidates using protein language models for scaffold expansion and fixed-backbone design for sequence refinement. Of 182 sequences that passed the initial screen in the final round, 19 also met the AlphaFold 3 confidence threshold. The number of backbone hydrogen bonds between the terminal strands correlated with mean peak force at both simulated pulling speeds (Spearman \\ensuremath{\\rho} = 0.83--0.85). Two 98-residue designs shared less than 10\\% global sequence identity with wild-type GB1. In single-molecule magnetic-tweezers measurements, their most probable unfolding forces were 117.9 and 132.1~pN, or 5.5 and 5.8 times those of the wild-type domains measured on the same tethers.",
+  "authors": [
+    "Yanzhang Huang",
+    "Wanqing Yang",
+    "Yang Wang",
+    "Zilong Guo",
+    "Jie-Li Wang",
+    "Yanwei Wang",
+    "Hu Chen",
+    "Jianwei Shuai",
+    "Fangfu Ye"
+  ],
+  "published_date": "2026-11-27",
+  "updated_date": "2026-11-27T21:50:12Z",
+  "journal": "bioRxiv",
+  "category": "Biophysics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769315",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769315.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Biophysics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Biophysics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T22:13:05Z",
+        "timestamp": 1795817585174,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "group-title": "Biophysics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                27
+              ]
+            ],
+            "date-time": "2026-11-27T00:00:00Z",
+            "timestamp": 1795737600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.biorxiv.org/about/FAQ#license"
+        }
+      ],
+      "funder": [
+        {
+          "name": "National Natural Science Foundation of China",
+          "award": [
+            "U24A2014"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U24A2014"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01h0zpd94",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "National Natural Science Foundation of China",
+          "award": [
+            "12674266"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "12674266"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01h0zpd94",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Graduate Scientific Research Foundation of Wenzhou University",
+          "award": [
+            "3162025003042"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "3162025003042"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/020hxh324",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "the Natural Science Foundation of Wenzhou",
+          "award": [
+            "2025G0009"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2025G0009"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Designing a protein to resist tension requires identifying the contacts that bear the load. We developed ProFORGE to track residues as a scaffold changes length and to select designs by steered molecular dynamics. Starting with the 56-residue GB1 domain, we generated 14,542 candidates using protein language models for scaffold expansion and fixed-backbone design for sequence refinement. Of 182 sequences that passed the initial screen in the final round, 19 also met the AlphaFold 3 confidence threshold. The number of backbone hydrogen bonds between the terminal strands correlated with mean peak force at both simulated pulling speeds (Spearman \\ensuremath{\\rho} = 0.83--0.85). Two 98-residue designs shared less than 10\\% global sequence identity with wild-type GB1. In single-molecule magnetic-tweezers measurements, their most probable unfolding forces were 117.9 and 132.1~pN, or 5.5 and 5.8 times those of the wild-type domains measured on the same tethers.</jats:p>",
+      "DOI": "10.64898/2026.11.25.769315",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T21:50:12Z",
+        "timestamp": 1795816212000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "ProFORGE: a composable sequence structure dynamics workflow validated by mechanoprotein design"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Yanzhang",
+          "family": "Huang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Institute of Physics, Chinese Academy of Sciences, Beijing 100190, China; School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wanqing",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Mathematics and Physics, Wenzhou University, Wenzhou 325035, Zhejiang, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yang",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of China Academy of Science, Wenzhou Institute;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zilong",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Biomedical Physics, Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, China; Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, C;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jie-Li",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Biomedical Physics, Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, China; Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, C;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yanwei",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Mathematics and Physics, Wenzhou University, Wenzhou 325035, Zhejiang, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Biomedical Physics, Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, China; Research Institute for Biomimetics and Soft Matter, Fujian Provincial Key Lab f;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianwei",
+          "family": "Shuai",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Fangfu",
+          "family": "Ye",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Physical Sciences, University of Chinese Academy of Sciences, Beijing 100049, China; Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou 325000, China; Beijing National Laboratory for Condensed Matter Physics and Laboratory of"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.25.769315",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2026-11-27T21:50:12Z",
+        "timestamp": 1795816212000
+      },
+      "score": 42.29997,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.25.769315"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.11.25.769315",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            27
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

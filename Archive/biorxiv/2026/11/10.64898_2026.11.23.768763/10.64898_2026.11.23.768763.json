@@ -1,0 +1,133 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.23.768763",
+  "title": "RIPPLE: learning nucleotide relations in an RNA foundation model",
+  "doi": "10.64898/2026.11.23.768763",
+  "abstract": "RNA function depends on interactions between nucleotides that can be widely separated in sequence, yet capturing these relationships remains challenging for RNA language models. Existing approaches primarily learn nucleotide relationships implicitly from individual nucleotide reconstruction or rely on external structural information to model nucleotide interactions. Here we introduce RIPPLE, an RNA foundation model that learns to identify and represent sparse, predictively useful nucleotide relationships directly from sequence. Pretrained on 32.4 million RNA sequences, RIPPLE uses pairwise predictive utility to guide relational learning, transferring training-time supervision into a sequence-only model without requiring structural inputs at inference. RIPPLE improves overall performance across five downstream tasks spanning RNA family classification, ribosome loading prediction, secondary-structure prediction, three-dimensional contact prediction, and splice-site recognition. Mechanistic analyses further show that utility-guided learning improves the recovery of informative interactions and enhances the transferability of learned RNA representations.",
+  "authors": [
+    "Hao Y",
+    "Guo X",
+    "Ran Z",
+    "Yang Y",
+    "Zhao C",
+    "Coin LJM",
+    "Sweeney CJ",
+    "Li F"
+  ],
+  "published_date": "2026-11-26",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768763",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768763.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1379145",
+    "raw_record": {
+      "id": "PPR1379145",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.23.768763",
+      "title": "RIPPLE: learning nucleotide relations in an RNA foundation model",
+      "authorString": "Hao Y, Guo X, Ran Z, Yang Y, Zhao C, Coin LJM, Sweeney CJ, Li F.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Hao Y",
+            "lastName": "Hao",
+            "firstName": "Yi",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Guo X",
+            "lastName": "Guo",
+            "firstName": "Xudong",
+            "initials": "X"
+          },
+          {
+            "fullName": "Ran Z",
+            "lastName": "Ran",
+            "firstName": "Zixu",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Yang Y",
+            "lastName": "Yang",
+            "firstName": "Yannan",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Zhao C",
+            "lastName": "Zhao",
+            "firstName": "Chunxia",
+            "initials": "C"
+          },
+          {
+            "fullName": "Coin LJM",
+            "lastName": "Coin",
+            "firstName": "Lachlan",
+            "initials": "LJM"
+          },
+          {
+            "fullName": "Sweeney CJ",
+            "lastName": "Sweeney",
+            "firstName": "Christopher",
+            "initials": "CJ"
+          },
+          {
+            "fullName": "Li F",
+            "lastName": "Li",
+            "firstName": "Fuyi",
+            "initials": "F"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "RNA function depends on interactions between nucleotides that can be widely separated in sequence, yet capturing these relationships remains challenging for RNA language models. Existing approaches primarily learn nucleotide relationships implicitly from individual nucleotide reconstruction or rely on external structural information to model nucleotide interactions. Here we introduce RIPPLE, an RNA foundation model that learns to identify and represent sparse, predictively useful nucleotide relationships directly from sequence. Pretrained on 32.4 million RNA sequences, RIPPLE uses pairwise predictive utility to guide relational learning, transferring training-time supervision into a sequence-only model without requiring structural inputs at inference. RIPPLE improves overall performance across five downstream tasks spanning RNA family classification, ribosome loading prediction, secondary-structure prediction, three-dimensional contact prediction, and splice-site recognition. Mechanistic analyses further show that utility-guided learning improves the recovery of informative interactions and enhances the transferability of learned RNA representations.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.23.768763"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-27",
+      "firstPublicationDate": "2026-11-26",
+      "firstIndexDate": "2026-11-27",
+      "hasEvaluations": "N"
+    }
+  }
+}

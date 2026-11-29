@@ -1,0 +1,229 @@
+{
+  "identity": {
+    "pmid": "43083738",
+    "doi": "10.3390/toxins18110498",
+    "title": "Benchmarking Structural Models of alpha-Conotoxin-Nicotinic Acetylcholine Receptor Complexes: Apo-Conformer Selection, Interface Information, and Deep-Learning Co-Folding."
+  },
+  "content": {
+    "abstract": "Conopeptides are a proven drug source, but translation stalls at one step: predicting how a peptide engages a human receptor before a clinical program commits. We benchmarked modelling of alpha-conotoxin-nicotinic acetylcholine receptor complexes at two deposited structures, kept separate because their data-leakage status differs: a human alpha7-ImI cryo-EM complex, rated MEDIUM leakage risk, and a non-human Aplysia acetylcholine-binding protein-RgIA crystal that lies inside the Boltz-2 training window and is therefore a positive control, not a held-out test. Apo-conformer choice fixes attainable accuracy before docking begins: the rigid-body floor spans 1.02-4.57 A across sixty deposited ImI models, and no unbound conformer of either toxin can occupy its own bound site without atomic overlap. In the rigid-body, no-refinement LightDock configuration tested here, no pose among 3144 scored swarms reached 3 A, and full disclosure of the interface gave a worse best pose than none; that ordering inverts when the receptor is truncated to its extracellular domain, so the sign of the effect belongs to the receptor construct, not the ligand class. Within that configuration, no scoring function ranked a near-native pose first, although five of nine ranked the deposited bound conformer first or within 1 A when it was inserted. Co-folding (Boltz-2) was CAPRI High at both anchors, neither a fully clean test, and recovered the loop B arginine anchor that no docked pose reached; a temporal control, Boltz-1, run at A2 only, still exceeded every docked result. Confidence did not support selection in the comparisons tested: in neither Boltz-2 nor Chai-1 did it separate the true binder from a shuffled decoy, track the measured species potency gap, or distinguish which of two opposite subunit interfaces the toxin occupied (p = 0.96). With five diffusion samples per condition, these comparisons have limited power: they show that confidence failed where it was tested, not how often it fails.",
+    "keywords": [
+      "co-folding",
+      "data leakage",
+      "ion channel",
+      "molecular docking",
+      "neuropharmacology",
+      "nicotinic acetylcholine receptor",
+      "peptide drug discovery",
+      "alpha-conotoxin"
+    ],
+    "mesh_terms": [
+      "*Conotoxins/chemistry/metabolism",
+      "Humans",
+      "*Receptors, Nicotinic/chemistry/metabolism",
+      "Molecular Docking Simulation",
+      "Animals",
+      "Aplysia",
+      "Protein Conformation",
+      "Protein Folding",
+      "Binding Sites",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jung, SungYeop",
+        "Kwon, Lee-Seung"
+      ],
+      "short_names": [
+        "Jung S",
+        "Kwon LS"
+      ],
+      "auids": [],
+      "affiliations": [
+        "School of Pharmacy and Medical Sciences, Griffith Health, Griffith University, Gold Coast, QLD 4222, Australia.",
+        "Department of Health Care Management, Eulji University, Daejeon 34824, Republic of Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jung, SungYeop",
+        "short_name": "Jung S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy and Medical Sciences, Griffith Health, Griffith University, Gold Coast, QLD 4222, Australia."
+        ]
+      },
+      {
+        "full_name": "Kwon, Lee-Seung",
+        "short_name": "Kwon LS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Health Care Management, Eulji University, Daejeon 34824, Republic of Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Toxins"
+    ],
+    "journal_abbrev": [
+      "Toxins (Basel)"
+    ],
+    "pub_date": "2026 Nov 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 11:32",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43083738",
+      "16505382",
+      "21390272",
+      "28874590",
+      "19712060",
+      "19013796",
+      "16956365",
+      "24420650",
+      "11641403",
+      "30249616",
+      "41982205",
+      "15227641",
+      "18295795",
+      "22802270",
+      "31330438",
+      "16803900",
+      "42862171",
+      "41468893",
+      "16689926",
+      "15609996",
+      "19131337",
+      "11124036",
+      "19901032",
+      "16290328",
+      "34940708",
+      "23092444",
+      "16193063",
+      "10508392",
+      "25740413",
+      "28361878",
+      "24100032",
+      "26796065",
+      "15157099",
+      "30987002",
+      "43056942",
+      "9403137",
+      "10391883",
+      "17481657",
+      "26925840",
+      "16716265",
+      "10431825",
+      "19210780",
+      "15929983",
+      "16964981",
+      "32101438",
+      "30469507",
+      "12127962",
+      "22617450",
+      "27646000",
+      "15160836",
+      "25713061",
+      "16979596",
+      "27727162",
+      "15983035",
+      "26170295",
+      "22571488",
+      "19501053",
+      "42334929",
+      "9174364",
+      "20145249",
+      "10529206",
+      "17635581",
+      "14581202",
+      "24740855",
+      "41509292",
+      "10194298",
+      "9547372",
+      "15182348",
+      "37910861",
+      "15857954",
+      "16500898",
+      "30009767",
+      "40017033",
+      "31118896",
+      "25918415",
+      "30359518",
+      "27721068",
+      "10771117",
+      "11323431",
+      "22072993",
+      "15951818",
+      "42769622",
+      "20163143",
+      "16637282",
+      "17497892",
+      "24398291",
+      "42475469",
+      "16289885",
+      "29784875",
+      "30025921",
+      "41890755",
+      "24122487",
+      "29363414",
+      "12734390",
+      "9782451",
+      "17292857",
+      "23831994",
+      "25710197",
+      "12614199",
+      "21888386"
+    ],
+    "review": [
+      "43083738",
+      "9403137",
+      "27727162",
+      "19501053",
+      "15182348",
+      "10771117"
+    ],
+    "pmc": [
+      "13808460"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=toxins18110498",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43083738/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1548",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

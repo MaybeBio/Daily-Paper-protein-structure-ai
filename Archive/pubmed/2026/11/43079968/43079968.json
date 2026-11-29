@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "pmid": "43079968",
+    "doi": "10.1142/S0219720026500150",
+    "title": "Where does AlphaFold make contact errors? A homology-controlled characterization of pLDDT, contact error, and the limits of contact refinement."
+  },
+  "content": {
+    "abstract": "Predicted protein structures are now abundant but imperfect, and low per-residue confidence (pLDDT) is widely taken to mark regions worth refining. Before building a refiner, we test that premise directly: Does low pLDDT actually predict AlphaFold contact error? Using a homology-controlled benchmark of matched AlphaFold-model (AFDB) inputs and experimental (PDB) targets, we compare AlphaFold and experimental contacts for every long-range residue pair and relate per-pair error to pLDDT. Across all 231 benchmark chains (4,208,603 long-range pairs; the effective sample is 231 chains since pairs are pseudo-replicated within proteins), AlphaFold's long-range contact calls are almost all correct, but this is expected: Most long-range pairs are non-contacts, so we focus on the contact-relevant errors. The per-pair contact-error rate is 0.0036 (95% bootstrap CI over chains 0.0033-0.0040), decomposed into false-positive contacts (asserted but absent) and missed real contacts. Low pLDDT is associated with elevated contact error (0.0089 below pLDDT 70 versus 0.0024 above, a 3.70x enrichment, 95% CI 3.3-4.1), but predicts it only weakly: The discrimination AUC of pLDDT as a contact-error score is 0.672 (95% CI 0.65-0.69), the best Youden threshold is near pLDDT 81 and the best F1 threshold near pLDDT 52, and pLDDT < 70 captures only 46% of all contact errors at sub-percent precision. This pair-level enrichment is partly inflated by dependence among pairs that share a low-confidence residue: capping each residue's contribution lowers it to 1.9-2.7x (AUC 0.56-0.63). Since high-confidence pairs greatly outnumber low-confidence ones, most contact errors (54%) in fact involve two high-confidence residues, so refinement aimed at low-confidence regions would miss the majority of errors. False-positive (44%) and false-negative (56%) errors have different pLDDT profiles. Sequence/evolutionary information (ESM-2 contact probabilities) identifies these errors partially (AUC 0.61-0.63 for false positives, 0.66-0.86 for missed contacts), and low-confidence pairs that sit near a high-confidence anchor have a lower error rate (0.0074 versus 0.0091), suggesting anchor-based correction is a direction worth pursuing. Consistent with the weak localization of error, on a common subset of chains, a hybrid transformer-geometric refiner selected on validation precision cannot be distinguished from a copy-input baseline that trusts the AlphaFold structure (paired bootstrap over chains does not exclude zero difference). The practical conclusion is that on high-quality AlphaFold inputs there is little contact error to recover and pLDDT does not localize it well; useful refinement will need error-specific, evolutionarily grounded signal and may exploit high-confidence anchors. We release the benchmark, the characterization pipeline, and the code.",
+    "keywords": [
+      "AlphaFold",
+      "Homology-controlled evaluation",
+      "Protein contact prediction",
+      "contact error",
+      "pLDDT",
+      "reproducible benchmark"
+    ],
+    "mesh_terms": [
+      "*Proteins/chemistry",
+      "Models, Molecular",
+      "*Protein Folding",
+      "Protein Conformation",
+      "Databases, Protein",
+      "Computational Biology/methods",
+      "Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Alam, Afaque",
+        "Kumar, Mukesh"
+      ],
+      "short_names": [
+        "Alam A",
+        "Kumar M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5527-651X"
+      ],
+      "affiliations": [
+        "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna 800005, Bihar, India.",
+        "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna 800005, Bihar, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Alam, Afaque",
+        "short_name": "Alam A",
+        "identifiers": [
+          "0000-0002-5527-651X"
+        ],
+        "affiliations": [
+          "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna 800005, Bihar, India."
+        ]
+      },
+      {
+        "full_name": "Kumar, Mukesh",
+        "short_name": "Kumar M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna 800005, Bihar, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of bioinformatics and computational biology"
+    ],
+    "journal_abbrev": [
+      "J Bioinform Comput Biol"
+    ],
+    "pub_date": "2026 Oct",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43079968",
+      "36321557",
+      "40937679",
+      "28056090",
+      "42615564",
+      "38791287",
+      "41874397",
+      "42475469",
+      "42691505",
+      "40501571",
+      "19772383",
+      "41005302",
+      "15268287",
+      "40476317",
+      "43062557",
+      "40251890",
+      "21928322",
+      "31622328",
+      "40131945",
+      "29082551",
+      "41556605",
+      "19183478",
+      "23760879",
+      "25974172",
+      "36680514",
+      "40424178",
+      "29047157",
+      "40976968",
+      "42508035",
+      "39379372",
+      "25431331",
+      "41152983",
+      "43043961",
+      "18511466",
+      "27802931",
+      "40561466",
+      "42028635",
+      "23140471",
+      "18694501",
+      "28472263",
+      "25524593",
+      "34288138",
+      "38226524",
+      "33153432",
+      "16573808",
+      "41047692",
+      "23900763",
+      "42119874",
+      "24637808",
+      "18712298",
+      "38005184",
+      "43080673",
+      "27787823",
+      "39672676",
+      "20487509",
+      "18041762",
+      "28784799",
+      "28845538",
+      "34029314",
+      "11159310",
+      "41201924",
+      "29673311",
+      "43006717",
+      "30726003",
+      "40133787",
+      "23074518",
+      "39990437",
+      "40387957",
+      "39697677",
+      "40973394",
+      "42335477",
+      "24410833",
+      "42654415",
+      "21044605",
+      "20225257",
+      "30871477",
+      "36928239",
+      "24267585",
+      "20438647",
+      "36539305",
+      "35134816",
+      "29071742",
+      "37131395",
+      "34791371",
+      "34015749",
+      "36322415",
+      "42540506",
+      "42814674",
+      "19289446",
+      "38979621",
+      "28113726",
+      "16752418",
+      "40067116",
+      "29860162",
+      "15645442",
+      "18296462",
+      "38873396",
+      "29275173",
+      "41303455",
+      "34112907"
+    ],
+    "review": [
+      "43079968",
+      "36321557",
+      "41152983",
+      "41047692",
+      "40387957",
+      "40973394",
+      "34015749"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.worldscientific.com/doi/10.1142/S0219720026500150?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

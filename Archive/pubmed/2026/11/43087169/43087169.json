@@ -1,0 +1,359 @@
+{
+  "identity": {
+    "pmid": "43087169",
+    "doi": "10.3390/gels12110964",
+    "title": "Artificial Intelligence-Assisted Design and Optimization of AMP-Re(CO)(3) (Nano)Microgel Systems: A New Perspective in Combating Antimicrobial Resistance."
+  },
+  "content": {
+    "abstract": "The escalating global threat of antimicrobial resistance (AMR) necessitates innovative therapeutic platforms beyond conventional antibiotics. Antimicrobial peptides (AMPs) coordinated with rhenium(I) tricarbonyl complexes ([fac-Re(CO)(3)](+)) represent a promising class of metallodrugs, merging the rapid membrane-disrupting action of AMPs with the oxidative stress, intracellular targeting, or theranostic potential of Re(I) centers. Encapsulation of these conjugates into (nano)microgel matrices further improves proteolytic stability, enables controlled or stimuli-responsive release, and supports localized delivery while minimizing systemic toxicity. Artificial intelligence (AI), including deep learning, generative models, and multi-objective optimization, dramatically accelerates every stage-from de novo AMP sequence design and metal-binding motif engineering to Re coordination prediction and rational nanogel formulation. This review outlines a proposed framework in AI-driven AMP discovery, Re-metallopeptide synthesis, nanogel/microgel delivery systems, and their integrated application. It highlights machine-learning (ML) and generative approaches for rapid optimization while addressing key challenges such as data scarcity, scalability, biocompatibility, and in vivo validation. Future directions emphasize closed-loop, multi-objective AI frameworks for personalized, smart antimicrobial platforms.",
+    "keywords": [
+      "(nano)microgels",
+      "AI-guided metal-peptide coordination",
+      "antimicrobial peptides",
+      "rhenium(I) tricarbonyl complexes"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chiriac, Vlad Mihai",
+        "Ivu, Andrei-Alexandru",
+        "Rusu, Alina Gabriela",
+        "Ghilan, Alina",
+        "Serban, Alexandru Mihail",
+        "Vieru, Alexandra",
+        "Nita, Loredana Elena",
+        "Chiriac, Aurica P"
+      ],
+      "short_names": [
+        "Chiriac VM",
+        "Ivu AA",
+        "Rusu AG",
+        "Ghilan A",
+        "Serban AM",
+        "Vieru A",
+        "Nita LE",
+        "Chiriac AP"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0571-6118",
+        "ORCID: 0009-0009-1045-4421",
+        "ORCID: 0000-0002-8913-7446",
+        "ORCID: 0000-0003-3389-9617",
+        "ORCID: 0000-0002-5788-3882",
+        "ORCID: 0000-0002-8452-1780"
+      ],
+      "affiliations": [
+        "Faculty of Electronics Telecommunications and Information Technology, \"Gh. Asachi\" Technical University, Bd. Carol I no. 11A, 700506 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania.",
+        "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chiriac, Vlad Mihai",
+        "short_name": "Chiriac VM",
+        "identifiers": [
+          "0000-0002-0571-6118"
+        ],
+        "affiliations": [
+          "Faculty of Electronics Telecommunications and Information Technology, \"Gh. Asachi\" Technical University, Bd. Carol I no. 11A, 700506 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Ivu, Andrei-Alexandru",
+        "short_name": "Ivu AA",
+        "identifiers": [
+          "0009-0009-1045-4421"
+        ],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Rusu, Alina Gabriela",
+        "short_name": "Rusu AG",
+        "identifiers": [
+          "0000-0002-8913-7446"
+        ],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Ghilan, Alina",
+        "short_name": "Ghilan A",
+        "identifiers": [],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Serban, Alexandru Mihail",
+        "short_name": "Serban AM",
+        "identifiers": [],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Vieru, Alexandra",
+        "short_name": "Vieru A",
+        "identifiers": [
+          "0000-0003-3389-9617"
+        ],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Nita, Loredana Elena",
+        "short_name": "Nita LE",
+        "identifiers": [
+          "0000-0002-5788-3882"
+        ],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      },
+      {
+        "full_name": "Chiriac, Aurica P",
+        "short_name": "Chiriac AP",
+        "identifiers": [
+          "0000-0002-8452-1780"
+        ],
+        "affiliations": [
+          "\"Petru Poni\" Institute of Macromolecular Chemistry, 41 A Grigore Ghica Voda Alley, 700487 Iasi, Romania."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Gels (Basel, Switzerland)"
+    ],
+    "journal_abbrev": [
+      "Gels"
+    ],
+    "pub_date": "2026 Oct 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-29 09:50:48"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43087169",
+      "42505601",
+      "41900351",
+      "42871999",
+      "41463765",
+      "40459283",
+      "41755839",
+      "41273666",
+      "42792030",
+      "42245225",
+      "42943597",
+      "41880932",
+      "42846869",
+      "41750530",
+      "42054758",
+      "41009902",
+      "41753681",
+      "42817128",
+      "42562952",
+      "43023445",
+      "42475469",
+      "43071230",
+      "41340279",
+      "42909843",
+      "42976574",
+      "42198231",
+      "42450222",
+      "42718568",
+      "42227973",
+      "42546809",
+      "41923798",
+      "40298559",
+      "42955867",
+      "42370218",
+      "39590524",
+      "37992451",
+      "42152657",
+      "41614958",
+      "42242512",
+      "41859321",
+      "41754661",
+      "39651182",
+      "41112193",
+      "42769669",
+      "41388211",
+      "41772350",
+      "42168313",
+      "42670666",
+      "42568698",
+      "42533587",
+      "41317099",
+      "42409550",
+      "42776794",
+      "41801219",
+      "43068073",
+      "40772340",
+      "42004942",
+      "39906157",
+      "42827724",
+      "41106780",
+      "40365533",
+      "41474459",
+      "42385135",
+      "42569460",
+      "41977325",
+      "42372463",
+      "40887563",
+      "42466699",
+      "42993398",
+      "42153319",
+      "42805095",
+      "43093666",
+      "42671526",
+      "42369537",
+      "42390826",
+      "42192691",
+      "42921724",
+      "42769491",
+      "42381547",
+      "41941849",
+      "41044364",
+      "42691128",
+      "32033885",
+      "38856172",
+      "41982233",
+      "42742907",
+      "42545459",
+      "36290108",
+      "42501719",
+      "42353385",
+      "41630488",
+      "42044246",
+      "42734343",
+      "43043113",
+      "42344774",
+      "41253282",
+      "42876369",
+      "42569261",
+      "40847227",
+      "41348598"
+    ],
+    "review": [
+      "43087169",
+      "42505601",
+      "41900351",
+      "42871999",
+      "41463765",
+      "40459283",
+      "41755839",
+      "41273666",
+      "42792030",
+      "42245225",
+      "42943597",
+      "42846869",
+      "41750530",
+      "42054758",
+      "41009902",
+      "41753681",
+      "42562952",
+      "43071230",
+      "42909843",
+      "42198231",
+      "42450222",
+      "42546809",
+      "41923798",
+      "40298559",
+      "42955867",
+      "42370218",
+      "39590524",
+      "37992451",
+      "42152657",
+      "41614958",
+      "42242512",
+      "41859321",
+      "41754661",
+      "42769669",
+      "41388211",
+      "41772350",
+      "42670666",
+      "42568698",
+      "42533587",
+      "41317099",
+      "42409550",
+      "42776794",
+      "43068073",
+      "40772340",
+      "42004942",
+      "39906157",
+      "42827724",
+      "41106780",
+      "40365533",
+      "41474459",
+      "42385135",
+      "42569460",
+      "41977325",
+      "42372463",
+      "40887563",
+      "42466699",
+      "42993398",
+      "42153319",
+      "42805095",
+      "43093666",
+      "42671526",
+      "42369537",
+      "42390826",
+      "42192691",
+      "42921724",
+      "42769491",
+      "42381547",
+      "32033885",
+      "38856172",
+      "41982233",
+      "42742907",
+      "42545459",
+      "36290108",
+      "42353385",
+      "41630488",
+      "42344774",
+      "41253282",
+      "42569261"
+    ],
+    "pmc": [
+      "13804768"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=gels12110964",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

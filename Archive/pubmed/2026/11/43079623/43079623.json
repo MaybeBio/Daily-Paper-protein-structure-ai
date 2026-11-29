@@ -1,0 +1,360 @@
+{
+  "identity": {
+    "pmid": "43079623",
+    "doi": "10.1186/s13059-026-04266-w",
+    "title": "Epitope-conditioned generation of T-cell receptor beta-chain CDR3 candidates using a pre-trained transformer model."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Prioritizing T-cell receptor (TCR) candidates for defined peptide-HLA targets is an important step in TCR-based immunotherapy development, but it still relies heavily on laborious and expensive experimental screening. Recent advancements in generative artificial intelligence have demonstrated promising power in protein design and engineering. In this regard, we propose a pre-trained transformer model, termed Epitope-Receptor-Transformer (ERTransformer), for the epitope-conditioned generation of candidate TCR beta-chain CDR3 sequences. RESULTS: ERTransformer is built on EpitopeBERT and ReceptorBERT, which are trained using 1.9 million epitope sequences and 33.1 million TCR sequences, respectively. To demonstrate the model capability, we generate 1,000 candidate TCR beta-chain CDR3 sequences for each of the five epitopes with known natural TCRs. The generated candidates show low sequence similarity to natural TCR beta-chains while retaining plausible CDR3 length, amino-acid composition, and conservative substitution patterns. We further conduct wet-lab experiments using flow cytometry in defined TCR/pMHC contexts and find that the level of T cell activation induced by selected artificial TCRs is either comparable to or even surpasses that of natural ones. CONCLUSIONS: Our work suggests that ERTransformer can expand and prioritize candidate TCR beta-chain CDR3 sequences for downstream experimental screening in defined peptide-HLA and TCR-chain contexts.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Receptors, Antigen, T-Cell, alpha-beta/genetics/chemistry/immunology",
+      "Humans",
+      "*Complementarity Determining Regions/genetics/chemistry/immunology",
+      "Generative Artificial Intelligence",
+      "Amino Acid Sequence",
+      "*Epitopes, T-Lymphocyte/immunology/genetics",
+      "T-Lymphocytes/immunology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yang, Jiannan",
+        "He, Bing",
+        "Guan, Lei",
+        "Chen, Shouzhi",
+        "Zhao, Yu",
+        "Jiang, Feng",
+        "Wang, Zhonghuang",
+        "Guo, Yixin",
+        "Xu, Zhimeng",
+        "Yuan, Bo",
+        "Song, Jiangning",
+        "Zhang, Qingpeng",
+        "Li, Ting",
+        "Yao, Jianhua"
+      ],
+      "short_names": [
+        "Yang J",
+        "He B",
+        "Guan L",
+        "Chen S",
+        "Zhao Y",
+        "Jiang F",
+        "Wang Z",
+        "Guo Y",
+        "Xu Z",
+        "Yuan B",
+        "Song J",
+        "Zhang Q",
+        "Li T",
+        "Yao J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "School of Data Science, City University of Hong Kong, 83 Tat Chee Avenue, Kowloon Tong, Hong Kong.",
+        "HKU Musketeers Foundation Institute of Data Science, The University of Hong Kong, No. 3 University Drive, Pokfulam, Hong Kong.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China. hebinghb@gmail.com.",
+        "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers and National Clinical Research Center for Digestive Diseases, Xijing Hospital of Digestive Diseases, Xi'an, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+        "Department of Systems Biology, Harvard Medical School, Harvard University, 25 Shattuck Street, Boston, MA, 02115, USA.",
+        "Biomedicine Discovery Institute and Monash Data Futures Institute, Monash University, Melbourne, VIC, 3800, Australia.",
+        "HKU Musketeers Foundation Institute of Data Science, The University of Hong Kong, No. 3 University Drive, Pokfulam, Hong Kong. qpzhang@hku.hk.",
+        "Department of Pharmacology and Pharmacy, Faculty of Medicine, The University of Hong Kong, 7 Sassoon Road, Pokfulam, Hong Kong. qpzhang@hku.hk.",
+        "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers and National Clinical Research Center for Digestive Diseases, Xijing Hospital of Digestive Diseases, Xi'an, China. romaliting18@163.com.",
+        "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China. jianhua.yao@gmail.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yang, Jiannan",
+        "short_name": "Yang J",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+          "School of Data Science, City University of Hong Kong, 83 Tat Chee Avenue, Kowloon Tong, Hong Kong.",
+          "HKU Musketeers Foundation Institute of Data Science, The University of Hong Kong, No. 3 University Drive, Pokfulam, Hong Kong."
+        ]
+      },
+      {
+        "full_name": "He, Bing",
+        "short_name": "He B",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China. hebinghb@gmail.com."
+        ]
+      },
+      {
+        "full_name": "Guan, Lei",
+        "short_name": "Guan L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers and National Clinical Research Center for Digestive Diseases, Xijing Hospital of Digestive Diseases, Xi'an, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Shouzhi",
+        "short_name": "Chen S",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Yu",
+        "short_name": "Zhao Y",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Feng",
+        "short_name": "Jiang F",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zhonghuang",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Yixin",
+        "short_name": "Guo Y",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Zhimeng",
+        "short_name": "Xu Z",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China."
+        ]
+      },
+      {
+        "full_name": "Yuan, Bo",
+        "short_name": "Yuan B",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China.",
+          "Department of Systems Biology, Harvard Medical School, Harvard University, 25 Shattuck Street, Boston, MA, 02115, USA."
+        ]
+      },
+      {
+        "full_name": "Song, Jiangning",
+        "short_name": "Song J",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedicine Discovery Institute and Monash Data Futures Institute, Monash University, Melbourne, VIC, 3800, Australia."
+        ]
+      },
+      {
+        "full_name": "Zhang, Qingpeng",
+        "short_name": "Zhang Q",
+        "identifiers": [],
+        "affiliations": [
+          "HKU Musketeers Foundation Institute of Data Science, The University of Hong Kong, No. 3 University Drive, Pokfulam, Hong Kong. qpzhang@hku.hk.",
+          "Department of Pharmacology and Pharmacy, Faculty of Medicine, The University of Hong Kong, 7 Sassoon Road, Pokfulam, Hong Kong. qpzhang@hku.hk."
+        ]
+      },
+      {
+        "full_name": "Li, Ting",
+        "short_name": "Li T",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Holistic Integrative Management of Gastrointestinal Cancers and National Clinical Research Center for Digestive Diseases, Xijing Hospital of Digestive Diseases, Xi'an, China. romaliting18@163.com."
+        ]
+      },
+      {
+        "full_name": "Yao, Jianhua",
+        "short_name": "Yao J",
+        "identifiers": [],
+        "affiliations": [
+          "AI for Life Sciences Lab, Tencent, Nanshan District, Shenzhen, 518054, China. jianhua.yao@gmail.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genome biology"
+    ],
+    "journal_abbrev": [
+      "Genome Biol"
+    ],
+    "pub_date": "2026 Sep 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-29 09:51:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43079623",
+      "39576224",
+      "33927715",
+      "42101565",
+      "11559817",
+      "24886643",
+      "41451541",
+      "16641112",
+      "10925283",
+      "31765434",
+      "7684683",
+      "31555288",
+      "31237075",
+      "8080845",
+      "33346826",
+      "7514130",
+      "25804828",
+      "21149604",
+      "12778474",
+      "20132663",
+      "27442436",
+      "42649117",
+      "28534993",
+      "19403059",
+      "7650368",
+      "8258346",
+      "28087912",
+      "17601376",
+      "11937549",
+      "24801021",
+      "24813203",
+      "42418829",
+      "34487137",
+      "1694219",
+      "21898091",
+      "11801634",
+      "38711371",
+      "12734356",
+      "19317896",
+      "11994103",
+      "41951057",
+      "25710913",
+      "8738976",
+      "10453014",
+      "32184241",
+      "41415277",
+      "33981311",
+      "30833553",
+      "41050667",
+      "25480393",
+      "31552033",
+      "9686752",
+      "18155234",
+      "20189651",
+      "39623867",
+      "1836012",
+      "9712003",
+      "11332651",
+      "16409835",
+      "7477993",
+      "42398735",
+      "7568039",
+      "17105495",
+      "12517961",
+      "42691161",
+      "31417541",
+      "30945971",
+      "21606376",
+      "28636592",
+      "8529107",
+      "16365428",
+      "9095267",
+      "33679738",
+      "12626564",
+      "36966551",
+      "12917259",
+      "28945243",
+      "10600007",
+      "1371786",
+      "7500015",
+      "8270877",
+      "15276395",
+      "8633209",
+      "40031605",
+      "39883514",
+      "9488157",
+      "22820567",
+      "29967390",
+      "21118816",
+      "42504034",
+      "7519648",
+      "8603494",
+      "10202004",
+      "9808568",
+      "10540204",
+      "31856905",
+      "26227771",
+      "7963521",
+      "9560256",
+      "10477628"
+    ],
+    "review": [
+      "43079623",
+      "42504034"
+    ],
+    "pmc": [
+      "13798948"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04266-w",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43079623/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-HLA-DQA1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-972",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
