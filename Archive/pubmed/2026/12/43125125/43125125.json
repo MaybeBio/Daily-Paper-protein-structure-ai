@@ -1,0 +1,264 @@
+{
+  "identity": {
+    "pmid": "43125125",
+    "doi": "10.1021/acs.jctc.6c01861",
+    "title": "EnsemblePAE: A PAE-Guided Structure-Based Model for Efficient Sampling of Protein Conformational Ensembles from AlphaFold Predictions."
+  },
+  "content": {
+    "abstract": "AlphaFold has revolutionized protein structure prediction, yet extracting conformational dynamics from a single predicted structure remains a major challenge. Here, we present EnsemblePAE, a PAE-guided structure-based model that transforms AlphaFold's predicted aligned error (PAE) into heterogeneous native interactions for efficient coarse-grained simulations. By systematically evaluating different PAE rescaling schemes, we identify an optimal formulation that balances structural stability and conformational flexibility. Benchmarking on a diverse set of allosteric proteins and 106 proteins from the DynDom database demonstrates that EnsemblePAE substantially improves the prediction of alternative conformations over conventional structure-based models and achieves performance comparable to BioEmu while requiring only minutes of simulation on a single GPU. Beyond conformational transitions, EnsemblePAE also captures complex protein folding dynamics and reveals metastable folding intermediates absent in conventional structure-based models. These results demonstrate that AlphaFold PAE encodes physically meaningful information about protein energy landscapes and establish EnsemblePAE as a simple, interpretable, and computationally efficient framework for exploring protein conformational ensembles.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ren, Weitong",
+        "Liu, Aoru",
+        "Yan, Zhiqiang",
+        "Tang, Qian-Yuan",
+        "Li, Wenfei",
+        "Wang, Wei"
+      ],
+      "short_names": [
+        "Ren W",
+        "Liu A",
+        "Yan Z",
+        "Tang QY",
+        "Li W",
+        "Wang W"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8889-4587",
+        "ORCID: 0000-0003-2679-4075",
+        "ORCID: 0000-0001-5441-0302"
+      ],
+      "affiliations": [
+        "Wenzhou Key Laboratory of Biophysics, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, Zhejiang325000, China.",
+        "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+        "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+        "School of Physics, Nanjing University, Nanjing210093, China.",
+        "Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, Zhejiang325000, China.",
+        "Department of Physics, Hong Kong Baptist University, 224 Waterloo Road, Kowloon Tong, Hong Kong SAR, China.",
+        "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+        "School of Physics, Nanjing University, Nanjing210093, China.",
+        "Department of Cardiology, Cardiovascular Disease Center, Jiangsu Key Laboratory for Cardiovascular Information and Health Engineering Medicine, Nanjing Drum Tower Hospital, Medical School, Nanjing University, Nanjing210093, P. R. China.",
+        "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+        "School of Physics, Nanjing University, Nanjing210093, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ren, Weitong",
+        "short_name": "Ren W",
+        "identifiers": [
+          "0000-0001-8889-4587"
+        ],
+        "affiliations": [
+          "Wenzhou Key Laboratory of Biophysics, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, Zhejiang325000, China.",
+          "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Aoru",
+        "short_name": "Liu A",
+        "identifiers": [],
+        "affiliations": [
+          "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+          "School of Physics, Nanjing University, Nanjing210093, China."
+        ]
+      },
+      {
+        "full_name": "Yan, Zhiqiang",
+        "short_name": "Yan Z",
+        "identifiers": [],
+        "affiliations": [
+          "Zhejiang Key Laboratory of Soft Matter Biomedical Materials, Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, Zhejiang325000, China."
+        ]
+      },
+      {
+        "full_name": "Tang, Qian-Yuan",
+        "short_name": "Tang QY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Hong Kong Baptist University, 224 Waterloo Road, Kowloon Tong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Li, Wenfei",
+        "short_name": "Li W",
+        "identifiers": [
+          "0000-0003-2679-4075"
+        ],
+        "affiliations": [
+          "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+          "School of Physics, Nanjing University, Nanjing210093, China.",
+          "Department of Cardiology, Cardiovascular Disease Center, Jiangsu Key Laboratory for Cardiovascular Information and Health Engineering Medicine, Nanjing Drum Tower Hospital, Medical School, Nanjing University, Nanjing210093, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wang, Wei",
+        "short_name": "Wang W",
+        "identifiers": [
+          "0000-0001-5441-0302"
+        ],
+        "affiliations": [
+          "National Laboratory of Solid State Microstructure, Nanjing University, Nanjing210093, China.",
+          "School of Physics, Nanjing University, Nanjing210093, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Nov 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:23",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43125125",
+      "42845545",
+      "38869513",
+      "41472324",
+      "42225696",
+      "42268730",
+      "42734541",
+      "41954434",
+      "41851975",
+      "42670848",
+      "38617283",
+      "40387957",
+      "39684679",
+      "42425235",
+      "41326937",
+      "42223122",
+      "26487681",
+      "37140053",
+      "42475469",
+      "30240202",
+      "39697677",
+      "42178622",
+      "41830912",
+      "35976160",
+      "42989395",
+      "25659594",
+      "40496892",
+      "37681096",
+      "38865109",
+      "43062557",
+      "40663537",
+      "42412831",
+      "25677872",
+      "20143816",
+      "39337567",
+      "41432299",
+      "42615564",
+      "35994486",
+      "42140310",
+      "41254233",
+      "25691321",
+      "38798650",
+      "42149955",
+      "39952928",
+      "41644540",
+      "39446390",
+      "41481844",
+      "42393517",
+      "42027778",
+      "40161645",
+      "42711316",
+      "42732698",
+      "39190764",
+      "41894491",
+      "43111866",
+      "40976968",
+      "37896786",
+      "35705565",
+      "40463224",
+      "42427654",
+      "34358545",
+      "22067165",
+      "42906387",
+      "41898756",
+      "30404229",
+      "42316385",
+      "24564893",
+      "39990437",
+      "25176255",
+      "42599200",
+      "23912807",
+      "36774359",
+      "29186229",
+      "41152377",
+      "17876825",
+      "42583324",
+      "42093179",
+      "29501958",
+      "38018910",
+      "42427316",
+      "24061919",
+      "24565020",
+      "38732174",
+      "42581579",
+      "38370653",
+      "30700993",
+      "24048570",
+      "38603560",
+      "29205504",
+      "42922609",
+      "42340349",
+      "30141937",
+      "21793008",
+      "28983093",
+      "26583873",
+      "27267322",
+      "34845619",
+      "27797194",
+      "40264953",
+      "40792461"
+    ],
+    "review": [
+      "43125125",
+      "40387957",
+      "42425235",
+      "41326937",
+      "35976160",
+      "37681096",
+      "20143816",
+      "42149955",
+      "42027778",
+      "34358545",
+      "42906387",
+      "30404229",
+      "38603560"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01861",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

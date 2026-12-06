@@ -1,0 +1,217 @@
+{
+  "identity": {
+    "pmid": "43133448",
+    "doi": "10.1186/s13321-026-01345-9",
+    "title": "RATAN-PBind: Retrieval-Augmented, Target-Aware Nomination of de novo protein binders within a characterized applicability domain."
+  },
+  "content": {
+    "abstract": "De novo binder design produces thousands of candidate sequences per campaign and experimental success stays low, so a campaign on a target that already has labelled candidates needs an inexpensive way to decide which to test. We present RATAN-PBind (Retrieval-Augmented, Target-Aware Nomination for Protein Binding), a gradient-boosted model that ranks candidate binders from composition and physicochemical descriptors, design-method priors, structure-derived scores and a target-conditioned prototype-similarity feature from ESM-2 embeddings, fitted on 1,846 of 2,630 labelled protein-target pairs across 24 targets. The central result is a measured applicability domain, with the regime reported for each candidate. In distribution the model reaches a held-out area under the receiver operating characteristic curve (AUROC) of 0.946 (95% confidence interval 0.920-0.969); a fresh campaign on a known target gives 0.70-0.76, and the leakage-free nested cross-validated estimate is 0.895. The top-ranked 10% is enriched 4.65-fold over the 17.1% test-set binding rate in distribution, and 1.7 to 3.6-fold when a design method or author is held out. Performance falls to near chance for a target held out of training and to chance for an independent external collection of binders. The new-target case is partly recoverable: over 100 support draws, adding two labelled binders and two non-binders to the prototype database raises mean AUROC from 0.574 to 0.685 without retraining, with draws from 0.302 to 0.994. The model classifies binding rather than ranking affinity, and its nominations have not been tested prospectively.Scientific contribution We give a quantitative applicability domain for de novo binder prioritization, mapping performance across four generalization axes with negative controls, leakage audits and grouped prospective splits, so a practitioner knows which predictions to act on. We introduce a target-conditioned prototype-similarity feature from protein language model embeddings, which contributes more to the discriminative signal than any other feature block on a random split and lets a new target be added without retraining. Scope: AUROC 0.946 in distribution, 0.70-0.76 for a fresh campaign on a known target, and near chance for an unseen target until a few labels are supplied.",
+    "keywords": [
+      "Applicability domain",
+      "Binding prediction",
+      "ESM-2",
+      "Few-shot learning",
+      "Generative protein design",
+      "Gradient boosting",
+      "Protein language model",
+      "Proteinbase",
+      "Protein-protein interaction",
+      "SHAP interpretability"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kartic",
+        "Choi, Jiwon",
+        "Park, Tae-Sik"
+      ],
+      "short_names": [
+        "Kartic",
+        "Choi J",
+        "Park TS"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-5939-4192",
+        "ORCID: 0009-0006-7270-720X",
+        "ORCID: 0000-0002-4629-947X"
+      ],
+      "affiliations": [
+        "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea.",
+        "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea.",
+        "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea. tspark@gachon.ac.kr.",
+        "Lipidomia Inc., Seongnam, Gyeonggido, 13120, Republic of Korea. tspark@gachon.ac.kr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kartic",
+        "short_name": "Kartic",
+        "identifiers": [
+          "0009-0005-5939-4192"
+        ],
+        "affiliations": [
+          "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Choi, Jiwon",
+        "short_name": "Choi J",
+        "identifiers": [
+          "0009-0006-7270-720X"
+        ],
+        "affiliations": [
+          "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Park, Tae-Sik",
+        "short_name": "Park TS",
+        "identifiers": [
+          "0000-0002-4629-947X"
+        ],
+        "affiliations": [
+          "Department of Life Sciences, Gachon University, Seongnam, Gyeonggido, 13120, Republic of Korea. tspark@gachon.ac.kr.",
+          "Lipidomia Inc., Seongnam, Gyeonggido, 13120, Republic of Korea. tspark@gachon.ac.kr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of cheminformatics"
+    ],
+    "journal_abbrev": [
+      "J Cheminform"
+    ],
+    "pub_date": "2026 Dec 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 05:33",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43133448",
+      "36321557",
+      "41310253",
+      "42941928",
+      "42941571",
+      "42324504",
+      "42475469",
+      "43053223",
+      "41636346",
+      "43107936",
+      "43047539",
+      "40804173",
+      "41596767",
+      "42015301",
+      "42857378",
+      "43087753",
+      "41859462",
+      "42072649",
+      "39091799",
+      "37873004",
+      "42541540",
+      "42849897",
+      "43115454",
+      "43062557",
+      "42458575",
+      "42455615",
+      "36430386",
+      "42929548",
+      "42222300",
+      "42938289",
+      "42779796",
+      "43038755",
+      "42345827",
+      "23912807",
+      "42797490",
+      "42498639",
+      "43093413",
+      "42818624",
+      "41998703",
+      "42847777",
+      "43001931",
+      "34628062",
+      "43088154",
+      "42792861",
+      "42447641",
+      "39266056",
+      "42659949",
+      "42978960",
+      "42108630",
+      "39841846",
+      "42384919",
+      "42489162",
+      "42767575",
+      "42445524",
+      "41154264",
+      "42753517",
+      "42308581",
+      "42691622",
+      "42536998",
+      "43059940",
+      "42653094",
+      "42565845",
+      "41527527",
+      "42883951",
+      "42938217",
+      "41394589",
+      "42486025",
+      "42450039",
+      "41564299",
+      "12653501",
+      "42327177",
+      "42560030",
+      "38309959",
+      "39475544",
+      "42987309",
+      "42851912",
+      "43096171",
+      "42780371",
+      "34904892",
+      "39295942",
+      "41072899",
+      "42598742",
+      "43010087",
+      "41578956",
+      "42923537",
+      "42602138",
+      "39803556",
+      "41807394",
+      "42922519",
+      "42544207",
+      "42854046",
+      "41803835",
+      "42794577",
+      "42696056",
+      "41136815",
+      "42213198",
+      "42814674",
+      "42800260",
+      "43063775",
+      "41969262"
+    ],
+    "review": [
+      "43133448",
+      "36321557"
+    ],
+    "pmc": [
+      "13836065"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

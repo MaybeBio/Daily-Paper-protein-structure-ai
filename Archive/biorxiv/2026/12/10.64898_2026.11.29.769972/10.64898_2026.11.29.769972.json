@@ -1,0 +1,99 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.29.769972",
+  "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+  "doi": "10.64898/2026.11.29.769972",
+  "abstract": "We present CreatiPhage-1.5, a 140.27M-parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33.06 billion bases. Combining reduced and delayed feed-forward weight decay, a narrower final feed-forward layer and an auxiliary three-base readout eliminated near-zero optimizer momentum in the feed-forward layers and lowered validation loss at matched training steps on the same corpus. On 7,500 held-out genomes, CreatiPhage-1.5 reduced test perplexity to 2.9753, compared with 3.3550 for CreatiPhage-1 and 3.5491 for megaDNA. Frozen representations from CreatiPhage-1.5 achieved the highest five-fold Spearman correlations on infA mutational fitness and four bacterial translation-efficiency assays, whereas CreatiPhage-1 scored highest on phage λ gene essentiality. Across 1,024 sequences generated per model under a shared sampling protocol, CreatiPhage-1.5 raised median marker-protein structure confidence (ESMFold pLDDT) from 26.05 to 36.06; CheckV assigned 65 generated sequences to its high-quality tier and 220 to medium-quality, with 558 undetermined. Seventy-three CreatiPhage-1.5 sequences recovered a co-directional terminase–portal–major head packaging module, compared with one from CreatiPhage-1, and the highest-confidence generated capsid marker (mean pLDDT 92.21) shared a structural core with the experimentally resolved HK97 gp5 capsid protein.",
+  "authors": [
+    "Ding H",
+    "Wu N",
+    "Qiu T"
+  ],
+  "published_date": "2026-12-01",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1382713",
+    "raw_record": {
+      "id": "PPR1382713",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.29.769972",
+      "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+      "authorString": "Ding H, Wu N, Qiu T.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ding H",
+            "lastName": "Ding",
+            "firstName": "Hao",
+            "initials": "H"
+          },
+          {
+            "fullName": "Wu N",
+            "lastName": "Wu",
+            "firstName": "Nannan",
+            "initials": "N"
+          },
+          {
+            "fullName": "Qiu T",
+            "lastName": "Qiu",
+            "firstName": "Tianyi",
+            "initials": "T"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "We present CreatiPhage-1.5, a 140.27M-parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33.06 billion bases. Combining reduced and delayed feed-forward weight decay, a narrower final feed-forward layer and an auxiliary three-base readout eliminated near-zero optimizer momentum in the feed-forward layers and lowered validation loss at matched training steps on the same corpus. On 7,500 held-out genomes, CreatiPhage-1.5 reduced test perplexity to 2.9753, compared with 3.3550 for CreatiPhage-1 and 3.5491 for megaDNA. Frozen representations from CreatiPhage-1.5 achieved the highest five-fold Spearman correlations on  infA mutational fitness and four bacterial translation-efficiency assays, whereas CreatiPhage-1 scored highest on phage  λ gene essentiality. Across 1,024 sequences generated per model under a shared sampling protocol, CreatiPhage-1.5 raised median marker-protein structure confidence (ESMFold pLDDT) from 26.05 to 36.06; CheckV assigned 65 generated sequences to its high-quality tier and 220 to medium-quality, with 558 undetermined. Seventy-three CreatiPhage-1.5 sequences recovered a co-directional terminase–portal–major head packaging module, compared with one from CreatiPhage-1, and the highest-confidence generated capsid marker (mean pLDDT 92.21) shared a structural core with the experimentally resolved HK97 gp5 capsid protein.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.29.769972"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-02",
+      "firstPublicationDate": "2026-12-01",
+      "firstIndexDate": "2026-12-02",
+      "hasEvaluations": "N"
+    }
+  }
+}

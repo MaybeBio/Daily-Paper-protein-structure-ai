@@ -1,0 +1,293 @@
+{
+  "identity": {
+    "pmid": "43134691",
+    "doi": "10.34133/csbj.0269",
+    "title": "Modeling Antibody Interactions with Hemagglutinin and Neuraminidase Proteins of Influenza A Virus: Insights into Applicability of Docking and AlphaFold3."
+  },
+  "content": {
+    "abstract": "The high-resolution structure of antigen-antibody complexes is critical for the development of therapeutic antibodies. Experimental methods for determining complex structures are resource- and labor-intensive, making computational structure prediction important complementary techniques. However, the performance of molecular docking and protein structure prediction methods in therapeutic anti-influenza A virus (anti-IAV) antibody structure prediction still lacks systematic evaluation. In this study, we conducted a benchmark assessment of the antigen-antibody interaction reconstruction capability of existing molecular docking and protein structure prediction methods (AlphaFold3) using a nonredundant dataset of IAV hemagglutinin-antibody and neuraminidase-antibody complex structures. We evaluated the optimal performance of docking methods in reconstructing complex structures through a global redocking task involving 156 antibody cases with antibody-antigen bound structures. In another more challenging task involving 53 antibody cases, we compared model-bound docking using predicted antibody models and sequence-based complex prediction by AlphaFold3 for reconstructing antigen-antibody interactions. The results indicated that AlphaFold3 achieved a success rate substantially higher than that of model-bound docking yet lower than that of bound-bound redocking. Furthermore, through binding activity experimental data from 8 anti-IAV antibodies against different hemagglutinin subtypes, we found that the interface predicted template modeling score of the AlphaFold3-predicted structures was associated with, and could help discriminate, binding versus nonbinding pairs in this dataset. This study delineates the performance boundaries and applicable scenarios of existing molecular docking and AlphaFold3, providing a reference for the structural predictions involved in the development and rational design of therapeutic antibodies against IAV.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wu, Jinxia",
+        "Zhao, Wenbin",
+        "Chen, Zhengshan",
+        "Zhu, Zheng",
+        "Li, Linkuo",
+        "Lv, Peng",
+        "Dong, Yunzhu",
+        "Zhang, Guanying",
+        "Li, Jianmin",
+        "Chi, Xiangyang"
+      ],
+      "short_names": [
+        "Wu J",
+        "Zhao W",
+        "Chen Z",
+        "Zhu Z",
+        "Li L",
+        "Lv P",
+        "Dong Y",
+        "Zhang G",
+        "Li J",
+        "Chi X"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-7567-5850",
+        "ORCID: 0009-0008-3797-9546",
+        "ORCID: 0000-0003-2869-1467",
+        "ORCID: 0009-0001-2445-1290",
+        "ORCID: 0009-0001-9815-5427",
+        "ORCID: 0000-0002-5719-7997",
+        "ORCID: 0000-0003-3372-3355"
+      ],
+      "affiliations": [
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "The 961st Hospital of Joint Logistics Support Force, Qiqihar 161000, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China.",
+        "Academy of Military Medical Sciences, Beijing 100071, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wu, Jinxia",
+        "short_name": "Wu J",
+        "identifiers": [
+          "0009-0008-7567-5850"
+        ],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Wenbin",
+        "short_name": "Zhao W",
+        "identifiers": [
+          "0009-0008-3797-9546"
+        ],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Zhengshan",
+        "short_name": "Chen Z",
+        "identifiers": [
+          "0000-0003-2869-1467"
+        ],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Zheng",
+        "short_name": "Zhu Z",
+        "identifiers": [
+          "0009-0001-2445-1290"
+        ],
+        "affiliations": [
+          "The 961st Hospital of Joint Logistics Support Force, Qiqihar 161000, China."
+        ]
+      },
+      {
+        "full_name": "Li, Linkuo",
+        "short_name": "Li L",
+        "identifiers": [
+          "0009-0001-9815-5427"
+        ],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Lv, Peng",
+        "short_name": "Lv P",
+        "identifiers": [
+          "0000-0002-5719-7997"
+        ],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Dong, Yunzhu",
+        "short_name": "Dong Y",
+        "identifiers": [],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Guanying",
+        "short_name": "Zhang G",
+        "identifiers": [
+          "0000-0003-3372-3355"
+        ],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jianmin",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      },
+      {
+        "full_name": "Chi, Xiangyang",
+        "short_name": "Chi X",
+        "identifiers": [],
+        "affiliations": [
+          "Academy of Military Medical Sciences, Beijing 100071, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Computational and structural biotechnology journal"
+    ],
+    "journal_abbrev": [
+      "Comput Struct Biotechnol J"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43134691",
+      "42957427",
+      "17910770",
+      "9485517",
+      "41313605",
+      "42864797",
+      "33539768",
+      "27172383",
+      "21339984",
+      "38385879",
+      "40135432",
+      "42201327",
+      "40966105",
+      "42719814",
+      "43125335",
+      "29885326",
+      "41863177",
+      "25047593",
+      "29943545",
+      "28811664",
+      "20098500",
+      "40188508",
+      "30761651",
+      "40810533",
+      "41142756",
+      "30381484",
+      "38179944",
+      "36088633",
+      "43032903",
+      "39643640",
+      "34838187",
+      "41088767",
+      "31727476",
+      "42475469",
+      "40814020",
+      "34176161",
+      "31994759",
+      "7994573",
+      "41863324",
+      "29167342",
+      "34176159",
+      "27936519",
+      "32170770",
+      "36641210",
+      "37461571",
+      "42482125",
+      "41261173",
+      "27928010",
+      "39868088",
+      "39975926",
+      "1381757",
+      "42045661",
+      "19062174",
+      "37318331",
+      "42769622",
+      "35574284",
+      "42620036",
+      "40332289",
+      "43069579",
+      "41526649",
+      "35900023",
+      "12784368",
+      "42725674",
+      "41712687",
+      "7520084",
+      "25521441",
+      "43073315",
+      "36544468",
+      "33055251",
+      "40358209",
+      "40401693",
+      "32269119",
+      "40927012",
+      "43018143",
+      "42667474",
+      "41882507",
+      "39167052",
+      "42048142",
+      "41081541",
+      "23285112",
+      "42732698",
+      "15981261",
+      "41377499",
+      "42959961",
+      "42962292",
+      "41667775",
+      "18707092",
+      "41885376",
+      "41993534",
+      "40634710",
+      "42511621",
+      "35142127",
+      "41170922",
+      "40501681",
+      "12825619",
+      "38073135",
+      "32060794",
+      "17671962",
+      "42462224",
+      "41559231"
+    ],
+    "review": [
+      "43134691",
+      "41863177"
+    ],
+    "pmc": [
+      "13830807"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

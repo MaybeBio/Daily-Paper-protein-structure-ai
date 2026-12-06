@@ -1,0 +1,254 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.01.770242",
+  "title": "Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS",
+  "doi": "10.64898/2026.12.01.770242",
+  "abstract": "Hydrogen-deuterium exchange (HDX) measurements provide experimentally grounded views of protein stability and conformational accessibility, but the extent to which different HDX modalities can supervise residue-level machine-learning models remains unclear. Motivated by the recent release of high-throughput intact-protein multiplexed HDX-MS (mHDX-MS) data, we developed a physics-informed graph neural network for residue-level HDX protection prediction that integrates large-scale weak HDX constraints with sparse residue-resolved HDX-NMR supervision. Proteins were represented as multi-relational residue graphs with backbone, hydrogen-bond-like, and spatial edges. Node features encoded amino acid chemistry, burial/exposure, local geometry, source/topology indicators, and explicit Best-Vendruscolo (BV)-derived terms. Weak supervision was derived from 3,590 proteins in the mHDX-MS dataset using sorted opening-energy profiles matched through a permutation-invariant distributional loss, whereas strong supervision was provided by 16 residue-resolved HDX-NMR anchor proteins curated from the mHDX-MS study and previous literature. In leave-one-protein-out evaluation, the final joint model achieved mean Pearson and Spearman correlations of 0.437 and 0.407, respectively, with a mean absolute error of 0.821, and significantly outperformed classical structure-based baselines, including BV (Pearson 0.320; paired bootstrap Δr = +0.117, 95% CI [+0.037, +0.197], P(favorable) = 0.998). A strong-only model trained on residue-resolved anchors performed nearly as well (Pearson 0.428; Δr vs. BV = +0.107, 95% CI [+0.032, +0.178]), whereas weak-only training from intact-protein mHDX-MS labels alone remained uninformative for residue-level prediction (Pearson 0.049). Together with prior work, these results indicate that intact-protein mHDX-MS provides faithful distribution-level energetic constraints but is inherently limited for residue-level supervision on its own because it does not resolve residue identity. More broadly, our findings identify label resolvability as a key determinant of what HDX measurements make learnable in machine-learning models and suggest that future progress is likely to depend on higher-throughput HDX modalities that retain at least partial residue disambiguation.",
+  "authors": [
+    "Zhongyuan Kan",
+    "Haihong Zhou",
+    "Derrick Meinhold",
+    "Raoul Rosenthal",
+    "Mayuri Gupta"
+  ],
+  "published_date": "2026-12-02",
+  "updated_date": "2026-12-02T12:05:20Z",
+  "journal": "bioRxiv",
+  "category": "Biophysics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770242",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770242.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Biophysics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Biophysics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T13:03:51Z",
+        "timestamp": 1796216631120,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "group-title": "Biophysics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2026-12-02T00:00:00Z",
+            "timestamp": 1796169600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Hydrogen-deuterium exchange (HDX) measurements provide experimentally grounded views of protein stability and conformational accessibility, but the extent to which different HDX modalities can supervise residue-level machine-learning models remains unclear. Motivated by the recent release of high-throughput intact-protein multiplexed HDX-MS (mHDX-MS) data, we developed a physics-informed graph neural network for residue-level HDX protection prediction that integrates large-scale weak HDX constraints with sparse residue-resolved HDX-NMR supervision. Proteins were represented as multi-relational residue graphs with backbone, hydrogen-bond-like, and spatial edges. Node features encoded amino acid chemistry, burial/exposure, local geometry, source/topology indicators, and explicit Best-Vendruscolo (BV)-derived terms. Weak supervision was derived from 3,590 proteins in the mHDX-MS dataset using sorted opening-energy profiles matched through a permutation-invariant distributional loss, whereas strong supervision was provided by 16 residue-resolved HDX-NMR anchor proteins curated from the mHDX-MS study and previous literature. In leave-one-protein-out evaluation, the final joint model achieved mean Pearson and Spearman correlations of 0.437 and 0.407, respectively, with a mean absolute error of 0.821, and significantly outperformed classical structure-based baselines, including BV (Pearson 0.320; paired bootstrap Δr = +0.117, 95% CI [+0.037, +0.197], P(favorable) = 0.998). A strong-only model trained on residue-resolved anchors performed nearly as well (Pearson 0.428; Δr vs. BV = +0.107, 95% CI [+0.032, +0.178]), whereas weak-only training from intact-protein mHDX-MS labels alone remained uninformative for residue-level prediction (Pearson 0.049). Together with prior work, these results indicate that intact-protein mHDX-MS provides faithful distribution-level energetic constraints but is inherently limited for residue-level supervision on its own because it does not resolve residue identity. More broadly, our findings identify label resolvability as a key determinant of what HDX measurements make learnable in machine-learning models and suggest that future progress is likely to depend on higher-throughput HDX modalities that retain at least partial residue disambiguation.</jats:p>",
+      "DOI": "10.64898/2026.12.01.770242",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T12:05:20Z",
+        "timestamp": 1796213120000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization of the information limits of mHDX-MS"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-6689-0593",
+          "authenticated-orcid": false,
+          "given": "Zhongyuan",
+          "family": "Kan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Merck & Co., Inc.;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3050-3074",
+          "authenticated-orcid": false,
+          "given": "Haihong",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Merck & Co., Inc.;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-7151-2348",
+          "authenticated-orcid": false,
+          "given": "Derrick",
+          "family": "Meinhold",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "WuXi AppTec"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5335-5601",
+          "authenticated-orcid": false,
+          "given": "Raoul",
+          "family": "Rosenthal",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Merck & Co., Inc.;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8588-1262",
+          "authenticated-orcid": false,
+          "given": "Mayuri",
+          "family": "Gupta",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Merck & Co., Inc.;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.01.770242",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T12:05:20Z",
+        "timestamp": 1796213120000
+      },
+      "score": 55.264008,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.01.770242"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.12.01.770242",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

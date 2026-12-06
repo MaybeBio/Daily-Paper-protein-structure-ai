@@ -1,0 +1,245 @@
+{
+  "identity": {
+    "pmid": "43114598",
+    "doi": "10.1186/s13321-026-01303-5",
+    "title": "Per-residue optimisation of protein structures: rapid alternative to local optimisation with constrained alpha carbons."
+  },
+  "content": {
+    "abstract": "In recent years, the number of known protein structures has increased significantly. Predictive algorithms and experimental methods provide the global topology and fold of proteins with high accuracy. However, the local quality of the protein structures, including bond lengths, angles, and positions of individual atoms, often lacks the same level of precision due to, for example, the accuracy of the predictive algorithms or the resolution of the experiments. For this reason, protein structures are usually optimised by a force field prior to their application in further research sensitive to structural quality. Protein structure optimisation, however, is computationally challenging. In this paper, we introduce a method Per-residue optimisation of protein structures: Rapid alternative to local optimisation with constrained alpha carbons (PROPTIMUS RAPHAN), which is applicable to any force field. Rather than optimising the entire protein structure at once, PROPTIMUS RAPHAN divides the structure into overlapping residual substructures and optimises each substructure individually. This approach results in computational time that scales linearly with the size of the structure. Additionally, we present PROPTIMUS RAPHAN GFN-FF , a reference implementation of our method employing a generic, almost QM-accurate force field, GFN-FF. We tested PROPTIMUS RAPHAN GFN-FF on 461 AlphaFold DB structures and demonstrated that our approach achieves results comparable to the optimisation of the structure with constrained alpha carbons in significantly less time.Scientific contribution The main contribution of this work is the PROPTIMUS RAPHAN method and its reference parallelisable implementation PROPTIMUS RAPHAN GFN-FF . Because the time requirement increases linearly with the size of the structure, PROPTIMUS RAPHAN GFN-FF optimises on average 5,000 atoms per hour on the CPU used for testing. Therefore, prior to any research sensitive to protein structure quality, our method can be employed to obtain protein structures closer to QM-accuracy.",
+    "keywords": [
+      "AlphaFold DB",
+      "Force fields",
+      "GFN-FF",
+      "Protein",
+      "Residue",
+      "Structure optimisation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Schindler, Ondrej",
+        "Svoboda, Tomas",
+        "Bucekova, Gabriela",
+        "Svobodova, Radka"
+      ],
+      "short_names": [
+        "Schindler O",
+        "Svoboda T",
+        "Bucekova G",
+        "Svobodova R"
+      ],
+      "auids": [],
+      "affiliations": [
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz.",
+        "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz.",
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Schindler, Ondřej",
+        "short_name": "Schindler O",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz.",
+          "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz."
+        ]
+      },
+      {
+        "full_name": "Svoboda, Tomáš",
+        "short_name": "Svoboda T",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+          "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Bučeková, Gabriela",
+        "short_name": "Bučeková G",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+          "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Svobodová, Radka",
+        "short_name": "Svobodová R",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+          "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of cheminformatics"
+    ],
+    "journal_abbrev": [
+      "J Cheminform"
+    ],
+    "pub_date": "2026 Sep 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:32",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43114598",
+      "42159018",
+      "42475469",
+      "25544680",
+      "23912807",
+      "35593869",
+      "17603876",
+      "35642694",
+      "30299652",
+      "36321557",
+      "32282198",
+      "39565928",
+      "19572703",
+      "34735764",
+      "21452025",
+      "18823532",
+      "25894612",
+      "38791287",
+      "39334529",
+      "8496968",
+      "32343883",
+      "33085409",
+      "24564500",
+      "34881755",
+      "19214247",
+      "26732380",
+      "41310253",
+      "37431910",
+      "32787231",
+      "26269925",
+      "16447981",
+      "28451325",
+      "42763122",
+      "26263302",
+      "11119639",
+      "11045621",
+      "33961401",
+      "26574396",
+      "20977248",
+      "15584737",
+      "14985535",
+      "37930021",
+      "8762138",
+      "25691834",
+      "19267905",
+      "17201450",
+      "37851522",
+      "38380738",
+      "40166350",
+      "25419655",
+      "33036834",
+      "20532368",
+      "34017993",
+      "36182866",
+      "24937206",
+      "34418678",
+      "27378298",
+      "41509633",
+      "17096427",
+      "36625780",
+      "21569525",
+      "32152330",
+      "25999804",
+      "42691505",
+      "38704533",
+      "30387765",
+      "19642278",
+      "35961305",
+      "24851673",
+      "28597979",
+      "35316059",
+      "15579102",
+      "41666568",
+      "21592348",
+      "34542606",
+      "42196370",
+      "19754142",
+      "20806263",
+      "35883541",
+      "38309959",
+      "24952521",
+      "34185536",
+      "22180225",
+      "36749957",
+      "20624289",
+      "35134816",
+      "28056090",
+      "24564893",
+      "35769913",
+      "41178755",
+      "19183478",
+      "8495198",
+      "28263393",
+      "30134824",
+      "8421300",
+      "25974172",
+      "26502070",
+      "27639380",
+      "21143813",
+      "35786115"
+    ],
+    "review": [
+      "43114598",
+      "30299652",
+      "36321557",
+      "26269925",
+      "42763122"
+    ],
+    "pmc": [
+      "13822059"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43114598/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://dx.doi.org/10.1186/s13321-026-01303-5",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-4044",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

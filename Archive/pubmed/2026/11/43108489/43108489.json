@@ -1,0 +1,304 @@
+{
+  "identity": {
+    "pmid": "43108489",
+    "doi": "10.1093/gpbjnl/qzag107",
+    "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning."
+  },
+  "content": {
+    "abstract": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative models have been applied to resolve critical problems in the protein field, such as protein design and protein sequence prediction with new state-of-the-art. However, the area of protein design has a variety of specifications, such as datasets and evaluation metrics, making it hard to validate and compare performance differences between methods. Therefore, we propose a new benchmark and related evaluation metric to help researchers unify the performance metrics of the technique. In this work, we present our dataset, its construction process, and the new associated evaluation metric. Meanwhile, we conduct a detailed review and classification of existing protein design methods. Finally, we compare the performance of existing representative protein design methods on the benchmarking dataset, which could serve as an unbiased reference for the field. This work would be helpful for future protein design methodology development. All the code and data will be available on https://github.com/chq1155/PRIDE_Benchmark_ProteinDesign.",
+    "keywords": [
+      "Benchmark",
+      "Database",
+      "Deep learning",
+      "Generative model",
+      "Protein design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hu, Zhihang",
+        "He, Dongchen",
+        "Li, Lei",
+        "Cao, Hanqun",
+        "Jiang, Wenjian",
+        "Wang, Sheng",
+        "Meng, Jintao",
+        "Shen, Tao",
+        "Sun, Siqi",
+        "King, Irwin",
+        "Li, Yu"
+      ],
+      "short_names": [
+        "Hu Z",
+        "He D",
+        "Li L",
+        "Cao H",
+        "Jiang W",
+        "Wang S",
+        "Meng J",
+        "Shen T",
+        "Sun S",
+        "King I",
+        "Li Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China.",
+        "School of Computing and Information Technology, Great Bay University, Guangdong 523808, China.",
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China.",
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China.",
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China.",
+        "Department of Computer Science, Shanghai Jiao Tong University, Shanghai 200240, China.",
+        "Zelixir Biotech, Shanghai 200030, China.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen 518055, China.",
+        "Zelixir Biotech, Shanghai 200030, China.",
+        "Research Institute of Intelligent Complex Systems, Fudan University, Shanghai 200433, China.",
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China.",
+        "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hu, Zhihang",
+        "short_name": "Hu Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China.",
+          "School of Computing and Information Technology, Great Bay University, Guangdong 523808, China."
+        ]
+      },
+      {
+        "full_name": "He, Dongchen",
+        "short_name": "He D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China."
+        ]
+      },
+      {
+        "full_name": "Li, Lei",
+        "short_name": "Li L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Hanqun",
+        "short_name": "Cao H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Wenjian",
+        "short_name": "Jiang W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Shanghai Jiao Tong University, Shanghai 200240, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Sheng",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "Zelixir Biotech, Shanghai 200030, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Jintao",
+        "short_name": "Meng J",
+        "identifiers": [],
+        "affiliations": [
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen 518055, China."
+        ]
+      },
+      {
+        "full_name": "Shen, Tao",
+        "short_name": "Shen T",
+        "identifiers": [],
+        "affiliations": [
+          "Zelixir Biotech, Shanghai 200030, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Siqi",
+        "short_name": "Sun S",
+        "identifiers": [],
+        "affiliations": [
+          "Research Institute of Intelligent Complex Systems, Fudan University, Shanghai 200433, China."
+        ]
+      },
+      {
+        "full_name": "King, Irwin",
+        "short_name": "King I",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yu",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering, The Chinese University of Hong Kong, Hong Kong Special Administrative Region 999077, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genomics, proteomics & bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Genomics Proteomics Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 05:32",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43108489",
+      "42475469",
+      "41310253",
+      "38388682",
+      "39693053",
+      "35471889",
+      "37127596",
+      "35994925",
+      "38245002",
+      "40388205",
+      "37749655",
+      "40027759",
+      "41847599",
+      "33370107",
+      "41336244",
+      "35692094",
+      "43062557",
+      "42015301",
+      "42410671",
+      "35907293",
+      "41058545",
+      "30423072",
+      "26335248",
+      "39529176",
+      "42434330",
+      "37271050",
+      "40662823",
+      "33001599",
+      "35945544",
+      "40977267",
+      "34323948",
+      "38048895",
+      "33390943",
+      "33390682",
+      "40845562",
+      "36747300",
+      "37673376",
+      "41561863",
+      "39657158",
+      "41675694",
+      "38643080",
+      "34375851",
+      "42390120",
+      "42054315",
+      "39528950",
+      "34423306",
+      "35687621",
+      "29262162",
+      "34749664",
+      "30808287",
+      "37972559",
+      "37079731",
+      "33769935",
+      "40112290",
+      "33067636",
+      "41564724",
+      "34622551",
+      "33844136",
+      "39650597",
+      "33307250",
+      "35652719",
+      "41129527",
+      "42234518",
+      "36068535",
+      "37224003",
+      "36794706",
+      "39184467",
+      "41614412",
+      "32840562",
+      "42841737",
+      "39639396",
+      "39214282",
+      "37369770",
+      "41527527",
+      "30084866",
+      "38827451",
+      "37502629",
+      "33434124",
+      "32312232",
+      "35639661",
+      "41761278",
+      "42103936",
+      "33985583",
+      "42916574",
+      "37557054",
+      "39786868",
+      "41143208",
+      "40832246",
+      "40645653",
+      "34752382",
+      "40662785",
+      "37387133",
+      "42329999",
+      "42767986",
+      "42912914",
+      "38099302",
+      "39468635",
+      "38385879",
+      "36163232",
+      "40631101"
+    ],
+    "review": [
+      "43108489",
+      "38245002",
+      "35692094",
+      "33001599",
+      "40977267",
+      "37972559",
+      "33769935",
+      "33844136",
+      "30084866",
+      "42916574"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/gpb/article-lookup/doi/10.1093/gpbjnl/qzag107",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

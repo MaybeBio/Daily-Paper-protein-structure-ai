@@ -1,0 +1,33 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.01015v1",
+  "title": "Inference-time noise as a control axis for frozen diffusion models",
+  "doi": "",
+  "abstract": "Generative diffusion models synthesize samples by progressively removing noise, yet the amount of noise injected at each step is fixed by convention rather than chosen for the task. We show that this noise amplitude is a control variable: with the trained network frozen, changing it---and compensating the drift so that an exact model would be unaffected---reshapes the generated ensemble without retraining. An optimal-control formulation yields a solvable Gaussian model in which the optimal correction acts late in generation, is directed by the model's variance error, and vanishes when the model is exact. The resulting two-parameter controller is a two-line change to standard DDPM samplers. In the protein structure model Boltz-2, opposite noise settings shift up to 23\\% of generated structures between the open and closed conformations of two-state proteins, with the direction reversing on a fold-switching protein; controls matched on which steps are modified attribute the shifts to noise injection itself. A late-noise window selected on one peptide transfers to four further fast-folding proteins and, with a reference-informed per-system gain, reduces divergence from molecular-dynamics reference ensembles by 10--31\\%. On a latent-diffusion model of disordered proteins, strong gains compact ensembles, improving small-angle X-ray-scattering agreement for over-expanded ensembles and degrading it for already-compact ones, with no median change detected at any gain. Inference-time noise is thus a tunable, theory-guided control axis of frozen generative models.",
+  "authors": [
+    "Hamidreza Behjoo",
+    "Yang Zhang"
+  ],
+  "published_date": "2026-12-01T05:36:34Z",
+  "updated_date": "2026-12-01T05:36:34Z",
+  "journal": "",
+  "category": "cs.AI, cs.LG",
+  "landing_url": "https://arxiv.org/abs/2612.01015v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.01015v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.01015v1",
+    "raw_categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "journal_ref": ""
+  }
+}

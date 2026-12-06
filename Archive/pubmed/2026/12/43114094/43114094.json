@@ -1,0 +1,261 @@
+{
+  "identity": {
+    "pmid": "43114094",
+    "doi": "10.1186/s12859-026-06625-7",
+    "title": "Interpretable modeling of channelrhodopsin variant properties using AlphaFold-derived molecular fields."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Channelrhodopsin variants with desired photocurrent properties are commonly developed through iterative experimental screening. Computational models are increasingly being used to prioritize candidate variants, but many existing approaches rely primarily on sequence-derived features. Because protein properties arise from physicochemical interactions in three-dimensional space, structure-derived representations may offer a useful perspective for modeling and interpreting variant-property relationships. We therefore developed Foldinsight, a structure-derived framework for modeling quantitative properties of channelrhodopsin variants and visualizing property-associated spatial regions. RESULTS: Foldinsight converts amino acid sequences into AlphaFold2-predicted structures, aligns the structures in a common coordinate system, and calculates van der Waals and electrostatic molecular fields on a shared three-dimensional grid. These fields provide fixed-length descriptors suitable for regression modeling. When applied to a published channelrhodopsin variant dataset, the molecular-field descriptors captured predictive signals across the measured photocurrent properties. Mapping the fitted regression coefficients back onto the molecular-field grid highlighted candidate spatial regions associated with the modeled properties and enabled their relationship to established functional and structural features to be examined. CONCLUSIONS: Foldinsight provides a workflow for connecting predicted protein structures with quantitative property modeling and spatial interpretation. AlphaFold-derived molecular fields offer an alternative spatial representation for channelrhodopsin variant analysis and may help generate hypotheses for future mutational experiments.",
+    "keywords": [
+      "AlphaFold2",
+      "Channelrhodopsin",
+      "Interpretable machine learning",
+      "Molecular field",
+      "Optogenetics",
+      "Partial least squares",
+      "Protein engineering"
+    ],
+    "mesh_terms": [
+      "*Models, Molecular",
+      "*Channelrhodopsins/chemistry/genetics",
+      "Amino Acid Sequence",
+      "Protein Conformation",
+      "Protein Folding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ota, Ryosaku",
+        "Sakamoto, Masayuki",
+        "Aoki, Wataru",
+        "Naoki, Honda"
+      ],
+      "short_names": [
+        "Ota R",
+        "Sakamoto M",
+        "Aoki W",
+        "Naoki H"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-6505-1130"
+      ],
+      "affiliations": [
+        "Laboratory for Data-driven Biology, Nagoya University Graduate School of Medicine, Aichi, 466-8550, Nagoya, Japan. ryosaku.ota@fujita-hu.ac.jp.",
+        "Department of Biomedical Data Science, School of Medicine, Fujita Health University, Aichi, 470-1192, Toyoake, Japan. ryosaku.ota@fujita-hu.ac.jp.",
+        "Department of Brain Development and Regeneration, Graduate School of Biostudies, Kyoto University, Kyoto, 606-8501, Kyoto, Japan.",
+        "Center for Living Systems Information Science, Graduate School of Biostudies, Kyoto University, Kyoto, 606-8501, Kyoto, Japan.",
+        "Division of Biotechnology, Graduate School of Engineering, The University of Osaka, Osaka, 565-0871, Japan.",
+        "Laboratory for Data-driven Biology, Nagoya University Graduate School of Medicine, Aichi, 466-8550, Nagoya, Japan. honda.naoki.t1@f.mail.nagoya-u.ac.jp.",
+        "Center for One Medicine Innovative Translational Research (COMIT), Nagoya University, Aichi, 466-8550, Nagoya, Japan. honda.naoki.t1@f.mail.nagoya-u.ac.jp.",
+        "Laboratory for Data-driven Biology, Graduate School of Integrated Sciences for Life, Hiroshima University, Hiroshima, 739-8526, Higashi-Hiroshima, Japan. honda.naoki.t1@f.mail.nagoya-u.ac.jp."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ota, Ryosaku",
+        "short_name": "Ota R",
+        "identifiers": [
+          "0000-0001-6505-1130"
+        ],
+        "affiliations": [
+          "Laboratory for Data-driven Biology, Nagoya University Graduate School of Medicine, Aichi, 466-8550, Nagoya, Japan. ryosaku.ota@fujita-hu.ac.jp.",
+          "Department of Biomedical Data Science, School of Medicine, Fujita Health University, Aichi, 470-1192, Toyoake, Japan. ryosaku.ota@fujita-hu.ac.jp."
+        ]
+      },
+      {
+        "full_name": "Sakamoto, Masayuki",
+        "short_name": "Sakamoto M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Brain Development and Regeneration, Graduate School of Biostudies, Kyoto University, Kyoto, 606-8501, Kyoto, Japan.",
+          "Center for Living Systems Information Science, Graduate School of Biostudies, Kyoto University, Kyoto, 606-8501, Kyoto, Japan."
+        ]
+      },
+      {
+        "full_name": "Aoki, Wataru",
+        "short_name": "Aoki W",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Biotechnology, Graduate School of Engineering, The University of Osaka, Osaka, 565-0871, Japan."
+        ]
+      },
+      {
+        "full_name": "Naoki, Honda",
+        "short_name": "Naoki H",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory for Data-driven Biology, Nagoya University Graduate School of Medicine, Aichi, 466-8550, Nagoya, Japan. honda.naoki.t1@f.mail.nagoya-u.ac.jp.",
+          "Center for One Medicine Innovative Translational Research (COMIT), Nagoya University, Aichi, 466-8550, Nagoya, Japan. honda.naoki.t1@f.mail.nagoya-u.ac.jp.",
+          "Laboratory for Data-driven Biology, Graduate School of Integrated Sciences for Life, Hiroshima University, Hiroshima, 739-8526, Higashi-Hiroshima, Japan. honda.naoki.t1@f.mail.nagoya-u.ac.jp."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC bioinformatics"
+    ],
+    "journal_abbrev": [
+      "BMC Bioinformatics"
+    ],
+    "pub_date": "2026 Sep 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:32",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43114094",
+      "42475469",
+      "23912807",
+      "42427317",
+      "43062557",
+      "42119874",
+      "38791287",
+      "41822751",
+      "40815964",
+      "42929592",
+      "42763122",
+      "42657169",
+      "41872407",
+      "39576578",
+      "38275755",
+      "26699459",
+      "42132949",
+      "43116523",
+      "41652158",
+      "19003998",
+      "16674828",
+      "42261223",
+      "42604913",
+      "17014735",
+      "38254672",
+      "33398806",
+      "38398585",
+      "42335477",
+      "35114111",
+      "42729831",
+      "31284856",
+      "42876790",
+      "33534534",
+      "40622483",
+      "40662823",
+      "41606170",
+      "11119639",
+      "42653488",
+      "15663787",
+      "24252597",
+      "42906387",
+      "43115050",
+      "22624962",
+      "43056392",
+      "42615564",
+      "41666568",
+      "41136856",
+      "10966742",
+      "40792509",
+      "38824535",
+      "12866050",
+      "40852847",
+      "40387957",
+      "42357559",
+      "18537680",
+      "39684679",
+      "41729820",
+      "40314227",
+      "16796745",
+      "33106425",
+      "41573620",
+      "34599769",
+      "40569048",
+      "41955366",
+      "41231651",
+      "42538434",
+      "41155426",
+      "42391398",
+      "28176631",
+      "9144767",
+      "17269125",
+      "11112505",
+      "12930993",
+      "38010242",
+      "24150505",
+      "41047732",
+      "29170206",
+      "40971691",
+      "34418423",
+      "11746708",
+      "10966778",
+      "42133206",
+      "40976968",
+      "41703180",
+      "42184101",
+      "43035671",
+      "23240034",
+      "39666215",
+      "42336024",
+      "34293212",
+      "32865735",
+      "30943891",
+      "42685421",
+      "18831774",
+      "42849165",
+      "42185919",
+      "41944209",
+      "18179702",
+      "29172519",
+      "1410449"
+    ],
+    "review": [
+      "43114094",
+      "42763122",
+      "39576578",
+      "41652158",
+      "38254672",
+      "33398806",
+      "38398585",
+      "24252597",
+      "42906387",
+      "40387957",
+      "42357559",
+      "18537680",
+      "41729820",
+      "41955366",
+      "41155426",
+      "34418423",
+      "42685421"
+    ],
+    "pmc": [
+      "13818210"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-026-06625-7",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43114094/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

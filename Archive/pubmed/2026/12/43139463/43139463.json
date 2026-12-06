@@ -1,0 +1,227 @@
+{
+  "identity": {
+    "pmid": "43139463",
+    "doi": "10.1016/j.pnmrs.2026.101624",
+    "title": "A recent decade of pure shift NMR methodologies: The progress of pulse sequence and data processing."
+  },
+  "content": {
+    "abstract": "Pure shift nuclear magnetic resonance (NMR) spectroscopy has undergone transformative development over the past decade, significantly advancing both pulse sequence design and data processing methodologies. This review surveys the progress in pure shift NMR over this period from the perspective of methodology, highlighting innovations in two key areas, namely pulse sequence engineering and computational data processing, particularly through the integration of deep learning (DL). First, a detailed account of fundamental decoupling techniques such as constant-time and selective J refocusing, together with a description of three kinds of data acquisition modes, namely interferogram, real-time, and semi-real-time, and pulse optimization in pure shift experiments, is provided. Subsequent sections detail recent pulse sequence advances, involving pure shift 1D NMR variants addressing critical limitations, 2D/3D extensions, parameter extraction methods, and applications in complex system analysis and inhomogeneous magnetic fields. Parallel progress of conventional data processing algorithms spanning artifact removal, compressed sensing, noise reduction, parametric estimation, covariance pure shift, and experimental parameter optimization, and of deep learning protocols including sparse reconstruction, sensitive/ultraclean pure shift, and pure shift generation is summarized. Finally, the persisting challenges, such as inherent sensitivity loss, extended acquisition times, limited applicability to certain sample systems, and quantitative reliability are critically examined, while outlining future prospects grounded in novel spin-physics concepts and physics-informed DL frameworks. By bringing together methodological breakthroughs in pulse sequence and data processing over the last decade, this review fills a significant gap in the literature and aims to serve as a timely resource for the NMR community.",
+    "keywords": [
+      "Data processing",
+      "Deep learning",
+      "NMR spectroscopy",
+      "Pulse sequence",
+      "Pure shift"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhan, Haolin",
+        "Huang, Yuqing",
+        "Chen, Zhong"
+      ],
+      "short_names": [
+        "Zhan H",
+        "Huang Y",
+        "Chen Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biomedical Engineering, Anhui Province Key Laboratory of Measuring Theory and Precision Instrument, School of Instrument Science and Opto-electronics Engineering, Hefei University of Technology, Hefei, 230009, China. Electronic address: hlzhan@hfut.edu.cn.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, Xiamen University, Xiamen, 361005, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhan, Haolin",
+        "short_name": "Zhan H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering, Anhui Province Key Laboratory of Measuring Theory and Precision Instrument, School of Instrument Science and Opto-electronics Engineering, Hefei University of Technology, Hefei, 230009, China. Electronic address: hlzhan@hfut.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Huang, Yuqing",
+        "short_name": "Huang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Zhong",
+        "short_name": "Chen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, Xiamen University, Xiamen, 361005, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Progress in nuclear magnetic resonance spectroscopy"
+    ],
+    "journal_abbrev": [
+      "Prog Nucl Magn Reson Spectrosc"
+    ],
+    "pub_date": "2026 Nov-Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 23:31",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43139463",
+      "42475469",
+      "29274287",
+      "26269925",
+      "41577797",
+      "35593869",
+      "24777641",
+      "36999661",
+      "37157858",
+      "40263759",
+      "38812212",
+      "29566285",
+      "40202430",
+      "25899911",
+      "41404944",
+      "31979172",
+      "38956008",
+      "38232235",
+      "42050754",
+      "26363584",
+      "31033157",
+      "38840448",
+      "33036709",
+      "39975448",
+      "29802964",
+      "28783319",
+      "42675075",
+      "42674032",
+      "37937465",
+      "27026651",
+      "31718190",
+      "42790109",
+      "41770844",
+      "34405451",
+      "35050622",
+      "29262162",
+      "42491247",
+      "29278289",
+      "29532969",
+      "30676676",
+      "41405400",
+      "43098553",
+      "42433532",
+      "30384129",
+      "39569887",
+      "22782131",
+      "40878184",
+      "25014342",
+      "31310918",
+      "36355637",
+      "24160761",
+      "41175177",
+      "25737243",
+      "9888407",
+      "25797011",
+      "26042329",
+      "36113916",
+      "42540673",
+      "37604618",
+      "28353338",
+      "42740163",
+      "27591956",
+      "42494527",
+      "34254448",
+      "33632414",
+      "42518522",
+      "27518214",
+      "20192290",
+      "19256612",
+      "23912807",
+      "31292846",
+      "39431476",
+      "42899542",
+      "39180913",
+      "41807902",
+      "40669733",
+      "41002941",
+      "30527133",
+      "26801026",
+      "35446551",
+      "42865166",
+      "37880546",
+      "33036834",
+      "38743377",
+      "28558164",
+      "40968800",
+      "41278253",
+      "21075028",
+      "30861457",
+      "37760114",
+      "33091304",
+      "32589585",
+      "37904820",
+      "25641520",
+      "24339393",
+      "42812903",
+      "31324584",
+      "41232463",
+      "40912880",
+      "41395855"
+    ],
+    "review": [
+      "43139463",
+      "26269925",
+      "37157858",
+      "40263759",
+      "29566285",
+      "38956008",
+      "42050754",
+      "42491247",
+      "39569887",
+      "40878184",
+      "25014342",
+      "36355637",
+      "24160761",
+      "26042329",
+      "36113916",
+      "28353338",
+      "42740163",
+      "42494527",
+      "34254448",
+      "33632414",
+      "42518522",
+      "41807902",
+      "30527133",
+      "42865166",
+      "40968800",
+      "37760114",
+      "24339393",
+      "42812903",
+      "40912880"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

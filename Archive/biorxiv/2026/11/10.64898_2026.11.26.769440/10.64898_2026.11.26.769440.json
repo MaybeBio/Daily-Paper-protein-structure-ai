@@ -1,0 +1,113 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.26.769440",
+  "title": "Guiding Where the Antibody Binds: Amortised Cross-Subsample Particle Steering for Antibody–Antigen Co-Folding",
+  "doi": "10.64898/2026.11.26.769440",
+  "abstract": "<h4> A bstract </h4> Co-folding models have advanced antibody-antigen structure prediction, but a dominant failure mode persists. They often dock the antibody onto the wrong epitope. Docking has two problems. A sampler must produce an acceptable complex at the correct interface, and a verifier must then rank it above the alternatives. We address the first, site coverage , since a verifier cannot select an epitope the sampler never proposed. Drawing more seeds or samples adds variety around the pose the model already favours, but does not relocate it. We introduce CAST ( Cross-subsample Amortised Site Tilting ), which steers diffusion trajectories toward a binding site using a reward built from a candidate epitope map, training-free and with no reference structure. The sampler approximates an ideal target whose tilt provably changes the site marginal but not the pose at a site. Amortising K alignment-subsample latents into one steered pool cuts the cost of exploring them from O ( KN ) to O ( N + K ) for a pool of N particles. At a matched 720 structures and 4 conditionings, CAST holds an acceptable pose on 36 of the 50 difficulty-balanced CFA50 targets against 26 for Best-of- N , and raises mean max DockQ from 0.322 to 0.373, a gain of 15.8%. On 21 targets that a 1,000-seed run fails to reach CAPRI-medium quality, CAST reaches mean max DockQ 0.370 at 720 structures and brings 18 of the 21 to an acceptable pose against 9 at the same budget. Best-of- N flattens, spending 5.3× the compute and trailing by 20.1%. Raising the latent count alongside the samples carries this to 0.457, beyond every Best-of- N budget. On CFA50 CAST also matches the best Best-of- N allocation of 720 structures, at 1.5× less compute. Such steering is a reallocation, changing little where the base model already succeeds and much where it does not.",
+  "authors": [
+    "Wang L",
+    "Gonzalez F",
+    "He X",
+    "Fabregat R",
+    "Gerard L"
+  ],
+  "published_date": "2026-11-30",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769440",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769440.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1381498",
+    "raw_record": {
+      "id": "PPR1381498",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.26.769440",
+      "title": "Guiding Where the Antibody Binds: Amortised Cross-Subsample Particle Steering for Antibody–Antigen Co-Folding",
+      "authorString": "Wang L, Gonzalez F, He X, Fabregat R, Gerard L.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wang L",
+            "lastName": "Wang",
+            "firstName": "Luwei",
+            "initials": "L"
+          },
+          {
+            "fullName": "Gonzalez F",
+            "lastName": "Gonzalez",
+            "firstName": "Ferran",
+            "initials": "F"
+          },
+          {
+            "fullName": "He X",
+            "lastName": "He",
+            "firstName": "Xinheng",
+            "initials": "X"
+          },
+          {
+            "fullName": "Fabregat R",
+            "lastName": "Fabregat",
+            "firstName": "Raimon",
+            "initials": "R"
+          },
+          {
+            "fullName": "Gerard L",
+            "lastName": "Gerard",
+            "firstName": "Leon",
+            "initials": "L"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "<h4>  A  bstract </h4>  Co-folding models have advanced antibody-antigen structure prediction, but a dominant failure mode persists. They often dock the antibody onto the wrong epitope. Docking has two problems. A sampler must produce an acceptable complex at the correct interface, and a verifier must then rank it above the alternatives. We address the first,  site coverage , since a verifier cannot select an epitope the sampler never proposed. Drawing more seeds or samples adds variety around the pose the model already favours, but does not relocate it. We introduce  CAST (  Cross-subsample Amortised Site Tilting ), which steers diffusion trajectories toward a binding  site using a reward built from a candidate epitope map, training-free and with no reference structure. The sampler approximates an ideal target whose tilt provably changes the site marginal but not the pose at a site. Amortising  K alignment-subsample latents into one steered pool cuts the cost of exploring them from  O (  KN ) to  O (  N +  K ) for a pool of  N particles. At a matched 720 structures and 4 conditionings, CAST holds an acceptable pose on 36 of the 50 difficulty-balanced CFA50 targets against 26 for Best-of-  N , and raises mean max DockQ from 0.322 to 0.373, a gain of 15.8%. On 21 targets that a 1,000-seed run fails to reach CAPRI-medium quality, CAST reaches mean max DockQ 0.370 at 720 structures and brings 18 of the 21 to an acceptable pose against 9 at the same budget. Best-of-  N flattens, spending 5.3× the compute and trailing by 20.1%. Raising the latent count alongside the samples carries this to 0.457, beyond every Best-of-  N budget. On CFA50 CAST also matches the best Best-of-  N allocation of 720 structures, at 1.5× less compute. Such steering is a reallocation, changing little where the base model already succeeds and much where it does not.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.26.769440"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-01",
+      "firstPublicationDate": "2026-11-30",
+      "firstIndexDate": "2026-12-01",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.01.770703",
+  "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
+  "doi": "10.64898/2026.12.01.770703",
+  "abstract": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) † and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
+  "authors": [
+    "Han Zhang",
+    "Chen Tang",
+    "Aoran Wang",
+    "Mingxiao Li",
+    "Jinouwen Zhang",
+    "Linghao Kong",
+    "Yizhou Wang",
+    "Wanli Ouyang",
+    "Shixiang Tang",
+    "Lei Bai"
+  ],
+  "published_date": "2026-12-02",
+  "updated_date": "2026-12-02T20:50:19Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            6
+          ]
+        ],
+        "date-time": "2026-12-06T03:03:01Z",
+        "timestamp": 1796526181388,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 17,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2026-12-02T00:00:00Z",
+            "timestamp": 1796169600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "abstract": "<jats:p>\n                  Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24)\n                  <jats:sup>†</jats:sup>\n                  and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.\n                </jats:p>",
+      "DOI": "10.64898/2026.12.01.770703",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T20:50:19Z",
+        "timestamp": 1796244619000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Toward Bounded Recursive Self-Improvement in Protein Design"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5660-6237",
+          "authenticated-orcid": false,
+          "given": "Han",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chen",
+          "family": "Tang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            },
+            {
+              "name": "The Chinese University of Hong Kong"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7809-0622",
+          "authenticated-orcid": false,
+          "given": "Aoran",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0238-483X",
+          "authenticated-orcid": false,
+          "given": "Mingxiao",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9141-7834",
+          "authenticated-orcid": false,
+          "given": "Jinouwen",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-3275-3583",
+          "authenticated-orcid": false,
+          "given": "Linghao",
+          "family": "Kong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            },
+            {
+              "name": "Harbin Institute of Technology"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-6819-5872",
+          "authenticated-orcid": false,
+          "given": "Yizhou",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            },
+            {
+              "name": "The Chinese University of Hong Kong"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9163-2761",
+          "authenticated-orcid": false,
+          "given": "Wanli",
+          "family": "Ouyang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            },
+            {
+              "name": "The Chinese University of Hong Kong"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0005-0067-339X",
+          "authenticated-orcid": false,
+          "given": "Shixiang",
+          "family": "Tang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            },
+            {
+              "name": "The Chinese University of Hong Kong"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3378-7201",
+          "authenticated-orcid": false,
+          "given": "Lei",
+          "family": "Bai",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Artificial Intelligence Laboratory"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.04.15.649055"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.2",
+          "article-title": "Recursive self-improvement in AI: From bounded self-refinement to autonomous research loops",
+          "year": "2026",
+          "journal-title": "arXiv"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ads0018"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-026-11205-z"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.5",
+          "article-title": "Trion-1: Unifying language, protein sequence, and structure with diffusion language models",
+          "year": "2026",
+          "journal-title": "arXiv"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.6",
+          "unstructured": "BioMatrix Team. BioMatrix: A unified multimodal model for protein sequence, structure, and function. Model report, 2025."
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.7",
+          "article-title": "AMix-2: Establishing protein as a native modality in large language models",
+          "year": "2026",
+          "journal-title": "arXiv"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.8",
+          "article-title": "EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design",
+          "year": "2026",
+          "journal-title": "arXiv"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.9",
+          "article-title": "MoLRSI: A recursive self-improving AI agent for molecular discovery",
+          "year": "2026",
+          "journal-title": "arXiv"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.10",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Yizhong Wang , Yeganeh Kordi , Swaroop Mishra , Alisa Liu , Noah A. Smith , Daniel Khashabi , and Hannaneh Hajishirzi . Self-instruct: Aligning language models with self-generated instructions. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics, pages 13484–13508, 2023.",
+          "DOI": "10.18653/v1/2023.acl-long.754"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.11",
+          "article-title": "Condor: Enhance LLM alignment with knowledge-driven data synthesis and refinement",
+          "year": "2025",
+          "journal-title": "arXiv"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-025-02836-0"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ade2574"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.14",
+          "first-page": "14258",
+          "article-title": "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets",
+          "volume": "8",
+          "year": "2017",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gks1258"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/NAR/GKAC993"
+        },
+        {
+          "key": "2026120518550738000_2026.12.01.770703v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/NAR/GKAC1052"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.01.770703",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            6
+          ]
+        ],
+        "date-time": "2026-12-06T02:55:16Z",
+        "timestamp": 1796525716000
+      },
+      "score": 42.71894,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.01.770703"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "references-count": 17,
+      "URL": "https://doi.org/10.64898/2026.12.01.770703",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

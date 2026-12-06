@@ -1,0 +1,39 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.04304v1",
+  "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+  "doi": "",
+  "abstract": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.",
+  "authors": [
+    "Saar Shoer",
+    "Etowah Adams",
+    "Robert Steele",
+    "Mohammed AlQuraishi"
+  ],
+  "published_date": "2026-12-02T18:38:22Z",
+  "updated_date": "2026-12-02T18:38:22Z",
+  "journal": "",
+  "category": "cs.AI, cs.LG, q-bio.BM, q-bio.PE",
+  "landing_url": "https://arxiv.org/abs/2612.04304v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.04304v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.AI",
+    "cs.LG",
+    "q-bio.BM",
+    "q-bio.PE"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.04304v1",
+    "raw_categories": [
+      "cs.AI",
+      "cs.LG",
+      "q-bio.BM",
+      "q-bio.PE"
+    ],
+    "journal_ref": ""
+  }
+}

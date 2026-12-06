@@ -1,0 +1,37 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.03943v1",
+  "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
+  "doi": "",
+  "abstract": "Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. At finite step size, this incurs two approximations: an Euler discretization of the conditional flow and averaging conditional vector fields over the posterior. We show that neither is necessary. The exact conditional flow reduces to a Beta quantile map, which is faster to evaluate than the vector field and remains stable where the vector field collapses. Sampling an endpoint from the posterior and transporting toward it yields a sampler that preserves the per-position path marginals for any step size under the true posterior. This sampler belongs to a two-parameter design space of training-free samplers that also contains the deterministic transport map and the independent resampling. It also includes a corrector sampler on the simplex that contracts per-position errors. On DNA sequence design and molecular graph generation, a light corrector improves or matches DFM on all benchmarks, with large gains on molecular graphs.",
+  "authors": [
+    "Yoann Boget",
+    "Alexandros Kalousis"
+  ],
+  "published_date": "2026-12-02T14:47:31Z",
+  "updated_date": "2026-12-02T14:47:31Z",
+  "journal": "",
+  "category": "cs.AI, cs.LG, q-bio.QM, stat.ML",
+  "landing_url": "https://arxiv.org/abs/2612.03943v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03943v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.AI",
+    "cs.LG",
+    "q-bio.QM",
+    "stat.ML"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.03943v1",
+    "raw_categories": [
+      "cs.AI",
+      "cs.LG",
+      "q-bio.QM",
+      "stat.ML"
+    ],
+    "journal_ref": ""
+  }
+}

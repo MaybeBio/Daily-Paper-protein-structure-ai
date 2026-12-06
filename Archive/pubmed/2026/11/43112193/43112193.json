@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "pmid": "43112193",
+    "doi": "10.1109/JBHI.2026.3758670",
+    "title": "AugHyE: Generated Structure Augmentation With a Hybrid Encoder for Robust Protein Binding Interface Prediction."
+  },
+  "content": {
+    "abstract": "Protein binding interface (PBI) prediction is essential for elucidating biological mechanisms and accelerating drug discovery. Recent deep learning methods have achieved substantial performance improvements in identifying residues involved in protein interactions. However, their performance often degrades when applied to unbound structures, since these models are typically trained primarily on native bound structures and may not generalize well to structural variations. To address this limitation, we propose AugHyE, a novel framework that integrates generated structure augmentation with a Hybrid Encoder to enhance model robustness by expanding the training distribution beyond native bound structures. Our approach leverages ESM3 to generate protein structures from protein sequences and incorporates an alignment network to reduce spatial overlap and adjust the relative positioning between the independently generated ligand and receptor structures. These aligned generated structures are combined with native bound structures to construct a unified training dataset, which is used to train the Hybrid Encoder that integrates local geometric features with global structural context. We evaluate AugHyE on two PBI prediction benchmarks and achieve strong performance across multiple structural test settings, supporting its robustness to structural variation.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lee, Deok-Joong",
+        "Son, Young-Han",
+        "Han, Ji-Wung",
+        "Nam, Hyeonyeong",
+        "Shin, Dong-Hee",
+        "Kam, Tae-Eui"
+      ],
+      "short_names": [
+        "Lee DJ",
+        "Son YH",
+        "Han JW",
+        "Nam H",
+        "Shin DH",
+        "Kam TE"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Lee, Deok-Joong",
+        "short_name": "Lee DJ",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Son, Young-Han",
+        "short_name": "Son YH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Han, Ji-Wung",
+        "short_name": "Han JW",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Nam, Hyeonyeong",
+        "short_name": "Nam H",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Shin, Dong-Hee",
+        "short_name": "Shin DH",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Kam, Tae-Eui",
+        "short_name": "Kam TE",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "IEEE journal of biomedical and health informatics"
+    ],
+    "journal_abbrev": [
+      "IEEE J Biomed Health Inform"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 18:34",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43112193",
+      "42475469",
+      "40143108",
+      "41822751",
+      "42482125",
+      "41977286",
+      "42163392",
+      "41385420",
+      "41347164",
+      "42239143",
+      "39848362",
+      "43010092",
+      "41172803",
+      "42015301",
+      "42412784",
+      "43053223",
+      "38599417",
+      "40428123",
+      "41542080",
+      "42093884",
+      "42906065",
+      "36430386",
+      "41292907",
+      "42430343",
+      "39734235",
+      "41257586",
+      "39478454",
+      "41921096",
+      "40609014",
+      "40893250",
+      "40742755",
+      "41970654",
+      "41564724",
+      "42024942",
+      "42119874",
+      "42021142",
+      "43062557",
+      "41614412",
+      "41562952",
+      "39304807",
+      "41478395",
+      "23737141",
+      "38343972",
+      "42464502",
+      "41310253",
+      "41596767",
+      "39273227",
+      "40522546",
+      "42767002",
+      "23514235",
+      "42336024",
+      "38972994",
+      "41871315",
+      "41413775",
+      "43009998",
+      "33816905",
+      "39497201",
+      "42923537",
+      "40483648",
+      "41473273",
+      "40748800",
+      "42479529",
+      "41441912",
+      "27403208",
+      "24854765",
+      "43006887",
+      "42350672",
+      "42508035",
+      "39695955",
+      "39457474",
+      "42227990",
+      "41367808",
+      "41206932",
+      "38457109",
+      "42872682",
+      "40007773",
+      "40487847",
+      "42295634",
+      "41838774",
+      "42719132",
+      "39962390",
+      "41900194",
+      "40587214",
+      "42301884",
+      "31918654",
+      "42476249",
+      "42879779",
+      "40662794",
+      "42814775",
+      "42194327",
+      "43086599",
+      "40845562",
+      "39910404",
+      "26268369",
+      "41774792",
+      "41816071",
+      "39078069",
+      "30808287",
+      "42818729",
+      "42402023"
+    ],
+    "review": [
+      "43112193"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1109/JBHI.2026.3758670",
+        "provider": "IEEE Engineering in Medicine and Biology Society",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

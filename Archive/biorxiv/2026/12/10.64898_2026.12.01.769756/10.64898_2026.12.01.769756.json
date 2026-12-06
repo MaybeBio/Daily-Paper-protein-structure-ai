@@ -1,0 +1,254 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.01.769756",
+  "title": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
+  "doi": "10.64898/2026.12.01.769756",
+  "abstract": "The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization. Experimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.",
+  "authors": [
+    "Omer Faruk Kolcak",
+    "Ben Ashley",
+    "Ismail Erol",
+    "Ibrahim Cagri Kurt",
+    "Mustafa Taha Kocyigit"
+  ],
+  "published_date": "2026-12-03",
+  "updated_date": "2026-12-04T03:50:10Z",
+  "journal": "bioRxiv",
+  "category": "Synthetic Biology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769756",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.769756.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Synthetic Biology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Synthetic Biology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T04:09:26Z",
+        "timestamp": 1796357366238,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "group-title": "Synthetic Biology",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                3
+              ]
+            ],
+            "date-time": "2026-12-03T00:00:00Z",
+            "timestamp": 1796256000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "abstract": "<jats:p>The discovery and engineering of polyethylene terephthalate (PET)-degrading enzymes are constrained by the limited diversity of experimentally characterized PET hydrolases and the vast protein sequence space available for exploration. Here, we present a family-specific protein language model (PLM) framework for generating novel PET hydrolase sequences. We curate a dataset of 47,387 putative PETase-family sequences through profile hidden Markov model searches against CureCraft Atlas v1 and use these sequences to fine-tune the 151-million-parameter ProGen2-small model. A multi-stage computational filtering strategy prioritizes generated candidates for experimental characterization.\n\nExperimental characterization identifies a sequence-distinct, computationally generated enzyme capable of hydrolyzing polymeric PET, with activity comparable to wild-type IsPETase under the tested conditions, although lower than that of established engineered PET hydrolases. These findings demonstrate the potential of family-specific generative modeling to produce functional PET-degrading enzymes beyond naturally occurring sequences. Our framework thus offers a complementary strategy for exploring PET hydrolase sequence diversity, with PETase B8 providing an experimentally validated starting point for further enzyme engineering and optimization.</jats:p>",
+      "DOI": "10.64898/2026.12.01.769756",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T03:50:10Z",
+        "timestamp": 1796356210000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0000-8357-8526",
+          "authenticated-orcid": false,
+          "given": "Omer Faruk",
+          "family": "Kolcak",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Bogazici University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6545-3738",
+          "authenticated-orcid": false,
+          "given": "Ben",
+          "family": "Ashley",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CureCraft;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8256-6283",
+          "authenticated-orcid": false,
+          "given": "Ismail",
+          "family": "Erol",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bahcesehir University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3927-0991",
+          "authenticated-orcid": false,
+          "given": "Ibrahim Cagri",
+          "family": "Kurt",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9606-7477",
+          "authenticated-orcid": false,
+          "given": "Mustafa Taha",
+          "family": "Kocyigit",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.01.769756",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T03:50:10Z",
+        "timestamp": 1796356210000
+      },
+      "score": 42.35337,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.01.769756"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.12.01.769756",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            3
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

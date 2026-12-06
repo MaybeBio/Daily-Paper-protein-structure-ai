@@ -1,0 +1,264 @@
+{
+  "identity": {
+    "pmid": "43124519",
+    "doi": "10.1021/acs.jcim.6c03343",
+    "title": "CROWN: Curated Repository of Well-Resolved Noncovalent Interactions."
+  },
+  "content": {
+    "abstract": "The usefulness of structural data sets for machine-learning models of protein-ligand recognition depends not only on their size, but also on how structural imperfections are handled. Existing resources typically trade structural rigor for scale. Recent data sets such as SPINDR improve large-scale structural data through systematic preprocessing, but restrictive inclusion criteria still discard much of the chemical and biological complexity represented in the Protein Data Bank (PDB). Here, we present Curated Repository Of Well-resolved Noncovalent interactions (CROWN), a machine-learning-ready data set built around a repair-first curation philosophy: structural inconsistencies are corrected whenever this can be done without compromising experimental evidence at the binding interface, while filtering is reserved for cases that cannot be repaired conservatively. Starting directly from deposited PDB structures, CROWN resolves alternate conformers and connectivity errors, reconstructs complete interaction environments, repairs missing or nonstandard regions outside the binding pocket, assigns protonation states at physiological pH and applies constrained energy minimization using flat-bottomed restraints to relieve local strain while preserving experimentally supported geometry. This strategy yields 193,374 protein-ligand complexes spanning 81,606 PDB entries and 18,516 UniProt accessions, representing more than a 5-fold increase in both complex count and protein diversity relative to SPINDR while retaining a uniform structural representation. Rather than organizing the data set around sparsely available binding-affinity measurements, CROWN adopts a geometry-centric design in which the three-dimensional arrangement of atoms at the binding interface provides the primary source of information. On CASF-2016, CROWN-trained knowledge-based potentials achieved the highest scoring and ranking performance among five training resources, while matching PDBbind- and HiQBind-trained models in docking and screening and consistently outperforming SPINDR-trained counterparts. Together with multiaxis similarity annotations and a companion web interface, CROWN provides a scalable resource for scoring-function development, pose prediction, binder generation, ligand-conditioned protein design, and other structure-based machine-learning applications.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Poelmans, Robin",
+        "Van Eynde, Wout",
+        "Bruncsics, Bence",
+        "Bruncsics, Balint",
+        "Arany, Adam",
+        "Moreau, Yves",
+        "Voet, Arnout"
+      ],
+      "short_names": [
+        "Poelmans R",
+        "Van Eynde W",
+        "Bruncsics B",
+        "Bruncsics B",
+        "Arany A",
+        "Moreau Y",
+        "Voet A"
+      ],
+      "auids": [
+        "ORCID: 0009-0007-7140-2102",
+        "ORCID: 0000-0001-9426-862X",
+        "ORCID: 0000-0002-3329-2703"
+      ],
+      "affiliations": [
+        "Department of Chemistry, KU LeuvenLeuven3000, Belgium.",
+        "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium.",
+        "Department of Chemistry, KU LeuvenLeuven3000, Belgium.",
+        "Department of Chemistry, KU LeuvenLeuven3000, Belgium.",
+        "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium.",
+        "Department of Automation and Applied Informatics, BME, Budapest1111, Hungary.",
+        "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium.",
+        "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium.",
+        "Department of Chemistry, KU LeuvenLeuven3000, Belgium."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Poelmans, Robin",
+        "short_name": "Poelmans R",
+        "identifiers": [
+          "0009-0007-7140-2102"
+        ],
+        "affiliations": [
+          "Department of Chemistry, KU LeuvenLeuven3000, Belgium.",
+          "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium."
+        ]
+      },
+      {
+        "full_name": "Van Eynde, Wout",
+        "short_name": "Van Eynde W",
+        "identifiers": [
+          "0000-0001-9426-862X"
+        ],
+        "affiliations": [
+          "Department of Chemistry, KU LeuvenLeuven3000, Belgium."
+        ]
+      },
+      {
+        "full_name": "Bruncsics, Bence",
+        "short_name": "Bruncsics B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, KU LeuvenLeuven3000, Belgium.",
+          "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium."
+        ]
+      },
+      {
+        "full_name": "Bruncsics, Balint",
+        "short_name": "Bruncsics B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Automation and Applied Informatics, BME, Budapest1111, Hungary."
+        ]
+      },
+      {
+        "full_name": "Arany, Adam",
+        "short_name": "Arany A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium."
+        ]
+      },
+      {
+        "full_name": "Moreau, Yves",
+        "short_name": "Moreau Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering, KU Leuven, Leuven3000, Belgium."
+        ]
+      },
+      {
+        "full_name": "Voet, Arnout",
+        "short_name": "Voet A",
+        "identifiers": [
+          "0000-0002-3329-2703"
+        ],
+        "affiliations": [
+          "Department of Chemistry, KU LeuvenLeuven3000, Belgium."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 12",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:22",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43124519",
+      "42475469",
+      "28182403",
+      "42508035",
+      "39660955",
+      "36321557",
+      "40143108",
+      "24171431",
+      "23912807",
+      "35142086",
+      "41486605",
+      "43053223",
+      "35301752",
+      "37319418",
+      "42988745",
+      "42945141",
+      "34656169",
+      "42471645",
+      "37166179",
+      "25724101",
+      "39497201",
+      "42860052",
+      "38181418",
+      "26042329",
+      "37645037",
+      "42252708",
+      "30513206",
+      "22225511",
+      "32144844",
+      "33568025",
+      "40349368",
+      "42421183",
+      "41762111",
+      "37822259",
+      "41636346",
+      "43050306",
+      "22574904",
+      "28361672",
+      "31598630",
+      "40202178",
+      "39478454",
+      "43124070",
+      "40428123",
+      "35694511",
+      "34904892",
+      "34469150",
+      "42163392",
+      "30873528",
+      "43039976",
+      "27870243",
+      "43108490",
+      "31592466",
+      "43124653",
+      "41310253",
+      "14607122",
+      "42517697",
+      "42239143",
+      "28358210",
+      "29495922",
+      "42957427",
+      "27172383",
+      "22411892",
+      "38014181",
+      "34290496",
+      "42015301",
+      "33001599",
+      "38358080",
+      "33392260",
+      "10623530",
+      "34169324",
+      "32085675",
+      "35785279",
+      "16190756",
+      "39714563",
+      "33979150",
+      "34365938",
+      "27718029",
+      "20236947",
+      "41256879",
+      "17718923",
+      "42491247",
+      "28891124",
+      "20398404",
+      "33620822",
+      "29190087",
+      "38581420",
+      "39529176",
+      "27592011",
+      "41750280",
+      "41729820",
+      "42357424",
+      "37750380",
+      "42713223",
+      "24708446",
+      "33816905",
+      "29906639",
+      "42389201",
+      "19594872",
+      "36738985",
+      "41143208"
+    ],
+    "review": [
+      "43124519",
+      "36321557",
+      "26042329",
+      "22225511",
+      "33568025",
+      "34469150",
+      "33001599",
+      "42491247"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03343",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

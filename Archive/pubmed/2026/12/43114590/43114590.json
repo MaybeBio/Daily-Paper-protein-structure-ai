@@ -1,0 +1,241 @@
+{
+  "identity": {
+    "pmid": "43114590",
+    "doi": "10.1186/s13321-026-01297-0",
+    "title": "G-screen: scalable protein-aware virtual screening through flexible ligand alignment."
+  },
+  "content": {
+    "abstract": "Virtual screening has long been a central computational tool for rational ligand discovery, enabling the systematic prioritization of candidate molecules from large chemical libraries. Although docking and related approaches that explicitly account for protein-ligand interactions have been developed and refined over several decades, achieving both reliable protein-aware interaction modeling and computational scalability remains an open challenge, particularly for ultra-large chemical spaces. Ligand-based methods are fast and robust but do not explicitly incorporate protein structure, whereas docking-based approaches model protein-ligand interactions more directly at substantially higher computational cost. Here, we present G-screen, a freely available and scalable protein-aware virtual screening framework designed for cases in which an experimentally determined or predicted reference protein-ligand complex structure is available. Rather than performing computationally intensive full docking with explicit pose sampling and optimization, G-screen rapidly generates alignment-guided pose hypotheses using a flexible global alignment algorithm (G-align). The resulting aligned poses are subsequently evaluated using protein-aware pharmacophore interactions derived from the reference complex, enabling explicit atomic-level interaction analysis while retaining the scalability and robustness of ligand-based alignment methods. Benchmarking on DUD-E, LIT-PCBA, and MUV datasets shows that G-screen provides practical protein-aware screening performance and useful early enrichment, while maintaining millisecond-scale per-molecule runtimes under multi-threaded execution. These results position G-screen as a practical and scalable protein-aware prefiltering strategy between conventional ligand-based virtual screening and computationally intensive docking workflows for efficiently filtering ultra-large chemical libraries when a reference complex structure is available. G-screen and G-align are freely available at https://github.com/seoklab/gscreen and https://github.com/seoklab/galign , respectively.Scientific contributionWe have developed a scalable virtual screening framework for efficiently filtering ultra-large chemical libraries using a flexible global alignment algorithm combined with protein-aware pharmacophore evaluations and alignment-guided pose hypotheses. Despite explicitly capturing atomic-level interactions, the method remains highly efficient, maintaining millisecond-scale per-molecule runtimes under parallel execution. It provides practical protein-aware screening performance and useful early enrichment, serving as a scalable protein-aware prefilter between conventional ligand-based virtual screening and computationally intensive docking for ultra-large chemical libraries.",
+    "keywords": [
+      "Computational drug discovery",
+      "Flexible structure alignment",
+      "Protein-aware pharmacophore modeling",
+      "Ultra-large virtual screening",
+      "Virtual screening"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jung, Nuri",
+        "Park, Hahnbeom",
+        "Yang, Jinsol",
+        "Seok, Chaok"
+      ],
+      "short_names": [
+        "Jung N",
+        "Park H",
+        "Yang J",
+        "Seok C"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1419-9888"
+      ],
+      "affiliations": [
+        "Department of Chemistry, Seoul National University, Seoul, 08826, Republic of Korea.",
+        "Biomedical Research Division, Korea Institute of Science and Technology, Seoul, 02792, Republic of Korea.",
+        "Galux Inc, Seoul, 08758, Republic of Korea. js.yang@galux.co.kr.",
+        "Department of Chemistry, Seoul National University, Seoul, 08826, Republic of Korea. chaok@snu.ac.kr.",
+        "Galux Inc, Seoul, 08758, Republic of Korea. chaok@snu.ac.kr."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jung, Nuri",
+        "short_name": "Jung N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, Seoul National University, Seoul, 08826, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Park, Hahnbeom",
+        "short_name": "Park H",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Research Division, Korea Institute of Science and Technology, Seoul, 02792, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Yang, Jinsol",
+        "short_name": "Yang J",
+        "identifiers": [],
+        "affiliations": [
+          "Galux Inc, Seoul, 08758, Republic of Korea. js.yang@galux.co.kr."
+        ]
+      },
+      {
+        "full_name": "Seok, Chaok",
+        "short_name": "Seok C",
+        "identifiers": [
+          "0000-0002-1419-9888"
+        ],
+        "affiliations": [
+          "Department of Chemistry, Seoul National University, Seoul, 08826, Republic of Korea. chaok@snu.ac.kr.",
+          "Galux Inc, Seoul, 08758, Republic of Korea. chaok@snu.ac.kr."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of cheminformatics"
+    ],
+    "journal_abbrev": [
+      "J Cheminform"
+    ],
+    "pub_date": "2026 Sep 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:32",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43114590",
+      "36514334",
+      "36321557",
+      "42872682",
+      "42198259",
+      "29462237",
+      "42475469",
+      "41968634",
+      "39975427",
+      "40294889",
+      "19803502",
+      "43107556",
+      "42342989",
+      "18925937",
+      "25038507",
+      "35121854",
+      "33724022",
+      "41900090",
+      "42209152",
+      "25724101",
+      "42589321",
+      "23240691",
+      "43108490",
+      "27074979",
+      "40990368",
+      "39710946",
+      "39497201",
+      "31650386",
+      "34907092",
+      "15001363",
+      "26082804",
+      "20433957",
+      "28316653",
+      "29295689",
+      "42786490",
+      "36499162",
+      "26981157",
+      "42278280",
+      "43120584",
+      "37552222",
+      "28315995",
+      "30829435",
+      "25148595",
+      "39998966",
+      "34693068",
+      "36154119",
+      "41282073",
+      "32861160",
+      "41203805",
+      "34885952",
+      "32656619",
+      "42415674",
+      "37802967",
+      "42427611",
+      "35008818",
+      "24877883",
+      "41929058",
+      "42222671",
+      "40989749",
+      "39823352",
+      "25616366",
+      "14695820",
+      "28334282",
+      "39237203",
+      "41822751",
+      "15807511",
+      "32282202",
+      "34788802",
+      "22540736",
+      "43115050",
+      "39237523",
+      "41611169",
+      "36764832",
+      "39123240",
+      "20298524",
+      "41731994",
+      "38817560",
+      "42453414",
+      "36340123",
+      "30182836",
+      "34912117",
+      "32152607",
+      "35301752",
+      "38260445",
+      "40486179",
+      "41539275",
+      "39635776",
+      "38100293",
+      "25800162",
+      "31117509",
+      "31559538",
+      "42785137",
+      "33105480",
+      "29533817",
+      "37655823",
+      "43107583",
+      "31721705",
+      "25220914",
+      "41675244",
+      "42860052"
+    ],
+    "review": [
+      "43114590",
+      "36321557",
+      "42198259",
+      "42342989",
+      "35121854",
+      "34907092",
+      "20433957",
+      "35008818",
+      "41611169",
+      "30182836",
+      "41539275"
+    ],
+    "pmc": [
+      "13821900"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43114590/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://dx.doi.org/10.1186/s13321-026-01297-0",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.28.769872",
+  "title": "Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields",
+  "doi": "10.64898/2026.11.28.769872",
+  "abstract": "Many peptide-based drugs incorporate chemical modifications to improve their stability, bioavailability, and therapeutic properties. Accurate prediction of the tertiary structures of these modified peptides are therefore essential for rational drug design. However, current structure-prediction methods exhibit significant limitations when handling non-canonical amino acids (NCAAs) or exotic chemical modifications. While AlphaFold3 (AF3) supports a broader chemical vocabulary than its predecessor, it remains restricted to a pre-defined set of residues. Conversely, specialized methods like PEPstrMOD2 rely on classical Amber force fields, failing to cover the rapidly expanding, novel chemical space of synthetic therapeutic peptides. Density functional theory (DFT) calculations offer accurate, parameter-free alternatives but are computationally prohibitive for large-scale screening. To bridge this gap, we present Alpha-Mod, an efficient, hybrid framework that couples deep-learning backbone generation with a universal, quantum-accurate Machine Learned Interatomic Potential (MLIP). Alpha-Mod first predicts the native peptide backbone using AlphaFold2 (AF2) or ESMFold, integrates custom chemical modifications via ET-Flow, and subsequently relaxes the modified structure using MACE-OFF23. We benchmarked Alpha-Mod against state-of-the-art methods across three benchmark datasets. On ModPep_257, Alpha-Mod achieved an all-atom Root-Mean-Square Deviation (RMSD) of 4.30 Å, outperforming AF3 (4.89 Å) and PEPstrMOD (5.00 Å), while approaching PEPstrMOD2 (3.83 Å). On ModPep_16, Alpha-Mod achieved an RMSD of 2.87 Å, outperforming PEPstrMOD (5.88 Å) and remaining competitive with PEPstrMOD2 (2.42 Å). Crucially, on the challenging PEPSOLO_23 dataset, Alpha-Mod achieved an RMSD of 6.44 Å, outperforming PEPstrMOD2 (6.53 Å). By eliminating the traditional force-field parameterization bottleneck, Alpha-Mod enables physically rigorous 3D modeling across a broad range of chemically modified linear peptides, including novel alpha-amino-acid-like residues specified by SMILES. The framework is freely available as an open-source repository with an interactive Google Colab notebook at http://github.com/raghavagps/Alpha-Mod , enabling reproducible, browser-based peptide modeling. <h4>Author’s Biography</h4> Varun holds an integrated BS-MS degree in Biology from the Indian Institute of Science Education and Research (IISER) Pune, India. He conducted his master’s thesis research as an intern in the Department of Computational Biology at the Indraprastha Institute of Information Technology Delhi (IIIT-Delhi), New Delhi, India, where he worked on developing Alpha-Mod for predicting the tertiary structures of chemically modified peptides. Saloni Jain is currently working as a Ph.D. scholar in Computational Biology in the Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India. Naman Kumar Mehta is currently working as a Ph.D. scholar in Computational Biology in the Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India. Gajendra P. S. Raghava is currently working as a Professor in the Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India. <h4>Highlights</h4> Alpha-Mod enables accurate tertiary structure prediction for peptides containing NCAAs Supports chemically modified linear peptides through SMILES, MAP, or CCD-code input, without a residue-specific parameter library Outperforms AlphaFold3 and PEPstrMOD on ModPep_257 (4.30 Å vs 4.89 Å and 5.00 Å RMSD) Achieves near-PEPstrMOD2 accuracy without requiring AMBER parameters or DFT calculations MACE-OFF23 MLIP refinement reduces steric clashes and improves stereochemical quality",
+  "authors": [
+    "Varun",
+    "Jain S",
+    "Mehta NK",
+    "Raghava GPS"
+  ],
+  "published_date": "2026-11-30",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769872",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769872.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1381528",
+    "raw_record": {
+      "id": "PPR1381528",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.28.769872",
+      "title": "Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields",
+      "authorString": "Varun, Jain S, Mehta NK, Raghava GPS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Varun",
+            "lastName": "Varun"
+          },
+          {
+            "fullName": "Jain S",
+            "lastName": "Jain",
+            "firstName": "Saloni",
+            "initials": "S"
+          },
+          {
+            "fullName": "Mehta NK",
+            "lastName": "Mehta",
+            "firstName": "Naman Kumar",
+            "initials": "NK"
+          },
+          {
+            "fullName": "Raghava GPS",
+            "lastName": "Raghava",
+            "firstName": "Gajendra",
+            "initials": "GPS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8902-2876"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8902-2876"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Many peptide-based drugs incorporate chemical modifications to improve their stability, bioavailability, and therapeutic properties. Accurate prediction of the tertiary structures of these modified peptides are therefore essential for rational drug design. However, current structure-prediction methods exhibit significant limitations when handling non-canonical amino acids (NCAAs) or exotic chemical modifications. While AlphaFold3 (AF3) supports a broader chemical vocabulary than its predecessor, it remains restricted to a pre-defined set of residues. Conversely, specialized methods like PEPstrMOD2 rely on classical Amber force fields, failing to cover the rapidly expanding, novel chemical space of synthetic therapeutic peptides. Density functional theory (DFT) calculations offer accurate, parameter-free alternatives but are computationally prohibitive for large-scale screening. To bridge this gap, we present Alpha-Mod, an efficient, hybrid framework that couples deep-learning backbone generation with a universal, quantum-accurate Machine Learned Interatomic Potential (MLIP). Alpha-Mod first predicts the native peptide backbone using AlphaFold2 (AF2) or ESMFold, integrates custom chemical modifications via ET-Flow, and subsequently relaxes the modified structure using MACE-OFF23. We benchmarked Alpha-Mod against state-of-the-art methods across three benchmark datasets. On ModPep_257, Alpha-Mod achieved an all-atom Root-Mean-Square Deviation (RMSD) of 4.30 Å, outperforming AF3 (4.89 Å) and PEPstrMOD (5.00 Å), while approaching PEPstrMOD2 (3.83 Å). On ModPep_16, Alpha-Mod achieved an RMSD of 2.87 Å, outperforming PEPstrMOD (5.88 Å) and remaining competitive with PEPstrMOD2 (2.42 Å). Crucially, on the challenging PEPSOLO_23 dataset, Alpha-Mod achieved an RMSD of 6.44 Å, outperforming PEPstrMOD2 (6.53 Å). By eliminating the traditional force-field parameterization bottleneck, Alpha-Mod enables physically rigorous 3D modeling across a broad range of chemically modified linear peptides, including novel alpha-amino-acid-like residues specified by SMILES. The framework is freely available as an open-source repository with an interactive Google Colab notebook at  http://github.com/raghavagps/Alpha-Mod , enabling reproducible, browser-based peptide modeling.  <h4>Author’s Biography</h4>  Varun holds an integrated BS-MS degree in Biology from the Indian Institute of Science Education and Research (IISER) Pune, India. He conducted his master’s thesis research as an intern in the Department of Computational Biology at the Indraprastha Institute of Information Technology Delhi (IIIT-Delhi), New Delhi, India, where he worked on developing Alpha-Mod for predicting the tertiary structures of chemically modified peptides. Saloni Jain is currently working as a Ph.D. scholar in Computational Biology in the Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India. Naman Kumar Mehta is currently working as a Ph.D. scholar in Computational Biology in the Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India. Gajendra P. S. Raghava is currently working as a Professor in the Department of Computational Biology, Indraprastha Institute of Information Technology, New Delhi, India. <h4>Highlights</h4>  Alpha-Mod enables accurate tertiary structure prediction for peptides containing NCAAs Supports chemically modified linear peptides through SMILES, MAP, or CCD-code input, without a residue-specific parameter library Outperforms AlphaFold3 and PEPstrMOD on ModPep_257 (4.30 Å vs 4.89 Å and 5.00 Å RMSD) Achieves near-PEPstrMOD2 accuracy without requiring AMBER parameters or DFT calculations MACE-OFF23 MLIP refinement reduces steric clashes and improves stereochemical quality",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Department of Biotechnology",
+            "grantId": "BT/PR40158/BTIS/137/24/2021",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.28.769872"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-01",
+      "firstPublicationDate": "2026-11-30",
+      "firstIndexDate": "2026-12-01",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15013201/v1",
+  "title": "Beyond ipSAE and RMSD: A Zero-Fitting Directional Rank Aggregation Framework for Within-Target Head Screening in De Novo Protein Design",
+  "doi": "10.26434/chemrxiv.15013201/v1",
+  "abstract": "De novo binder campaigns now return candidate lists that far exceed any experimental budget, so the outcome of a campaign is determined less by the number of designs generated than by the small subset selected for synthesis. Selection is typically guided by a single interface score, and the head of the ranking, which is the only part of it that is acted upon, is seldom judged against the largest value that the score can attain. Such scores were built to detect interaction and to assess structural plausibility, and neither quantity is affinity. Here we describe zero-fit directional rank aggregation (ZF-DRA), a fixed-weight composite of three interface descriptors, namely the target-to-binder ipSAE quantile, an interface-compactness term and the worst-run native contact fraction, and compare it with mean ipSAE, mean interface RMSD and the ipSAE quantileused in our pipeline,on 238 de novo designs across nine targets carrying quantitative binding constants. We further examine interface compactness in 1,557 antibody-antigen complexes from a public structural database. Because each target contributes only two to five positives, the largest attainable precision falls from 1.000 at rank one to 0.166 at rank twenty. Against the incumbent quantile ZF-DRA raises the area under the precision-recall curve from 0.422 to 0.586 and precision at rank one from 0.222 to 0.778, or 78% of the attainable enrichment at that rank, and the ordering is preserved under an independent measurement from a second vendor. ZF-DRA ranks designs within an already-bound population rather than discriminating binders from non-binders, and weights fixed a priori outperform weights fitted on the same data.",
+  "authors": [
+    "Le Yu"
+  ],
+  "published_date": "2026-12-02",
+  "updated_date": "2026-12-02T11:51:20Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15013201/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013201/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T12:08:45Z",
+        "timestamp": 1796213325852,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>De novo binder campaigns now return candidate lists that far exceed any experimental budget, so the outcome of a campaign is determined less by the number of designs generated than by the small subset selected for synthesis. Selection is typically guided by a single interface score, and the head of the ranking, which is the only part of it that is acted upon, is seldom judged against the largest value that the score can attain. Such scores were built to detect interaction and to assess structural plausibility, and neither quantity is affinity. Here we describe zero-fit directional rank aggregation (ZF-DRA), a fixed-weight composite of three interface descriptors, namely the target-to-binder ipSAE quantile, an interface-compactness term and the worst-run native contact fraction, and compare it with mean ipSAE, mean interface RMSD and the ipSAE quantileused in our pipeline,on 238 de novo designs across nine targets carrying quantitative binding constants. We further examine interface compactness in 1,557 antibody-antigen complexes from a public structural database. Because each target contributes only two to five positives, the largest attainable precision falls from 1.000 at rank one to 0.166 at rank twenty. Against the incumbent quantile ZF-DRA raises the area under the precision-recall curve from 0.422 to 0.586 and precision at rank one from 0.222 to 0.778, or 78% of the attainable enrichment at that rank, and the ordering is preserved under an independent measurement from a second vendor. ZF-DRA ranks designs within an already-bound population rather than discriminating binders from non-binders, and weights fixed a priori outperform weights fitted on the same data.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15013201/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T11:51:20Z",
+        "timestamp": 1796212280000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Beyond ipSAE and RMSD: A Zero-Fitting Directional Rank Aggregation Framework for Within-Target Head Screening in De Novo Protein Design"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0000-8807-3973",
+          "authenticated-orcid": true,
+          "given": "Le",
+          "family": "Yu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Shanghai Jiao Tong University School of Medicine",
+              "place": [
+                "Shanghai, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013201/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T11:51:20Z",
+        "timestamp": 1796212280000
+      },
+      "score": 46.4283,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013201/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15013201/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

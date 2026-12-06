@@ -1,0 +1,247 @@
+{
+  "identity": {
+    "pmid": "43120926",
+    "doi": "10.1002/adma.75903",
+    "title": "Physics-Informed Neural Operators Enable Diffusion Metamaterials for Adaptive Concentration Gradient Stabilization."
+  },
+  "content": {
+    "abstract": "Concentration gradients are fundamental drivers in fields ranging from catalysis to neuromedicine, yet their stabilization under changing environmental conditions remains an ongoing challenge. Conventional diffusion materials usually possess fixed transport properties and therefore cannot actively compensate for external concentration perturbations, leading to inefficient or unstable mass transport. Here, we introduce a variational physics-informed neural operator (VINO)-based diffusion metamaterial, termed VINO-DM, for adaptive concentration-field regulation. By integrating concentration sensing, VINO-based inverse control, and tunable transport actuation, the VINO-DM establishes a physics-informed sensing-computation-actuation framework that maps environmental concentration states to the actuation parameters required to maintain a prescribed concentration gradient. The framework allows isotropic building blocks to emulate tunable anisotropic diffusion and regulate diffusive transport toward a target gradient state. Numerical steady-state and transient analyses, together with static proof-of-concept experiments based on effective-medium structures, demonstrate the feasibility of this physics-informed inverse-control strategy. This work suggests a route toward adaptive diffusion metamaterials for programmable mass-transport regulation in chemical reactors, delivery systems, and engineered biochemical microenvironments.",
+    "keywords": [
+      "adaptive",
+      "concentration control",
+      "machine learning",
+      "particle diffusion metamaterials",
+      "structure design",
+      "variational physics-informed neural operator"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Yixi",
+        "Jiang, Wantong",
+        "Li, Yajuan",
+        "Jin, Peng",
+        "Huang, Jiping"
+      ],
+      "short_names": [
+        "Wang Y",
+        "Jiang W",
+        "Li Y",
+        "Jin P",
+        "Huang J"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-2247-1011",
+        "ORCID: 0000-0002-4440-5240",
+        "ORCID: 0000-0002-3617-3275"
+      ],
+      "affiliations": [
+        "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China.",
+        "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China.",
+        "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China.",
+        "Department of Electrical and Computer Engineering, National University of Singapore, Kent Ridge, Republic of Singapore.",
+        "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China.",
+        "School of Physics, Faculty of Basic Sciences, University of Shanghai for Science and Technology, Shanghai, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Yixi",
+        "short_name": "Wang Y",
+        "identifiers": [
+          "0009-0004-2247-1011"
+        ],
+        "affiliations": [
+          "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Wantong",
+        "short_name": "Jiang W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yajuan",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Jin, Peng",
+        "short_name": "Jin P",
+        "identifiers": [
+          "0000-0002-4440-5240"
+        ],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, National University of Singapore, Kent Ridge, Republic of Singapore."
+        ]
+      },
+      {
+        "full_name": "Huang, Jiping",
+        "short_name": "Huang J",
+        "identifiers": [
+          "0000-0002-3617-3275"
+        ],
+        "affiliations": [
+          "Department of Physics, State Key Laboratory of Surface Physics, and Key Laboratory of Micro and Nano Photonic Structures (Ministry of Education), Fudan University, Shanghai, China.",
+          "School of Physics, Faculty of Basic Sciences, University of Shanghai for Science and Technology, Shanghai, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Advanced materials (Deerfield Beach, Fla.)"
+    ],
+    "journal_abbrev": [
+      "Adv Mater"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 05:33",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43120926",
+      "42475469",
+      "23912807",
+      "43117049",
+      "42209651",
+      "41668619",
+      "41242196",
+      "42133525",
+      "40920975",
+      "42385413",
+      "42414390",
+      "41178342",
+      "42323515",
+      "41515816",
+      "42071390",
+      "38495566",
+      "37869962",
+      "42790405",
+      "42328714",
+      "42514784",
+      "41281366",
+      "41937751",
+      "40732607",
+      "32403669",
+      "41257337",
+      "40554300",
+      "42989395",
+      "42274026",
+      "42550159",
+      "42531599",
+      "41994948",
+      "42965336",
+      "41362160",
+      "42213955",
+      "42904946",
+      "36634140",
+      "42520566",
+      "39292742",
+      "41436752",
+      "41780326",
+      "41807902",
+      "42880040",
+      "36104360",
+      "42815011",
+      "38241806",
+      "42271850",
+      "42475671",
+      "40255086",
+      "42495868",
+      "35975426",
+      "42932179",
+      "40056696",
+      "40723339",
+      "42630959",
+      "42418219",
+      "35833606",
+      "42508378",
+      "41384133",
+      "41581406",
+      "36258008",
+      "40580835",
+      "42141539",
+      "36166823",
+      "42297183",
+      "43070235",
+      "36038758",
+      "42937615",
+      "36654026",
+      "40693974",
+      "34904892",
+      "37726349",
+      "31595583",
+      "38284026",
+      "31843912",
+      "42214280",
+      "31066432",
+      "41886915",
+      "39509811",
+      "42915830",
+      "43110964",
+      "43103061",
+      "41816987",
+      "42896601",
+      "41926489",
+      "20038136",
+      "32831616",
+      "42868462",
+      "38818237",
+      "41687236",
+      "34442610",
+      "37450831",
+      "42331875",
+      "42290689",
+      "36010770",
+      "36107093",
+      "40014572",
+      "42945793",
+      "41696296",
+      "27150311",
+      "37190465"
+    ],
+    "review": [
+      "43120926",
+      "40920975",
+      "42790405",
+      "41807902",
+      "42214280",
+      "42915830",
+      "42896601",
+      "34442610"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/adma.75903",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

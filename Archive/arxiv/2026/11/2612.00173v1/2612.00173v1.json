@@ -1,0 +1,41 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.00173v1",
+  "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+  "doi": "",
+  "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+  "authors": [
+    "Zhaoyang Chu",
+    "Tianyi Zhao",
+    "Shuaiting Li",
+    "Peter O'Hearn",
+    "Mark Harman",
+    "Earl T. Barr",
+    "Federica Sarro",
+    "He Ye"
+  ],
+  "published_date": "2026-11-30T19:01:30Z",
+  "updated_date": "2026-11-30T19:01:30Z",
+  "journal": "",
+  "category": "cs.CV, cs.AI, cs.SE",
+  "landing_url": "https://arxiv.org/abs/2612.00173v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.00173v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.CV",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.00173v1",
+    "raw_categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.SE"
+    ],
+    "journal_ref": ""
+  }
+}

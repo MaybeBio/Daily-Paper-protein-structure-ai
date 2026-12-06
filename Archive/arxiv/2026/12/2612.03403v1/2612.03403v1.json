@@ -1,0 +1,38 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.03403v1",
+  "title": "Agentic Discovery of Mechanical Metamaterials via Symmetry-aware Spline Representations",
+  "doi": "",
+  "abstract": "Discovering mechanical metamaterials requires exploring vast geometric spaces while preserving symmetry, periodicity, connectivity, and mechanical feasibility. However, existing approaches are often limited to predefined structural families, task-specific optimization, or restricted datasets, hindering discovery beyond known configurations. Here, we develop an agentic framework that integrates symmetry-aware B-spline representations, physics-based simulations, and adaptive data acquisition. An AI agent coordinates structural retrieval, geometric perturbation, and topology optimization, while finite element homogenization evaluates candidate structures and feeds validated results into an evolving structural atlas to guide further exploration. Using this framework, we establish a symmetry-resolved atlas spanning all 17 two-dimensional crystallographic plane groups and identify geometric families with distinct elastic responses. Remarkably, structures sharing a common geometric skeleton maintain bulk-modulus efficiencies above 95%, while their shear-modulus efficiencies range from 3.82% to 96.94%, demonstrating broad shear tunability with minimal loss in bulk response. Targeted geometric interventions further reveal how local modifications reshape global stiffness spectra and induce distinct soft modes. At the component scale, agent-guided unit-cell replacement reduces the normalized displacement error from 15.59% to 8.96% through local refinement. This work connects autonomous structural exploration with interpretable mechanical discovery and multiscale structural design.",
+  "authors": [
+    "Bingqian An",
+    "Liuchao Jin",
+    "Jiacheng Han",
+    "Lili Wang",
+    "Bin Xu",
+    "Falai Chen",
+    "Ligang Liu",
+    "Xiao-Ming Fu",
+    "Xiaoya Zhai"
+  ],
+  "published_date": "2026-12-02T08:33:57Z",
+  "updated_date": "2026-12-02T08:33:57Z",
+  "journal": "",
+  "category": "cs.CE",
+  "landing_url": "https://arxiv.org/abs/2612.03403v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03403v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.CE"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.03403v1",
+    "raw_categories": [
+      "cs.CE"
+    ],
+    "journal_ref": ""
+  }
+}

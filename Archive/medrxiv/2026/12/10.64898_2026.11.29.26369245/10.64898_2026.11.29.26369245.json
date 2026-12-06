@@ -1,0 +1,512 @@
+{
+  "source": "medrxiv",
+  "source_id": "10.64898/2026.11.29.26369245",
+  "title": "Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear images: internal and external validation",
+  "doi": "10.64898/2026.11.29.26369245",
+  "abstract": "Background About a quarter of blood samples need manual smear review, and leukemia is a key finding. Our LeukoAI model classifies each microscope field and combines field results, whereas a DinoBloom-based model describes each white cell, allowing patient-level classification without cell labels. Few studies have compared the two approaches on the same patients or at another site. Methods We analyzed 15,164 fields at 1,000× from 184 patients (48,035 white-cell images). Our center provided 137 (ALL 11, AML 41, CLL 14, CML 10, no leukemia 61; 17,285 white cells). Model A, a whole-field DenseNet-121, used the published LeukoAI counting rule. Model B described each white cell with frozen DinoBloom and combined a patient’s cells with attention-based multiple-instance learning (MIL). Both were compared on identical 5-fold cross-validation, then tested unchanged on public LeukemiaAttri (47 leukemia patients, four microscope–camera settings). Results Model B outperformed Model A in 5-class macro-F1 (0.821 vs 0.636; difference 0.185, 95% CI 0.074–0.301) and 3-class (acute, chronic or no leukemia) accuracy (0.95 vs 0.81; p = 0.001). Model B called all 52 acute leukemias acute; Model A called 14 chronic. Specificity was 0.95 vs 0.85; sensitivity 0.95 vs 0.99 (not significant). On LeukemiaAttri, the unchanged models were correct for 19–49% of patients; running Model A then Model B gave 36–60%, and retraining only Model B’s MIL step gave 81–87%. Conclusions Cell-level foundation-model features classified leukemia more accurately than whole fields, without labeling cells. Retraining only the MIL step on local cases adapted the model to a new site.",
+  "authors": [
+    "Naveed Syed",
+    "Stephen Grobmyer",
+    "Ahmad Raza",
+    "Imran Mirza",
+    "Imrana Afrooz",
+    "Yaser Alkhatib",
+    "Mohamed O. Ali",
+    "Eiman Ahmed Al Zaabi",
+    "Shailendra Rathod",
+    "Shahrukh Hashmi",
+    "Shakir Hussain"
+  ],
+  "published_date": "2026-12-01",
+  "updated_date": "2026-12-02T04:30:28Z",
+  "journal": "medRxiv",
+  "category": "Pathology",
+  "landing_url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369245",
+  "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369245.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Pathology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Pathology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "medRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T10:12:27Z",
+        "timestamp": 1796379147871,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "group-title": "Pathology",
+      "reference-count": 31,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2026-12-01T00:00:00Z",
+            "timestamp": 1796083200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:sec>\n                  <jats:title>Background</jats:title>\n                  <jats:p>About a quarter of blood samples need manual smear review, and leukemia is a key finding. Our LeukoAI model classifies each microscope field and combines field results, whereas a DinoBloom-based model describes each white cell, allowing patient-level classification without cell labels. Few studies have compared the two approaches on the same patients or at another site.</jats:p>\n                </jats:sec>\n                <jats:sec>\n                  <jats:title>Methods</jats:title>\n                  <jats:p>We analyzed 15,164 fields at 1,000× from 184 patients (48,035 white-cell images). Our center provided 137 (ALL 11, AML 41, CLL 14, CML 10, no leukemia 61; 17,285 white cells). Model A, a whole-field DenseNet-121, used the published LeukoAI counting rule. Model B described each white cell with frozen DinoBloom and combined a patient’s cells with attention-based multiple-instance learning (MIL). Both were compared on identical 5-fold cross-validation, then tested unchanged on public LeukemiaAttri (47 leukemia patients, four microscope–camera settings).</jats:p>\n                </jats:sec>\n                <jats:sec>\n                  <jats:title>Results</jats:title>\n                  <jats:p>Model B outperformed Model A in 5-class macro-F1 (0.821 vs 0.636; difference 0.185, 95% CI 0.074–0.301) and 3-class (acute, chronic or no leukemia) accuracy (0.95 vs 0.81; p = 0.001). Model B called all 52 acute leukemias acute; Model A called 14 chronic. Specificity was 0.95 vs 0.85; sensitivity 0.95 vs 0.99 (not significant). On LeukemiaAttri, the unchanged models were correct for 19–49% of patients; running Model A then Model B gave 36–60%, and retraining only Model B’s MIL step gave 81–87%.</jats:p>\n                </jats:sec>\n                <jats:sec>\n                  <jats:title>Conclusions</jats:title>\n                  <jats:p>Cell-level foundation-model features classified leukemia more accurately than whole fields, without labeling cells. Retraining only the MIL step on local cases adapted the model to a new site.</jats:p>\n                </jats:sec>",
+      "DOI": "10.64898/2026.11.29.26369245",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T04:30:28Z",
+        "timestamp": 1796185828000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Foundation-model cell features with multiple instance learning versus a whole-field neural network for leukemia subtyping from microscope-captured blood smear images: internal and external validation"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-8172-8129",
+          "authenticated-orcid": false,
+          "given": "Naveed",
+          "family": "Syed",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Cleveland Clinic Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stephen",
+          "family": "Grobmyer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Cleveland Clinic Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ahmad",
+          "family": "Raza",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Cleveland Clinic Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Imran",
+          "family": "Mirza",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Cleveland Clinic Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Imrana",
+          "family": "Afrooz",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sheikh Shakhbout Medical City, Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yaser",
+          "family": "Alkhatib",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Cleveland Clinic Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mohamed O.",
+          "family": "Ali",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Medical Sciences and Technology, Kigali, Rwanda"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Eiman Ahmed",
+          "family": "Al Zaabi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "SEHA blood bank services, Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shailendra",
+          "family": "Rathod",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Cleveland Clinic Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shahrukh",
+          "family": "Hashmi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Internal Medicine, Mayo Clinic, Minnesota, USA"
+            },
+            {
+              "name": "Department of Health, Abu Dhabi, UAE;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shakir",
+          "family": "Hussain",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sheikh Shakhbout Medical City, Abu Dhabi, UAE"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1056/NEJMra043442"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/ijlh.70131"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5858/2006-130-596-LPATRO"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1182/blood-2019-01-894980"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42256-019-0101-9"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.21037/jmai-24-74"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-031-72390-2_49"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.8",
+          "first-page": "2127",
+          "article-title": "Attention-based Deep Multiple Instance Learning. In: Proceedings of the 35th International Conference on Machine Learning",
+          "volume": "80",
+          "year": "2018",
+          "journal-title": "PMLR"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41375-026-02934-1"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s43856-026-01558-x"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-031-72384-1_52"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1136/bmj-2023-078378"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.13",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Huang G , Liu Z , van der Maaten L , Weinberger KQ . Densely Connected Convolutional Networks. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR);2017:4700–8.",
+          "DOI": "10.1109/CVPR.2017.243"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1201/9780429246593"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5858/arpa.2016-0504-CP"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1182/blood.V68.4.900.900"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/ajcp/aqad027"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3324/haematol.2019.224121"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pdig.0000187"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/cas.16374"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.media.2025.103760"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jpi.2024.100405"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41379-021-00859-x"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41375-022-01613-1"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1182/blood.2022016502"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/cancers17050871"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/cancers18223624"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-017-17876-z"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41591-023-02437-x"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/10428190902919184"
+        },
+        {
+          "key": "2026120401300740000_2026.11.29.26369245v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1177/10732748241275026"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.29.26369245",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T09:30:28Z",
+        "timestamp": 1796376628000
+      },
+      "score": 37.559532,
+      "resource": {
+        "primary": {
+          "URL": "http://medrxiv.org/lookup/doi/10.64898/2026.11.29.26369245"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "references-count": 31,
+      "URL": "https://doi.org/10.64898/2026.11.29.26369245",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

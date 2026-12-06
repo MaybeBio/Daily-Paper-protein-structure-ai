@@ -1,0 +1,39 @@
+{
+  "source": "arxiv",
+  "source_id": "2611.40384v1",
+  "title": "Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects",
+  "doi": "",
+  "abstract": "Mixture-of-Experts (MoE) has recently demonstrated remarkable success across diverse applications. Its ability to decompose data into sub-patterns and assign them to specialized experts not only improves modeling efficiency but also enables computational scalability, making it well-suited for large-scale, heterogeneous, and non-stationary time-series data. However, unlike in computer vision and natural language processing, where MoE architectures often rely on static or spatial assumptions, time-series data introduces fundamentally different challenges. It requires routing mechanisms that respond to temporal evolution and experts capable of modeling complex, multi-scale, and cross-variable dependencies. Without a systematic overview, the field risks repeatedly adopting designs that fail to generalize under dynamic temporal conditions. To address this gap, we review existing MoE approaches for time-series analysis, propose a unified taxonomy based on routing strategy and expert design, and analyze their methodological innovations, strengths, and limitations. The taxonomy not only organizes current methods but also exposes recurring design patterns, uncovers underexplored combinations, and clarifies how routing and expert choices jointly shape model behavior in temporal settings. We then summarize key insights emerging from the literature and outline future directions across three key perspectives: structural design, adaptive intelligence, and trustworthy deployment. This survey not only organizes recent advances but also provides a clearer foundation for developing efficient, adaptive, and reliable time-series MoE systems. The project page is available at: https://github.com/syrGitHub/Awesome-MoE4TS.",
+  "authors": [
+    "Yanru Sun",
+    "Dilfira Kudrat",
+    "Zongxia Xie",
+    "Yukun Yan",
+    "Emadeldeen Eldele",
+    "Qinghua Hu",
+    "Chee Keong Kwoh",
+    "Zhenghua Chen",
+    "Xiaoli Li",
+    "Min Wu"
+  ],
+  "published_date": "2026-11-30T04:03:33Z",
+  "updated_date": "2026-11-30T04:03:33Z",
+  "journal": "",
+  "category": "cs.AI",
+  "landing_url": "https://arxiv.org/abs/2611.40384v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.40384v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.AI"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2611.40384v1",
+    "raw_categories": [
+      "cs.AI"
+    ],
+    "journal_ref": ""
+  }
+}

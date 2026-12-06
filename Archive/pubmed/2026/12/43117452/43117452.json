@@ -1,0 +1,300 @@
+{
+  "identity": {
+    "pmid": "43117452",
+    "doi": "10.1007/s00894-026-07089-5",
+    "title": "Computational investigation of the effects of estrogen receptor alpha (ESR1) mutations on (Z)-endoxifen binding."
+  },
+  "content": {
+    "abstract": "CONTEXT: Estrogen receptor alpha (ERalpha/ESR1) mutations are an important mechanism of endocrine resistance in estrogen receptor-positive breast cancer. We investigated how clinically relevant Y537S and D538G mutations affect the binding and conformational response of ERalpha to (Z)-endoxifen relative to 4-hydroxytamoxifen (4-OHT). Unbiased molecular dynamics showed broadly conserved local H11-H12/H12 conformational behavior, although (Z)-endoxifen-bound Y537S exhibited increased variability along a secondary mode. Alchemical free-energy calculations evaluated the relative binding energetics of (Z)-endoxifen and 4-OHT within the modeled inactive receptor state. Enhanced sampling of apo ERalpha revealed antagonist-compatible inactive or inactive-like conformations comprising 96.84% of the wild-type ensemble but only 33.16% and 39% of the Y537S and D538G ensembles, respectively. These results identify a pronounced mutation-induced redistribution of intrinsic receptor conformational preferences that may contribute to reduced apparent antagonist sensitivity; the corresponding ligand-bound populations were not determined. METHODS: Wild-type ERalpha and Y537S, D538G, and Y537S/D538G variants bound to (Z)-endoxifen or 4-OHT were investigated using complementary molecular simulation approaches. Unbiased molecular dynamics were performed with OpenMM and the AMBER FF14SB force field, followed by principal component analysis with MDAnalysis. Relative binding free-energy differences were estimated using the Alchemistry module of Chemistry42 with nonequilibrium switching and OpenFF Sage ligand parameters. Active-to-inactive conformational transitions were examined using multiple-walker metadynamics with PLUMED and RMSD-based collective variables describing H12 and the H11-H12 loop. Free-energy surfaces were analyzed to quantify mutation-dependent receptor-state populations.",
+    "keywords": [
+      "(Z)-Endoxifen",
+      "Binding free energy",
+      "ESR1 mutations",
+      "Estrogen receptor alpha",
+      "Metadynamics",
+      "Molecular dynamics"
+    ],
+    "mesh_terms": [
+      "*Estrogen Receptor alpha/genetics/chemistry/metabolism",
+      "*Tamoxifen/analogs & derivatives/chemistry/metabolism",
+      "*Molecular Dynamics Simulation",
+      "*Mutation",
+      "Protein Binding",
+      "Humans",
+      "Thermodynamics",
+      "Binding Sites",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hammer, Sandra S",
+        "Kirilin, Evgeny",
+        "de Almeida, Hugo",
+        "Aladinskiy, Vladimir",
+        "Zhavoronkov, Alexander",
+        "Remmel, H Lawrence",
+        "Quay, Steven C"
+      ],
+      "short_names": [
+        "Hammer SS",
+        "Kirilin E",
+        "de Almeida H",
+        "Aladinskiy V",
+        "Zhavoronkov A",
+        "Remmel HL",
+        "Quay SC"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-7760-4582",
+        "ORCID: 0000-0003-3773-3251",
+        "ORCID: 0000-0001-7067-8966",
+        "ORCID: 0000-0002-5742-829X",
+        "ORCID: 0000-0002-0363-7651"
+      ],
+      "affiliations": [
+        "Atossa Therapeutics, Inc., 1448 NW Market Street Suite 500, Seattle, WA, 98107, USA. Sandra.hammer@atossainc.com.",
+        "Insilico Medicine AI Limited, Level 6, Unit 08, Block A, IRENA HQ Building, Masdar City, PO Box 145748, Abu Dhabi, United Arab Emirates.",
+        "Insilico Medicine Canada Inc., 3710-1250 Rene-Levesque Blvd W, Montreal, Quebec, H3B 4W8, Canada.",
+        "Insilico Medicine AI Limited, Level 6, Unit 08, Block A, IRENA HQ Building, Masdar City, PO Box 145748, Abu Dhabi, United Arab Emirates.",
+        "Insilico Medicine Hong Kong Ltd., Unit 310, 3/F, Building 8 W, Phase 2, Hong Kong Science Park, Pak Shek Kok, Hong Kong.",
+        "Insilico Medicine AI Limited, Level 6, Unit 08, Block A, IRENA HQ Building, Masdar City, PO Box 145748, Abu Dhabi, United Arab Emirates.",
+        "Insilico Medicine Canada Inc., 3710-1250 Rene-Levesque Blvd W, Montreal, Quebec, H3B 4W8, Canada.",
+        "Atossa Therapeutics, Inc., 1448 NW Market Street Suite 500, Seattle, WA, 98107, USA.",
+        "Department of Pathology, University Medical Center Utrecht, Utrecht, The Netherlands.",
+        "Atossa Therapeutics, Inc., 1448 NW Market Street Suite 500, Seattle, WA, 98107, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hammer, Sandra S",
+        "short_name": "Hammer SS",
+        "identifiers": [
+          "0009-0003-7760-4582"
+        ],
+        "affiliations": [
+          "Atossa Therapeutics, Inc., 1448 NW Market Street Suite 500, Seattle, WA, 98107, USA. Sandra.hammer@atossainc.com."
+        ]
+      },
+      {
+        "full_name": "Kirilin, Evgeny",
+        "short_name": "Kirilin E",
+        "identifiers": [],
+        "affiliations": [
+          "Insilico Medicine AI Limited, Level 6, Unit 08, Block A, IRENA HQ Building, Masdar City, PO Box 145748, Abu Dhabi, United Arab Emirates."
+        ]
+      },
+      {
+        "full_name": "de Almeida, Hugo",
+        "short_name": "de Almeida H",
+        "identifiers": [
+          "0000-0003-3773-3251"
+        ],
+        "affiliations": [
+          "Insilico Medicine Canada Inc., 3710-1250 René-Lévesque Blvd W, Montreal, Quebec, H3B 4W8, Canada."
+        ]
+      },
+      {
+        "full_name": "Aladinskiy, Vladimir",
+        "short_name": "Aladinskiy V",
+        "identifiers": [],
+        "affiliations": [
+          "Insilico Medicine AI Limited, Level 6, Unit 08, Block A, IRENA HQ Building, Masdar City, PO Box 145748, Abu Dhabi, United Arab Emirates."
+        ]
+      },
+      {
+        "full_name": "Zhavoronkov, Alexander",
+        "short_name": "Zhavoronkov A",
+        "identifiers": [
+          "0000-0001-7067-8966"
+        ],
+        "affiliations": [
+          "Insilico Medicine Hong Kong Ltd., Unit 310, 3/F, Building 8 W, Phase 2, Hong Kong Science Park, Pak Shek Kok, Hong Kong.",
+          "Insilico Medicine AI Limited, Level 6, Unit 08, Block A, IRENA HQ Building, Masdar City, PO Box 145748, Abu Dhabi, United Arab Emirates.",
+          "Insilico Medicine Canada Inc., 3710-1250 René-Lévesque Blvd W, Montreal, Quebec, H3B 4W8, Canada."
+        ]
+      },
+      {
+        "full_name": "Remmel, H Lawrence",
+        "short_name": "Remmel HL",
+        "identifiers": [
+          "0000-0002-5742-829X"
+        ],
+        "affiliations": [
+          "Atossa Therapeutics, Inc., 1448 NW Market Street Suite 500, Seattle, WA, 98107, USA.",
+          "Department of Pathology, University Medical Center Utrecht, Utrecht, The Netherlands."
+        ]
+      },
+      {
+        "full_name": "Quay, Steven C",
+        "short_name": "Quay SC",
+        "identifiers": [
+          "0000-0002-0363-7651"
+        ],
+        "affiliations": [
+          "Atossa Therapeutics, Inc., 1448 NW Market Street Suite 500, Seattle, WA, 98107, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular modeling"
+    ],
+    "journal_abbrev": [
+      "J Mol Model"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 17:35",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43117452",
+      "39864623",
+      "26836308",
+      "40245990",
+      "26049107",
+      "31602686",
+      "42693657",
+      "27580485",
+      "35575456",
+      "39184142",
+      "41285747",
+      "30826563",
+      "33980285",
+      "23733188",
+      "39956471",
+      "42599237",
+      "28535794",
+      "25060147",
+      "37904521",
+      "41491538",
+      "32067153",
+      "31647985",
+      "27532364",
+      "25927714",
+      "32039233",
+      "31552220",
+      "34502280",
+      "29029116",
+      "27178332",
+      "17249692",
+      "32859700",
+      "24160181",
+      "18678925",
+      "39386976",
+      "24217577",
+      "19526339",
+      "30489256",
+      "29166868",
+      "29557271",
+      "21194224",
+      "17716978",
+      "31092862",
+      "42917552",
+      "34416373",
+      "30389467",
+      "29306943",
+      "30831350",
+      "17185393",
+      "31038398",
+      "30850489",
+      "34274728",
+      "40518539",
+      "41965934",
+      "25795461",
+      "27713477",
+      "29702197",
+      "34021071",
+      "28854070",
+      "39825366",
+      "18266357",
+      "9398213",
+      "20601221",
+      "12736255",
+      "21392396",
+      "29063679",
+      "42308822",
+      "36125660",
+      "11325832",
+      "24725156",
+      "32014063",
+      "38266771",
+      "33088967",
+      "16326832",
+      "39470848",
+      "30573703",
+      "29330437",
+      "25258361",
+      "36107319",
+      "29462880",
+      "42130234",
+      "30158597",
+      "42797516",
+      "37224961",
+      "41173946",
+      "27748765",
+      "17615152",
+      "32242619",
+      "23737157",
+      "37982575",
+      "26434753",
+      "19244106",
+      "42915481",
+      "31362937",
+      "32019136",
+      "42657169",
+      "42224247",
+      "31216622",
+      "33915156",
+      "42542196",
+      "42539784"
+    ],
+    "review": [
+      "43117452",
+      "31647985",
+      "30389467"
+    ],
+    "pmc": [
+      "13823791"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43117452/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://dx.doi.org/10.1007/s00894-026-07089-5",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-145",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

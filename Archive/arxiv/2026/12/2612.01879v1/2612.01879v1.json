@@ -1,0 +1,37 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.01879v1",
+  "title": "Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment",
+  "doi": "",
+  "abstract": "A common design in world action models feeds action chunks into a video generation model for joint denoising, with each action token encoding all control channels at a single timestep. However, this layout mixes control channels within token vectors and spreads their waveforms across the time sequence, leaving channel-specific motion patterns and cross-channel dependencies implicit in mixed timestep representations. We introduce AsPa, a world action model that learns a trajectory-level policy through hierarchical Action-structured Predictive alignment. AsPa structures the action chunk by control channel, encoding each channel's waveform over the full prediction horizon as a single action token. We extend this trajectory structure across multiple levels of temporal detail and use auxiliary inverse dynamics models to provide hierarchical supervision for visual learning. The auxiliary networks predict discrete cosine transform coefficients of structured action trajectories from intermediate video features at multiple layers. Increasing the coefficient budget with network depth provides nested supervision targets, from broad motion trends to finer temporal variations. By combining trajectory-level context within action tokens with coarse-to-fine supervision, AsPa introduces an inductive bias for learning coordinated motion across channels and capturing control-relevant visual dynamics. Experiments show that AsPa achieves an average success rate of 94.17% on RoboTwin and improves manipulation performance on real-world tasks.",
+  "authors": [
+    "Yuxuan Yan",
+    "Na Lu",
+    "Zexing Wu",
+    "Zhuohao Li",
+    "Ruofan Yan",
+    "Zhilin Zhao"
+  ],
+  "published_date": "2026-12-01T14:17:41Z",
+  "updated_date": "2026-12-01T14:17:41Z",
+  "journal": "",
+  "category": "cs.RO, cs.CV",
+  "landing_url": "https://arxiv.org/abs/2612.01879v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.01879v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.RO",
+    "cs.CV"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.01879v1",
+    "raw_categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "journal_ref": ""
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.29.770068",
+  "title": "Guiding a generative model of protein motion with enhanced-sampling methods",
+  "doi": "10.64898/2026.11.29.770068",
+  "abstract": "Partially unfolded states and folding intermediates are rarely reached by molecular dynamics started from the native state, and the enhanced-sampling methods that push simulations over such barriers still need the simulation. Here the same ideas steer a generative model of protein motion, trained on molecular dynamics of many proteins, that proposes how a backbone moves over a time lag; no molecular dynamics is run. A flat-bottomed condition restraint on a collective variable requests a structural feature, and a history-dependent bias of the exploratory on-the-fly probability enhanced sampling (OPES) type pushes the search away from the structures already found. Every proposed structure is rebuilt to all atoms and minimised in implicit solvent under a restraint against stereocentre inversion: none of 803,971 kept structures in the 280 runs of the guidance-scheme and mode comparisons contains an inverted stereocentre, nor do the runs that request a feature, and the rebuilt peptide units of the domains are planar to within 0.15°. From the native state of the FF domain, Fyn SH3 and the engrailed homeodomain, unguided generation reaches force-field minima with the topology of published folding intermediates, and in GB3 minima with a displaced helix or a cracked hairpin. Only the model reaches the undocked helix-1 arrangement of the engrailed homeodomain (4 of 5 runs); moves along soft vibrational or elastic-network modes of the same size, or two and three times larger, reach it in none. Once a run has reached the FF helix-4-loss class, the history-dependent bias raises the number of class members about 55-fold at 150 cycles and about 13-fold at 300; by the pre-specified criterion no scheme reached a protein class sooner or in more runs than unguided generation. When a feature is requested, 9 of 12 pre-specified conditions returned minima that still show it after unrestrained minimisation, at 3.6–9.8 times the rate at which unguided generation yields qualifying structures; the gain held against new unguided runs in 9 of the 11 successful conditions, and component-removal runs place it on the condition restraint. The structures are strained local minima, and we do not estimate their populations.",
+  "authors": [
+    "Qing Shao"
+  ],
+  "published_date": "2026-12-01",
+  "updated_date": "2026-12-02T02:55:20Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770068",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770068.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T18:09:15Z",
+        "timestamp": 1796407755470,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 41,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2026-12-01T00:00:00Z",
+            "timestamp": 1796083200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "NIH",
+          "award": [
+            "5R01LM014510"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "5R01LM014510"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "NSF",
+          "award": [
+            "2434170"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2434170"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>Partially unfolded states and folding intermediates are rarely reached by molecular dynamics started from the native state, and the enhanced-sampling methods that push simulations over such barriers still need the simulation. Here the same ideas steer a generative model of protein motion, trained on molecular dynamics of many proteins, that proposes how a backbone moves over a time lag; no molecular dynamics is run. A flat-bottomed condition restraint on a collective variable requests a structural feature, and a history-dependent bias of the exploratory on-the-fly probability enhanced sampling (OPES) type pushes the search away from the structures already found. Every proposed structure is rebuilt to all atoms and minimised in implicit solvent under a restraint against stereocentre inversion: none of 803,971 kept structures in the 280 runs of the guidance-scheme and mode comparisons contains an inverted stereocentre, nor do the runs that request a feature, and the rebuilt peptide units of the domains are planar to within 0.15°. From the native state of the FF domain, Fyn SH3 and the engrailed homeodomain, unguided generation reaches force-field minima with the topology of published folding intermediates, and in GB3 minima with a displaced helix or a cracked hairpin. Only the model reaches the undocked helix-1 arrangement of the engrailed homeodomain (4 of 5 runs); moves along soft vibrational or elastic-network modes of the same size, or two and three times larger, reach it in none. Once a run has reached the FF helix-4-loss class, the history-dependent bias raises the number of class members about 55-fold at 150 cycles and about 13-fold at 300; by the pre-specified criterion no scheme reached a protein class sooner or in more runs than unguided generation. When a feature is requested, 9 of 12 pre-specified conditions returned minima that still show it after unrestrained minimisation, at 3.6–9.8 times the rate at which unguided generation yields qualifying structures; the gain held against new unguided runs in 9 of the 11 successful conditions, and component-removal runs place it on the condition restraint. The structures are strained local minima, and we do not estimate their populations.</jats:p>",
+      "DOI": "10.64898/2026.11.29.770068",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T02:55:20Z",
+        "timestamp": 1796180120000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Guiding a generative model of protein motion with enhanced-sampling methods"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Qing",
+          "family": "Shao",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Chemical and Materials Engineering, University of Kentucky, Lexington, KY, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.1191723"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.1214203"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature04054"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev-biophys-052118-115647"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ar700189y"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.202427399"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevLett.100.020603"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jpclett.0c00497"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jctc.2c00152"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42254-020-0153-0"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.33011/livecoms.4.1.1583"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/ARXIV.2006.11239"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-023-06415-8"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.aaw1147"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42256-024-00837-3"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2402.04845"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adv9817"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.02.10.704873"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.06.14.659707"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/jacsau.6c00596"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07487-w"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.22",
+          "unstructured": "Alireza Omidi , Jiajun He , Jörg Gsponer , and Saifuddin Syed . METALICA: METAdynamics and repLICA exchange for enhanced diffusion sampling, 2026. arXiv:2609.17823."
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature10349"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1411798111"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0804221105"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sbi.2007.12.003"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jctc.5b00255"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ct3010485"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jpcb.3c06662"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1063/1.1724816"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevLett.88.068105"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jpcb.8b06521"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jpclett.0c00535"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jctc.5b00846"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0006-3495(01)76033-X"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/bip.360221211"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkad1084"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41597-024-04140-z"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.39",
+          "unstructured": "Alex Nichol and Prafulla Dhariwal. Improved denoising diffusion probabilistic models, 2021. arXiv:2102.09672."
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1994.1691"
+        },
+        {
+          "key": "2026120409550874000_2026.11.29.770068v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/ja0350684"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.29.770068",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T17:55:23Z",
+        "timestamp": 1796406923000
+      },
+      "score": 56.432076,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.29.770068"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "references-count": 41,
+      "URL": "https://doi.org/10.64898/2026.11.29.770068",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

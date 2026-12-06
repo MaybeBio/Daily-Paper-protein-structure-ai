@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "pmid": "43106816",
+    "doi": "10.1038/s42256-026-01329-2",
+    "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion."
+  },
+  "content": {
+    "abstract": "Generating proteins with the full diversity and complexity of functions found in nature is a grand challenge in protein design. Here we present protein diffusion transformer (ProDiT), a multimodal diffusion model that unifies sequence and structure modelling paradigms to enable the generation of proteins with computationally predicted functions at scale. Trained on sequences, three-dimensional structures and annotations for 128 million proteins across the evolutionary landscape, ProDiT generates diverse, novel proteins that are computationally predicted to preserve known active- and binding-site motifs and can be conditioned on a wide range of molecular functions, spanning 463 Gene Ontology terms. We introduce a diffusion sampling protocol to design proteins with multiple functional states, and illustrate this protocol by computationally scaffolding enzymatic active sites from carbonic anhydrase and lysozyme such that they are predicted to be deactivated by a calcium effector. Our results showcase the capacity of ProDiT to satisfy design specifications inaccessible to existing generative models, thereby expanding the protein design toolkit.",
+    "keywords": [
+      "Machine learning",
+      "Protein design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jing, Bowen",
+        "Sappington, Anna",
+        "Bafna, Mihir",
+        "Shah, Ravi",
+        "Tang, Adrina",
+        "Krishna, Rohith",
+        "Klivans, Adam",
+        "Diaz, Daniel J",
+        "Berger, Bonnie"
+      ],
+      "short_names": [
+        "Jing B",
+        "Sappington A",
+        "Bafna M",
+        "Shah R",
+        "Tang A",
+        "Krishna R",
+        "Klivans A",
+        "Diaz DJ",
+        "Berger B"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1442-0420",
+        "ORCID: 0000-0002-2724-7228"
+      ],
+      "affiliations": [
+        "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA. ROR: https://ror.org/042nb2s44. GRID: grid.116068.8. ISNI: 0000 0001 2341 2786",
+        "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA. ROR: https://ror.org/042nb2s44. GRID: grid.116068.8. ISNI: 0000 0001 2341 2786",
+        "Program in Health Sciences and Technology, Harvard Medical School and MIT, Boston, MA USA. ROR: https://ror.org/03vek6s52. GRID: grid.38142.3c. ISNI: 000000041936754X",
+        "Harvard/MIT MD-PhD Program, Harvard Medical School and MIT, Boston, MA USA. ROR: https://ror.org/03vek6s52. GRID: grid.38142.3c. ISNI: 000000041936754X",
+        "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA. ROR: https://ror.org/042nb2s44. GRID: grid.116068.8. ISNI: 0000 0001 2341 2786",
+        "NSF Institute for Foundations of Machine Learning, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Center for Generative AI, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Department of Computer Science, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA. ROR: https://ror.org/042nb2s44. GRID: grid.116068.8. ISNI: 0000 0001 2341 2786",
+        "Institute for Protein Design, University of Washington, Seattle, WA USA. ROR: https://ror.org/00cvxb145. GRID: grid.34477.33. ISNI: 0000 0001 2298 6657",
+        "NSF Institute for Foundations of Machine Learning, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Center for Generative AI, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Department of Computer Science, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "NSF Institute for Foundations of Machine Learning, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Center for Generative AI, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Department of Computer Science, University of Texas at Austin, Austin, TX USA. ROR: https://ror.org/00hj54h04. GRID: grid.89336.37. ISNI: 0000 0004 1936 9924",
+        "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA. ROR: https://ror.org/042nb2s44. GRID: grid.116068.8. ISNI: 0000 0001 2341 2786",
+        "Program in Health Sciences and Technology, Harvard Medical School and MIT, Boston, MA USA. ROR: https://ror.org/03vek6s52. GRID: grid.38142.3c. ISNI: 000000041936754X",
+        "Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA USA. ROR: https://ror.org/042nb2s44. GRID: grid.116068.8. ISNI: 0000 0001 2341 2786"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jing, Bowen",
+        "short_name": "Jing B",
+        "identifiers": [],
+        "affiliations": [
+          "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA."
+        ]
+      },
+      {
+        "full_name": "Sappington, Anna",
+        "short_name": "Sappington A",
+        "identifiers": [
+          "0000-0003-1442-0420"
+        ],
+        "affiliations": [
+          "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA.",
+          "Program in Health Sciences and Technology, Harvard Medical School and MIT, Boston, MA USA.",
+          "Harvard/MIT MD-PhD Program, Harvard Medical School and MIT, Boston, MA USA."
+        ]
+      },
+      {
+        "full_name": "Bafna, Mihir",
+        "short_name": "Bafna M",
+        "identifiers": [],
+        "affiliations": [
+          "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA."
+        ]
+      },
+      {
+        "full_name": "Shah, Ravi",
+        "short_name": "Shah R",
+        "identifiers": [],
+        "affiliations": [
+          "NSF Institute for Foundations of Machine Learning, University of Texas at Austin, Austin, TX USA.",
+          "Center for Generative AI, University of Texas at Austin, Austin, TX USA.",
+          "Department of Computer Science, University of Texas at Austin, Austin, TX USA."
+        ]
+      },
+      {
+        "full_name": "Tang, Adrina",
+        "short_name": "Tang A",
+        "identifiers": [],
+        "affiliations": [
+          "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA."
+        ]
+      },
+      {
+        "full_name": "Krishna, Rohith",
+        "short_name": "Krishna R",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA USA."
+        ]
+      },
+      {
+        "full_name": "Klivans, Adam",
+        "short_name": "Klivans A",
+        "identifiers": [],
+        "affiliations": [
+          "NSF Institute for Foundations of Machine Learning, University of Texas at Austin, Austin, TX USA.",
+          "Center for Generative AI, University of Texas at Austin, Austin, TX USA.",
+          "Department of Computer Science, University of Texas at Austin, Austin, TX USA."
+        ]
+      },
+      {
+        "full_name": "Diaz, Daniel J",
+        "short_name": "Diaz DJ",
+        "identifiers": [],
+        "affiliations": [
+          "NSF Institute for Foundations of Machine Learning, University of Texas at Austin, Austin, TX USA.",
+          "Center for Generative AI, University of Texas at Austin, Austin, TX USA.",
+          "Department of Computer Science, University of Texas at Austin, Austin, TX USA."
+        ]
+      },
+      {
+        "full_name": "Berger, Bonnie",
+        "short_name": "Berger B",
+        "identifiers": [
+          "0000-0002-2724-7228"
+        ],
+        "affiliations": [
+          "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology, Cambridge, MA USA.",
+          "Program in Health Sciences and Technology, Harvard Medical School and MIT, Boston, MA USA.",
+          "Department of Mathematics, Massachusetts Institute of Technology, Cambridge, MA USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature machine intelligence"
+    ],
+    "journal_abbrev": [
+      "Nat Mach Intell"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106816",
+      "40950151",
+      "42475469",
+      "37277701",
+      "40417294",
+      "41323878",
+      "23912807",
+      "37433327",
+      "38316764",
+      "42409279",
+      "37968394",
+      "41125183",
+      "41993527",
+      "43062557",
+      "42819252",
+      "41409142",
+      "42136025",
+      "41236386",
+      "41757065",
+      "33001599",
+      "41245953",
+      "37614363",
+      "40586846",
+      "42671311",
+      "34905358",
+      "42916609",
+      "42814775",
+      "42218716",
+      "42653156",
+      "42312747",
+      "15842167",
+      "42072649",
+      "40875331",
+      "37724771",
+      "21314091",
+      "38916999",
+      "40233101",
+      "38778425",
+      "42069689",
+      "41750280",
+      "31141211",
+      "43084021",
+      "41346856",
+      "41977286",
+      "40180946",
+      "41457546",
+      "41188090",
+      "38630609",
+      "40906240",
+      "42782706",
+      "38907298",
+      "34616884",
+      "42263125",
+      "30692846",
+      "41166637",
+      "31921945",
+      "14649297",
+      "39340358",
+      "41052325",
+      "41530646",
+      "42094372",
+      "22848404",
+      "42642697",
+      "19003998",
+      "40762910",
+      "42209701",
+      "42949277",
+      "41795657",
+      "11243828",
+      "36945603",
+      "43001926",
+      "42334640",
+      "16368012",
+      "41481844",
+      "16473871",
+      "41279541",
+      "41337470",
+      "31023237",
+      "39459333",
+      "42391398",
+      "41839238",
+      "17257049",
+      "36652496",
+      "39352899",
+      "37238703",
+      "41778634",
+      "39993375",
+      "39475544",
+      "42244114",
+      "35862514",
+      "41253282",
+      "25497125",
+      "41839899",
+      "43001930",
+      "18831774",
+      "41959450",
+      "39657158",
+      "34608136",
+      "42716354",
+      "36734516"
+    ],
+    "review": [
+      "43106816",
+      "33001599",
+      "42653156",
+      "43084021",
+      "14649297",
+      "41530646",
+      "41839238",
+      "41778634",
+      "41253282"
+    ],
+    "pmc": [
+      "13814808"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s42256-026-01329-2",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43106816/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

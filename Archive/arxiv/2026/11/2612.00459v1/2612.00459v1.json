@@ -1,0 +1,32 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.00459v1",
+  "title": "Random forest-guided trust-region Bayesian optimisation for constrained structural design in mixed-variable, conditional design spaces",
+  "doi": "",
+  "abstract": "Crashworthiness design combines expensive, non-smooth simulations with constraints and mixed or conditional variables. Gaussian processes (GPs) need dedicated kernels for conditional variables, whereas tree-based models handle them natively but lack a reliable uncertainty estimate. This work extends Bayesian Optimisation inside a Grove (BOinG), a global random forest with a local GP, to constrained, conditional problems and separates its router, which selects the conditional branch, from its region builder, which places the local trust region. Of three variants, BOinG-cEI routes by a constrained expected improvement, BOinG-inc by Thompson sampling, and FuRBO-Tree also builds the region from inspector points ranked by gradient-boosted trees. On the constrained 15D Ackley function, FuRBO-Tree spends 75.9% of its evaluations in the feasible region, against 24.0% for BOinG-cEI and 12.5% for a GP. On a 46-topology conditional truss, BOinG-cEI finds a feasible design in all 30 seeds, against 23 for a hierarchical GP. Neither router dominates: greedy routing is best on well-separated branches, and Thompson sampling finds the optimal branch more often on overlapping ones. In 80 crash-tube mass-minimisation problems, the GP has the best mean rank at every level, but the lightest designs lie on the crushing-distance limit: only 13% to 35% of the final GP designs remain feasible on a finer mesh, against 23% to 47% for the tree-based variants. BOinG-cEI is recommended for constrained, conditional problems, FuRBO-Tree when feasibility is hard to find in a continuous space, and the GP for the crash tube, after a check on a finer mesh.",
+  "authors": [
+    "Tom van der Wee",
+    "Raluca-Ioana Ciobotia",
+    "Saullo G. P. Castro"
+  ],
+  "published_date": "2026-11-30T22:20:56Z",
+  "updated_date": "2026-11-30T22:20:56Z",
+  "journal": "",
+  "category": "cs.CE",
+  "landing_url": "https://arxiv.org/abs/2612.00459v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.00459v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.CE"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.00459v1",
+    "raw_categories": [
+      "cs.CE"
+    ],
+    "journal_ref": ""
+  }
+}

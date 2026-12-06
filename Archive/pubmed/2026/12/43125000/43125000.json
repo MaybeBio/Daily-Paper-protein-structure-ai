@@ -1,0 +1,253 @@
+{
+  "identity": {
+    "pmid": "43125000",
+    "doi": "10.1021/acssynbio.6c00500",
+    "title": "ProSpect-Stab: Task-Specific Modeling of OGT-Associated Thermal Adaptation and Mutation-Level DeltaDeltaG Effects."
+  },
+  "content": {
+    "abstract": "Accurately predicting protein thermostability and identifying mutations with favorable stability effects remain major challenges in protein engineering. Existing approaches often treat stability-related prediction as a single learning problem, despite the distinct biological scales underlying optimal growth temperature (OGT)-associated thermal adaptation and mutation-induced changes in unfolding free energy (DeltaDeltaG). Although protein language models (PLMs) have substantially improved sequence-based prediction, downstream representations derived from globally pooled PLM embeddings may obscure localized mutation-associated signals and dilute residue-interaction patterns. Here, we present ProSpect-Stab, an interaction-aware deep learning framework that extracts implicit residue dependency signals directly from transformer attention maps without requiring experimental three-dimensional structures. ProSpect-Stab integrates a dual-branch OGT-associated temperature-threshold classifier with a difference-aware Siamese regressor for mutation-level DeltaDeltaG prediction. On the >60  degrees C OGT-associated classification task, the full dual-branch classifier achieved an average precision (AP) of 0.7909 under the controlled frozen-backbone evaluation; however, sequence-only and capacity-matched sequence-only controls achieved comparable AP values of 0.7909 and 0.7924, respectively. For the primary mutation-level DeltaDeltaG evaluation, the microscopic rational design module achieved a root mean squared error (RMSE) of 1.553, a Pearson correlation of 0.358, and a Spearman correlation of 0.380 under protein-grouped five-fold cross-validation on S669. When applied without retraining or calibration to 4778 curated single-mutant records from FireProtDB with experimentally measured mutation-induced changes in melting temperature (DeltaTm), the model showed a modest cross-property association (Pearson r = 0.217; Spearman rho = 0.274). Overall, ProSpect-Stab provides a sequence-based framework for OGT-associated protein screening and mutation-level DeltaDeltaG prediction without requiring experimental three-dimensional structures as model inputs.",
+    "keywords": [
+      "Siamese networks",
+      "industrial enzyme engineering",
+      "mutational effect prediction",
+      "protein design",
+      "protein language models",
+      "protein thermostability"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Deng, Qingxu",
+        "Wang, Haoyu",
+        "Wu, Xinming",
+        "Lu, Fuping",
+        "Liu, Fufeng"
+      ],
+      "short_names": [
+        "Deng Q",
+        "Wang H",
+        "Wu X",
+        "Lu F",
+        "Liu F"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-8403-9462",
+        "ORCID: 0000-0002-9454-2382"
+      ],
+      "affiliations": [
+        "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+        "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China.",
+        "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+        "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China.",
+        "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+        "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China.",
+        "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+        "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China.",
+        "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+        "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Deng, Qingxu",
+        "short_name": "Deng Q",
+        "identifiers": [
+          "0009-0003-8403-9462"
+        ],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+          "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wang, Haoyu",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+          "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Wu, Xinming",
+        "short_name": "Wu X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+          "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Lu, Fuping",
+        "short_name": "Lu F",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+          "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
+        ]
+      },
+      {
+        "full_name": "Liu, Fufeng",
+        "short_name": "Liu F",
+        "identifiers": [
+          "0000-0002-9454-2382"
+        ],
+        "affiliations": [
+          "Key Laboratory of Industrial Fermentation Microbiology, Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, Tianjin300457, P. R. China.",
+          "College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, P. R. China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS synthetic biology"
+    ],
+    "journal_abbrev": [
+      "ACS Synth Biol"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:22",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43125000",
+      "42567082",
+      "42475469",
+      "42962663",
+      "42734528",
+      "41021316",
+      "43010092",
+      "40375059",
+      "42734555",
+      "43070949",
+      "42762885",
+      "43084595",
+      "43070972",
+      "41391584",
+      "42335477",
+      "38034401",
+      "42350672",
+      "41031662",
+      "42199085",
+      "36142614",
+      "39596413",
+      "29141528",
+      "36629451",
+      "41784370",
+      "27318206",
+      "18387208",
+      "42991945",
+      "43070959",
+      "41902287",
+      "27356511",
+      "42085918",
+      "39988825",
+      "42833545",
+      "36321557",
+      "40273428",
+      "41257586",
+      "40252373",
+      "27003415",
+      "42119874",
+      "42964100",
+      "41902842",
+      "15980478",
+      "20598148",
+      "19535532",
+      "41487137",
+      "39455825",
+      "17113702",
+      "42190366",
+      "41422407",
+      "42043210",
+      "38064959",
+      "23912807",
+      "42247370",
+      "11149522",
+      "41930963",
+      "41795656",
+      "32920050",
+      "39154093",
+      "39665266",
+      "40119464",
+      "41199760",
+      "42752891",
+      "42929549",
+      "41565015",
+      "40601249",
+      "43060289",
+      "41310253",
+      "42906056",
+      "42365024",
+      "42148683",
+      "43060550",
+      "37609352",
+      "42743972",
+      "43124691",
+      "42015301",
+      "42412784",
+      "40641045",
+      "42185919",
+      "40027759",
+      "42463758",
+      "42814775",
+      "39198740",
+      "42146638",
+      "42912949",
+      "42721858",
+      "36683173",
+      "38130113",
+      "42079733",
+      "41959429",
+      "41284811",
+      "42605800",
+      "30329016",
+      "42439276",
+      "40343467",
+      "40233742",
+      "42856173",
+      "42984794",
+      "42328536",
+      "41431261",
+      "41542461"
+    ],
+    "review": [
+      "43125000",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1261",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/asbcd6/article-lookup/doi/10.1021/acssynbio.6c00500",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

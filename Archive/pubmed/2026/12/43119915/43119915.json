@@ -1,0 +1,257 @@
+{
+  "identity": {
+    "pmid": "43119915",
+    "doi": "10.1021/jacs.6c16564",
+    "title": "Reaction-Coordinate-Dependent Non-Markovian Friction Governs Protein-Folding Dynamics."
+  },
+  "content": {
+    "abstract": "It is common to project the full atomic-resolution representation of a protein onto a one-dimensional reaction coordinate (RC) to capture the protein-folding kinetics. As a direct consequence of this dimensionality reduction, non-Markovian friction emerges in the framework of the generalized Langevin equation (GLE). All previous applications of GLEs to protein folding employed an RC-independent friction memory function and therefore did not account for the different friction in the folded and unfolded states. Using a recently derived GLE with both RC-dependent mass and friction memory function, we introduce a novel method to extract memory functions from time-series data via a conditional Volterra equation. When applied to molecular dynamics (MD) data of six fast-folding proteins, we find for some proteins strongly RC-dependent memory friction: this is in line with the intuitive expectation that friction is higher in the folded than in the unfolded state due to internal protein friction. Our numerically efficient method to simulate the GLE confirms the accuracy of the GLE parameter extraction by comparison with the MD data. We show that RC-dependent memory friction adds physical insight into the protein folding process. For proteins that exhibit pronounced RC-dependent friction, it also significantly improves the description of protein folding kinetics using low-dimensional RCs.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tepper, Lucas",
+        "Hery, Benjamin J A",
+        "Ayaz, Cihan",
+        "Brunig, Florian N",
+        "Dalton, Benjamin",
+        "Klimek, Anton",
+        "Netz, Roland R"
+      ],
+      "short_names": [
+        "Tepper L",
+        "Hery BJA",
+        "Ayaz C",
+        "Brunig FN",
+        "Dalton B",
+        "Klimek A",
+        "Netz RR"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8403-5275",
+        "ORCID: 0000-0001-8583-6488",
+        "ORCID: 0000-0003-0147-0162"
+      ],
+      "affiliations": [
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany.",
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany.",
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany.",
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany.",
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany.",
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany.",
+        "Department of Physics, Freie Universitat Berlin, Berlin14195, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tepper, Lucas",
+        "short_name": "Tepper L",
+        "identifiers": [
+          "0000-0001-8403-5275"
+        ],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Héry, Benjamin J A",
+        "short_name": "Héry BJA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Ayaz, Cihan",
+        "short_name": "Ayaz C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Brünig, Florian N",
+        "short_name": "Brünig FN",
+        "identifiers": [
+          "0000-0001-8583-6488"
+        ],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Dalton, Benjamin",
+        "short_name": "Dalton B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Klimek, Anton",
+        "short_name": "Klimek A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      },
+      {
+        "full_name": "Netz, Roland R",
+        "short_name": "Netz RR",
+        "identifiers": [
+          "0000-0003-0147-0162"
+        ],
+        "affiliations": [
+          "Department of Physics, Freie Universität Berlin, Berlin14195, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of the American Chemical Society"
+    ],
+    "journal_abbrev": [
+      "J Am Chem Soc"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 05:33",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43119915",
+      "37490533",
+      "34326249",
+      "41650239",
+      "39547199",
+      "36473702",
+      "31067888",
+      "39160956",
+      "39952639",
+      "29712838",
+      "23149740",
+      "35706310",
+      "38603471",
+      "40938471",
+      "30648875",
+      "23912807",
+      "36346711",
+      "38804493",
+      "31494784",
+      "41247949",
+      "20963208",
+      "41235896",
+      "20080558",
+      "26342353",
+      "16485931",
+      "16803349",
+      "28668044",
+      "38606880",
+      "26947615",
+      "40548810",
+      "28063444",
+      "40533998",
+      "32005832",
+      "34525637",
+      "28223518",
+      "21861557",
+      "22492978",
+      "35395878",
+      "20438841",
+      "25084898",
+      "32289977",
+      "17279497",
+      "15260647",
+      "42475469",
+      "18232681",
+      "19020085",
+      "16852728",
+      "37722680",
+      "40899935",
+      "38755811",
+      "24089737",
+      "35854483",
+      "34132298",
+      "20590217",
+      "23705683",
+      "18278894",
+      "25721133",
+      "19450609",
+      "35442659",
+      "43074332",
+      "37523783",
+      "30011524",
+      "22414068",
+      "21428648",
+      "16785435",
+      "30395709",
+      "35427129",
+      "24986114",
+      "38785674",
+      "18781712",
+      "20426733",
+      "22360247",
+      "24844314",
+      "11580255",
+      "21958108",
+      "39436350",
+      "38515300",
+      "16942260",
+      "32191862",
+      "20862361",
+      "32955882",
+      "33470118",
+      "25194395",
+      "20883829",
+      "40981456",
+      "40402365",
+      "42906022",
+      "30092636",
+      "29289151",
+      "34391359",
+      "9080195",
+      "36681628",
+      "23129654",
+      "15326600",
+      "23298023",
+      "27819623",
+      "22048614",
+      "28325911",
+      "29791148",
+      "23862995"
+    ],
+    "review": [
+      "43119915",
+      "36473702",
+      "39952639",
+      "20438841",
+      "20426733"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jacsat/article-lookup/doi/10.1021/jacs.6c16564",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

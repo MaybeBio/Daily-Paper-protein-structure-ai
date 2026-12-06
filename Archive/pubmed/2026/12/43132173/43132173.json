@@ -1,0 +1,304 @@
+{
+  "identity": {
+    "pmid": "43132173",
+    "doi": "10.1016/j.biotechadv.2026.109126",
+    "title": "Development of Bacillus subtilis chassis strains: addressing challenges and future perspectives."
+  },
+  "content": {
+    "abstract": "As biomanufacturing moves towards more sustainable production, Bacillus subtilis remains an important chassis because of its well-characterized genetics, product-specific safety record, protein-secretion capacity, and industrial fermentation experience. This review synthesizes enabling technologies for B. subtilis chassis development and examines how they have been applied to protein and chemical production. We survey advances in multi-omics resources, gene-expression control, genome editing, and high-throughput screening, and then evaluate engineering strategies targeting gene expression, secretion, protein folding and degradation, pathway catalysis, growth-production balance, and cofactor and energy supply. Representative studies illustrate both the performance gains achieved and the influence of product, strain background, and cultivation conditions on engineering outcomes. Building on this foundation, we assess the current contributions and future potential of data resources, mechanistic and hybrid models, artificial intelligence, and automation for predictive design and iterative optimization. Finally, we discuss how integrated strain and process engineering, scale-down testing, and reactor modeling can support scale-up and industrial application. Together, these perspectives connect established chassis-engineering strategies with emerging data- and intelligence-assisted approaches while identifying the experimental and process evidence needed for their broader use.",
+    "keywords": [
+      "Artificial intelligence",
+      "Bacillus subtilis",
+      "Chassis cell",
+      "Metabolic engineering",
+      "Protein secretion",
+      "Synthetic biology"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Qi",
+        "Ji, Xiaomei",
+        "Du, Guocheng",
+        "Chen, Jian",
+        "Zhang, Juan",
+        "Peng, Zheng"
+      ],
+      "short_names": [
+        "Chen Q",
+        "Ji X",
+        "Du G",
+        "Chen J",
+        "Zhang J",
+        "Peng Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China.",
+        "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China.",
+        "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China.",
+        "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China.",
+        "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China. Electronic address: zhangj@jiangnan.edu.cn.",
+        "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China. Electronic address: zhengpeng@jiangnan.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Qi",
+        "short_name": "Chen Q",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China."
+        ]
+      },
+      {
+        "full_name": "Ji, Xiaomei",
+        "short_name": "Ji X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China."
+        ]
+      },
+      {
+        "full_name": "Du, Guocheng",
+        "short_name": "Du G",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Jian",
+        "short_name": "Chen J",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Juan",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China. Electronic address: zhangj@jiangnan.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Peng, Zheng",
+        "short_name": "Peng Z",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Industrial Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Science Center for Future Foods, Jiangnan University, 1800 Lihu Road, Wuxi 214122, China; Jiangsu Province Basic Research Center for Synthetic Biology, Jiangnan University, Wuxi 214122, China. Electronic address: zhengpeng@jiangnan.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biotechnology advances"
+    ],
+    "journal_abbrev": [
+      "Biotechnol Adv"
+    ],
+    "pub_date": "2026 Dec 3",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/03 23:30",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43132173",
+      "42475469",
+      "42522963",
+      "42207417",
+      "32970182",
+      "43003971",
+      "42888301",
+      "41910824",
+      "42852178",
+      "34085446",
+      "30446263",
+      "40797206",
+      "33783158",
+      "40040244",
+      "42830927",
+      "39163921",
+      "37699686",
+      "32775709",
+      "42532679",
+      "41856442",
+      "42735758",
+      "42731633",
+      "41807150",
+      "43098923",
+      "38634000",
+      "42911406",
+      "38981062",
+      "36721198",
+      "42798971",
+      "41109444",
+      "32738762",
+      "39528193",
+      "37272803",
+      "41376087",
+      "40506695",
+      "34468804",
+      "34028523",
+      "42246275",
+      "42705366",
+      "41873064",
+      "42957139",
+      "40994005",
+      "42877042",
+      "35655368",
+      "43044896",
+      "42436509",
+      "38315781",
+      "30626384",
+      "34904864",
+      "36227536",
+      "41392248",
+      "41075867",
+      "42340804",
+      "42907859",
+      "43098914",
+      "32874915",
+      "33465474",
+      "43038836",
+      "43098919",
+      "42833513",
+      "42250015",
+      "42325658",
+      "42824670",
+      "42974969",
+      "42828724",
+      "30203131",
+      "41457543",
+      "42961608",
+      "43052969",
+      "30540431",
+      "27260256",
+      "35643569",
+      "34354987",
+      "41791685",
+      "37381017",
+      "42799696",
+      "40251612",
+      "33877851",
+      "36509246",
+      "42489835",
+      "42056785",
+      "42996482",
+      "43098927",
+      "42035968",
+      "42705720",
+      "33837017",
+      "43117117",
+      "33097498",
+      "42915614",
+      "43098910",
+      "42985149",
+      "42329468",
+      "40948969",
+      "35927811",
+      "29236191",
+      "42123346",
+      "35999638",
+      "33885142",
+      "27499678",
+      "35487394"
+    ],
+    "review": [
+      "43132173",
+      "42522963",
+      "42207417",
+      "32970182",
+      "41910824",
+      "42852178",
+      "34085446",
+      "30446263",
+      "40797206",
+      "33783158",
+      "40040244",
+      "42830927",
+      "39163921",
+      "37699686",
+      "42532679",
+      "41856442",
+      "42735758",
+      "41807150",
+      "43098923",
+      "42798971",
+      "32738762",
+      "41376087",
+      "40506695",
+      "34468804",
+      "34028523",
+      "42246275",
+      "42705366",
+      "41873064",
+      "42957139",
+      "40994005",
+      "42877042",
+      "43044896",
+      "41075867",
+      "42340804",
+      "42907859",
+      "43098914",
+      "33465474",
+      "43038836",
+      "43098919",
+      "42833513",
+      "42250015",
+      "42325658",
+      "42824670",
+      "42974969",
+      "42828724",
+      "30203131",
+      "41457543",
+      "42961608",
+      "34354987",
+      "41791685",
+      "36509246",
+      "42489835",
+      "42056785",
+      "42996482",
+      "42035968",
+      "42705720",
+      "42915614",
+      "43098910",
+      "42985149",
+      "42329468",
+      "35927811",
+      "42123346",
+      "33885142",
+      "35487394"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0734-9750(26)00332-0",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

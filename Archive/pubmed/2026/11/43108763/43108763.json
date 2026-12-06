@@ -1,0 +1,238 @@
+{
+  "identity": {
+    "pmid": "43108763",
+    "doi": "10.1093/bioinformatics/btag880",
+    "title": "AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Protein inverse folding is a fundamental task in computational protein design that aims to generate amino acid sequences compatible with a given protein backbone structure. However, the inherently one-to-many relationship between protein structures and sequences makes it challenging to generate diverse sequences while preserving structural compatibility. Although existing autoregressive and diffusion-based approaches have advanced inverse folding, sequential decoding limits the revision of previously generated residues, while uniform refinement schedules may insufficiently accommodate heterogeneous structural constraints across residue positions. These limitations motivate the development of a more flexible generative framework that enables position-aware sequence refinement while maintaining sequence diversity. RESULTS: To address these issues, we present AminSFlow, a position-aware discrete flow-matching framework for inverse folding of protein backbone structures, which progressively refines structure-derived sequence priors through residue-specific stochastic updates. During training, AminSFlow constructs discrete probability paths between structure-derived sequence priors and native residue sequences, with position-dependent interpolation schedules and compatibility-weighted training. During inference, residue-specific update probabilities modulate the refinement process, while Bernoulli sampling introduces stochasticity into token revisions. This approach is designed to accommodate heterogeneous residue constraints while retaining variability across generated sequences. Through extensive experiments, we demonstrate that AminSFlow excels at generating suitable residue sequences for desired protein scaffolds and exhibits excellent performance in a variety of application scenarios. AVAILABILITY AND IMPLEMENTATION: The source code of the proposed method are available at GitHub (https://github.com/alideroo/AminSFlow.).",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Rongchao",
+        "Lou, Yiwei",
+        "Chen, Hongguang",
+        "Wang, Hanpin",
+        "Huang, Yu"
+      ],
+      "short_names": [
+        "Zhang R",
+        "Lou Y",
+        "Chen H",
+        "Wang H",
+        "Huang Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-7477-1889",
+        "ORCID: 0000-0002-5618-3366",
+        "ORCID: 0000-0001-6716-5393",
+        "ORCID: 0000-0002-2439-1670",
+        "ORCID: 0000-0002-1138-1828"
+      ],
+      "affiliations": [
+        "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education, School of Computer Science, Peking University, Beijing, 100871, China.",
+        "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education, School of Computer Science, Peking University, Beijing, 100871, China.",
+        "Peking University Sixth Hospital, Peking University Institute of Mental Health, NHC Key Laboratory of Mental Health (Peking University), National Clinical Research Center for Mental Disorders (Peking University Sixth Hospital), Beijing, 100191, China.",
+        "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education, School of Computer Science, Peking University, Beijing, 100871, China.",
+        "National Engineering Research Center for Software Engineering, Peking University, Beijing, 100871, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Rongchao",
+        "short_name": "Zhang R",
+        "identifiers": [
+          "0009-0006-7477-1889"
+        ],
+        "affiliations": [
+          "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education, School of Computer Science, Peking University, Beijing, 100871, China."
+        ]
+      },
+      {
+        "full_name": "Lou, Yiwei",
+        "short_name": "Lou Y",
+        "identifiers": [
+          "0000-0002-5618-3366"
+        ],
+        "affiliations": [
+          "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education, School of Computer Science, Peking University, Beijing, 100871, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Hongguang",
+        "short_name": "Chen H",
+        "identifiers": [
+          "0000-0001-6716-5393"
+        ],
+        "affiliations": [
+          "Peking University Sixth Hospital, Peking University Institute of Mental Health, NHC Key Laboratory of Mental Health (Peking University), National Clinical Research Center for Mental Disorders (Peking University Sixth Hospital), Beijing, 100191, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Hanpin",
+        "short_name": "Wang H",
+        "identifiers": [
+          "0000-0002-2439-1670"
+        ],
+        "affiliations": [
+          "Key Laboratory of High Confidence Software Technologies (Peking University), Ministry of Education, School of Computer Science, Peking University, Beijing, 100871, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Yu",
+        "short_name": "Huang Y",
+        "identifiers": [
+          "0000-0002-1138-1828"
+        ],
+        "affiliations": [
+          "National Engineering Research Center for Software Engineering, Peking University, Beijing, 100871, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 05:32",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43108763",
+      "42818576",
+      "38940178",
+      "42895817",
+      "42475469",
+      "43062557",
+      "40662823",
+      "40170886",
+      "40306261",
+      "41394077",
+      "42599200",
+      "42218716",
+      "42466941",
+      "38855543",
+      "38157313",
+      "41352986",
+      "41416920",
+      "40503717",
+      "41327455",
+      "41984615",
+      "39650597",
+      "42192491",
+      "40971691",
+      "41446059",
+      "42885203",
+      "37387188",
+      "8577692",
+      "42964429",
+      "42932845",
+      "42716354",
+      "42391398",
+      "42989395",
+      "36916746",
+      "37973874",
+      "29672021",
+      "42146588",
+      "42087329",
+      "41856929",
+      "42635247",
+      "11178917",
+      "42573394",
+      "30496341",
+      "38947930",
+      "40116777",
+      "35652719",
+      "42184281",
+      "42691127",
+      "23912807",
+      "30629122",
+      "34117879",
+      "9710570",
+      "24898915",
+      "20544969",
+      "40560205",
+      "42649117",
+      "37022274",
+      "40027759",
+      "42427317",
+      "43109728",
+      "40314227",
+      "38385151",
+      "42635230",
+      "41129967",
+      "42834434",
+      "28961795",
+      "23043260",
+      "8229093",
+      "42581579",
+      "34459867",
+      "37789284",
+      "37399105",
+      "20398384",
+      "37253017",
+      "42956877",
+      "41236386",
+      "28449031",
+      "42786569",
+      "34423306",
+      "41648551",
+      "43103062",
+      "18536008",
+      "43016306",
+      "43026675",
+      "8003986",
+      "42841737",
+      "40595650",
+      "39312140",
+      "29447388",
+      "41638990",
+      "19003998",
+      "21329699",
+      "38827456",
+      "19644177",
+      "42412850",
+      "41557462",
+      "42024952",
+      "29110632",
+      "25297700",
+      "42608825",
+      "7624332"
+    ],
+    "review": [
+      "43108763",
+      "42716354"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag880",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

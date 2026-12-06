@@ -1,0 +1,301 @@
+{
+  "identity": {
+    "pmid": "43106947",
+    "doi": "10.1016/j.mrl.2026.200315",
+    "title": "Single-shot multi-slice spiral spatiotemporally encoded MRI with deep-learning-based referenceless distortion correction."
+  },
+  "content": {
+    "abstract": "Ultrafast magnetic resonance imaging (MRI) is critical for high-temporal-resolution applications, but conventional echo-planar imaging (EPI) is prone to geometric distortion, signal loss and blurring under B (0) inhomogeneity. Spatiotemporally encoded (SPEN) MRI is more robust to field inhomogeneity and chemical-shift artefacts, and non-Cartesian sampling can further improve acquisition efficiency. In this study, we propose a single-shot multi-slice spiral SPEN MRI method, termed MS-sSPEN, together with a referenceless deep-learning-based distortion-correction framework. Through an integrated sequence design combining spiral sampling, segmented multi-slice excitation, and SPEN encoding, MS-sSPEN improves acquisition efficiency, shortens the interval between slice-selective excitations, and reduces radiofrequency energy deposition, thereby alleviating specific absorption rate (SAR) constraints in rapid multi-slice imaging. MRiLab-based physics simulations were used to generate synthetic training data with diverse anatomical textures and random B (0) inhomogeneity fields, enabling geometric distortion correction without additional field-mapping scans or paired real training data. As a preclinical methodological validation, numerical simulations, phantom experiments and in vivo rat brain experiments showed that the proposed method reduced B (0)-inhomogeneity-induced distortion and blurring, simultaneously estimated DeltaB (0) maps and corrected each slice within tens of milliseconds after training. The proposed method therefore provides an efficient, robust and referenceless strategy for rapid multi-slice imaging under field-inhomogeneous conditions.",
+    "keywords": [
+      "Deep learning",
+      "Inhomogeneous magnetic field",
+      "Referenceless distortion correction",
+      "Single-shot",
+      "Spatiotemporally encoding",
+      "Spiral sampling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jin, Junxian",
+        "Wang, Wei",
+        "Han, Jian",
+        "Wu, Jian",
+        "Yang, Qinqin",
+        "Chen, Lin",
+        "Cai, Shuhui",
+        "Gao, Hongchang",
+        "Cai, Congbo",
+        "Chen, Zhong"
+      ],
+      "short_names": [
+        "Jin J",
+        "Wang W",
+        "Han J",
+        "Wu J",
+        "Yang Q",
+        "Chen L",
+        "Cai S",
+        "Gao H",
+        "Cai C",
+        "Chen Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Scientific Research Center (Innovation Academy of Testing Technology), School of Pharmaceutical Sciences, Wenzhou Medical University, Wenzhou, 325035, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Scientific Research Center (Innovation Academy of Testing Technology), School of Pharmaceutical Sciences, Wenzhou Medical University, Wenzhou, 325035, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+        "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jin, Junxian",
+        "short_name": "Jin J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China.",
+          "Scientific Research Center (Innovation Academy of Testing Technology), School of Pharmaceutical Sciences, Wenzhou Medical University, Wenzhou, 325035, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Wei",
+        "short_name": "Wang W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Han, Jian",
+        "short_name": "Han J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Jian",
+        "short_name": "Wu J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Qinqin",
+        "short_name": "Yang Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Lin",
+        "short_name": "Chen L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Shuhui",
+        "short_name": "Cai S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Hongchang",
+        "short_name": "Gao H",
+        "identifiers": [],
+        "affiliations": [
+          "Scientific Research Center (Innovation Academy of Testing Technology), School of Pharmaceutical Sciences, Wenzhou Medical University, Wenzhou, 325035, China."
+        ]
+      },
+      {
+        "full_name": "Cai, Congbo",
+        "short_name": "Cai C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Zhong",
+        "short_name": "Chen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electronic Science, Fujian Provincial Key Laboratory of Plasma and Magnetic Resonance, School of Electronic Science and Engineering, National Model Microelectronics College, Xiamen University, Xiamen, 361005, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Magnetic resonance letters"
+    ],
+    "journal_abbrev": [
+      "Magn Reson Lett"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106947",
+      "30195714",
+      "25462700",
+      "27301072",
+      "38896823",
+      "27916658",
+      "30053679",
+      "33764563",
+      "24420445",
+      "30714198",
+      "39428674",
+      "33744384",
+      "31271491",
+      "38328081",
+      "35014727",
+      "32374453",
+      "32970869",
+      "38308081",
+      "34627977",
+      "36656132",
+      "27120691",
+      "40129089",
+      "27591366",
+      "32682096",
+      "35762910",
+      "35225368",
+      "30953697",
+      "41704205",
+      "36283542",
+      "25768263",
+      "41946234",
+      "37317708",
+      "37187364",
+      "41177950",
+      "40294097",
+      "34091035",
+      "24120293",
+      "24184712",
+      "19944768",
+      "29966941",
+      "42712163",
+      "42143757",
+      "24486720",
+      "38269568",
+      "42973175",
+      "30229562",
+      "37150332",
+      "35099082",
+      "40905334",
+      "25612144",
+      "37871617",
+      "39552568",
+      "33010685",
+      "34156132",
+      "32936487",
+      "36705077",
+      "22743822",
+      "35344611",
+      "25910683",
+      "32735601",
+      "34121222",
+      "35765150",
+      "31614304",
+      "40883871",
+      "37681398",
+      "38263908",
+      "28394085",
+      "40534142",
+      "39301778",
+      "28185433",
+      "22213517",
+      "31111581",
+      "25721996",
+      "36454107",
+      "36924807",
+      "28517668",
+      "40800457",
+      "25323982",
+      "38448783",
+      "15670684",
+      "35901497",
+      "38073072",
+      "26117700",
+      "41038241",
+      "27770473",
+      "31082496",
+      "35436357",
+      "40407812",
+      "31957925",
+      "42564951",
+      "27136196",
+      "23443884",
+      "41955571",
+      "41041053",
+      "30025523",
+      "34383645",
+      "41063418",
+      "15065175",
+      "41578425",
+      "33644939"
+    ],
+    "review": [
+      "43106947"
+    ],
+    "pmc": [
+      "13815191"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2772-5162(26)00059-8",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43106947/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3877",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

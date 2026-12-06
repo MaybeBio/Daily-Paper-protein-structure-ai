@@ -1,0 +1,350 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.28.769842",
+  "title": "Exploring Protein Conformational Pathways through Intrinsic Dynamics: ANM-LD Path, an Anisotropic Network Model with Langevin Dynamics",
+  "doi": "10.64898/2026.11.28.769842",
+  "abstract": "Understanding protein conformational transitions is essential for elucidating molecular mechanisms and functional regulation. ANM-LD combines anisotropic network model (ANM)-guided deformations with all-atom Langevin dynamics (LD) to generate physically grounded transition pathways between functional states. Here, we present ANM-LD Path, an accessible implementation of this approach, available as a Google Colab notebook and Python package. The method iteratively deforms structures along ANM modes toward a target state, interleaving short LD relaxation cycles to refine conformations and evaluate molecular interactions. Expanding previous applications, we demonstrate the applicability of ANM-LD across seven proteins spanning diverse architectures, sizes, and types of conformational transitions. For three of these proteins, adenylate kinase, sarco/endoplasmic reticulum Ca(2+)-ATPase 1a, and the adenosine A1 receptor, representing hinge-bending closure, cytosolic domain reorganization, and transmembrane helical rearrangement, respectively, we further compare bidirectional pathways with conformational predictions from eight deep-learning (DL) approaches. While DL models have the potential to sample broad conformational diversity, their coverage of intermediate conformations along specific ANM-LD pathways varies considerably, and sampled structures generally lack temporal ordering. In contrast, ANM-LD Path generates continuous, directional, and mechanistically plausible pathways between specified functional states. This establishes ANM-LD Path as an accessible, interpretable, physics-based tool for investigating protein conformational transitions, complementary to DL-based sampling.",
+  "authors": [
+    "Burcu Aykac Fas",
+    "Ahmed Selim Uzum",
+    "Zeynep Erge Akbas Buz",
+    "Berat Kaskaloglu",
+    "Ozge Duman",
+    "Yigit Kutlu",
+    "Turkan Haliloglu"
+  ],
+  "published_date": "2026-11-30",
+  "updated_date": "2026-11-30T23:20:14Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769842",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769842.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2026-12-01T00:04:31Z",
+        "timestamp": 1796083471540,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                30
+              ]
+            ],
+            "date-time": "2026-11-30T00:00:00Z",
+            "timestamp": 1795996800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "award": [
+            "112T569"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "112T569"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/04w9kkr77",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "115M418"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "115M418"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/04w9kkr77",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "119F392"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "119F392"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/04w9kkr77",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Bo&#287;aziçi University",
+          "award": [
+            "25A05P4"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "25A05P4"
+              ]
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Understanding protein conformational transitions is essential for elucidating molecular mechanisms and functional regulation. ANM-LD combines anisotropic network model (ANM)-guided deformations with all-atom Langevin dynamics (LD) to generate physically grounded transition pathways between functional states. Here, we present ANM-LD Path, an accessible implementation of this approach, available as a Google Colab notebook and Python package. The method iteratively deforms structures along ANM modes toward a target state, interleaving short LD relaxation cycles to refine conformations and evaluate molecular interactions. Expanding previous applications, we demonstrate the applicability of ANM-LD across seven proteins spanning diverse architectures, sizes, and types of conformational transitions.  For three of these proteins, adenylate kinase, sarco/endoplasmic reticulum Ca(2+)-ATPase 1a, and the adenosine A1 receptor, representing hinge-bending closure, cytosolic domain reorganization, and transmembrane helical rearrangement, respectively, we further compare bidirectional pathways with conformational predictions from eight deep-learning (DL) approaches. While DL models have the potential to sample broad conformational diversity, their coverage of intermediate conformations along specific ANM-LD pathways varies considerably, and sampled structures generally lack temporal ordering. In contrast, ANM-LD Path generates continuous, directional, and mechanistically plausible pathways between specified functional states. This establishes ANM-LD Path as an accessible, interpretable, physics-based tool for investigating protein conformational transitions, complementary to DL-based sampling.</jats:p>",
+      "DOI": "10.64898/2026.11.28.769842",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ],
+        "date-time": "2026-11-30T23:20:14Z",
+        "timestamp": 1796080814000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Exploring Protein Conformational Pathways through Intrinsic Dynamics: ANM-LD Path, an Anisotropic Network Model with Langevin Dynamics"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Burcu Aykac",
+          "family": "Fas",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ahmed Selim",
+          "family": "Uzum",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zeynep Erge Akbas",
+          "family": "Buz",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Berat",
+          "family": "Kaskaloglu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ozge",
+          "family": "Duman",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yigit",
+          "family": "Kutlu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Turkan",
+          "family": "Haliloglu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bogazici University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.28.769842",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ],
+        "date-time": "2026-11-30T23:20:14Z",
+        "timestamp": 1796080814000
+      },
+      "score": 58.016277,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.28.769842"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.11.28.769842",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            30
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

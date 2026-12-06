@@ -1,0 +1,174 @@
+{
+  "identity": {
+    "pmid": "43117878",
+    "doi": "10.1109/TCBBIO.2026.3758910",
+    "title": "Rpcfold: Residual Parallel Convolutional Neural Network to Decipher RNA Folding From RNA Sequence."
+  },
+  "content": {
+    "abstract": "Precise secondary structure information offers deeper insights into the functionality of many RNA molecules. Earlier approaches, which primarily relied on free-energy minimization, proved inadequate, as RNA often adopts complex folds, especially with increasing length. We present rpcFold, a residual parallel convolutional neural network-based model for RNA secondary structure prediction. From the nucleotide sequences, we compute a base-pairing possibility score using a locally weighted Gaussian function. It captures the intricate canonical and noncanonical pairing patterns, which enhance the modelling of short- and long-range dependencies. The features are mapped into an image that is the input to rpcFold. Our sliding window mechanism accommodates sequences of arbitrary length, thereby explicitly addressing the prediction of pseudoknots, which are often overlooked in prior works. The performance of rpcFold is demonstrated on nested and on non-nested (pseudoknot) base-pairs. While tested on within-family and cross-family benchmark datasets, rpcFold shows improved performance over existing state-of-the-art methods. Additionally, for long nucleotide sequences with complex pseudoknots, rpcFold achieves $ 82.13\\%$ F1-score in jointly predicting nested and pseudoknot pairs. Performance on unseen RNA families further confirms the robustness and adaptability of our approach. The prediction accuracy of rpcFold, particularly in long-range RNAs and pseudoknots, improves our understanding of RNA functions. The source code is available at https://github.com/sharma-nandita/rpcFold.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sharma, Nandita",
+        "Mitra, Pralay"
+      ],
+      "short_names": [
+        "Sharma N",
+        "Mitra P"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Sharma, Nandita",
+        "short_name": "Sharma N",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mitra, Pralay",
+        "short_name": "Mitra P",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "IEEE transactions on computational biology and bioinformatics"
+    ],
+    "journal_abbrev": [
+      "IEEE Trans Comput Biol Bioinform"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 17:35",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43117878",
+      "34792173",
+      "40279361",
+      "35200530",
+      "42015361",
+      "31191603",
+      "18312147",
+      "40981507",
+      "30886627",
+      "35490852",
+      "29868872",
+      "42174428",
+      "30629122",
+      "19208139",
+      "21507242",
+      "35109787",
+      "42955676",
+      "31881982",
+      "33704363",
+      "36977986",
+      "21696223",
+      "14693809",
+      "39341115",
+      "38461362",
+      "38052602",
+      "41726927",
+      "33384721",
+      "42475469",
+      "18314500",
+      "36403092",
+      "42728800",
+      "41962361",
+      "31323206",
+      "29970003",
+      "24884954",
+      "41592130",
+      "38464300",
+      "21413701",
+      "38927606",
+      "36421829",
+      "21098139",
+      "31776342",
+      "38230755",
+      "42319254",
+      "8672455",
+      "35692094",
+      "24564983",
+      "42955673",
+      "32821925",
+      "23617269",
+      "33631424",
+      "18616179",
+      "32180792",
+      "42242678",
+      "30808287",
+      "32454029",
+      "35505276",
+      "31881969",
+      "22418849",
+      "36860882",
+      "23812998",
+      "38855913",
+      "32657379",
+      "39700413",
+      "38002325",
+      "37487383",
+      "28056090",
+      "26589271",
+      "40554978",
+      "33930742",
+      "41399733",
+      "31874602",
+      "33334313",
+      "17878940",
+      "20699301",
+      "17179177",
+      "21685106",
+      "36530406",
+      "19237463",
+      "34544356",
+      "21297972",
+      "39350066",
+      "31483777",
+      "35947255",
+      "25727492",
+      "34021744",
+      "29718112",
+      "33740884",
+      "34571539",
+      "30423078",
+      "16448022",
+      "35768792",
+      "27110275",
+      "34377977",
+      "21335320",
+      "42862533",
+      "42412822",
+      "43000243",
+      "29228185",
+      "29107980"
+    ],
+    "review": [
+      "43117878",
+      "35692094"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

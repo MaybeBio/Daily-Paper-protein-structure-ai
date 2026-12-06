@@ -1,0 +1,208 @@
+{
+  "identity": {
+    "pmid": "43111710",
+    "doi": "10.1007/s10930-026-10363-3",
+    "title": "Representation Over Architecture: Frozen ESM-2 Embeddings Versus Encoder Design for Protein Secondary Structure Prediction on CB513."
+  },
+  "content": {
+    "abstract": "Many recent protein secondary structure predictors add protein language-model (pLM) embeddings and a more elaborate encoder at the same time, so the source of a reported gain is rarely known. We separate the two under the fixed Zhou-Troyanskaya protocol, training on the unfiltered CullPDB release (5926 chains) and testing on CB513 (514 chains) and TS115 (115 chains). A 2 x 4 x 5 factorial crosses two input representations (with and without frozen ESM-2 embeddings) with four variants of a TCN-BiLSTM-Transformer-CRF encoder over five matched seeds and is analysed by a seed-blocked two-way ANOVA; 20 ESM-2-only models complete the design. Frozen ESM-2 raises the full model from 84.35 to 87.35% Q3 (+​ 3.00, 95% CI [2.77, 3.24]) and from 72.71 to 77.07% Q8, and the representation accounts for 17-20 times more variance than the encoder, whose small effect comes mainly from the convolutional block. ESM-2 embeddings alone (85.66% Q3) outperform the full profile-based model. Because 393 CB513 chains have training homologues, we re-scored all models on the 121 chains without one and retrained the key models on our own CB513-filtered training set (5260 chains). Absolute accuracy falls (85.67% Q3 after filtering), but the ESM-2 gain persists (+​ 3.69 and +​ 3.97 Q3), whereas an apparent representation x encoder interaction disappears. The gain grows with similarity to the pLM's pretraining corpus, is not detectable on the 15 chains below 50% identity, and is concentrated in difficult chains and at helix-strand transitions. Under this protocol, the representation rather than the encoder accounts for most of the improvement.",
+    "keywords": [
+      "CB513",
+      "ESM-2",
+      "Factorial ablation",
+      "Protein language models",
+      "Protein secondary structure prediction"
+    ],
+    "mesh_terms": [
+      "Protein Structure, Secondary",
+      "*Proteins/chemistry",
+      "Models, Molecular",
+      "Databases, Protein"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Alam, Afaque",
+        "Kumar, Mukesh"
+      ],
+      "short_names": [
+        "Alam A",
+        "Kumar M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5527-651X",
+        "ORCID: 0000-0001-5668-3419"
+      ],
+      "affiliations": [
+        "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna, Bihar, India. afaque.cs18@nitp.ac.in.",
+        "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna, Bihar, India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Alam, Afaque",
+        "short_name": "Alam A",
+        "identifiers": [
+          "0000-0002-5527-651X"
+        ],
+        "affiliations": [
+          "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna, Bihar, India. afaque.cs18@nitp.ac.in."
+        ]
+      },
+      {
+        "full_name": "Kumar, Mukesh",
+        "short_name": "Kumar M",
+        "identifiers": [
+          "0000-0001-5668-3419"
+        ],
+        "affiliations": [
+          "Department of Computer Science and Engineering, National Institute of Technology Patna, Patna, Bihar, India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The protein journal"
+    ],
+    "journal_abbrev": [
+      "Protein J"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 18:34",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43111710",
+      "39457474",
+      "42335477",
+      "39795988",
+      "39020005",
+      "39866664",
+      "24571803",
+      "38478635",
+      "32374785",
+      "41373446",
+      "43001926",
+      "42475469",
+      "42173334",
+      "37997848",
+      "43062557",
+      "43093509",
+      "35317722",
+      "40235638",
+      "40887463",
+      "42929548",
+      "38662579",
+      "42752891",
+      "40594749",
+      "35443054",
+      "35740899",
+      "36321557",
+      "41273410",
+      "26752681",
+      "12968073",
+      "39684237",
+      "20003388",
+      "40601249",
+      "20007252",
+      "40554978",
+      "42252067",
+      "21143813",
+      "19615046",
+      "37958639",
+      "21569525",
+      "27618812",
+      "43060550",
+      "37964216",
+      "42021142",
+      "37242577",
+      "38812466",
+      "41505730",
+      "42560030",
+      "10081963",
+      "23336295",
+      "37874953",
+      "41159381",
+      "42534799",
+      "30075707",
+      "29104167",
+      "29745837",
+      "43000244",
+      "31847804",
+      "32893403",
+      "34232869",
+      "39576574",
+      "38599417",
+      "40288255",
+      "42734525",
+      "17688429",
+      "41023434",
+      "41947423",
+      "42847460",
+      "42826574",
+      "38895377",
+      "39576667",
+      "42570489",
+      "21805636",
+      "41284811",
+      "19422056",
+      "41677811",
+      "39467119",
+      "42119874",
+      "42088442",
+      "17623861",
+      "41888391",
+      "42498639",
+      "43028212",
+      "39665266",
+      "43078597",
+      "42876657",
+      "38712044",
+      "39878455",
+      "41257586",
+      "42886502",
+      "39869148",
+      "23912807",
+      "16248433",
+      "41741511",
+      "16763996",
+      "42541540",
+      "38674091",
+      "41278910",
+      "39053174",
+      "38062445",
+      "43105003"
+    ],
+    "review": [
+      "43111710",
+      "36321557",
+      "42252067"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s10930-026-10363-3",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

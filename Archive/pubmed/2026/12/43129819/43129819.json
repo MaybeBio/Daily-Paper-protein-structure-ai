@@ -1,0 +1,291 @@
+{
+  "identity": {
+    "pmid": "43129819",
+    "doi": "10.1039/d6sc05965a",
+    "title": "Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C-H functionalisation reactions."
+  },
+  "content": {
+    "abstract": "Regioselectivity models are of key importance to the implementation of C-H functionalisations in synthetic route planning. In structure- and fragment-based drug discovery (SBDD/FBDD), ligand-target affinity is enhanced by elaborating weak hits into potent leads along vectors dictated by the protein structure. Consequently, the ability to functionalise a heterocyclic hit in a site-selective, and atom-economic manner could enable rapid exploration of structure-activity relationships (SAR). Designed to support this process, machine learning (ML) models for C-H regioselectivity prediction often report impressive accuracy, but progress in the development of these models, as well as their deployability, can be hindered by inaccessible or partially disclosed data, misaligned validation objectives, or an incomplete understanding of their domain of applicability. Herein, we present a quantum mechanics/machine learning (QM/ML) approach to predict the regioselectivity of Minisci reactions derived from carefully curated and publicly available data. We analyse and quantify data biases before validating our models, alongside relevant baselines, on a new, unique, FBDD-inspired experimental test set performed with high-throughput experimentation (HTE). We demonstrate superior accuracy on this experimental set compared to previous and baseline approaches, and offer a realistic perspective on their prospective performance. To support future development, we made our model and HTE dataset freely available at github.com/samgeoesp/minisci_regio.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Espley, Samuel G",
+        "Siauciulis, Mindaugas",
+        "Palmer, Nick",
+        "Day, James E H",
+        "Goodman, Jonathan M",
+        "Grainger, Rachel",
+        "Poelking, Carl"
+      ],
+      "short_names": [
+        "Espley SG",
+        "Siauciulis M",
+        "Palmer N",
+        "Day JEH",
+        "Goodman JM",
+        "Grainger R",
+        "Poelking C"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-1135-9890",
+        "ORCID: 0000-0001-5252-2933",
+        "ORCID: 0009-0002-6095-7763",
+        "ORCID: 0009-0004-6906-2899",
+        "ORCID: 0000-0002-8693-9136",
+        "ORCID: 0000-0002-3944-0201",
+        "ORCID: 0000-0001-8945-2027"
+      ],
+      "affiliations": [
+        "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com.",
+        "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com.",
+        "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com.",
+        "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com.",
+        "Yusuf Hamied Department of Chemistry Lensfield Road Cambridge CB2 1EW UK.",
+        "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com.",
+        "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Espley, Samuel G",
+        "short_name": "Espley SG",
+        "identifiers": [
+          "0000-0002-1135-9890"
+        ],
+        "affiliations": [
+          "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+        ]
+      },
+      {
+        "full_name": "Šiaučiulis, Mindaugas",
+        "short_name": "Šiaučiulis M",
+        "identifiers": [
+          "0000-0001-5252-2933"
+        ],
+        "affiliations": [
+          "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+        ]
+      },
+      {
+        "full_name": "Palmer, Nick",
+        "short_name": "Palmer N",
+        "identifiers": [
+          "0009-0002-6095-7763"
+        ],
+        "affiliations": [
+          "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+        ]
+      },
+      {
+        "full_name": "Day, James E H",
+        "short_name": "Day JEH",
+        "identifiers": [
+          "0009-0004-6906-2899"
+        ],
+        "affiliations": [
+          "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+        ]
+      },
+      {
+        "full_name": "Goodman, Jonathan M",
+        "short_name": "Goodman JM",
+        "identifiers": [
+          "0000-0002-8693-9136"
+        ],
+        "affiliations": [
+          "Yusuf Hamied Department of Chemistry Lensfield Road Cambridge CB2 1EW UK."
+        ]
+      },
+      {
+        "full_name": "Grainger, Rachel",
+        "short_name": "Grainger R",
+        "identifiers": [
+          "0000-0002-3944-0201"
+        ],
+        "affiliations": [
+          "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+        ]
+      },
+      {
+        "full_name": "Poelking, Carl",
+        "short_name": "Poelking C",
+        "identifiers": [
+          "0000-0001-8945-2027"
+        ],
+        "affiliations": [
+          "Astex Pharmaceuticals 436 Cambridge Science Park, Milton Road Cambridge CB4 0QA UK sam.espley@astx.com carl.poelking@astx.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chemical science"
+    ],
+    "journal_abbrev": [
+      "Chem Sci"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/03 11:33",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43129819",
+      "42475469",
+      "41822751",
+      "32359009",
+      "30881651",
+      "42125060",
+      "40143108",
+      "41310253",
+      "38098707",
+      "43133528",
+      "36321557",
+      "30387765",
+      "26269925",
+      "40202178",
+      "40947674",
+      "39479918",
+      "37985850",
+      "38048895",
+      "41910880",
+      "34620049",
+      "42248989",
+      "42604895",
+      "42471645",
+      "37594752",
+      "42604911",
+      "41256879",
+      "42906387",
+      "35232175",
+      "27068972",
+      "39570149",
+      "38225239",
+      "33891404",
+      "37405731",
+      "41636346",
+      "39982221",
+      "39405731",
+      "33108589",
+      "40589433",
+      "28361672",
+      "35062020",
+      "40556781",
+      "42402357",
+      "29234892",
+      "42357559",
+      "33036834",
+      "39497201",
+      "41290653",
+      "25148595",
+      "35335347",
+      "39478454",
+      "32865404",
+      "36747300",
+      "36688724",
+      "41564299",
+      "40202493",
+      "42491247",
+      "33788552",
+      "36994428",
+      "42308581",
+      "42897497",
+      "40428123",
+      "36512150",
+      "38082055",
+      "38107176",
+      "43009998",
+      "31336592",
+      "32133344",
+      "23110536",
+      "38947828",
+      "41797598",
+      "35767804",
+      "40106382",
+      "40560790",
+      "37726844",
+      "41680779",
+      "41154264",
+      "42653094",
+      "41527527",
+      "41582574",
+      "28322513",
+      "21647837",
+      "34667563",
+      "35007471",
+      "33759126",
+      "38365583",
+      "42286684",
+      "40400111",
+      "35694525",
+      "41650346",
+      "42103119",
+      "39543721",
+      "43108490",
+      "37988395",
+      "21504223",
+      "40702244",
+      "40742755",
+      "41256614",
+      "32282466",
+      "37813920",
+      "40650102"
+    ],
+    "review": [
+      "43129819",
+      "36321557",
+      "26269925",
+      "39479918",
+      "41910880",
+      "34620049",
+      "42604895",
+      "42604911",
+      "42906387",
+      "27068972",
+      "42357559",
+      "42491247",
+      "32133344",
+      "23110536",
+      "41797598",
+      "41582574",
+      "21647837",
+      "40702244"
+    ],
+    "pmc": [
+      "13827608"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1039/d6sc05965a",
+        "provider": "Royal Society of Chemistry",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3877",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

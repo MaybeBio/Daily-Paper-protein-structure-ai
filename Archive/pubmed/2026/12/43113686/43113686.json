@@ -1,0 +1,282 @@
+{
+  "identity": {
+    "pmid": "43113686",
+    "doi": "10.1038/s41467-026-79191-4",
+    "title": "IDPForge: deep learning of proteins with global and local regions of disorder."
+  },
+  "content": {
+    "abstract": "Although machine learning has transformed protein structure prediction of folded protein ground states with remarkable accuracy, intrinsically disordered proteins and regions (IDPs/IDRs) are defined by diverse and dynamical structural ensembles that are predicted with low confidence by algorithms such as AlphaFold and RoseTTAFold. We present a machine learning method, IDPForge (Intrinsically Disordered Protein, FOlded and disordered Region GEnerator), that exploits a transformer protein language diffusion model to create all-atom IDP ensembles and IDR ensembles that maintains the folded domains. IDPForge does not require sequence-specific training, back transformations from coarse-grained representations, nor ensemble reweighting. The created IDP/IDR conformational ensembles show good agreement with both NMR and SAXS solution experimental data, and options for biasing with experimental restraints are available if desired. IDPForge with these diverse capabilities facilitates integrative and structural studies for proteins that contain intrinsic disorder, and is available as an open source resource for general use.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Deep Learning",
+      "*Intrinsically Disordered Proteins/chemistry",
+      "Protein Conformation",
+      "Protein Folding",
+      "Scattering, Small Angle",
+      "Models, Molecular",
+      "X-Ray Diffraction",
+      "Algorithms",
+      "*Software"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "De Castro, Stefano",
+        "Zhang, Oufan",
+        "Liu, Zi Hao",
+        "Forman-Kay, Julie D",
+        "Head-Gordon, Teresa"
+      ],
+      "short_names": [
+        "De Castro S",
+        "Zhang O",
+        "Liu ZH",
+        "Forman-Kay JD",
+        "Head-Gordon T"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-2782-3998",
+        "ORCID: 0000-0002-8357-8507",
+        "ORCID: 0000-0001-8265-972X",
+        "ORCID: 0000-0003-0025-8987"
+      ],
+      "affiliations": [
+        "Kenneth S. Pitzer Theory Center and Department of Chemistry, University of California, Berkeley, CA, USA.",
+        "Kenneth S. Pitzer Theory Center and Department of Chemistry, University of California, Berkeley, CA, USA.",
+        "Molecular Medicine Program, Hospital for Sick Children, Toronto, ON, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, ON, Canada.",
+        "Molecular Medicine Program, Hospital for Sick Children, Toronto, ON, Canada.",
+        "Department of Biochemistry, University of Toronto, Toronto, ON, Canada.",
+        "Kenneth S. Pitzer Theory Center and Department of Chemistry, University of California, Berkeley, CA, USA. thg@berkeley.edu.",
+        "Department of Bioengineering and Chemical and Biomolecular Engineering, University of California, Berkeley, CA, USA. thg@berkeley.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "De Castro, Stefano",
+        "short_name": "De Castro S",
+        "identifiers": [],
+        "affiliations": [
+          "Kenneth S. Pitzer Theory Center and Department of Chemistry, University of California, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Oufan",
+        "short_name": "Zhang O",
+        "identifiers": [
+          "0009-0003-2782-3998"
+        ],
+        "affiliations": [
+          "Kenneth S. Pitzer Theory Center and Department of Chemistry, University of California, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Liu, Zi Hao",
+        "short_name": "Liu ZH",
+        "identifiers": [
+          "0000-0002-8357-8507"
+        ],
+        "affiliations": [
+          "Molecular Medicine Program, Hospital for Sick Children, Toronto, ON, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Forman-Kay, Julie D",
+        "short_name": "Forman-Kay JD",
+        "identifiers": [
+          "0000-0001-8265-972X"
+        ],
+        "affiliations": [
+          "Molecular Medicine Program, Hospital for Sick Children, Toronto, ON, Canada.",
+          "Department of Biochemistry, University of Toronto, Toronto, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Head-Gordon, Teresa",
+        "short_name": "Head-Gordon T",
+        "identifiers": [
+          "0000-0003-0025-8987"
+        ],
+        "affiliations": [
+          "Kenneth S. Pitzer Theory Center and Department of Chemistry, University of California, Berkeley, CA, USA. thg@berkeley.edu.",
+          "Department of Bioengineering and Chemical and Biomolecular Engineering, University of California, Berkeley, CA, USA. thg@berkeley.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Oct 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:31",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43113686",
+      "41928976",
+      "40034137",
+      "30840442",
+      "42140310",
+      "42427316",
+      "32840111",
+      "22095648",
+      "39499823",
+      "39952928",
+      "26320411",
+      "41073429",
+      "40133775",
+      "42178622",
+      "41644540",
+      "40095314",
+      "29573987",
+      "26548662",
+      "32696361",
+      "41534519",
+      "37646172",
+      "39093570",
+      "29571687",
+      "29548755",
+      "21947276",
+      "36641212",
+      "39642200",
+      "34817999",
+      "36674958",
+      "36030416",
+      "32859072",
+      "29763584",
+      "26387105",
+      "41432303",
+      "30878202",
+      "31809054",
+      "34418423",
+      "41454828",
+      "31441158",
+      "29314274",
+      "33936509",
+      "42585785",
+      "33725442",
+      "37878721",
+      "24174539",
+      "23754493",
+      "31402649",
+      "34358545",
+      "38701796",
+      "38781245",
+      "32696370",
+      "35377637",
+      "31548393",
+      "41706900",
+      "41082321",
+      "30554840",
+      "40907012",
+      "34252246",
+      "31714774",
+      "31475155",
+      "40074747",
+      "40042172",
+      "42014948",
+      "41385825",
+      "26967199",
+      "40254833",
+      "26994550",
+      "32696367",
+      "41053908",
+      "42905560",
+      "35882686",
+      "40574713",
+      "29218556",
+      "39522439",
+      "34390736",
+      "41394673",
+      "26387110",
+      "38124369",
+      "31756104",
+      "38275091",
+      "27936491",
+      "36210722",
+      "41708867",
+      "34504009",
+      "31589784",
+      "34845619",
+      "33951592",
+      "38297118",
+      "26195786",
+      "23794453",
+      "22988847",
+      "37883249",
+      "28780862",
+      "39412378",
+      "31445067",
+      "39763873",
+      "34627764",
+      "41053403",
+      "27387657",
+      "23142703"
+    ],
+    "review": [
+      "43113686",
+      "30840442",
+      "26320411",
+      "39093570",
+      "21947276",
+      "26387105",
+      "34418423",
+      "31441158",
+      "34358545",
+      "42014948",
+      "41385825",
+      "35882686",
+      "29218556",
+      "39522439",
+      "34390736",
+      "26387110",
+      "38124369",
+      "33951592",
+      "23794453",
+      "22988847"
+    ],
+    "pmc": [
+      "13820681"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79191-4",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43113686/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

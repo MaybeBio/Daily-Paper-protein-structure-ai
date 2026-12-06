@@ -1,0 +1,251 @@
+{
+  "identity": {
+    "pmid": "43122655",
+    "doi": "10.1021/acssynbio.6c00404",
+    "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries."
+  },
+  "content": {
+    "abstract": "Advances in high-throughput sequencing and computational protein design are expanding the catalog of known protein sequences far more rapidly than they can be functionally characterized, which often requires isolating individual DNA variants prior to a downstream assay. While obtaining large, pooled libraries has become commonplace, \"parsing\" the genes within these pools to yield physically isolated, sequence-verified constructs has increasingly represented a bottleneck. Here we develop user-defined Sorted Mutants (uSort-M) for the rapid and scalable isolation of desired DNA variants from widely available pooled DNA libraries. To demonstrate the uSort-M pipeline, we first parsed a 328-member scanning mutagenesis library of a  approximately 100-residue enzyme. Direct comparison between short-read and long-read sequencing demonstrated that both methods resolve variants with high fidelity, enabling recovery of 96% of desired library members by sorting eight 384-well plates at fivefold lower cost than traditional synthesis. We then demonstrated uSort-M's generalizability to complex libraries by parsing a sequence- and length-diverse 500-member library, recovering 88% of variants from shallow oversampling (<4-fold). Simulating each step in the workflow reproduced the observed recovery from measured library and sorting parameters alone, allowing us to predict the sampling depth needed for libraries containing thousands of sequences. To facilitate adoption, we package these simulations alongside data analysis and workflow management tools in an open-source Python toolkit. uSort-M provides a cost-effective and accessible solution to scale parsed library generation and removes a key barrier to large-scale protein functional characterization.",
+    "keywords": [
+      "high-throughput biochemistry",
+      "library generation",
+      "long-read sequencing",
+      "mutagenesis libraries",
+      "protein engineering",
+      "sequence-function data"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Olivas, Micah B",
+        "Almhjell, Patrick J",
+        "Brixi, Lillian K",
+        "Shanahan, Jack D",
+        "Fordyce, Polly M"
+      ],
+      "short_names": [
+        "Olivas MB",
+        "Almhjell PJ",
+        "Brixi LK",
+        "Shanahan JD",
+        "Fordyce PM"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5315-6303",
+        "ORCID: 0000-0003-0977-841X",
+        "ORCID: 0000-0001-8816-8657",
+        "ORCID: 0000-0002-9505-0638"
+      ],
+      "affiliations": [
+        "Department of Genetics, Stanford University, Stanford, California94305, United States.",
+        "Department of Biochemistry, Stanford University, Stanford, California94305, United States.",
+        "Department of Genetics, Stanford University, Stanford, California94305, United States.",
+        "Department of Genetics, Stanford University, Stanford, California94305, United States.",
+        "Department of Genetics, Stanford University, Stanford, California94305, United States.",
+        "Department of Bioengineering, Stanford University, Stanford, California94305, United States.",
+        "Chan Zuckerberg Biohub, San Francisco, California94110, United States.",
+        "Sarafan ChEM-H, Stanford University, Stanford, California94305, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Olivas, Micah B",
+        "short_name": "Olivas MB",
+        "identifiers": [
+          "0000-0002-5315-6303"
+        ],
+        "affiliations": [
+          "Department of Genetics, Stanford University, Stanford, California94305, United States."
+        ]
+      },
+      {
+        "full_name": "Almhjell, Patrick J",
+        "short_name": "Almhjell PJ",
+        "identifiers": [
+          "0000-0003-0977-841X"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, Stanford University, Stanford, California94305, United States."
+        ]
+      },
+      {
+        "full_name": "Brixi, Lillian K",
+        "short_name": "Brixi LK",
+        "identifiers": [
+          "0000-0001-8816-8657"
+        ],
+        "affiliations": [
+          "Department of Genetics, Stanford University, Stanford, California94305, United States."
+        ]
+      },
+      {
+        "full_name": "Shanahan, Jack D",
+        "short_name": "Shanahan JD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Genetics, Stanford University, Stanford, California94305, United States."
+        ]
+      },
+      {
+        "full_name": "Fordyce, Polly M",
+        "short_name": "Fordyce PM",
+        "identifiers": [
+          "0000-0002-9505-0638"
+        ],
+        "affiliations": [
+          "Department of Genetics, Stanford University, Stanford, California94305, United States.",
+          "Department of Bioengineering, Stanford University, Stanford, California94305, United States.",
+          "Chan Zuckerberg Biohub, San Francisco, California94110, United States.",
+          "Sarafan ChEM-H, Stanford University, Stanford, California94305, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS synthetic biology"
+    ],
+    "journal_abbrev": [
+      "ACS Synth Biol"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 11:33",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43122655",
+      "41648374",
+      "34805683",
+      "42505127",
+      "40691818",
+      "42475469",
+      "37401921",
+      "32176271",
+      "39315792",
+      "42172324",
+      "34817110",
+      "37851522",
+      "28193641",
+      "27930689",
+      "37524064",
+      "43104562",
+      "41301429",
+      "39573833",
+      "34341824",
+      "42842479",
+      "26387459",
+      "33561223",
+      "43039627",
+      "23216810",
+      "39028586",
+      "40679848",
+      "42330062",
+      "30040654",
+      "41385320",
+      "24003196",
+      "33001599",
+      "15990391",
+      "42390263",
+      "39283039",
+      "24911009",
+      "43114581",
+      "41952156",
+      "42569891",
+      "22819855",
+      "37284979",
+      "35014949",
+      "22534608",
+      "28388925",
+      "17480230",
+      "41869086",
+      "41671286",
+      "42182207",
+      "43120361",
+      "28327976",
+      "35195064",
+      "23956201",
+      "41266040",
+      "18192407",
+      "22118559",
+      "33306794",
+      "35246132",
+      "42570395",
+      "23654273",
+      "31897449",
+      "42491247",
+      "30517195",
+      "30181764",
+      "42380603",
+      "35727443",
+      "37545889",
+      "42971210",
+      "29032547",
+      "33659364",
+      "23157543",
+      "21948828",
+      "25611189",
+      "37350611",
+      "16206908",
+      "35105301",
+      "31132850",
+      "14985539",
+      "36757774",
+      "37720317",
+      "23912807",
+      "19558662",
+      "19886985",
+      "38370872",
+      "26235075",
+      "39379324",
+      "40325409",
+      "29385199",
+      "36351772",
+      "14519210",
+      "39719062",
+      "19646272",
+      "41293783",
+      "10037818",
+      "31769805",
+      "34354114",
+      "34184912",
+      "28096490",
+      "34508117",
+      "18473742",
+      "22760212",
+      "26355961"
+    ],
+    "review": [
+      "43122655",
+      "34817110",
+      "33001599",
+      "42491247",
+      "42380603"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/asbcd6/article-lookup/doi/10.1021/acssynbio.6c00404",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

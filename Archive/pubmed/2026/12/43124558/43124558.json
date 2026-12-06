@@ -1,0 +1,194 @@
+{
+  "identity": {
+    "pmid": "43124558",
+    "doi": "10.1021/acs.jcim.6c03068",
+    "title": "Co-Folding Models Localize Enzyme Active Sites but Fail to Accurately Predict Enzyme-Substrate Complex Structures."
+  },
+  "content": {
+    "abstract": "The accurate prediction of enzyme-substrate complex structures is challenging due to the transient and dynamic nature of these interactions. We evaluated the performance of eight machine-learning (ML) docking tools and the physics-based method AutoDock Vina as a reference in the prediction of enzyme-substrate complex structures using a curated data set of 210 diverse, non-redundant enzyme-substrate complexes, equally divided into three classes: metal-free enzymes (A), and enzymes with metal ions outside (B) or inside (C) the active site. All ML-based docking tools had low geometric accuracy and physical plausibility, with fewer than 10% hit rates at the stricter 2 A threshold for substrate root-mean-square deviation. While no ML-based tools were able to outperform Vina in modeling physically plausible complexes, co-folding tools such as AlphaFold3 and Boltz-2 excelled at active-site localization, and many algorithms performed better for class C enzymes, and worse for class B enzymes. Surprisingly, DynamicBind, which was trained on less data with fewer parameters compared to other models, matched co-folding methods in active-site elucidation. Our results show that enzyme-substrate docking can be affected by the presence of a metal ion, and suggest that better performances for complex structure prediction may be achieved with data-centric strategies including molecular dynamics simulations rather than parameter-heavy ML architectures.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lepikhov, Daniil",
+        "Nunes-Alves, Ariane"
+      ],
+      "short_names": [
+        "Lepikhov D",
+        "Nunes-Alves A"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5488-4732"
+      ],
+      "affiliations": [
+        "Institute of Chemistry, Technische Universitat Berlin, Strasse des 17. Juni 135, 10623Berlin, Germany.",
+        "Institute of Chemistry, Technische Universitat Berlin, Strasse des 17. Juni 135, 10623Berlin, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lepikhov, Daniil",
+        "short_name": "Lepikhov D",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Chemistry, Technische Universität Berlin, Straße des 17. Juni 135, 10623Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Nunes-Alves, Ariane",
+        "short_name": "Nunes-Alves A",
+        "identifiers": [
+          "0000-0002-5488-4732"
+        ],
+        "affiliations": [
+          "Institute of Chemistry, Technische Universität Berlin, Straße des 17. Juni 135, 10623Berlin, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Nov 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:22",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43124558",
+      "42862171",
+      "23912807",
+      "42769622",
+      "42268396",
+      "42713223",
+      "42475469",
+      "41429653",
+      "41526649",
+      "41323712",
+      "36338939",
+      "41310253",
+      "38425520",
+      "27932294",
+      "41509292",
+      "41108546",
+      "43001913",
+      "42732698",
+      "34241683",
+      "41865240",
+      "31459585",
+      "41377499",
+      "1663155",
+      "42471645",
+      "36978331",
+      "11926828",
+      "17134838",
+      "39294165",
+      "41061744",
+      "19243605",
+      "33034007",
+      "23712937",
+      "42568581",
+      "43053214",
+      "28850897",
+      "39497201",
+      "42670846",
+      "37405984",
+      "31909318",
+      "42563495",
+      "177421",
+      "34904892",
+      "43120314",
+      "40825424",
+      "41636346",
+      "39776767",
+      "34228191",
+      "11292354",
+      "39540746",
+      "24493410",
+      "42588550",
+      "37087195",
+      "31887035",
+      "26082804",
+      "9279125",
+      "39095391",
+      "43018143",
+      "33979150",
+      "42635124",
+      "20812728",
+      "8382525",
+      "18320590",
+      "42734558",
+      "30947258",
+      "15597200",
+      "30703686",
+      "38577892",
+      "43028109",
+      "37922642",
+      "40495555",
+      "20796320",
+      "22574904",
+      "30552524",
+      "42682930",
+      "7813491",
+      "41954804",
+      "37957860",
+      "40135432",
+      "40424178",
+      "29602904",
+      "15028678",
+      "38279925",
+      "41838877",
+      "38779737",
+      "41094537",
+      "29430816",
+      "42241216",
+      "38917327",
+      "28340400",
+      "21120556",
+      "32244772",
+      "10631518",
+      "32471245",
+      "14635723",
+      "41142756",
+      "41729820",
+      "39527993",
+      "41543133",
+      "17308914",
+      "2023263"
+    ],
+    "review": [
+      "43124558",
+      "17134838",
+      "38577892"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03068",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

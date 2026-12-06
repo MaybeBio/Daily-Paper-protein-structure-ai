@@ -1,0 +1,209 @@
+{
+  "identity": {
+    "pmid": "43135301",
+    "doi": "10.34133/csbj.0280",
+    "title": "StructGRPO: Structure-Feedback Reinforcement Learning for Fixed-Backbone Protein Sequence Design."
+  },
+  "content": {
+    "abstract": "Fixed-backbone protein sequence design aims to generate amino acid sequences that can fold into a target conformation, a key task in protein engineering, functional protein design, and drug development. Existing deep learning methods largely rely on natural-sequence supervision and optimize sequence recovery or conditional likelihood, which do not directly ensure structural self-consistency. Because one backbone may correspond to multiple foldable sequences, these objectives can be misaligned with the actual design goal. We propose StructGRPO, a reinforcement learning framework driven by structure-prediction feedback for fixed-backbone protein sequence design. An attention-enhanced hypergraph neural network models backbone geometry through spatial neighborhoods and contact relationships, capturing local structural constraints and long-range interactions. A ProteinMPNN-style policy network generates candidate sequences for refolding with ESMFold. Rewards based on target-structure similarity, spatial deviation, structural confidence, and hydrophobic-core plausibility guide policy fine-tuning through a task-adapted objective inspired by group relative policy optimization. This closed loop integrates sequence generation, structure prediction, and reward optimization, directly optimizing the predicted structural self-consistency of generated sequences with the target backbone. Computational experiments on the CATH 4.2 dataset show that StructGRPO achieves good predicted structural self-consistency while maintaining high candidate-sequence diversity. For proteins with 150 to 300 residues, StructGRPO achieved a self-consistency TM-score of 0.863, a self-consistency root-mean-square deviation of 1.364 A, and a sequence diversity of 0.443. Ablation studies support the contributions of supervised pretraining, structure-feedback reinforcement learning, and multihead attention. Overall, StructGRPO balances sequence recovery, predicted structural self-consistency, and candidate diversity, offering a new closed-loop strategy for fixed-backbone protein sequence design.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Yuxi",
+        "Dong, Benzhi",
+        "Wang, Xiduo",
+        "Xu, Dali"
+      ],
+      "short_names": [
+        "Li Y",
+        "Dong B",
+        "Wang X",
+        "Xu D"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-5490-3577"
+      ],
+      "affiliations": [
+        "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China.",
+        "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China.",
+        "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China.",
+        "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Yuxi",
+        "short_name": "Li Y",
+        "identifiers": [
+          "0009-0001-5490-3577"
+        ],
+        "affiliations": [
+          "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China."
+        ]
+      },
+      {
+        "full_name": "Dong, Benzhi",
+        "short_name": "Dong B",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xiduo",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Dali",
+        "short_name": "Xu D",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computer and Artificial Intelligence, Northeast Forestry University, Harbin 150040, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Computational and structural biotechnology journal"
+    ],
+    "journal_abbrev": [
+      "Comput Struct Biotechnol J"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43135301",
+      "42475469",
+      "43062557",
+      "42218716",
+      "42089695",
+      "42192491",
+      "37789284",
+      "42814775",
+      "41310253",
+      "38600663",
+      "42427317",
+      "40448386",
+      "29672021",
+      "15670610",
+      "17014735",
+      "40662823",
+      "41082435",
+      "42154341",
+      "41256639",
+      "41824966",
+      "42932845",
+      "42448846",
+      "42734505",
+      "42421755",
+      "42391398",
+      "41431261",
+      "22415040",
+      "39295564",
+      "28430949",
+      "25670500",
+      "41812335",
+      "31918654",
+      "42455078",
+      "40406858",
+      "32152330",
+      "41201924",
+      "42280272",
+      "38979954",
+      "41292907",
+      "42239143",
+      "42938289",
+      "24255821",
+      "29508448",
+      "38177863",
+      "40971691",
+      "37429578",
+      "36564857",
+      "41392472",
+      "38557677",
+      "41729820",
+      "42466941",
+      "39223474",
+      "42367678",
+      "40569190",
+      "42336024",
+      "28056090",
+      "42608825",
+      "41864092",
+      "42222300",
+      "42856293",
+      "26787668",
+      "34308415",
+      "41333850",
+      "40251288",
+      "20122246",
+      "42818576",
+      "39189360",
+      "41726877",
+      "42335477",
+      "42224430",
+      "24898915",
+      "31023237",
+      "21465611",
+      "41125183",
+      "38157313",
+      "9390228",
+      "22632833",
+      "43010087",
+      "30496341",
+      "30535134",
+      "42065344",
+      "23912807",
+      "19003998",
+      "38940178",
+      "42738668",
+      "29702641",
+      "39174581",
+      "16789811",
+      "19025980",
+      "11746708",
+      "40920534",
+      "42869837",
+      "15103629",
+      "40640710",
+      "20398384",
+      "41337470",
+      "42727443",
+      "41129075",
+      "41169727",
+      "41864877"
+    ],
+    "review": [
+      "43135301",
+      "41729820"
+    ],
+    "pmc": [
+      "13830808"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

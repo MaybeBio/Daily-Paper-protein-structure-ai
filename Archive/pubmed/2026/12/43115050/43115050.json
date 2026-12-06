@@ -1,0 +1,425 @@
+{
+  "identity": {
+    "pmid": "43115050",
+    "doi": "10.1093/bib/bbag662",
+    "title": "Integrating physics-based modeling and artificial intelligence in protein structure and interaction analysis."
+  },
+  "content": {
+    "abstract": "Computational three-dimensional molecular modeling has long played a central role in structural biology, enabling the exploration of protein structure and molecular interactions in the absence of complete experimental data. Classical approaches such as comparative modeling, protein-ligand docking, protein-protein docking, molecular dynamics, and interaction energy calculations span structure-based, empirical/statistical, and physics-based frameworks and have traditionally been implemented through expert-driven workflows. In recent years, artificial intelligence (AI)-based methods have profoundly altered this landscape, achieving highly accurate predictions of protein structures and, increasingly, molecular complexes. In this review, we present a critical overview of established computational strategies for 3D molecular modeling, focusing on fold recognition-based comparative modeling, protein-ligand docking using AutoDock4, protein-protein docking with ClusPro, and interaction energy evaluation with FoldX and Rosetta. These approaches are discussed in comparison with automated servers and AI-based tools, including AlphaFold and related methods. A further section discusses the set-up of chemical libraries, examining descriptor-driven filtering approaches and structure-based screening workflows exploiting emerging multimodal molecular representation strategies. Rather than positioning AI as a replacement for classical methodologies, we highlight the continued relevance of expert-guided modeling, particularly for hypothesis-driven research, mechanistic interpretation, and integration with experimental data. The complementary use of physics-based and AI-assisted approaches is discussed as a promising direction for future developments in computational structural biology.",
+    "keywords": [
+      "AlphaFold",
+      "FoldX",
+      "Rosetta",
+      "artificial intelligence (AI)",
+      "binding affinity prediction",
+      "comparative (homology) modeling",
+      "computational structural biology",
+      "expert-guided modeling",
+      "molecular modeling workflows",
+      "multimodal molecular representations",
+      "protein structure prediction",
+      "protein-ligand docking",
+      "protein-protein docking",
+      "structure-based drug design (SBDD)",
+      "virtual screening"
+    ],
+    "mesh_terms": [
+      "*Proteins/chemistry/metabolism",
+      "*Artificial Intelligence",
+      "Protein Conformation",
+      "*Models, Molecular",
+      "Molecular Docking Simulation",
+      "Ligands",
+      "Protein Binding",
+      "Humans",
+      "Computational Biology/methods"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bove, Samantha",
+        "Cimichella, Davide",
+        "Loizzo, Stefano",
+        "Scaglione, Valeria",
+        "Sgobba, Maria Noemi",
+        "Guerra, Lorenzo",
+        "Volpicella, Mariateresa",
+        "Schiavoni, Giovanna",
+        "Massafra, Raffaella",
+        "Mazzia, Francesca",
+        "De Grassi, Anna",
+        "Mattei, Fabrizio",
+        "Pierri, Ciro Leonardo"
+      ],
+      "short_names": [
+        "Bove S",
+        "Cimichella D",
+        "Loizzo S",
+        "Scaglione V",
+        "Sgobba MN",
+        "Guerra L",
+        "Volpicella M",
+        "Schiavoni G",
+        "Massafra R",
+        "Mazzia F",
+        "De Grassi A",
+        "Mattei F",
+        "Pierri CL"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-7772-7513",
+        "ORCID: 0000-0001-9135-0556",
+        "ORCID: 0000-0001-7273-4263",
+        "ORCID: 0000-0002-5357-7773",
+        "ORCID: 0000-0003-1816-548X"
+      ],
+      "affiliations": [
+        "Laboratorio di Biostatistica e Bioinformatica, IRCCS Istituto Tumori \"Giovanni Paolo II,\"  Via O. Flacco, 65, Bari 70124, Italy.",
+        "Laboratory of Biochemistry, Structural and Molecular Biology, Department of Pharmacy - Pharmaceutical Sciences, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy.",
+        "Department of Cardiovascular, Endocrine-Metabolic and Ageing-Associated Diseases, Istituto Superiore di Sanita, Viale Regina Elena 299, Rome 00161, Italy.",
+        "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy.",
+        "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy.",
+        "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy.",
+        "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy.",
+        "Department of Oncology and Molecular Medicine, Istituto Superiore di Sanita, Viale Regina Elena 299, Rome 00161, Italy.",
+        "Direzione Scientifica, IRCCS Istituto Tumori \"Giovanni Paolo II,\"  Via O. Flacco, 65, Bari 70124, Italy.",
+        "Dipartimento di Informatica, Universita degli Studi di Bari \"Aldo Moro,\"  Via Edoardo Orabona, 4, Bari 70125, Italy.",
+        "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy.",
+        "Department of Oncology and Molecular Medicine, Istituto Superiore di Sanita, Viale Regina Elena 299, Rome 00161, Italy.",
+        "Laboratory of Biochemistry, Structural and Molecular Biology, Department of Pharmacy - Pharmaceutical Sciences, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bove, Samantha",
+        "short_name": "Bove S",
+        "identifiers": [
+          "0000-0001-7772-7513"
+        ],
+        "affiliations": [
+          "Laboratorio di Biostatistica e Bioinformatica, IRCCS Istituto Tumori \"Giovanni Paolo II,\"  Via O. Flacco, 65, Bari 70124, Italy."
+        ]
+      },
+      {
+        "full_name": "Cimichella, Davide",
+        "short_name": "Cimichella D",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Biochemistry, Structural and Molecular Biology, Department of Pharmacy - Pharmaceutical Sciences, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "Loizzo, Stefano",
+        "short_name": "Loizzo S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiovascular, Endocrine-Metabolic and Ageing-Associated Diseases, Istituto Superiore di Sanità, Viale Regina Elena 299, Rome 00161, Italy."
+        ]
+      },
+      {
+        "full_name": "Scaglione, Valeria",
+        "short_name": "Scaglione V",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "Sgobba, Maria Noemi",
+        "short_name": "Sgobba MN",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "Guerra, Lorenzo",
+        "short_name": "Guerra L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "Volpicella, Mariateresa",
+        "short_name": "Volpicella M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "Schiavoni, Giovanna",
+        "short_name": "Schiavoni G",
+        "identifiers": [
+          "0000-0001-9135-0556"
+        ],
+        "affiliations": [
+          "Department of Oncology and Molecular Medicine, Istituto Superiore di Sanità, Viale Regina Elena 299, Rome 00161, Italy."
+        ]
+      },
+      {
+        "full_name": "Massafra, Raffaella",
+        "short_name": "Massafra R",
+        "identifiers": [],
+        "affiliations": [
+          "Direzione Scientifica, IRCCS Istituto Tumori \"Giovanni Paolo II,\"  Via O. Flacco, 65, Bari 70124, Italy."
+        ]
+      },
+      {
+        "full_name": "Mazzia, Francesca",
+        "short_name": "Mazzia F",
+        "identifiers": [],
+        "affiliations": [
+          "Dipartimento di Informatica, Università degli Studi di Bari \"Aldo Moro,\"  Via Edoardo Orabona, 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "De Grassi, Anna",
+        "short_name": "De Grassi A",
+        "identifiers": [
+          "0000-0001-7273-4263"
+        ],
+        "affiliations": [
+          "Department of Biosciences, Biotechnologies and Environment, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      },
+      {
+        "full_name": "Mattei, Fabrizio",
+        "short_name": "Mattei F",
+        "identifiers": [
+          "0000-0002-5357-7773"
+        ],
+        "affiliations": [
+          "Department of Oncology and Molecular Medicine, Istituto Superiore di Sanità, Viale Regina Elena 299, Rome 00161, Italy."
+        ]
+      },
+      {
+        "full_name": "Pierri, Ciro Leonardo",
+        "short_name": "Pierri CL",
+        "identifiers": [
+          "0000-0003-1816-548X"
+        ],
+        "affiliations": [
+          "Laboratory of Biochemistry, Structural and Molecular Biology, Department of Pharmacy - Pharmaceutical Sciences, University of Bari \"Aldo Moro,\"  Via E. Orabona 4, Bari 70125, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:32",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43115050",
+      "40398752",
+      "41174317",
+      "42604913",
+      "39125995",
+      "41115690",
+      "42546051",
+      "41910880",
+      "20433957",
+      "43119558",
+      "40973394",
+      "42906387",
+      "40195117",
+      "42734525",
+      "41117015",
+      "32901584",
+      "39999605",
+      "42419186",
+      "42198259",
+      "40381479",
+      "42763122",
+      "23912807",
+      "41758998",
+      "42391906",
+      "39337622",
+      "40149959",
+      "41470049",
+      "36144532",
+      "40286982",
+      "34921117",
+      "34544293",
+      "42475469",
+      "39970826",
+      "20636330",
+      "40934860",
+      "42732698",
+      "39092736",
+      "42160739",
+      "17935268",
+      "40424178",
+      "42223532",
+      "40121710",
+      "41729820",
+      "42268396",
+      "38955920",
+      "42796516",
+      "42062761",
+      "38398585",
+      "41734662",
+      "41088961",
+      "41619702",
+      "25724101",
+      "40476317",
+      "40170305",
+      "33656309",
+      "42342989",
+      "23913867",
+      "41075082",
+      "41652159",
+      "38744148",
+      "39369244",
+      "40653974",
+      "24564893",
+      "41873490",
+      "42136460",
+      "41977480",
+      "41642195",
+      "42400844",
+      "42446537",
+      "42831991",
+      "41671243",
+      "37175454",
+      "42119874",
+      "28845596",
+      "40853597",
+      "42978922",
+      "40423839",
+      "39407556",
+      "23844000",
+      "42637199",
+      "41429653",
+      "26460190",
+      "41570866",
+      "42776794",
+      "42562986",
+      "30182836",
+      "38987464",
+      "41096653",
+      "27311460",
+      "36282990",
+      "41209584",
+      "38177398",
+      "41763602",
+      "17696866",
+      "39831331",
+      "41436386",
+      "40553326",
+      "36958605",
+      "42572360",
+      "41951835"
+    ],
+    "review": [
+      "43115050",
+      "40398752",
+      "39125995",
+      "42546051",
+      "41910880",
+      "20433957",
+      "40973394",
+      "42906387",
+      "40195117",
+      "42734525",
+      "41117015",
+      "32901584",
+      "39999605",
+      "42419186",
+      "42198259",
+      "42763122",
+      "42391906",
+      "40149959",
+      "41470049",
+      "40286982",
+      "34544293",
+      "39970826",
+      "20636330",
+      "40934860",
+      "39092736",
+      "42160739",
+      "17935268",
+      "42223532",
+      "40121710",
+      "41729820",
+      "38955920",
+      "42796516",
+      "42062761",
+      "38398585",
+      "41734662",
+      "41088961",
+      "41619702",
+      "40170305",
+      "33656309",
+      "42342989",
+      "41652159",
+      "38744148",
+      "41873490",
+      "41977480",
+      "42400844",
+      "42446537",
+      "42831991",
+      "41671243",
+      "37175454",
+      "40853597",
+      "42978922",
+      "40423839",
+      "39407556",
+      "42637199",
+      "26460190",
+      "41570866",
+      "42776794",
+      "30182836",
+      "41096653",
+      "41209584",
+      "38177398",
+      "41763602",
+      "17696866",
+      "42572360"
+    ],
+    "pmc": [
+      "13820970"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43115050/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bib/article-lookup/doi/10.1093/bib/bbag662",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

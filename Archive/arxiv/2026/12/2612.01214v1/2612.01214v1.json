@@ -1,0 +1,30 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.01214v1",
+  "title": "Artificial Intelligence based Design of Photonic Integrated Directional Couplers",
+  "doi": "10.1109/JSTQE.2026.3744125",
+  "abstract": "Directional couplers (DCs) are fundamental building blocks in photonic integrated circuits (PICs), yet achieving their efficient and accurate design in high-dimensional structural design parameter (SDP) spaces remains challenging for existing mode simulation approaches. Here, we propose a machine learning (ML) framework that learns from low-resolution three-dimensional (3D) mode-simulation results, allowing accurate prediction of wavelength dependent coupling strengths of DCs with high resolution SDPs across a five dimensional design space. To improve the cost effectiveness of training dataset construction, Shapley additive explanations (SHAP) analysis is further introduced to guide the sampling of SDPs. Results show that the ML framework, trained with 1792 samples, completes the prediction of a single structure in 1 ms and a full parameter space sweep in 20 to 35 s, both of which are at least three orders of magnitude faster than 3D mode simulations. In addition, the framework enables inverse design to meet user defined requirements. The prediction results also show good agreement with experimental results measured from fabricated DCs, achieving absolute deviations (ADs) below 0.05. These results validate the effectiveness of our approach for efficient and accurate DC design in high dimensional parameter spaces, informing analogous strategies for the design of other photonic devices.",
+  "authors": [
+    "David J. Moss"
+  ],
+  "published_date": "2026-12-01T07:54:28Z",
+  "updated_date": "2026-12-01T07:54:28Z",
+  "journal": "IEEE Journal of Selected Topics in Quantum Electronics (JSTQE) Volume 32 (2026)",
+  "category": "physics.optics",
+  "landing_url": "https://arxiv.org/abs/2612.01214v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.01214v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "physics.optics"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.01214v1",
+    "raw_categories": [
+      "physics.optics"
+    ],
+    "journal_ref": "IEEE Journal of Selected Topics in Quantum Electronics (JSTQE) Volume 32 (2026)"
+  }
+}

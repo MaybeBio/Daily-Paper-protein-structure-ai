@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43112745",
+    "doi": "10.1016/j.bbrc.2026.154927",
+    "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D."
+  },
+  "content": {
+    "abstract": "KRAS is one of the most frequently mutated oncogenes in human cancer, and KRAS G12D is the predominant substitution in pancreatic ductal adenocarcinoma. We set out to design single-domain antibody fragments (nanobodies) against the Switch-II pocket (S-IIP) of KRAS G12D using a Boltz-based pipeline, but instead report an audit of that pipeline, which is the substantive result of this work. A total of 30,000 candidates were generated against the KRAS G12D structure (PDB: 8F0M): 29,000 in a single job that specified no epitope residues, and 1000 in a pilot that specified the 13 S-IIP residues. Composite-score ranking by binding confidence, interface-predicted TM-score (ipTM), and predicted aligned error selected ten candidates, all from the epitope-free job. Structural audit of the predicted complexes shows that none of the ten contacts any S-IIP residue: all ten dock on the alpha4-alpha5 face, with their nearest atoms 19-22 A from Asp12 and at least 9.7 A from the nearest epitope atom. A symmetric control panel of 112 predictions establishes two further points. First, the candidates do not discriminate residue 12: they reach ipTM 0.91-0.95 on G12D, wild-type, G12V, and G12R KRAS alike, in either nucleotide state, and contact no epitope residue in any sample, so we withdraw the G12D-selectivity claim of the submitted version. Second, the scoring function is miscalibrated against the one interaction in the panel that is known to exist: the 12D5 monobody, whose S-IIP engagement is established crystallographically, scored ipTM 0.57-0.70, below every candidate that never approaches the pocket. Replicate 100 ns all-atom simulations show that the predicted alpha4-alpha5 interfaces persist in the force field, which speaks to the force field, not evidence that those interfaces exist. No molecule reported here has been expressed, folded, or subjected to any physical measurement; polyspecificity has not been assessed, and several values reported in the submitted version proved irreproducible and have been withdrawn. Three transferable lessons follow: binding confidence is site-agnostic unless the epitope is specified; a wild-type comparison is uninterpretable unless both arms run in the same mode and the predicted complexes occupy the mutated site; and equilibration must be verified against the predicted pose, with per-chain RMSD never offered as evidence of interface stability.",
+    "keywords": [
+      "Epitope verification",
+      "KRAS G12D",
+      "Scoring-function calibration",
+      "Switch II pocket",
+      "VHH antibody",
+      "de novo protein design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Viknesh, Kumar",
+        "Desai, Deepali",
+        "Alothaim, Abdulaziz S",
+        "Vijayakumar, Rajendran",
+        "Sharma, Sandeep",
+        "Muthumani, Lakshmi Narayanan",
+        "Chandrasekaran, Kirubhanand",
+        "Tharani, Munusamy",
+        "Singh, Sanjeev Kumar",
+        "Selvaraj, Chandrabose"
+      ],
+      "short_names": [
+        "Viknesh K",
+        "Desai D",
+        "Alothaim AS",
+        "Vijayakumar R",
+        "Sharma S",
+        "Muthumani LN",
+        "Chandrasekaran K",
+        "Tharani M",
+        "Singh SK",
+        "Selvaraj C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "CsrDD Lab, Bioinformatics Division, Department of Marine Biotechnology, AMET University (Deemed to Be University), East Coast Road, Kanathur, Chennai, Tamil Nadu, 603112, India.",
+        "Department of Microbiology, Dr. D. Y. Patil Medical College Hospital and Research Centre, Dr. D. Y. Patil Vidyapeeth (Deemed to be University), Pimpri, Pune, 411018, India.",
+        "Department of Medical Laboratory Sciences, College of Applied Medical Sciences, Majmaah University, Al Majmaah, 11952, Saudi Arabia.",
+        "Department of Biology, College of Science in Zulfi Majmaah University, Al Majmaah, 11952, Saudi Arabia.",
+        "Centre for Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India; Center for Innovation and Inclusive Research, Sharda University, Greater Noida, Uttar Pradesh, India.",
+        "Department of General Medicine, Government Medical College and Hospital, Ariyalur, Tamil Nadu, 621713, India.",
+        "Department of Anatomy, All India Institute of Medical Sciences (AIIMS), Nagpur, Maharashtra, India.",
+        "Department of Research, Meenakshi Academy of Higher Education and Research (MAHER), Chennai, Tamil Nadu, India.",
+        "Computer Aided Drug Design and Molecular Modeling Lab, Department of Bioinformatics, Alagappa University, Karaikudi, India.",
+        "CsrDD Lab, Bioinformatics Division, Department of Marine Biotechnology, AMET University (Deemed to Be University), East Coast Road, Kanathur, Chennai, Tamil Nadu, 603112, India. Electronic address: selva@csrdd.org."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Viknesh, Kumar",
+        "short_name": "Viknesh K",
+        "identifiers": [],
+        "affiliations": [
+          "CsrDD Lab, Bioinformatics Division, Department of Marine Biotechnology, AMET University (Deemed to Be University), East Coast Road, Kanathur, Chennai, Tamil Nadu, 603112, India."
+        ]
+      },
+      {
+        "full_name": "Desai, Deepali",
+        "short_name": "Desai D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Dr. D. Y. Patil Medical College Hospital and Research Centre, Dr. D. Y. Patil Vidyapeeth (Deemed to be University), Pimpri, Pune, 411018, India."
+        ]
+      },
+      {
+        "full_name": "Alothaim, Abdulaziz S",
+        "short_name": "Alothaim AS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Laboratory Sciences, College of Applied Medical Sciences, Majmaah University, Al Majmaah, 11952, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Vijayakumar, Rajendran",
+        "short_name": "Vijayakumar R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, College of Science in Zulfi Majmaah University, Al Majmaah, 11952, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Sharma, Sandeep",
+        "short_name": "Sharma S",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Research Impact and Outcome, Chitkara University, Rajpura, 140417, Punjab, India; Center for Innovation and Inclusive Research, Sharda University, Greater Noida, Uttar Pradesh, India."
+        ]
+      },
+      {
+        "full_name": "Muthumani, Lakshmi Narayanan",
+        "short_name": "Muthumani LN",
+        "identifiers": [],
+        "affiliations": [
+          "Department of General Medicine, Government Medical College and Hospital, Ariyalur, Tamil Nadu, 621713, India."
+        ]
+      },
+      {
+        "full_name": "Chandrasekaran, Kirubhanand",
+        "short_name": "Chandrasekaran K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anatomy, All India Institute of Medical Sciences (AIIMS), Nagpur, Maharashtra, India."
+        ]
+      },
+      {
+        "full_name": "Tharani, Munusamy",
+        "short_name": "Tharani M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Research, Meenakshi Academy of Higher Education and Research (MAHER), Chennai, Tamil Nadu, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Sanjeev Kumar",
+        "short_name": "Singh SK",
+        "identifiers": [],
+        "affiliations": [
+          "Computer Aided Drug Design and Molecular Modeling Lab, Department of Bioinformatics, Alagappa University, Karaikudi, India."
+        ]
+      },
+      {
+        "full_name": "Selvaraj, Chandrabose",
+        "short_name": "Selvaraj C",
+        "identifiers": [],
+        "affiliations": [
+          "CsrDD Lab, Bioinformatics Division, Department of Marine Biotechnology, AMET University (Deemed to Be University), East Coast Road, Kanathur, Chennai, Tamil Nadu, 603112, India. Electronic address: selva@csrdd.org."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochemical and biophysical research communications"
+    ],
+    "journal_abbrev": [
+      "Biochem Biophys Res Commun"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 23:31",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43112745",
+      "43056942",
+      "37399416",
+      "42693727",
+      "42925763",
+      "41610434",
+      "42465394",
+      "42986092",
+      "39710177",
+      "38051103",
+      "38772459",
+      "36321557",
+      "43068668",
+      "38794122",
+      "42054419",
+      "43060432",
+      "34901697",
+      "40268231",
+      "41636798",
+      "39318275",
+      "39417197",
+      "30042874",
+      "35075146",
+      "38037549",
+      "42222300",
+      "40430514",
+      "40985047",
+      "36273239",
+      "43041954",
+      "39035919",
+      "36975507",
+      "42157834",
+      "42126708",
+      "31649109",
+      "33949915",
+      "42226005",
+      "27010960",
+      "40905485",
+      "42696893",
+      "23437064",
+      "38309959",
+      "36414681",
+      "39501138",
+      "42565571",
+      "39830952",
+      "39216733",
+      "42198429",
+      "42615854",
+      "43070947",
+      "41395638",
+      "42365569",
+      "42943275",
+      "38124228",
+      "42785137",
+      "41701177",
+      "37938120",
+      "39821054",
+      "41892368",
+      "38617914",
+      "43008135",
+      "42478487",
+      "35163234",
+      "40948608",
+      "40314742",
+      "42294187",
+      "40161650",
+      "38542866",
+      "41645749",
+      "38153169",
+      "23912807",
+      "35586192",
+      "34703570",
+      "42035378",
+      "40959979",
+      "42653163",
+      "36849761",
+      "42943361",
+      "33060649",
+      "36531078",
+      "34904892",
+      "37780803",
+      "42398486",
+      "40837237",
+      "40689200",
+      "32461371",
+      "41604371",
+      "40320752",
+      "33620822",
+      "40849515",
+      "39990437",
+      "31352001",
+      "25683115",
+      "40666480",
+      "31739488",
+      "31920150",
+      "39698278",
+      "42475469",
+      "41969551",
+      "26370412",
+      "38452805"
+    ],
+    "review": [
+      "43112745",
+      "36321557",
+      "42226005",
+      "42615854",
+      "42943275",
+      "36531078"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006-291X(26)01693-1",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

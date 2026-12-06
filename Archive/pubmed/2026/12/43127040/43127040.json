@@ -1,0 +1,275 @@
+{
+  "identity": {
+    "pmid": "43127040",
+    "doi": "10.1038/s41586-026-11370-1",
+    "title": "A general framework for modelling realistic protein evolution in time."
+  },
+  "content": {
+    "abstract": "Models of protein evolution are foundational to biology, underpinning essential techniques such as phylogenetic tree inference(1-3), ancestral sequence reconstruction(4), multiple sequence alignment(5), variant effect prediction(6) and protein design(7). Historically, for computational tractability, these models have relied on the simplifying-but biologically unrealistic-assumption that sites in a given protein evolve independently of each other. A crucial test of any evolutionary model is its ability to simulate realistic evolutionary trajectories, but the independent-sites assumption leads to simulations that poorly reflect the complexity of natural protein evolution. Here we introduce PEINT (protein evolution in time)-a flexible and generalizable deep learning framework for modelling how the entire protein sequence evolves over time while incorporating complex interactions between sites. This framework enables learning realistic patterns of constrained evolutionary transitions directly from millions of protein sequences spanning diverse fold families. Furthermore, unlike classical models that require pre-aligned sequences, PEINT learns indel dynamics directly from raw, unaligned sequences, thereby eliminating potential biases from alignment errors that can lead to incorrect inference of evolutionary patterns. By capturing higher-order epistatic interactions and modelling insertion-deletion processes that classical models typically ignore, PEINT accurately reproduces key signatures of natural evolution, including conservation patterns and family-specific dynamics. When simulating evolution along phylogenetic trees, PEINT generates sequences that preserve protein function, which we validate through experimental characterization of simulated carbonic anhydrase variants that retain enzymatic activity. PEINT thus enables realistic simulation of protein evolution that explores new sequence space while respecting structural and functional constraints. This evolution-informed generative modelling framework offers a powerful new tool for advancing both phylogenetic inference and protein engineering.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Koehl, Antoine",
+        "Prillo, Sebastian",
+        "Cao, Yufan",
+        "Liu, Matthew",
+        "Xiong, Junhao",
+        "Weng, Lillian",
+        "Savage, David F",
+        "Song, Yun S"
+      ],
+      "short_names": [
+        "Koehl A",
+        "Prillo S",
+        "Cao Y",
+        "Liu M",
+        "Xiong J",
+        "Weng L",
+        "Savage DF",
+        "Song YS"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0042-2257",
+        "ORCID: 0000-0002-0734-9868"
+      ],
+      "affiliations": [
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+        "Howard Hughes Medical Institute, University of California, Berkeley, Berkeley, CA, USA.",
+        "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA.",
+        "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu.",
+        "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu.",
+        "Department of Statistics, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu.",
+        "Center for Computational Biology, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Koehl, Antoine",
+        "short_name": "Koehl A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Prillo, Sebastian",
+        "short_name": "Prillo S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Cao, Yufan",
+        "short_name": "Cao Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Liu, Matthew",
+        "short_name": "Liu M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Xiong, Junhao",
+        "short_name": "Xiong J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Weng, Lillian",
+        "short_name": "Weng L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Savage, David F",
+        "short_name": "Savage DF",
+        "identifiers": [
+          "0000-0003-0042-2257"
+        ],
+        "affiliations": [
+          "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, CA, USA.",
+          "Howard Hughes Medical Institute, University of California, Berkeley, Berkeley, CA, USA.",
+          "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Song, Yun S",
+        "short_name": "Song YS",
+        "identifiers": [
+          "0000-0002-0734-9868"
+        ],
+        "affiliations": [
+          "Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu.",
+          "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu.",
+          "Department of Statistics, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu.",
+          "Center for Computational Biology, University of California, Berkeley, Berkeley, CA, USA. yss@berkeley.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature"
+    ],
+    "journal_abbrev": [
+      "Nature"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/03 05:36",
+    "fetched_at": "2026-12-06 09:53:05"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43127040",
+      "41757065",
+      "42475469",
+      "17158778",
+      "43041169",
+      "23912807",
+      "40203289",
+      "38940131",
+      "27638547",
+      "38842253",
+      "39617897",
+      "43097140",
+      "15804354",
+      "40139916",
+      "41460170",
+      "15377393",
+      "37292895",
+      "16188037",
+      "22383532",
+      "28057858",
+      "38285950",
+      "15921531",
+      "40066802",
+      "38124381",
+      "34061027",
+      "32234211",
+      "32785673",
+      "38242694",
+      "42478686",
+      "32053390",
+      "36377483",
+      "41071657",
+      "38314876",
+      "32653921",
+      "24097306",
+      "40592352",
+      "38916476",
+      "34616884",
+      "41953710",
+      "21187896",
+      "43000243",
+      "36279274",
+      "40487750",
+      "39325427",
+      "41805726",
+      "34813061",
+      "42398071",
+      "30298399",
+      "37376527",
+      "32415977",
+      "37988083",
+      "24927722",
+      "24037213",
+      "41310253",
+      "16306390",
+      "17914226",
+      "33119236",
+      "29382650",
+      "40991332",
+      "41206398",
+      "25371435",
+      "41253151",
+      "21504561",
+      "25837579",
+      "20334658",
+      "41196872",
+      "19737395",
+      "41022166",
+      "40270191",
+      "20698960",
+      "40228576",
+      "42367967",
+      "42978309",
+      "16737532",
+      "19651852",
+      "35866991",
+      "23275296",
+      "22163331",
+      "36083454",
+      "18432549",
+      "36565302",
+      "37480001",
+      "39763774",
+      "28204784",
+      "12885968",
+      "41714330",
+      "41446059",
+      "42762397",
+      "34043795",
+      "29297337",
+      "31970502",
+      "35758772",
+      "31679171",
+      "42989395",
+      "36734516",
+      "19293946",
+      "30808804",
+      "42717086",
+      "41172604",
+      "11454778"
+    ],
+    "review": [
+      "43127040",
+      "43097140",
+      "33119236",
+      "41022166",
+      "36083454"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41586-026-11370-1",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

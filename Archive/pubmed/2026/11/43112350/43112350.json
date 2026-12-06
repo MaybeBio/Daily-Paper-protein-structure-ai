@@ -1,0 +1,208 @@
+{
+  "identity": {
+    "pmid": "43112350",
+    "doi": "10.1371/journal.pcbi.1014876",
+    "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins."
+  },
+  "content": {
+    "abstract": "Proteins are macromolecules that can serve as communication channels: sensing angstrom-scale signals and communicating them to distant functional sites, thereby tuning their activities in response to external cues. This process, called allostery, forms the molecular foundation for computing in living systems. We lack testable thermodynamic models of how intramolecular interactions encode communication networks, although much of the information is thought to be contained in protein fluctuations about the mean structure. Atomistic simulations theoretically capture these fluctuations, offering a pathway to predict communication networks from first principles. However, the high-dimensional atomic fluctuations must be represented by collective variables and couplings that are coarse-grained to align with experimental observations, while ensuring thermodynamic consistency and adherence to the physical properties of folded proteins. To this end, we developed a framework which infers discrete whole-residue conformations from atomistic molecular simulation data and models their joint probability distribution using a maximum-likelihood tree-structured network. The tree structure allows self-consistent calculation of entropy contributions of arbitrary amino acid subsets, enabling direct prediction of diverse experimental measurements. We experimentally validate our approach against sequence and ligand-dependent functional data on PDZ and estrogen receptor ligand-binding domains, identifying allosteric hotspots in saturation mutagenesis with residue-scale resolution, local entropies correlated with NMR and HDX, and global entropies in agreement with calorimetry without fitting. Whereas thermal fluctuations are typically considered noise in communication systems, we show that residue-level fluctuations encode \"geometric bits\" that communicate long-range protein signals within sparse 3D networks of shared entropy. Comparing networks of different human steroid receptors recovers phylogeny, indicating that the functional diversity of these proteins has evolved through the reconfiguration of residue entropy networks within conserved protein structures. We propose that residue entropy networks are thermodynamic codes by which sequence programs molecular signaling.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Trenfield, Kaitlin",
+        "Lin, Milo M"
+      ],
+      "short_names": [
+        "Trenfield K",
+        "Lin MM"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8680-2685"
+      ],
+      "affiliations": [
+        "Green Center for Systems Biology, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+        "Lyda Hill Department of Bioinformatics, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+        "Molecular Biophysics Graduate Program, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+        "Green Center for Systems Biology, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+        "Lyda Hill Department of Bioinformatics, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+        "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+        "Center for Alzheimer's and Neurodegenerative Diseases, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Trenfield, Kaitlin",
+        "short_name": "Trenfield K",
+        "identifiers": [],
+        "affiliations": [
+          "Green Center for Systems Biology, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+          "Lyda Hill Department of Bioinformatics, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+          "Molecular Biophysics Graduate Program, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America."
+        ]
+      },
+      {
+        "full_name": "Lin, Milo M",
+        "short_name": "Lin MM",
+        "identifiers": [
+          "0000-0001-8680-2685"
+        ],
+        "affiliations": [
+          "Green Center for Systems Biology, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+          "Lyda Hill Department of Bioinformatics, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+          "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America.",
+          "Center for Alzheimer's and Neurodegenerative Diseases, University of Texas Southwestern Medical Center, Dallas, Texas, United States of America."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS computational biology"
+    ],
+    "journal_abbrev": [
+      "PLoS Comput Biol"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 18:34",
+    "fetched_at": "2026-12-06 09:53:41"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43112350",
+      "40501711",
+      "42475469",
+      "23912807",
+      "28095400",
+      "31330173",
+      "41689234",
+      "31793290",
+      "43010092",
+      "40552661",
+      "40384021",
+      "40842437",
+      "26619280",
+      "35202628",
+      "27115535",
+      "15326600",
+      "42494024",
+      "25688669",
+      "27861609",
+      "30339916",
+      "37047615",
+      "40161650",
+      "17458509",
+      "30298393",
+      "26042329",
+      "25545075",
+      "29684503",
+      "42748146",
+      "25171396",
+      "42766632",
+      "33448856",
+      "30395601",
+      "12437372",
+      "34060425",
+      "14698303",
+      "37272574",
+      "32530095",
+      "18083189",
+      "21166382",
+      "22253588",
+      "41592443",
+      "21674234",
+      "40876487",
+      "31855381",
+      "18700034",
+      "42742803",
+      "25427151",
+      "28095404",
+      "20969427",
+      "17286863",
+      "6544679",
+      "36594606",
+      "31831214",
+      "23139645",
+      "39684679",
+      "22497310",
+      "40898595",
+      "25340971",
+      "12483203",
+      "18052198",
+      "42896587",
+      "24922508",
+      "39095933",
+      "40631092",
+      "42508035",
+      "24058293",
+      "19229311",
+      "23698778",
+      "27003106",
+      "19121324",
+      "30679272",
+      "23705773",
+      "41648368",
+      "11838236",
+      "40671606",
+      "34540902",
+      "31389436",
+      "32914959",
+      "30019778",
+      "26939022",
+      "36535575",
+      "35675441",
+      "37598291",
+      "42670842",
+      "21653701",
+      "29205504",
+      "29095844",
+      "41213266",
+      "27111521",
+      "41536063",
+      "29351669",
+      "15842167",
+      "23300424",
+      "31589429",
+      "18433769",
+      "33172212",
+      "35048691",
+      "11106171",
+      "42966145",
+      "28793211"
+    ],
+    "review": [
+      "43112350",
+      "31793290",
+      "25688669",
+      "26042329",
+      "25171396"
+    ],
+    "pmc": [
+      "13838225"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pcbi.1014876",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
