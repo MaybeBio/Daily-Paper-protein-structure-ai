@@ -1,0 +1,606 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.06.769917",
+  "title": "Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins",
+  "doi": "10.64898/2026.12.06.769917",
+  "abstract": "Small proteins encoded by bacteria and phages remain largely unexplored because their short, divergent sequences evade conventional annotation, and existing classifiers require flanking nucleotide context. We developed the MiniProt Suite, protein-embedding classifiers using amino acid sequence alone, comprising MetaMiniProt and PhageMiniProt, the first small-protein classifier trained specifically on phage sequences. MetaMiniProt classifies 17.4 million Global Microbial SmORF Catalog clusters, while PhageMiniProt uncovers 2.62 million viral candidates in IMG/VR 4.0, with 28.5% predicted secreted or membrane-associated. PhageMiniProt reveals 34,811 candidate antimicrobial peptides, including 10,858 lacking identical matches in published AMP catalogs, and 818 entericidin-family proteins, the first entericidins reported in any virus; expression in Escherichia coli confirms strong toxicity for a novel antimicrobial and three of four entericidins. In the early-life gut virome, it maps 21,325 clusters with age-associated richness and phage antimicrobial matches across 1,013 infant samples. Our open models, catalogs, and web interface accelerate bioactive small-protein discovery.",
+  "authors": [
+    "Brayon J. Fremin",
+    "Ryan S. Wu",
+    "Natalee I. Guerra",
+    "Carlotta Ronda"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "2026-12-09T12:40:12Z",
+  "journal": "bioRxiv",
+  "category": "Microbiology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.769917",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.769917.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Microbiology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Microbiology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T14:03:13Z",
+        "timestamp": 1797084193311,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "group-title": "Microbiology",
+      "reference-count": 69,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                9
+              ]
+            ],
+            "date-time": "2026-12-09T00:00:00Z",
+            "timestamp": 1796774400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  Small proteins encoded by bacteria and phages remain largely unexplored because their short, divergent sequences evade conventional annotation, and existing classifiers require flanking nucleotide context. We developed the MiniProt Suite, protein-embedding classifiers using amino acid sequence alone, comprising MetaMiniProt and PhageMiniProt, the first small-protein classifier trained specifically on phage sequences. MetaMiniProt classifies 17.4 million Global Microbial SmORF Catalog clusters, while PhageMiniProt uncovers 2.62 million viral candidates in IMG/VR 4.0, with 28.5% predicted secreted or membrane-associated. PhageMiniProt reveals 34,811 candidate antimicrobial peptides, including 10,858 lacking identical matches in published AMP catalogs, and 818 entericidin-family proteins, the first entericidins reported in any virus; expression in\n                  <jats:italic>Escherichia coli</jats:italic>\n                  confirms strong toxicity for a novel antimicrobial and three of four entericidins. In the early-life gut virome, it maps 21,325 clusters with age-associated richness and phage antimicrobial matches across 1,013 infant samples. Our open models, catalogs, and web interface accelerate bioactive small-protein discovery.\n                </jats:p>",
+      "DOI": "10.64898/2026.12.06.769917",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ],
+        "date-time": "2026-12-09T12:40:12Z",
+        "timestamp": 1796820012000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Brayon J.",
+          "family": "Fremin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ryan S.",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Natalee I.",
+          "family": "Guerra",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7501-914X",
+          "authenticated-orcid": false,
+          "given": "Carlotta",
+          "family": "Ronda",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Innovative Genomics Institute, University of California, Berkeley, Berkeley, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4161/bact.1.1.14942"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.2",
+          "doi-asserted-by": "crossref",
+          "first-page": "643214",
+          "DOI": "10.3389/fcimb.2021.643214",
+          "article-title": "The Human Gut Phageome: Origins and Roles in the Human Gut Microbiome",
+          "volume": "11",
+          "year": "2021",
+          "journal-title": "Front. Cell. Infect. Microbiol"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tibtech.2006.03.003"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2019.07.016"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.5",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Fremin, B.J. , Bhatt, A.S. , Kyrpides, N.C. , and Global Phage Small Open Reading Frame (GP-SmORF) Consortium (2022). Thousands of small, novel genes predicted in global phage genomes. Cell Rep 39, 110984.",
+          "DOI": "10.1016/j.celrep.2022.110984"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev-biochem-070611-102400"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.mib.2011.01.007"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.52843/cassyni.55s9tn"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.chom.2020.11.002"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.coviro.2011.06.009"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2025.01.025"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/jvi.00694-10"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/gastro/goac012"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.14",
+          "first-page": "119",
+          "article-title": "Evolution of microbes and viruses: a paradigm shift in evolutionary biology?",
+          "volume": "2",
+          "year": "2012",
+          "journal-title": "Front Cell Infect Microbiol"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature04160"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/J.MIB.2023.102384"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/mSphere.00855-20"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/jvi.01340-15"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/1471-2105-11-119"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2024.03.08.584059"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.chom.2019.08.019"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.molcel.2025.04.010"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/jb.00428-24"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ade2574"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/2939672.2939785"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/bts429"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.27",
+          "doi-asserted-by": "crossref",
+          "first-page": "vbab043",
+          "DOI": "10.1093/bioadv/vbab043",
+          "article-title": "Folding the unfoldable: using AlphaFold to explore spurious proteins",
+          "volume": "2",
+          "year": "2022",
+          "journal-title": "Bioinform Adv"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-026-72762-5"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkac1037"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gky995"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1319284111"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.32",
+          "doi-asserted-by": "crossref",
+          "first-page": "4676",
+          "DOI": "10.1038/s41596-021-00592-4",
+          "article-title": "Simultaneous ribosome profiling of hundreds of microbes from the human microbiome",
+          "volume": "16",
+          "year": "2021",
+          "journal-title": "Nat Protoc"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.2000.4315"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4161/viru.24498"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7717/peerj.10555"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/J.CELL.2024.05.013"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2024.07.027"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1998.1894"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/AEM.02965-14"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3389/fmicb.2020.01228"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01953-y"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-020-00774-7PMID-33349699"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.44",
+          "first-page": "111",
+          "article-title": "Genome-wide interaction screen for Mycobacterium tuberculosis ClpCP protease reveals toxin-antitoxin systems as a major substrate class",
+          "volume": "288",
+          "year": "2021",
+          "journal-title": "FEBS J"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-45793-z"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/database/baae022"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1128/JB.00214-21"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-17081-z"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btl158"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaa946"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1261/rna.2536111"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.52",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nmeth.3176"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.53",
+          "first-page": "205",
+          "article-title": "A new generation of homology search tools based on probabilistic inference",
+          "volume": "23",
+          "year": "2009",
+          "journal-title": "Genome Inform"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.54",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/S41586-021-03819-2"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1990.9999"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.56",
+          "doi-asserted-by": "crossref",
+          "first-page": "10",
+          "DOI": "10.14806/ej.17.1.200",
+          "article-title": "Cutadapt removes adapter sequences from high-throughput sequencing reads",
+          "volume": "17",
+          "year": "2011",
+          "journal-title": "EMBnet.journal"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.57",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/gb-2009-10-3-r25"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btq033"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.59",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/2808719.2811568"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.60",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btv033"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.61",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nmeth.1923"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bib/bbac487"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41598-018-19752-w"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkf436"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0009490"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.66",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7717/peerj.8584"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.67",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01773-0"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.68",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt.3988"
+        },
+        {
+          "key": "2026121205500537000_2026.12.06.769917v1.69",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pbio.3002083"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.06.769917",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T13:50:18Z",
+        "timestamp": 1797083418000
+      },
+      "score": 43.42908,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.06.769917"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "references-count": 69,
+      "URL": "https://doi.org/10.64898/2026.12.06.769917",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "pmid": "43168461",
+    "doi": "10.1093/bioinformatics/btag935",
+    "title": "RPcontact: improving RNA-protein contact prediction using language models."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Experimentally resolved RNA-protein complex structures remain scarce, limiting contact-level interpretation of RNA-protein recognition. Existing biomolecular language models have been incorporated into RNA-protein contact and complex modeling. These models often rely on predicted monomer structures or other structural inputs. Given uncertain accuracy associated with RNA structure and complex-structure prediction, it is highly desirable to improve the accuracy of nucleotide-amino acid contact prediction based on sequence only. RESULTS: We present RPcontact, a language-model-based sequence framework for predicting nucleotide-amino acid contacts between RNA and protein molecules. RPcontact combines ERNIE-RNA and ESM-2 representations with attention-based contact inference, without using multiple sequence alignments (MSA), structural templates, or predicted monomer/complex structures. Trained on ribosome-associated complexes, RPcontact generalizes to non-ribosomal dimeric complexes and multimeric RNA-protein interfaces. On TS_hard, a primary benchmark filtered by sequence similarity and complex-level structural redundancy (USalign TM-score < 0.45), RPcontact achieved a Global auROC of 0.78 and a Global auPR of 0.0098, outperforming MSA- and template-assisted AlphaFold 3 and RoseTTAFoldNA for global contact ranking. Other RNA and protein language models were also examined for replacement of ERNIE-RNA or ESM-2. Combining the best replacements (RESM-650M and ESMC-6B, respectively) showed a slight further improvement over the ERNIE-RNA and ESM-2 combination. However, overall precision remained low across all methods, highlighting the challenge of the protein-RNA contact prediction. AVAILABILITY AND IMPLEMENTATION: Code (v1.1) is available at https://github.com/JulseJiang/RPcontact and archived with test data at https://doi.org/10.5281/zenodo.24282893. SUPPLEMENTARY INFORMATION: Supplementary data are available online.",
+    "keywords": [
+      "RNA-protein complexes",
+      "RNA-protein interactions",
+      "contact prediction",
+      "language models",
+      "structural bioinformatics"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jiang, Jiuhong",
+        "Zhang, Xing",
+        "Zhan, Jian",
+        "Miao, Zhichao",
+        "Zhou, Yaoqi"
+      ],
+      "short_names": [
+        "Jiang J",
+        "Zhang X",
+        "Zhan J",
+        "Miao Z",
+        "Zhou Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Guangzhou National Laboratory, No. 9 XingDaoHuanBei Road, Guangzhou International Bio Island, Guangzhou 510005, Guangdong Province, China.",
+        "School of Life Science and Technology, ShanghaiTech University, Shanghai 201210, China.",
+        "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China.",
+        "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China.",
+        "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China.",
+        "Translational Research Institute of Brain and Brain-Like Intelligence and Department of Anesthesiology, Shanghai Fourth People's Hospital Affiliated to Tongji University School of Medicine, Shanghai, China.",
+        "Guangzhou National Laboratory, No. 9 XingDaoHuanBei Road, Guangzhou International Bio Island, Guangzhou 510005, Guangdong Province, China.",
+        "Translational Research Institute of Brain and Brain-Like Intelligence and Department of Anesthesiology, Shanghai Fourth People's Hospital Affiliated to Tongji University School of Medicine, Shanghai, China.",
+        "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jiang, Jiuhong",
+        "short_name": "Jiang J",
+        "identifiers": [],
+        "affiliations": [
+          "Guangzhou National Laboratory, No. 9 XingDaoHuanBei Road, Guangzhou International Bio Island, Guangzhou 510005, Guangdong Province, China.",
+          "School of Life Science and Technology, ShanghaiTech University, Shanghai 201210, China.",
+          "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xing",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China."
+        ]
+      },
+      {
+        "full_name": "Zhan, Jian",
+        "short_name": "Zhan J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China.",
+          "Translational Research Institute of Brain and Brain-Like Intelligence and Department of Anesthesiology, Shanghai Fourth People's Hospital Affiliated to Tongji University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Miao, Zhichao",
+        "short_name": "Miao Z",
+        "identifiers": [],
+        "affiliations": [
+          "Guangzhou National Laboratory, No. 9 XingDaoHuanBei Road, Guangzhou International Bio Island, Guangzhou 510005, Guangdong Province, China.",
+          "Translational Research Institute of Brain and Brain-Like Intelligence and Department of Anesthesiology, Shanghai Fourth People's Hospital Affiliated to Tongji University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Yaoqi",
+        "short_name": "Zhou Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory, Shenzhen 518107, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Dec 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/11 05:38",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43168461"
+    ],
+    "review": [
+      "43168461"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

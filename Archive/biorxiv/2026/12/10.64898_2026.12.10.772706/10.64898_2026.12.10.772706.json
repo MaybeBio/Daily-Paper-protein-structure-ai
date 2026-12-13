@@ -1,0 +1,203 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.10.772706",
+  "title": "Structure-based prediction of kinase signalling across evolution",
+  "doi": "10.64898/2026.12.10.772706",
+  "abstract": "Cellular signalling networks enable eukaryotic cells to process information and coordinate decisions. Central to these networks are protein kinases, enzymes that phosphorylate specific substrates to modulate their activity, localisation and interactions in response to stimuli. Mapping kinase-substrate interactions (KSIs) remains challenging because experimental characterisation is laborious. This has left most phosphosites without a known kinase. Existing predictors rely largely on experimentally derived position-specific scoring matrices, which assume positional independence within short motifs, cannot score kinases without experimental profiling and lack reliability scores. Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture that predicts KSIs from 3D structural representations. By capturing active-site complementarity and distal selectivity determinants, AFK outperforms peptide-specificity screens and sequence-based deep-learning models in recovering serine/threonine KSIs. Alongside calibrated interaction probabilities, AFK provides site-level trust scores separating high-confidence from uncertain phosphosites. Integrating AFK predictions into agentic analyses can help interpret signalling associations in vivo. Cross-species predictions transfer zero-shot across divergent eukaryotes, recovering canonical pathways in fission yeast and identifying unannotated mitotic substrates validated in vivo. We release kinome-wide predictions across human and five model organisms in the AlphaFold Protein Structure Database for systematic interrogation of eukaryotic signalling.",
+  "authors": [
+    "Basu S",
+    "Zielinski M",
+    "Assael Y",
+    "Curran J",
+    "Mottram A",
+    "Latysheva N",
+    "Abramson J",
+    "Taylor C",
+    "Cowie A",
+    "Zemgulyte A",
+    "Willmore L",
+    "Leung N",
+    "Tsangalidou Z",
+    "Nowozin S",
+    "Jumper J",
+    "Hassabis D",
+    "Nurse P",
+    "Kohli P"
+  ],
+  "published_date": "2026-12-11",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772706.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1390938",
+    "raw_record": {
+      "id": "PPR1390938",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.10.772706",
+      "title": "Structure-based prediction of kinase signalling across evolution",
+      "authorString": "Basu S, Zielinski M, Assael Y, Curran J, Mottram A, Latysheva N, Abramson J, Taylor C, Cowie A, Zemgulyte A, Willmore L, Leung N, Tsangalidou Z, Nowozin S, Jumper J, Hassabis D, Nurse P, Kohli P.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Basu S",
+            "lastName": "Basu",
+            "firstName": "Souradeep",
+            "initials": "S"
+          },
+          {
+            "fullName": "Zielinski M",
+            "lastName": "Zielinski",
+            "firstName": "Michal",
+            "initials": "M"
+          },
+          {
+            "fullName": "Assael Y",
+            "lastName": "Assael",
+            "firstName": "Yannis",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Curran J",
+            "lastName": "Curran",
+            "firstName": "Joseph",
+            "initials": "J"
+          },
+          {
+            "fullName": "Mottram A",
+            "lastName": "Mottram",
+            "firstName": "Anne",
+            "initials": "A"
+          },
+          {
+            "fullName": "Latysheva N",
+            "lastName": "Latysheva",
+            "firstName": "Natasha",
+            "initials": "N"
+          },
+          {
+            "fullName": "Abramson J",
+            "lastName": "Abramson",
+            "firstName": "Josh",
+            "initials": "J"
+          },
+          {
+            "fullName": "Taylor C",
+            "lastName": "Taylor",
+            "firstName": "Charlie",
+            "initials": "C"
+          },
+          {
+            "fullName": "Cowie A",
+            "lastName": "Cowie",
+            "firstName": "Andrew",
+            "initials": "A"
+          },
+          {
+            "fullName": "Zemgulyte A",
+            "lastName": "Zemgulyte",
+            "firstName": "Akvile",
+            "initials": "A"
+          },
+          {
+            "fullName": "Willmore L",
+            "lastName": "Willmore",
+            "firstName": "Lindsay",
+            "initials": "L"
+          },
+          {
+            "fullName": "Leung N",
+            "lastName": "Leung",
+            "firstName": "Nigel",
+            "initials": "N"
+          },
+          {
+            "fullName": "Tsangalidou Z",
+            "lastName": "Tsangalidou",
+            "firstName": "Zoi",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Nowozin S",
+            "lastName": "Nowozin",
+            "firstName": "Sebastian",
+            "initials": "S"
+          },
+          {
+            "fullName": "Jumper J",
+            "lastName": "Jumper",
+            "firstName": "John",
+            "initials": "J"
+          },
+          {
+            "fullName": "Hassabis D",
+            "lastName": "Hassabis",
+            "firstName": "Demis",
+            "initials": "D"
+          },
+          {
+            "fullName": "Nurse P",
+            "lastName": "Nurse",
+            "firstName": "Paul",
+            "initials": "P"
+          },
+          {
+            "fullName": "Kohli P",
+            "lastName": "Kohli",
+            "firstName": "Pushmeet",
+            "initials": "P"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Cellular signalling networks enable eukaryotic cells to process information and coordinate decisions. Central to these networks are protein kinases, enzymes that phosphorylate specific substrates to modulate their activity, localisation and interactions in response to stimuli. Mapping kinase-substrate interactions (KSIs) remains challenging because experimental characterisation is laborious. This has left most phosphosites without a known kinase. Existing predictors rely largely on experimentally derived position-specific scoring matrices, which assume positional independence within short motifs, cannot score kinases without experimental profiling and lack reliability scores. Here we present AlphaFold Kinome (AFK), an AlphaFold 3-derived architecture that predicts KSIs from 3D structural representations. By capturing active-site complementarity and distal selectivity determinants, AFK outperforms peptide-specificity screens and sequence-based deep-learning models in recovering serine/threonine KSIs. Alongside calibrated interaction probabilities, AFK provides site-level trust scores separating high-confidence from uncertain phosphosites. Integrating AFK predictions into agentic analyses can help interpret signalling associations in vivo. Cross-species predictions transfer zero-shot across divergent eukaryotes, recovering canonical pathways in fission yeast and identifying unannotated mitotic substrates validated in vivo. We release kinome-wide predictions across human and five model organisms in the AlphaFold Protein Structure Database for systematic interrogation of eukaryotic signalling.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.10.772706"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-12",
+      "firstPublicationDate": "2026-12-11",
+      "firstIndexDate": "2026-12-12",
+      "hasEvaluations": "N"
+    }
+  }
+}

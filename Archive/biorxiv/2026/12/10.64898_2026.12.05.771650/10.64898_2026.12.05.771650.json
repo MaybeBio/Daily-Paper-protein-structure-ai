@@ -1,0 +1,505 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.05.771650",
+  "title": "Designed Binders for Therapeutic Modulation of Tau",
+  "doi": "10.64898/2026.12.05.771650",
+  "abstract": "Tau aggregation, a hallmark of Alzheimer’s disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils in vitro . In cell models, the designs block fibril formation, and when engineered into bioPROTACs, lead to substantial tau clearance. Lipid nanoparticle delivery of binder-encoding mRNA showed reduction of phosphorylated tau in solution. These results establish de novo design as a programmable strategy for targeting the tau aggregation core and provide a foundation for developing next-generation therapeutics across the spectrum of tauopathies.",
+  "authors": [
+    "Liu C",
+    "Han HL",
+    "Axell E",
+    "Adaniya SM",
+    "Berkowicz LE",
+    "Zhang Y",
+    "Nguyen VL",
+    "Sansaria S",
+    "Jensen J",
+    "Van Alstyne M",
+    "Baum M",
+    "Wei J",
+    "Bang J",
+    "Bera AK",
+    "Kang A",
+    "Simma MK",
+    "Michaelis AC",
+    "Grauvogel L",
+    "Andrzejewska EA",
+    "Agarwal T",
+    "Gonzalez Diaz A",
+    "Ortigosa-Pascual L",
+    "Meisl G",
+    "Haefner ES",
+    "Kenny S",
+    "McNamara-Bordewick N",
+    "Li X",
+    "Yuan R",
+    "Ahmed MO",
+    "Mendoza J",
+    "Nguyen H",
+    "Roullier N",
+    "Ruth GS",
+    "Moller C",
+    "Lamb M",
+    "Gerben S",
+    "Murray A",
+    "Heine P",
+    "Ahn G",
+    "Vendruscolo M",
+    "Cong Q",
+    "Mann M",
+    "Lee D",
+    "Parker R",
+    "Sahtoe D",
+    "McShan AC",
+    "Halfmann R",
+    "Linse S",
+    "Lee GR",
+    "Kraemer B",
+    "Knowles T",
+    "Baker D"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771650",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771650.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388970",
+    "raw_record": {
+      "id": "PPR1388970",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.05.771650",
+      "title": "Designed Binders for Therapeutic Modulation of Tau",
+      "authorString": "Liu C, Han HL, Axell E, Adaniya SM, Berkowicz LE, Zhang Y, Nguyen VL, Sansaria S, Jensen J, Van Alstyne M, Baum M, Wei J, Bang J, Bera AK, Kang A, Simma MK, Michaelis AC, Grauvogel L, Andrzejewska EA, Agarwal T, Gonzalez Diaz A, Ortigosa-Pascual L, Meisl G, Haefner ES, Kenny S, McNamara-Bordewick N, Li X, Yuan R, Ahmed MO, Mendoza J, Nguyen H, Roullier N, Ruth GS, Moller C, Lamb M, Gerben S, Murray A, Heine P, Ahn G, Vendruscolo M, Cong Q, Mann M, Lee D, Parker R, Sahtoe D, McShan AC, Halfmann R, Linse S, Lee GR, Kraemer B, Knowles T, Baker D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Liu C",
+            "lastName": "Liu",
+            "firstName": "Caixuan",
+            "initials": "C"
+          },
+          {
+            "fullName": "Han HL",
+            "lastName": "Han",
+            "firstName": "Hannah",
+            "initials": "HL"
+          },
+          {
+            "fullName": "Axell E",
+            "lastName": "Axell",
+            "firstName": "Emil",
+            "initials": "E"
+          },
+          {
+            "fullName": "Adaniya SM",
+            "lastName": "Adaniya",
+            "firstName": "Stephanie",
+            "initials": "SM"
+          },
+          {
+            "fullName": "Berkowicz LE",
+            "lastName": "Berkowicz",
+            "firstName": "Lexie",
+            "initials": "LE"
+          },
+          {
+            "fullName": "Zhang Y",
+            "lastName": "Zhang",
+            "firstName": "Yunxuan",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Nguyen VL",
+            "lastName": "Nguyen",
+            "firstName": "Vanessa",
+            "initials": "VL"
+          },
+          {
+            "fullName": "Sansaria S",
+            "lastName": "Sansaria",
+            "firstName": "Shrutika",
+            "initials": "S"
+          },
+          {
+            "fullName": "Jensen J",
+            "lastName": "Jensen",
+            "firstName": "Jacob",
+            "initials": "J"
+          },
+          {
+            "fullName": "Van Alstyne M",
+            "lastName": "Van Alstyne",
+            "firstName": "Meaghan",
+            "initials": "M"
+          },
+          {
+            "fullName": "Baum M",
+            "lastName": "Baum",
+            "firstName": "Misa",
+            "initials": "M"
+          },
+          {
+            "fullName": "Wei J",
+            "lastName": "Wei",
+            "firstName": "Jiapeng",
+            "initials": "J"
+          },
+          {
+            "fullName": "Bang J",
+            "lastName": "Bang",
+            "firstName": "Junho",
+            "initials": "J"
+          },
+          {
+            "fullName": "Bera AK",
+            "lastName": "Bera",
+            "firstName": "Asim",
+            "initials": "AK"
+          },
+          {
+            "fullName": "Kang A",
+            "lastName": "Kang",
+            "firstName": "Alex",
+            "initials": "A"
+          },
+          {
+            "fullName": "Simma MK",
+            "lastName": "Simma",
+            "firstName": "Miriam",
+            "initials": "MK"
+          },
+          {
+            "fullName": "Michaelis AC",
+            "lastName": "Michaelis",
+            "firstName": "André",
+            "initials": "AC"
+          },
+          {
+            "fullName": "Grauvogel L",
+            "lastName": "Grauvogel",
+            "firstName": "Louisa",
+            "initials": "L"
+          },
+          {
+            "fullName": "Andrzejewska EA",
+            "lastName": "Andrzejewska",
+            "firstName": "Ewa",
+            "initials": "EA"
+          },
+          {
+            "fullName": "Agarwal T",
+            "lastName": "Agarwal",
+            "firstName": "Tanushree",
+            "initials": "T"
+          },
+          {
+            "fullName": "Gonzalez Diaz A",
+            "lastName": "Gonzalez Diaz",
+            "firstName": "Alicia",
+            "initials": "A"
+          },
+          {
+            "fullName": "Ortigosa-Pascual L",
+            "lastName": "Ortigosa-Pascual",
+            "firstName": "Lei",
+            "initials": "L"
+          },
+          {
+            "fullName": "Meisl G",
+            "lastName": "Meisl",
+            "firstName": "Georg",
+            "initials": "G"
+          },
+          {
+            "fullName": "Haefner ES",
+            "lastName": "Haefner",
+            "firstName": "Ella",
+            "initials": "ES"
+          },
+          {
+            "fullName": "Kenny S",
+            "lastName": "Kenny",
+            "firstName": "Sebastian",
+            "initials": "S"
+          },
+          {
+            "fullName": "McNamara-Bordewick N",
+            "lastName": "McNamara-Bordewick",
+            "firstName": "Nora",
+            "initials": "N"
+          },
+          {
+            "fullName": "Li X",
+            "lastName": "Li",
+            "firstName": "Xinting",
+            "initials": "X"
+          },
+          {
+            "fullName": "Yuan R",
+            "lastName": "Yuan",
+            "firstName": "Rongqing",
+            "initials": "R"
+          },
+          {
+            "fullName": "Ahmed MO",
+            "lastName": "Ahmed",
+            "firstName": "Mohammed",
+            "initials": "MO"
+          },
+          {
+            "fullName": "Mendoza J",
+            "lastName": "Mendoza",
+            "firstName": "Johnny",
+            "initials": "J"
+          },
+          {
+            "fullName": "Nguyen H",
+            "lastName": "Nguyen",
+            "firstName": "Hannah",
+            "initials": "H"
+          },
+          {
+            "fullName": "Roullier N",
+            "lastName": "Roullier",
+            "firstName": "Nicole",
+            "initials": "N"
+          },
+          {
+            "fullName": "Ruth GS",
+            "lastName": "Ruth",
+            "firstName": "Garrett Samuel",
+            "initials": "GS"
+          },
+          {
+            "fullName": "Moller C",
+            "lastName": "Moller",
+            "firstName": "Carolina",
+            "initials": "C"
+          },
+          {
+            "fullName": "Lamb M",
+            "lastName": "Lamb",
+            "firstName": "Mila",
+            "initials": "M"
+          },
+          {
+            "fullName": "Gerben S",
+            "lastName": "Gerben",
+            "firstName": "Stacey",
+            "initials": "S"
+          },
+          {
+            "fullName": "Murray A",
+            "lastName": "Murray",
+            "firstName": "Analisa",
+            "initials": "A"
+          },
+          {
+            "fullName": "Heine P",
+            "lastName": "Heine",
+            "firstName": "Piper",
+            "initials": "P"
+          },
+          {
+            "fullName": "Ahn G",
+            "lastName": "Ahn",
+            "firstName": "Green",
+            "initials": "G"
+          },
+          {
+            "fullName": "Vendruscolo M",
+            "lastName": "Vendruscolo",
+            "firstName": "Michele",
+            "initials": "M"
+          },
+          {
+            "fullName": "Cong Q",
+            "lastName": "Cong",
+            "firstName": "Qian",
+            "initials": "Q"
+          },
+          {
+            "fullName": "Mann M",
+            "lastName": "Mann",
+            "firstName": "Matthias",
+            "initials": "M"
+          },
+          {
+            "fullName": "Lee D",
+            "lastName": "Lee",
+            "firstName": "Dongtak",
+            "initials": "D"
+          },
+          {
+            "fullName": "Parker R",
+            "lastName": "Parker",
+            "firstName": "Roy",
+            "initials": "R"
+          },
+          {
+            "fullName": "Sahtoe D",
+            "lastName": "Sahtoe",
+            "firstName": "Danny",
+            "initials": "D"
+          },
+          {
+            "fullName": "McShan AC",
+            "lastName": "McShan",
+            "firstName": "Andrew",
+            "initials": "AC"
+          },
+          {
+            "fullName": "Halfmann R",
+            "lastName": "Halfmann",
+            "firstName": "Randal",
+            "initials": "R"
+          },
+          {
+            "fullName": "Linse S",
+            "lastName": "Linse",
+            "firstName": "Sara",
+            "initials": "S"
+          },
+          {
+            "fullName": "Lee GR",
+            "lastName": "Lee",
+            "firstName": "Gyu Rie",
+            "initials": "GR"
+          },
+          {
+            "fullName": "Kraemer B",
+            "lastName": "Kraemer",
+            "firstName": "Brian",
+            "initials": "B"
+          },
+          {
+            "fullName": "Knowles T",
+            "lastName": "Knowles",
+            "firstName": "Tuomas",
+            "initials": "T"
+          },
+          {
+            "fullName": "Baker D",
+            "lastName": "Baker",
+            "firstName": "David",
+            "initials": "D"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Tau aggregation, a hallmark of Alzheimer’s disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils  in vitro . In cell models, the designs block fibril formation, and when engineered into bioPROTACs, lead to substantial tau clearance. Lipid nanoparticle delivery of binder-encoding mRNA showed reduction of phosphorylated tau in solution. These results establish  de novo design as a programmable strategy for targeting the tau aggregation core and provide a foundation for developing next-generation therapeutics across the spectrum of tauopathies.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Welch Foundation",
+            "grantId": "I-2270-20260402",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Research Foundation of Korea (NRF)",
+            "grantId": "RS-2025-00558381",
+            "orderIn": 0
+          },
+          {
+            "agency": "Max Planck Society for the Advancement of Science",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Science Foundation (NSF)",
+            "grantId": "2442018",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of General Medical Sciences (NIGMS), National Institutes of Health",
+            "grantId": "R35GM160468",
+            "orderIn": 0
+          },
+          {
+            "agency": "Samsung Research Funding &amp; Incubation Center of Samsung Electronics",
+            "grantId": "SRFC-MA2502-07",
+            "orderIn": 0
+          },
+          {
+            "agency": "Wilkinson Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Research Foundation of Korea (NRF)",
+            "grantId": "RS-2025-14383304",
+            "orderIn": 0
+          },
+          {
+            "agency": "American Cancer Society",
+            "orderIn": 0
+          },
+          {
+            "agency": "University of Kansas&amp;#65288;Madison and Lila Self Graduate Fellowship&amp;#65289",
+            "orderIn": 0
+          },
+          {
+            "agency": "Novo Nordisk",
+            "orderIn": 0
+          },
+          {
+            "agency": "Stowers Institute for Medical Research",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.05.771650"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-09",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "identity": {
+    "pmid": "43144473",
+    "doi": "10.1007/s11030-026-11748-3",
+    "title": "GeoAOP: edge-aware sequence-structure contrastive learning for antioxidant peptide prediction and library prioritization."
+  },
+  "content": {
+    "abstract": "Antioxidant peptide discovery requires accurate sequence prioritization and chemically diverse candidate libraries. GeoAOP integrates ProtT5 embeddings with an edge-aware graph Transformer that encodes residue chemistry and continuous alpha-carbon distances. Binary classification, label-level contrastive learning, and sequence-structure alignment jointly train the fused representation. On AOPP, AnOxPP, and AnOxPePred, similarity-grouped five-fold cross-validation yielded mean Matthews correlation coefficients of 0.792, 0.893, and 0.467; corresponding internal-holdout values were 0.836, 0.830, and 0.550. Comparisons with conventional classifiers under a shared evaluation protocol and separate loss and feature ablations showed dataset-dependent contributions. At a score threshold of 0.5, GeoAOP recovered 73 of 80 literature candidates and achieved 92.4% specificity against 79 length-matched benchmark-negative controls. Substitutions revealed position-dependent score responses, while composition-preserving shuffles retained high scores. Alternative backbone conformations produced small mean score changes in a 60-peptide panel. In a single-source case study, nine cleavage definitions generated 81 processing paths from 20 Hermetia illucens proteins. Exact sequence and parent-coordinate comparisons resolved these paths into 34 molecular libraries, with seven order-dependent reverse-path comparisons involving terminal trimming. Cleavage-side definitions altered aromatic retention and physicochemical dispersion. Across three scored libraries, candidate count, selected fraction, and chemical dispersion favored different screening priorities. GeoAOP links sequence-structure prediction, residue-level sensitivity, and source-traceable library chemistry to guide peptide selection for experimental testing.",
+    "keywords": [
+      "Antioxidant peptides",
+      "Contrastive learning",
+      "Graph transformer",
+      "Molecular diversity",
+      "Sequence-structure learning",
+      "Virtual proteolysis"
+    ],
+    "mesh_terms": [
+      "*Peptides/chemistry",
+      "*Antioxidants/chemistry",
+      "*Peptide Library",
+      "Amino Acid Sequence",
+      "*Computational Biology/methods",
+      "*Software",
+      "Prediction Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Heng",
+        "Shi, Zheyu",
+        "Wang, Geng",
+        "Luo, Jiaxiang",
+        "Li, Caiyan"
+      ],
+      "short_names": [
+        "Zhang H",
+        "Shi Z",
+        "Wang G",
+        "Luo J",
+        "Li C"
+      ],
+      "auids": [
+        "ORCID: 0009-0004-2372-1975"
+      ],
+      "affiliations": [
+        "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China.",
+        "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China.",
+        "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China.",
+        "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China.",
+        "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China. licy82@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Heng",
+        "short_name": "Zhang H",
+        "identifiers": [
+          "0009-0004-2372-1975"
+        ],
+        "affiliations": [
+          "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China."
+        ]
+      },
+      {
+        "full_name": "Shi, Zheyu",
+        "short_name": "Shi Z",
+        "identifiers": [],
+        "affiliations": [
+          "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Geng",
+        "short_name": "Wang G",
+        "identifiers": [],
+        "affiliations": [
+          "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Jiaxiang",
+        "short_name": "Luo J",
+        "identifiers": [],
+        "affiliations": [
+          "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China."
+        ]
+      },
+      {
+        "full_name": "Li, Caiyan",
+        "short_name": "Li C",
+        "identifiers": [],
+        "affiliations": [
+          "Ningbo Summit Advancement Discipline of Biological Engineering, College of Biological and Environmental Sciences, Zhejiang Wanli University, Ningbo, 315100, China. licy82@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular diversity"
+    ],
+    "journal_abbrev": [
+      "Mol Divers"
+    ],
+    "pub_date": "2026 Dec 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/06 17:34",
+    "fetched_at": "2026-12-13 15:31:49"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43144473",
+      "42455078",
+      "42765504",
+      "42177065",
+      "42854309",
+      "42157243",
+      "43037076",
+      "15927070"
+    ],
+    "review": [
+      "43144473"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/antioxidants.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Antioxidants"
+      },
+      {
+        "url": "https://doi.org/10.1007/s11030-026-11748-3",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

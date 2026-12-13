@@ -1,0 +1,383 @@
+{
+  "identity": {
+    "pmid": "43149754",
+    "doi": "10.1038/s41592-026-03340-2",
+    "title": "De novo design of RNA and nucleoprotein complexes."
+  },
+  "content": {
+    "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Favor, Andrew",
+        "Quijano, Riley",
+        "Chernova, Elizaveta",
+        "Kubaney, Andrew",
+        "Weidle, Connor",
+        "Esler, Morgan A",
+        "McHugh, Lilian",
+        "Carr, Ann",
+        "Hsia, Yang",
+        "Juergens, David",
+        "Carr, Kenneth D",
+        "Kim, Paul T",
+        "Politanska, Yuliya",
+        "Sehgal, Enisha",
+        "Kwon, Paul S",
+        "Pecoraro, Robert J",
+        "Glasscock, Cameron",
+        "Borst, Andrew J",
+        "DiMaio, Frank",
+        "Stoddard, Barry L",
+        "Baker, David"
+      ],
+      "short_names": [
+        "Favor A",
+        "Quijano R",
+        "Chernova E",
+        "Kubaney A",
+        "Weidle C",
+        "Esler MA",
+        "McHugh L",
+        "Carr A",
+        "Hsia Y",
+        "Juergens D",
+        "Carr KD",
+        "Kim PT",
+        "Politanska Y",
+        "Sehgal E",
+        "Kwon PS",
+        "Pecoraro RJ",
+        "Glasscock C",
+        "Borst AJ",
+        "DiMaio F",
+        "Stoddard BL",
+        "Baker D"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-0012-2796",
+        "ORCID: 0009-0009-4982-6050",
+        "ORCID: 0000-0002-9354-2276",
+        "ORCID: 0000-0001-7467-8373",
+        "ORCID: 0009-0005-1929-3952",
+        "ORCID: 0000-0001-5223-6339",
+        "ORCID: 0000-0003-4297-7824",
+        "ORCID: 0000-0002-7524-8938",
+        "ORCID: 0000-0003-2250-9601",
+        "ORCID: 0000-0001-7896-6217"
+      ],
+      "affiliations": [
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Faculty of Biosciences, Heidelberg University, Heidelberg, Germany.",
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Division of Basic Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Physics, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of BioSciences, Rice University, Houston, TX, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Division of Basic Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu.",
+        "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Favor, Andrew",
+        "short_name": "Favor A",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Quijano, Riley",
+        "short_name": "Quijano R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Chernova, Elizaveta",
+        "short_name": "Chernova E",
+        "identifiers": [
+          "0009-0003-0012-2796"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Faculty of Biosciences, Heidelberg University, Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Kubaney, Andrew",
+        "short_name": "Kubaney A",
+        "identifiers": [
+          "0009-0009-4982-6050"
+        ],
+        "affiliations": [
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Weidle, Connor",
+        "short_name": "Weidle C",
+        "identifiers": [
+          "0000-0002-9354-2276"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Esler, Morgan A",
+        "short_name": "Esler MA",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Basic Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "McHugh, Lilian",
+        "short_name": "McHugh L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Carr, Ann",
+        "short_name": "Carr A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Hsia, Yang",
+        "short_name": "Hsia Y",
+        "identifiers": [
+          "0000-0001-7467-8373"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Juergens, David",
+        "short_name": "Juergens D",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Carr, Kenneth D",
+        "short_name": "Carr KD",
+        "identifiers": [
+          "0009-0005-1929-3952"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Kim, Paul T",
+        "short_name": "Kim PT",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Politanska, Yuliya",
+        "short_name": "Politanska Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Sehgal, Enisha",
+        "short_name": "Sehgal E",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Kwon, Paul S",
+        "short_name": "Kwon PS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Pecoraro, Robert J",
+        "short_name": "Pecoraro RJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of Physics, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Glasscock, Cameron",
+        "short_name": "Glasscock C",
+        "identifiers": [
+          "0000-0001-5223-6339"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of BioSciences, Rice University, Houston, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Borst, Andrew J",
+        "short_name": "Borst AJ",
+        "identifiers": [
+          "0000-0003-4297-7824"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "DiMaio, Frank",
+        "short_name": "DiMaio F",
+        "identifiers": [
+          "0000-0002-7524-8938"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Stoddard, Barry L",
+        "short_name": "Stoddard BL",
+        "identifiers": [
+          "0000-0003-2250-9601"
+        ],
+        "affiliations": [
+          "Division of Basic Sciences, Fred Hutchinson Cancer Center, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Baker, David",
+        "short_name": "Baker D",
+        "identifiers": [
+          "0000-0001-7896-6217"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu.",
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu.",
+          "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. dabaker@u.washington.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature methods"
+    ],
+    "journal_abbrev": [
+      "Nat Methods"
+    ],
+    "pub_date": "2026 Dec 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/08 05:34",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43149754"
+    ],
+    "review": [
+      "43149754"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41592-026-03340-2",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

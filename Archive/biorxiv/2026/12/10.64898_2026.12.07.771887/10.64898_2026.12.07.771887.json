@@ -1,0 +1,111 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.07.771887",
+  "title": "Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein–Cyclic Peptide Complex Modeling",
+  "doi": "10.64898/2026.12.07.771887",
+  "abstract": "Cyclization expands the therapeutic potential of peptides by reshaping their conformational landscapes through diverse covalent constraints. Although diffusion-based structural prediction methods such as AlphaFold 3 (AF3) enable unified all-atom complex modeling, how best to represent cyclic peptides for accurate prediction of their conformation and target recognition remains unclear. Here, we systematically compare five training-free AF3 modeling strategies on cp40 , a post-cutoff dataset of 40 protein–cyclic peptide complex structures spanning diverse cyclization chemistries. Modeling cyclic peptides as SMILES-defined ligands recovered the intended cyclization bonds but yielded generally poorer peptide conformations and binding poses than approaches retaining amino-acid information. Analyses of internal geometry and backbone conformational preferences highlight the importance of residue-level structural priors for peptide conformational sampling. We introduce two modeling strategies that combine cyclization chemistry with residue-level information through input design, improving prediction performance over baseline approaches. Together, these results establish that closure topology and conformational organization impose complementary requirements for accurate structure prediction and provide practical strategies and benchmarks to advance cyclic peptide modeling and design.",
+  "authors": [
+    "Niu K",
+    "Zhan R",
+    "Xu Y",
+    "Huang J"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771887",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771887.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388936",
+    "raw_record": {
+      "id": "PPR1388936",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.07.771887",
+      "title": "Closing the Loop: Enabling Cyclization in AlphaFold 3 for Protein–Cyclic Peptide Complex Modeling",
+      "authorString": "Niu K, Zhan R, Xu Y, Huang J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Niu K",
+            "lastName": "Niu",
+            "firstName": "Kunying",
+            "initials": "K"
+          },
+          {
+            "fullName": "Zhan R",
+            "lastName": "Zhan",
+            "firstName": "Rui",
+            "initials": "R"
+          },
+          {
+            "fullName": "Xu Y",
+            "lastName": "Xu",
+            "firstName": "You",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Huang J",
+            "lastName": "Huang",
+            "firstName": "Jing",
+            "initials": "J"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Cyclization expands the therapeutic potential of peptides by reshaping their conformational landscapes through diverse covalent constraints. Although diffusion-based structural prediction methods such as AlphaFold 3 (AF3) enable unified all-atom complex modeling, how best to represent cyclic peptides for accurate prediction of their conformation and target recognition remains unclear. Here, we systematically compare five training-free AF3 modeling strategies on  cp40 , a post-cutoff dataset of 40 protein–cyclic peptide complex structures spanning diverse cyclization chemistries. Modeling cyclic peptides as SMILES-defined ligands recovered the intended cyclization bonds but yielded generally poorer peptide conformations and binding poses than approaches retaining amino-acid information. Analyses of internal geometry and backbone conformational preferences highlight the importance of residue-level structural priors for peptide conformational sampling. We introduce two modeling strategies that combine cyclization chemistry with residue-level information through input design, improving prediction performance over baseline approaches. Together, these results establish that closure topology and conformational organization impose complementary requirements for accurate structure prediction and provide practical strategies and benchmarks to advance cyclic peptide modeling and design.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.07.771887"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-09",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

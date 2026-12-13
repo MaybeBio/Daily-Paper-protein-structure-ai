@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "pmid": "43165153",
+    "doi": "10.1093/protein/gzag037",
+    "title": "Rapid sequence-based screening of structure-disrupting protein mutations."
+  },
+  "content": {
+    "abstract": "Recent advances in AI-based protein structure prediction have dramatically reduced the cost of obtaining three-dimensional protein models and have become integral to modern protein engineering workflows. However, full structure prediction remains computationally prohibitive in high-throughput settings for mutation-based protein engineering, where thousands of candidate variants may need to be evaluated. In many such scenarios, the primary objective is not to resolve the complete structure of a candidate mutant, but rather to identify whether the introduced mutations are likely to induce substantial structural changes for rapid down-selection of candidates that conserve the wildtype structure. Protein language models (PLMs), trained solely on unlabeled natural protein sequence data, are known to encode rich structural information within their hidden representations. Motivated by this observation, we investigate a range of sequence-based ranking metrics derived from PLMs as efficient surrogates for structural deformation prediction. Through systematic evaluation across multiple proteins, mutation regimes, and structure-prediction backbones, we show that embedding distance-particularly the $L;1$ distance between representations-provides a robust and computationally efficient signal for identifying structure-disrupting mutations. Our results demonstrate that sequence-level screening can substantially reduce the need for expensive structure prediction while preserving sensitivity to large structural perturbations, thereby providing the means to significantly speed up mutation-based protein design.",
+    "keywords": [
+      "Bioinformatics",
+      "High-throughput screening",
+      "Protein language models"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Oh, Jaemin",
+        "Roy, Raj S",
+        "Qian, Xiaoning",
+        "Yoon, Byung-Jun"
+      ],
+      "short_names": [
+        "Oh J",
+        "Roy RS",
+        "Qian X",
+        "Yoon BJ"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1648-8656",
+        "ORCID: 0000-0002-2400-7210",
+        "ORCID: 0000-0002-4347-2476",
+        "ORCID: 0000-0001-9328-1101"
+      ],
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+        "Current affiliation: Division of Applied Mathematics, Brown University, Providence, RI, USA.",
+        "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+        "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+        "Computing and Data Sciences, Brookhaven National Laboratory, Upton, NY, USA.",
+        "Department of Computer Science and Engineering, Texas A&M University, College Station, TX, USA.",
+        "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+        "Computing and Data Sciences, Brookhaven National Laboratory, Upton, NY, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Oh, Jaemin",
+        "short_name": "Oh J",
+        "identifiers": [
+          "0000-0003-1648-8656"
+        ],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+          "Current affiliation: Division of Applied Mathematics, Brown University, Providence, RI, USA."
+        ]
+      },
+      {
+        "full_name": "Roy, Raj S",
+        "short_name": "Roy RS",
+        "identifiers": [
+          "0000-0002-2400-7210"
+        ],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Qian, Xiaoning",
+        "short_name": "Qian X",
+        "identifiers": [
+          "0000-0002-4347-2476"
+        ],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+          "Computing and Data Sciences, Brookhaven National Laboratory, Upton, NY, USA.",
+          "Department of Computer Science and Engineering, Texas A&M University, College Station, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Yoon, Byung-Jun",
+        "short_name": "Yoon BJ",
+        "identifiers": [
+          "0000-0001-9328-1101"
+        ],
+        "affiliations": [
+          "Department of Electrical and Computer Engineering, Texas A&M University, College Station, TX, USA.",
+          "Computing and Data Sciences, Brookhaven National Laboratory, Upton, NY, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein engineering, design & selection : PEDS"
+    ],
+    "journal_abbrev": [
+      "Protein Eng Des Sel"
+    ],
+    "pub_date": "2026 Dec 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 17:36",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43165153"
+    ],
+    "review": [
+      "43165153"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/peds/article-lookup/doi/10.1093/protein/gzag037",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

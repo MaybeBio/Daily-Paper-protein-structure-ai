@@ -1,0 +1,121 @@
+{
+  "identity": {
+    "pmid": "43171168",
+    "doi": "10.1093/bib/bbag679",
+    "title": "A survey on deep learning for antibody CDR modeling and design."
+  },
+  "content": {
+    "abstract": "Deep learning has emerged as a powerful tool for modeling and designing therapeutic antibodies, particularly in the modeling of complementarity-determining regions (CDRs) that govern antigen binding. However, the antibody domain is characterized by dense, specialized biological terminology and fragmented literature across immunology, structural biology, and machine learning (ML) fields, making it difficult for newcomers to navigate. This survey provides a structured introduction to deep learning methods for antibody modeling, explicitly targeting computer scientists, and ML practitioners new to computational biology. We first establish essential terminology and biological context, then review the computational ecosystem: datasets, pretrained models, tools, and evaluation metrics that form the foundation of modern antibody design. We organize deep learning methods published between January 2020 and June 2026 by three primary task classes: prediction, generation, and optimization, highlighting practical considerations including computational requirements, implementation availability, and performance trade-offs. Throughout, we emphasize actionable guidance: which methods to use for specific problems, common pitfalls for newcomers and the gap between reported benchmarks and practical deployment. We conclude by identifying open challenges where ML innovation can drive impact and provide practical resources for researchers beginning work in this domain. Complementing recent surveys of antibody design, it formalizes CDR modeling as explicit prediction, generation, and optimization tasks and covers humanization, multi-objective optimization, evaluation pitfalls, and computational requirements.",
+    "keywords": [
+      "antibody design",
+      "complementarity-determining regions (CDRs)",
+      "computational biology",
+      "deep learning",
+      "protein language models",
+      "structure prediction"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pang, Xihern",
+        "Lyu, Kuangda",
+        "Liu, Chen",
+        "Rashid, Shamima",
+        "Kwoh, Chee Keong"
+      ],
+      "short_names": [
+        "Pang X",
+        "Lyu K",
+        "Liu C",
+        "Rashid S",
+        "Kwoh CK"
+      ],
+      "auids": [],
+      "affiliations": [
+        "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore.",
+        "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore.",
+        "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore.",
+        "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore.",
+        "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pang, Xihern",
+        "short_name": "Pang X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore."
+        ]
+      },
+      {
+        "full_name": "Lyu, Kuangda",
+        "short_name": "Lyu K",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore."
+        ]
+      },
+      {
+        "full_name": "Liu, Chen",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore."
+        ]
+      },
+      {
+        "full_name": "Rashid, Shamima",
+        "short_name": "Rashid S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore."
+        ]
+      },
+      {
+        "full_name": "Kwoh, Chee Keong",
+        "short_name": "Kwoh CK",
+        "identifiers": [],
+        "affiliations": [
+          "College of Computing and Data Science, Nanyang Technological University, 50 Nanyang Avenue, 639798, Singapore."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/11 17:34",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43171168"
+    ],
+    "review": [
+      "43171168"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "identity": {
+    "pmid": "43171041",
+    "doi": "10.1007/s10822-026-00997-x",
+    "title": "Quantifying pose-selection failure in AutoDock Vina: a controlled 20-complex crystallographic benchmark of human monoamine oxidase B."
+  },
+  "content": {
+    "abstract": "Cognate redocking is widely used to validate molecular docking workflows, but a successful search and correct prioritization of the recovered pose are distinct outcomes. Here, a standardized AutoDock Vina protocol was evaluated across 20 crystallographic human monoamine oxidase B (MAO-B) complexes while retaining the FAD cofactor. Using symmetry-aware heavy-atom RMSD, 14 of 20 complexes (70%) achieved a Top-1 RMSD </= 2 A under the dry-receptor condition, whereas all 20 complexes contained at least one pose within 2 A. To quantify the gap between pose generation and selection, we define a pose-selection penalty, DeltaRMSD_selection = RMSD_Top1 - RMSD_Best; its median value was 0.32 A, with pronounced failures in 2V60, 6YT2, and 7B0V. Across 319 dry-receptor poses, Vina affinity was only weakly associated with crystallographic RMSD (Spearman rho = 0.209, p = 1.73 x 10(-4)). A paired sensitivity analysis retaining rigid first-shell crystallographic water oxygen sites (</= 3.5 A from the cognate ligand) produced strong complex-specific effects but no statistically significant systematic improvement: Top-1 success decreased to 60%, the median Top-1 RMSD increased from 1.386 to 1.597 A, and the paired difference was not significant (Wilcoxon p = 0.2273). These results define the limits of a fixed cognate-redocking protocol for MAO-B and show that near-native pose availability, score-based prioritization, and local hydration representation can diverge substantially on a complex-by-complex basis.",
+    "keywords": [
+      "AutoDock Vina",
+      "Cognate redocking",
+      "Crystallographic water",
+      "Monoamine oxidase B",
+      "Pose recovery",
+      "Scoring function"
+    ],
+    "mesh_terms": [
+      "*Monoamine Oxidase/chemistry/metabolism",
+      "Humans",
+      "*Molecular Docking Simulation",
+      "Crystallography, X-Ray",
+      "Protein Binding",
+      "Ligands",
+      "Protein Conformation",
+      "*Monoamine Oxidase Inhibitors/chemistry",
+      "Binding Sites"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Castillo, John J"
+      ],
+      "short_names": [
+        "Castillo JJ"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Grupo de Investigacion en Bioquimica y Microbiologia, Universidad Industrial de Santander, Bucaramanga, Colombia. jcasleon@uis.edu.co."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Castillo, John J",
+        "short_name": "Castillo JJ",
+        "identifiers": [],
+        "affiliations": [
+          "Grupo de Investigación en Bioquímica y Microbiología, Universidad Industrial de Santander, Bucaramanga, Colombia. jcasleon@uis.edu.co."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of computer-aided molecular design"
+    ],
+    "journal_abbrev": [
+      "J Comput Aided Mol Des"
+    ],
+    "pub_date": "2026 Dec 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/11 17:34",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43171041"
+    ],
+    "review": [
+      "43171041"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.29.770019",
+  "title": "<i>De novo</i> design of protein binders against scorpion toxins with Claude",
+  "doi": "10.64898/2026.11.29.770019",
+  "abstract": "Scorpion stings are estimated to kill more than 3,250 people a year, with children the most severely affected. Here we evaluated whether Claude can design binders against medically relevant scorpion toxins. Working from an initial prompt and four follow-ups, Claude chose epitope residues on five sodium-channel toxins that we had selected (Cn2, Ts1, AaH II, AaH I, and LqhIII), generated 318,484 designs, and selected 180, to which we added 31 more with its help, for experimental characterization by Adaptyv Bio and Twist Bioscience. Of the designs tested, 17 bound a toxin they were made against and met our quality criteria. Seven designs bound Cn2, four bound AaH II, four bound AaH I, two bound LqhIII (measured at one lab only), and none met our criteria against Ts1. The tightest Cn2 binder, Cn2-B1, had single-digit nanomolar affinity or better, and a competition assay showed that it competed with LR, an antibody fragment that targets Cn2 at its channel-binding site. Claude also tried to design the multi-toxin binders our prompt called for, but none of the 151 designs made against two or more toxins met our criteria against more than one. We have not yet tested whether any binder neutralizes its toxin, either in functional assays or in vivo . This work shows that Claude can design protein binders with potential therapeutic relevance for scorpion envenomation, suggesting an increasingly important role for AI systems in treating neglected diseases. Graphical abstract Claude designed a de novo protein binder against the scorpion neurotoxin Cn2. A) Drawing of Centruroides noxius ; Cn2, the major toxic component of its venom [66], is shown as a surface from PDB 25IH. B, C) Cryo-electron microscopy structure of human Na V 1.6 with Cn2 bound (PDB 25IH; Cn2 left out in B) [44]. Cn2, a β -toxin, binds receptor site 4, on the voltage sensor of domain II. The motion of sensor and gate, and the Na + ions, are schematic and follow the voltage-sensor trapping mechanism [6]. Symptoms in C are those of severe Centruroides stings [9]. Nerve-impulse traces are schematic, not recordings. D, E) Crystal structure of LR, a human single-chain variable fragment (scFv) reported to neutralize Cn2 and whole venom in mice, bound to Cn2 (PDB 4V1D; RU1, bound to the same Cn2, left out) [18]. In E, the complex is placed on the channel structure by superposing the toxins (C α root-mean-square deviation, RMSD, 0.5 Å; nothing relaxed). In that pose LR overlaps the channel (812 of its 1,741 atoms within 3 Å of a channel atom), so the pair is drawn backed off from the empty site (dashed outline). F to H) Competition biolayer interferometry (BLI) at Twist Bioscience (Figure 3B): Cn2 on the biosensor exposed to buffer (F), LR (G), or RU1 (H), then to Cn2-B1, a 104-residue protein designed with RFdiffusion3. Its complex with Cn2 is a predicted model (ESMFold2); no structure of it has been solved. K D by SPR, approximately 3.1 nM at Adaptyv Bio and 1.7 nM at Twist Bioscience, both estimated to be upper limits (Table 1), which the panel shows with the approximately equal sign (≈). Antibodies are placed from PDB 4V1D by superposing the toxins and drawn as the fragments in that structure; biosensor tip and tether are schematic and not to scale. I) Measured: Cn2-B1’s binding signal after each antibody as a percentage of its signal after buffer, with that run’s IgG control subtracted from both (Figure 6D; Table S22; Section S4.1). RU1, which binds a separate epitope, reduced LR’s own signal by 14%, so a loss of 16% is about what an antibody bound elsewhere on Cn2 costs. J) The predicted complex of F placed on the channel structure by superposing the toxins (C α RMSD 0.5 Å). In that pose Cn2-B1 overlaps the channel (423 of its 834 atoms within 3 Å of a channel atom), as LR does in E, and covers 16 of the 20 residues of Cn2’s channel-binding site; LR covers 12 in the crystal structure (Figure 6A). Expected outcome, not yet tested by patch-clamp recordings in cells.",
+  "authors": [
+    "Amir Shanehsazzadeh",
+    "Nathaniel Horwitz",
+    "James van Geelen",
+    "Kat Kajderowicz"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "2026-12-09T05:45:21Z",
+  "journal": "bioRxiv",
+  "category": "Molecular Biology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770019",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770019.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Molecular Biology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Molecular Biology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ],
+        "date-time": "2026-12-11T21:05:02Z",
+        "timestamp": 1797023102195,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "group-title": "Molecular Biology",
+      "reference-count": 93,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  Scorpion stings are estimated to kill more than 3,250 people a year, with children the most severely affected. Here we evaluated whether Claude can design binders against medically relevant scorpion toxins. Working from an initial prompt and four follow-ups, Claude chose epitope residues on five sodium-channel toxins that we had selected (Cn2, Ts1, AaH II, AaH I, and LqhIII), generated 318,484 designs, and selected 180, to which we added 31 more with its help, for experimental characterization by Adaptyv Bio and Twist Bioscience. Of the designs tested, 17 bound a toxin they were made against and met our quality criteria. Seven designs bound Cn2, four bound AaH II, four bound AaH I, two bound LqhIII (measured at one lab only), and none met our criteria against Ts1. The tightest Cn2 binder, Cn2-B1, had single-digit nanomolar affinity or better, and a competition assay showed that it competed with LR, an antibody fragment that targets Cn2 at its channel-binding site. Claude also tried to design the multi-toxin binders our prompt called for, but none of the 151 designs made against two or more toxins met our criteria against more than one. We have not yet tested whether any binder neutralizes its toxin, either in functional assays or\n                  <jats:italic>in vivo</jats:italic>\n                  . This work shows that Claude can design protein binders with potential therapeutic relevance for scorpion envenomation, suggesting an increasingly important role for AI systems in treating neglected diseases.\n                </jats:p>\n                <jats:sec>\n                  <jats:title>Graphical abstract</jats:title>\n                  <jats:fig id=\"ufig1\" position=\"float\" orientation=\"portrait\" fig-type=\"figure\">\n                    <jats:graphic xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"770019v1_ufig1\" position=\"float\" orientation=\"portrait\"/>\n                  </jats:fig>\n                  <jats:p>\n                    <jats:bold>\n                      Claude designed a\n                      <jats:italic>de novo</jats:italic>\n                      protein binder against the scorpion neurotoxin Cn2. A)\n                    </jats:bold>\n                    Drawing of\n                    <jats:italic>Centruroides noxius</jats:italic>\n                    ; Cn2, the major toxic component of its venom [66], is shown as a surface from PDB 25IH.\n                    <jats:bold>B, C)</jats:bold>\n                    Cryo-electron microscopy structure of human Na\n                    <jats:sub>V</jats:sub>\n                    1.6 with Cn2 bound (PDB 25IH; Cn2 left out in B) [44]. Cn2, a\n                    <jats:italic>β</jats:italic>\n                    -toxin, binds receptor site 4, on the voltage sensor of domain II. The motion of sensor and gate, and the Na\n                    <jats:sup>+</jats:sup>\n                    ions, are schematic and follow the voltage-sensor trapping mechanism [6]. Symptoms in C are those of severe\n                    <jats:italic>Centruroides</jats:italic>\n                    stings [9]. Nerve-impulse traces are schematic, not recordings.\n                    <jats:bold>D, E)</jats:bold>\n                    Crystal structure of LR, a human single-chain variable fragment (scFv) reported to neutralize Cn2 and whole venom in mice, bound to Cn2 (PDB 4V1D; RU1, bound to the same Cn2, left out) [18]. In E, the complex is placed on the channel structure by superposing the toxins (C\n                    <jats:italic>α</jats:italic>\n                    root-mean-square deviation, RMSD, 0.5 Å; nothing relaxed). In that pose LR overlaps the channel (812 of its 1,741 atoms within 3 Å of a channel atom), so the pair is drawn backed off from the empty site (dashed outline).\n                    <jats:bold>F to H)</jats:bold>\n                    Competition biolayer interferometry (BLI) at Twist Bioscience (Figure 3B): Cn2 on the biosensor exposed to buffer (F), LR (G), or RU1 (H), then to Cn2-B1, a 104-residue protein designed with RFdiffusion3. Its complex with Cn2 is a predicted model (ESMFold2); no structure of it has been solved.\n                    <jats:italic>K</jats:italic>\n                    <jats:sub>D</jats:sub>\n                    by SPR, approximately 3.1 nM at Adaptyv Bio and 1.7 nM at Twist Bioscience, both estimated to be upper limits (Table 1), which the panel shows with the approximately equal sign (≈). Antibodies are placed from PDB 4V1D by superposing the toxins and drawn as the fragments in that structure; biosensor tip and tether are schematic and not to scale.\n                    <jats:bold>I)</jats:bold>\n                    Measured: Cn2-B1’s binding signal after each antibody as a percentage of its signal after buffer, with that run’s IgG control subtracted from both (Figure 6D; Table S22; Section S4.1). RU1, which binds a separate epitope, reduced LR’s own signal by 14%, so a loss of 16% is about what an antibody bound elsewhere on Cn2 costs.\n                    <jats:bold>J)</jats:bold>\n                    The predicted complex of F placed on the channel structure by superposing the toxins (C\n                    <jats:italic>α</jats:italic>\n                    RMSD 0.5 Å). In that pose Cn2-B1 overlaps the channel (423 of its 834 atoms within 3 Å of a channel atom), as LR does in E, and covers 16 of the 20 residues of Cn2’s channel-binding site; LR covers 12 in the crystal structure (Figure 6A). Expected outcome, not yet tested by patch-clamp recordings in cells.\n                  </jats:p>\n                </jats:sec>",
+      "DOI": "10.64898/2026.11.29.770019",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ],
+        "date-time": "2026-12-09T05:45:21Z",
+        "timestamp": 1796795121000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "<i>De novo</i>\n                  design of protein binders against scorpion toxins with Claude"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0009-6431-0650",
+          "authenticated-orcid": false,
+          "given": "Amir",
+          "family": "Shanehsazzadeh",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Anthropic"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nathaniel",
+          "family": "Horwitz",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hunterbrook"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "James",
+          "family": "van Geelen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Citrini Research"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kat",
+          "family": "Kajderowicz",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Novus Capital"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.actatropica.2008.05.021"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2147/DDDT.S24754"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pntd.0009880"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1056/NEJMra1401108"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/biomedicines8050118"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.toxicon.2006.09.022"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pntd.0009481"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/toxins8080226"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1056/NEJMoa0808455"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.10",
+          "unstructured": "World Health Organization. Rabies and envenomings: A neglected public health issue. Report of a consultative meeting, World Health Organization, Geneva, 10 January 2007. Technical report, World Health Organization, Geneva, 2007. ISBN 978-92-4-156348-2. https://www.who.int/publications/i/item/9789241563482."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00253-023-12578-1"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pntd.0003701"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.26633/RPSP.2019.92"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.toxicon.2020.10.011"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1136/bmj.c7136"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4103/jfmpc.jfmpc_2300_21"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.toxicon.2025.108306"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M115.685297"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1042/BJ20090697"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1096/fj.09-148213"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/toxins11010032"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-08393-x"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-025-09661-0"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.09.01.748349"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-023-06415-8"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.add2187"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-025-09429-6"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.11.20.689494"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.09.18.676967"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-022-04654-9"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-025-09442-9"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.09.22.753604"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2603.29727"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.34",
+          "unstructured": "Muni. Finding three sub-nanomolar binders, agentically. https://muni.bio/research/closing-the-autoresearch-loop, 2026."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.05.06.723381"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.70547"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.37",
+          "unstructured": "Claude Science and A. Shanehsazzadeh . Autonomous de novo protein binder design with Claude. Technical report, Anthropic, August 2026. https://www-cdn.anthropic.com/30bf50e22a01388bb29bf077ee3f244531594b7a.pdf. Data and prompts: https://huggingface.co/datasets/Anthropic/claude-protein-binder-design."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.38",
+          "unstructured": "Citrini Research. Citrini Therapeutics. https://www.citriniresearch.com/p/citrini-therapeutics, 2026."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1136/bmjgh-2025-020682"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3109/1547691X.2013.809175"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1046/j.1432-1327.2001.01923.x"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M110.189175"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/toxins13100708"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-026-10661-x"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S090744490202111X"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1107/S0907444997005386"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-20078-3"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.aav8573"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2210/pdb7XSU/pdb"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.50",
+          "unstructured": "cytokineking. FreeBindCraft: BindCraft with optional PyRosetta bypass. Code repository, https://github.com/cytokineking/FreeBindCraft, 2026."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.08.15.670450"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.52",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2603.27950"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.53",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.05.01.722168"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.54",
+          "unstructured": "[54] N. Boyd , S. Guns , and Escalante Bio. Mosaic. Code repository, https://github.com/escalante-bio/mosaic, 2025."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.06.03.729735"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.07.02.662497"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.57",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.04.06.647261"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.58",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.10.10.681530"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.59",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07601-y"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.60",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.09.30.679633"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.61",
+          "unstructured": "Biohub. ESMFold2 and ESMFold2-Fast: Model weights and the esm inference package. Model repositories, https://huggingface.co/biohub/ESMFold2 and https://huggingface.co/biohub/ESMFold2-Fast; code, https://github.com/Biohub/esm, 2026."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.04.10.717613"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.02.10.637595"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0161879"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btae586"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.66",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M111.238410"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.67",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M111.315382"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.68",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.4161/mabs.22189"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.69",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0014-5793(98)01647-0"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.70",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3109/1547691X.2011.649220"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.71",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.procbio.2016.03.002"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.72",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1134/S1607672919010034"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.08.14.670059"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.74",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-48539-z"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.75",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/19420862.2025.2522838"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.76",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pntd.0013982"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.77",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.09.08.749745"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.78",
+          "unstructured": "PacesaLab. BindCraft2: Easy to use suite for designing a wide range of protein binder modalities. Code repository, https://github.com/PacesaLab/BindCraft2; laboratory page, https://www.pacesalab.com/bindcraft, 2026."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.79",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/toxins11020063"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.80",
+          "unstructured": "Claude Science et al. Accelerating open-source biomolecular models with Claude. Technical report, Anthropic, September 2026. https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf. Code: https://github.com/anthropics/uplifting-biomolecular-modeling."
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.81",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btu739"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.82",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt.3988"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.83",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.20264"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.84",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-022-01585-1"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.85",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-021-03819-2"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gki524"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.87",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1999.2611"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.88",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1999.2868"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.89",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1994.1270"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.90",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1998.2418"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.91",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0378-4347(01)00108-6"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.92",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0168-9525(00)02024-2"
+        },
+        {
+          "key": "2026121112150762000_2026.11.29.770019v1.93",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.imlet.2011.05.002"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.29.770019",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ],
+        "date-time": "2026-12-11T20:15:15Z",
+        "timestamp": 1797020115000
+      },
+      "score": 50.475292,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.29.770019"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "references-count": 93,
+      "URL": "https://doi.org/10.64898/2026.11.29.770019",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

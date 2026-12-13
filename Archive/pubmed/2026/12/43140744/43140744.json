@@ -1,0 +1,348 @@
+{
+  "identity": {
+    "pmid": "43140744",
+    "doi": "10.3389/fbinf.2026.1937919",
+    "title": "Tree-based machine learning prioritizes candidate viral sequences in human plasma metagenomic dark matter."
+  },
+  "content": {
+    "abstract": "INTRODUCTION: Emerging and neglected viral diseases often circulate silently, remaining undetected by conventional surveillance systems, particularly when associated with unknown or genetically divergent agents. Metagenomic sequencing has become a powerful tool for the untargeted detection of viruses in clinical samples. However, a substantial fraction of metagenomic sequences remains taxonomically unclassified, commonly referred to as viral \"dark matter\", owing to the extensive genetic diversity of viruses and limitations of current reference databases and reference-based taxonomic classification methods. METHODS: Here, we investigated the viral dark matter recovered from plasma metagenomes of pediatric patients with febrile neutropenia. Random Forest and eXtreme Gradient Boosting models trained on sequence-derived features from 34 human-associated viral families were applied to prioritize candidate viral contigs among the Kraken2-unclassified fraction . RESULTS: Of the 8,640 assembled contigs considered, 149 (1.72%) had at least one protein profile compatible with the training set, whereas the remaining 8,491 (98.28%) were excluded from the machine-learning analysis because they did not meet this requirement. Although both models achieved excellent performance on reference-genome datasets, application to clinical metagenomes highlighted the importance of independent biological validation. Among the 149 eligible contigs, most candidate contigs were assigned to the family Anelloviridae (n = 91, 61.1%), and subsequent BLASTx, protein-domain annotation, and phylogenetic analyses provided biological support for the majority of these predictions, including a lineage consistent with the recently proposed genus Samektorquevirus. DISCUSSION: Together, these findings demonstrate that supervised tree-based machine-learning approaches can help prioritize candidate viral sequences within the subset of metagenomic dark matter that contains recognizable protein domains represented in the training data, while highlighting the limitations of this approach for contigs lacking such features.",
+    "keywords": [
+      "anelloviruses",
+      "phylogeny",
+      "protein profiles",
+      "supervised machine learning",
+      "viral dark matter"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "de Campos, Gabriel Montenegro",
+        "Clemente, Luan Gaspar",
+        "Pereira, James Siqueira",
+        "Brcko, Isabela Carvalho",
+        "de Souza, Vinicius Carius",
+        "Salles, Tiago Souza",
+        "Lima, Alex Ranieri Jeronimo",
+        "Cella, Eleonora",
+        "Nishiyama-Jr, Milton Yutaka",
+        "de Carvalho, Eneas",
+        "Sampaio, Sandra Coccuzzo",
+        "Giovanetti, Marta",
+        "Elias, Maria Carolina",
+        "Slavov, Svetoslav Nanev"
+      ],
+      "short_names": [
+        "de Campos GM",
+        "Clemente LG",
+        "Pereira JS",
+        "Brcko IC",
+        "de Souza VC",
+        "Salles TS",
+        "Lima ARJ",
+        "Cella E",
+        "Nishiyama-Jr MY",
+        "de Carvalho E",
+        "Sampaio SC",
+        "Giovanetti M",
+        "Elias MC",
+        "Slavov SN"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Graduate Program in Clinical Oncology, Stem Cells and Cell Therapy, Ribeirao Preto Medical School, University of Sao Paulo, Ribeirao Preto, Brazil.",
+        "Centro de Vigilancia Viral e Avaliacao Sorologica (CeVIVas), Butantan Institute, Sao Paulo, Brazil.",
+        "Department of Animal Science, Luiz de Queiroz College of Agriculture, University of Sao Paulo, Piracicaba, Brazil.",
+        "Inter- Unit Postgraduate Program in Bioinformatics, University of Sao Paulo, Sao Paulo, Sao Paulo, Brazil.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Centro de Vigilancia Viral e Avaliacao Sorologica (CeVIVas), Butantan Institute, Sao Paulo, Brazil.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Centro de Vigilancia Viral e Avaliacao Sorologica (CeVIVas), Butantan Institute, Sao Paulo, Brazil.",
+        "Inter- Unit Postgraduate Program in Bioinformatics, University of Sao Paulo, Sao Paulo, Sao Paulo, Brazil.",
+        "Burnett School of Medical Sciences, College of Medicine, University of Central Florida, Orlando, FL, United States.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Oswaldo Cruz Institute, Oswaldo Cruz Foundation (FIOCRUZ), Rio de Janeiro, Brazil.",
+        "Department of Science and Bio-Technology, Universita Campus Bio-Medico di Roma, Rome, Italy.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil.",
+        "Centro de Vigilancia Viral e Avaliacao Sorologica (CeVIVas), Butantan Institute, Sao Paulo, Brazil.",
+        "Laboratorio de Toxinologia Aplicada, Instituto Butantan, Sao Paulo, Brazil."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "de Campos, Gabriel Montenegro",
+        "short_name": "de Campos GM",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate Program in Clinical Oncology, Stem Cells and Cell Therapy, Ribeirão Preto Medical School, University of São Paulo, Ribeirão Preto, Brazil.",
+          "Centro de Vigilância Viral e Avaliação Sorológica (CeVIVas), Butantan Institute, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Clemente, Luan Gaspar",
+        "short_name": "Clemente LG",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Animal Science, Luiz de Queiroz College of Agriculture, University of São Paulo, Piracicaba, Brazil."
+        ]
+      },
+      {
+        "full_name": "Pereira, James Siqueira",
+        "short_name": "Pereira JS",
+        "identifiers": [],
+        "affiliations": [
+          "Inter- Unit Postgraduate Program in Bioinformatics, University of São Paulo, São Paulo, São Paulo, Brazil.",
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Brcko, Isabela Carvalho",
+        "short_name": "Brcko IC",
+        "identifiers": [],
+        "affiliations": [
+          "Centro de Vigilância Viral e Avaliação Sorológica (CeVIVas), Butantan Institute, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "de Souza, Vinicius Carius",
+        "short_name": "de Souza VC",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Salles, Tiago Souza",
+        "short_name": "Salles TS",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Lima, Alex Ranieri Jerônimo",
+        "short_name": "Lima ARJ",
+        "identifiers": [],
+        "affiliations": [
+          "Centro de Vigilância Viral e Avaliação Sorológica (CeVIVas), Butantan Institute, São Paulo, Brazil.",
+          "Inter- Unit Postgraduate Program in Bioinformatics, University of São Paulo, São Paulo, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Cella, Eleonora",
+        "short_name": "Cella E",
+        "identifiers": [],
+        "affiliations": [
+          "Burnett School of Medical Sciences, College of Medicine, University of Central Florida, Orlando, FL, United States."
+        ]
+      },
+      {
+        "full_name": "Nishiyama-Jr, Milton Yutaka",
+        "short_name": "Nishiyama-Jr MY",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "de Carvalho, Eneas",
+        "short_name": "de Carvalho E",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Sampaio, Sandra Coccuzzo",
+        "short_name": "Sampaio SC",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Giovanetti, Marta",
+        "short_name": "Giovanetti M",
+        "identifiers": [],
+        "affiliations": [
+          "Oswaldo Cruz Institute, Oswaldo Cruz Foundation (FIOCRUZ), Rio de Janeiro, Brazil.",
+          "Department of Science and Bio-Technology, Università Campus Bio-Medico di Roma, Rome, Italy."
+        ]
+      },
+      {
+        "full_name": "Elias, Maria Carolina",
+        "short_name": "Elias MC",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      },
+      {
+        "full_name": "Slavov, Svetoslav Nanev",
+        "short_name": "Slavov SN",
+        "identifiers": [],
+        "affiliations": [
+          "Centro de Vigilância Viral e Avaliação Sorológica (CeVIVas), Butantan Institute, São Paulo, Brazil.",
+          "Laboratório de Toxinologia Aplicada, Instituto Butantan, São Paulo, Brazil."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Front Bioinform"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/06 00:00",
+    "fetched_at": "2026-12-13 15:31:49"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43140744",
+      "28683828",
+      "30249176",
+      "42475469",
+      "28361670",
+      "40905703",
+      "42944033",
+      "26442255",
+      "31057513",
+      "41978025",
+      "41310253",
+      "37239442",
+      "39714180",
+      "24438450",
+      "29154906",
+      "43133363",
+      "31509583",
+      "37808316",
+      "43093904",
+      "34130621",
+      "26038737",
+      "28192164",
+      "37184398",
+      "42324504",
+      "32522236",
+      "25475635",
+      "18798991",
+      "36321557",
+      "34093479",
+      "34930331",
+      "41033661",
+      "37639475",
+      "25140992",
+      "38504332",
+      "41843252",
+      "43106327",
+      "38029171",
+      "32282466",
+      "23912807",
+      "34084563",
+      "43087064",
+      "43069198",
+      "32946529",
+      "30409177",
+      "43144860",
+      "41667950",
+      "42835138",
+      "32723290",
+      "41673687",
+      "42828099",
+      "43046106",
+      "40394176",
+      "29351302",
+      "42115936",
+      "42474352",
+      "42528422",
+      "38932245",
+      "38014039",
+      "33302990",
+      "35679948",
+      "41656803",
+      "35758682",
+      "42443634",
+      "26973638",
+      "38852362",
+      "42558367",
+      "26965436",
+      "41734354",
+      "40295679",
+      "29636073",
+      "34226917",
+      "39252069",
+      "36246212",
+      "42326740",
+      "42595818",
+      "26774270",
+      "42412789",
+      "40418571",
+      "26269925",
+      "34178438",
+      "39781513",
+      "40372723",
+      "24036533",
+      "34849195",
+      "21651822",
+      "32648690",
+      "42023515",
+      "37404032",
+      "25566226",
+      "39665547",
+      "35126446",
+      "42517130",
+      "42732916",
+      "37376527",
+      "42054265",
+      "40148934",
+      "41938867",
+      "36533143",
+      "42947170",
+      "41656804"
+    ],
+    "review": [
+      "43140744",
+      "28192164",
+      "36321557",
+      "42828099"
+    ],
+    "pmc": [
+      "13833810"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43140744/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fbinf.2026.1937919",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

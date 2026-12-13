@@ -1,0 +1,989 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.29.770055",
+  "title": "Autonomous <i>de novo</i> protein binder design with Claude",
+  "doi": "10.64898/2026.11.29.770055",
+  "abstract": "Deep-learning methods for protein structure generation, sequence design, and structure prediction now enable de novo binder design against many targets using only tens of designs. A design campaign nonetheless demands expertise that spans target biology, structural modeling, and a fast-moving set of computational tools, as well as days of orchestrating software and compute. We asked how much of this expertise and labor an AI agent could supply. We wrote the working knowledge of a binder design campaign into a single protocol prompt that specifies no epitope, scaffold, or sequence for any target. Working from it, and without human input into any design decision except as described in Methods, Claude Opus 4.8 and Mythos Preview ran 24– to 48-hour campaigns against 16 targets. They researched each target, chose epitopes, installed and ran open-source protein design and structure-prediction models, optimized their candidates in silico , and delivered 30 ranked designs per target. Two independent contract research organizations synthesized every ordered design exactly as delivered and measured its binding, with 15 of the 16 targets giving interpretable measurements. Claude designed binders against 14 of them, and 354 of 1,320 designs bound, a hit rate of 27%; among the designs ranked first for each target in each campaign that covered 13 or more targets, 49% bound. Designing against 14 targets at once in a single 48-hour session, Mythos Preview and Opus 4.8 achieved hit rates of 26.7% and 22.6%; designing against one target at a time in 24-hour sessions, Mythos Preview’s hit rate was 35.1%. On the E3 ligase subunit RBX1, recently the subject of an open design competition in which 9 of 245 de novo designs bound, 28 of Claude’s 90 designs bound. The tightest of them bound with a K D of 3.9 nM, against 45 nM for the competition’s winning entry re-synthesized and measured on the same plate. Although cross-species reactivity was only a secondary objective of the prompt, 130 of the 233 binders with an evaluable titration against the mouse ortholog of their target also bound it. Every model Claude used is open-source, which places campaigns of this kind within reach of any laboratory. 1 We release the prompts, computational models of all 1,440 designs, and the binding data for the 1,320 designs with reliable measurements as a reproducible protocol for autonomous binder design and a benchmark dataset for the field. 2",
+  "authors": [
+    "Amir Shanehsazzadeh"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "2026-12-09T05:30:16Z",
+  "journal": "bioRxiv",
+  "category": "Molecular Biology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770055",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770055.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Molecular Biology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Molecular Biology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T12:00:49Z",
+        "timestamp": 1797076849296,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "group-title": "Molecular Biology",
+      "reference-count": 154,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                8
+              ]
+            ],
+            "date-time": "2026-12-08T00:00:00Z",
+            "timestamp": 1796688000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  Deep-learning methods for protein structure generation, sequence design, and structure prediction now enable\n                  <jats:italic>de novo</jats:italic>\n                  binder design against many targets using only tens of designs. A design campaign nonetheless demands expertise that spans target biology, structural modeling, and a fast-moving set of computational tools, as well as days of orchestrating software and compute. We asked how much of this expertise and labor an AI agent could supply. We wrote the working knowledge of a binder design campaign into a single protocol prompt that specifies no epitope, scaffold, or sequence for any target. Working from it, and without human input into any design decision except as described in Methods, Claude Opus 4.8 and Mythos Preview ran 24– to 48-hour campaigns against 16 targets. They researched each target, chose epitopes, installed and ran open-source protein design and structure-prediction models, optimized their candidates\n                  <jats:italic>in silico</jats:italic>\n                  , and delivered 30 ranked designs per target. Two independent contract research organizations synthesized every ordered design exactly as delivered and measured its binding, with 15 of the 16 targets giving interpretable measurements. Claude designed binders against 14 of them, and 354 of 1,320 designs bound, a hit rate of 27%; among the designs ranked first for each target in each campaign that covered 13 or more targets, 49% bound. Designing against 14 targets at once in a single 48-hour session, Mythos Preview and Opus 4.8 achieved hit rates of 26.7% and 22.6%; designing against one target at a time in 24-hour sessions, Mythos Preview’s hit rate was 35.1%. On the E3 ligase subunit RBX1, recently the subject of an open design competition in which 9 of 245\n                  <jats:italic>de novo</jats:italic>\n                  designs bound, 28 of Claude’s 90 designs bound. The tightest of them bound with a\n                  <jats:italic>K</jats:italic>\n                  <jats:sub>D</jats:sub>\n                  of 3.9 nM, against 45 nM for the competition’s winning entry re-synthesized and measured on the same plate. Although cross-species reactivity was only a secondary objective of the prompt, 130 of the 233 binders with an evaluable titration against the mouse ortholog of their target also bound it. Every model Claude used is open-source, which places campaigns of this kind within reach of any laboratory.\n                  <jats:sup>1</jats:sup>\n                  We release the prompts, computational models of all 1,440 designs, and the binding data for the 1,320 designs with reliable measurements as a reproducible protocol for autonomous binder design and a benchmark dataset for the field.\n                  <jats:sup>2</jats:sup>\n                </jats:p>",
+      "DOI": "10.64898/2026.11.29.770055",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ],
+        "date-time": "2026-12-09T05:30:16Z",
+        "timestamp": 1796794216000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Autonomous\n                  <i>de novo</i>\n                  protein binder design with Claude"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0009-6431-0650",
+          "authenticated-orcid": false,
+          "given": "Amir",
+          "family": "Shanehsazzadeh",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Anthropic, San Francisco, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-023-06415-8"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.09.18.676967"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-025-09076-9"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.4",
+          "unstructured": "Ring, A. M. FreeBindCraft: BindCraft with optional PyRosetta bypass. https://github.com/cytokineking/FreeBindCraft (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.11.20.689494"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.04.06.647261"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.08.15.670450"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.05.01.722168"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2503.00710"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2507.09466"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2603.27950"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.07.02.662497"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.10.10.681530"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2409.08022"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-023-06728-8"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.add2187"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.09.30.679633"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/S41586-021-03819-2"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2021.10.04.463034"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/S41586-024-07487-W"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.21",
+          "doi-asserted-by": "crossref",
+          "first-page": "2625",
+          "DOI": "10.1038/s41467-023-38328-5",
+          "article-title": "Improving de novo protein binder design with deep learning",
+          "volume": "14",
+          "year": "2023",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.08.14.670059"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nature23912"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-022-04654-9"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2507.19375"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-023-06792-0"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.27",
+          "doi-asserted-by": "crossref",
+          "first-page": "525",
+          "DOI": "10.1038/s42256-024-00832-8",
+          "article-title": "Augmenting large language models with chemistry tools",
+          "volume": "6",
+          "year": "2024",
+          "journal-title": "Nature Machine Intelligence"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/S41586-025-09442-9"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.29",
+          "doi-asserted-by": "crossref",
+          "first-page": "487",
+          "DOI": "10.1038/s41586-026-10644-y",
+          "article-title": "Accelerating scientific discovery with Co-Scientist",
+          "volume": "655",
+          "year": "2026",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.30",
+          "doi-asserted-by": "crossref",
+          "first-page": "1389",
+          "DOI": "10.1039/D4DD00013G",
+          "article-title": "ProtAgents: Protein discovery via large language model multi-agent collaborations combining physics and machine learning",
+          "volume": "3",
+          "year": "2024",
+          "journal-title": "Digital Discovery"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.31",
+          "unstructured": "Adaptyv Bio. Can LLMs design proteins? How AI agents tied 10 human teams at designing TREM2 binders. https://www.adaptyvbio.com/blog/agents-vs-humans (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.32",
+          "unstructured": "Adaptyv Bio & muni. Adaptyv x muni hackathon: AI agents vs humans (ProteinBase collection). https://proteinbase.com/collections/adaptyv-x-muni-hackathon-ai-agents-vs-humans (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.33",
+          "unstructured": "muni. Muni Proteina-Complexa auto research (Proteinbase collection muni-proteina-complex-auto-research). https://proteinbase.com/collections/muni-proteina-complex-auto-research (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2602.00019"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.04.21.719907"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2603.29727"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.37",
+          "unstructured": "Boltz. Driving the Boltz API with agents and integration with Claude Science. https://boltz.bio/boltz-claude (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.38",
+          "doi-asserted-by": "crossref",
+          "first-page": "D609",
+          "DOI": "10.1093/nar/gkae1010",
+          "article-title": "UniProt: The universal protein knowledgebase in 2025",
+          "volume": "53",
+          "author": "The UniProt Consortium",
+          "year": "2024",
+          "journal-title": "Nucleic Acids Research"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.39",
+          "unstructured": "Anthropic. Introducing Claude Opus 4.8. https://www.anthropic.com/news/claude-opus-4-8 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.40",
+          "unstructured": "Anthropic. System Card: Claude Mythos Preview. https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.41",
+          "unstructured": "Shuai, R. , et al. Accelerating open-source biomolecular models with Claude. https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.42",
+          "unstructured": "Anthropic. Claude Science, an AI workbench for scientists, is now available. https://www.anthropic.com/news/claude-science-ai-workbench (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.06.03.729735"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.44",
+          "unstructured": "Biohub. ESMFold2 and ESMFold2-Fast: Model weights and the esm inference package. https://huggingface.co/biohub/ESMFold2 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.01.08.631967"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.04.10.717613"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.02.10.637595"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.48",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0161879"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.49",
+          "doi-asserted-by": "crossref",
+          "first-page": "679",
+          "DOI": "10.1038/s41592-022-01488-1",
+          "article-title": "ColabFold: Making protein folding accessible to all",
+          "volume": "19",
+          "year": "2022",
+          "journal-title": "Nature Methods"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2024.11.19.624167"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.51",
+          "unstructured": "Adaptyv Bio. Introducing BenchBB and the community paper of the Protein Design Competition. https://www.adaptyvbio.com/blog/benchbb/ (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.52",
+          "unstructured": "Adaptyv Bio. Protein Optimization 101: Insights from the literature. https://www.adaptyvbio.com/blog/po101 (2024)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.53",
+          "unstructured": "Adaptyv Bio. Protein Optimization 102: Lessons from the protein design competition (EGFR round 1 results). https://www.adaptyvbio.com/blog/po102/ (2024)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.54",
+          "unstructured": "Adaptyv Bio. Protein Optimization 103: Racing to the Top 100. https://www.adaptyvbio.com/blog/po103 (2024)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.55",
+          "unstructured": "Adaptyv Bio. Protein design competition: Has binder design been solved? https://www.adaptyvbio.com/blog/po104/ (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.04.17.648362"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.57",
+          "unstructured": "Adaptyv Bio. Adaptyv EGFR competition round 1 (Proteinbase collection adaptyv-egfr-competition-round-1). https://proteinbase.com/collections/adaptyv-egfr-competition-round-1 (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.58",
+          "unstructured": "Adaptyv Bio. Adaptyv EGFR binder design competition round 2 (collection). https://proteinbase.com/collections/adaptyv-egfr-competition-round-2 (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.59",
+          "unstructured": "Adaptyv Bio. Case study: Designing modular protein sensors using BindCraft. https://www.adaptyvbio.com/blog/mbp (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.60",
+          "unstructured": "bioArena & Adaptyv Bio. bioArena x Adaptyv hackathon: AI agents for TREM2 binder design (ProteinBase competition page). https://proteinbase.com/competitions/bioarena-adaptyv-trem2 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.61",
+          "unstructured": "EPFL & Adaptyv Bio. EPFL Protein Design Week x Adaptyv: Myostatin (GDF-8) binder design. https://proteinbase.com/competitions/epfl-adaptyv-myostatin (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.62",
+          "unstructured": "GEM Workshop & Adaptyv Bio. GEM x Adaptyv Bio 2026 RBX1 binder design competition (announcement page). https://www.gembio.ai/gemadaptyv2026 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.63",
+          "unstructured": "GEM Workshop & Adaptyv Bio. GEM x Adaptyv: RBX1 binder design competition, results. https://proteinbase.com/collections/gem-x-adaptyv-rbx1-binder-design-competition-results (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.64",
+          "unstructured": "GEM Workshop & Adaptyv Bio. GEM x Adaptyv: RBX1 binder design competition (ProteinBase competition page). https://proteinbase.com/competitions/gem-adaptyv-rbx1 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.65",
+          "unstructured": "Adaptyv Bio. What happened in the Nipah protein design competition so far? https://www.adaptyvbio.com/blog/nipah-submissions/ (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.66",
+          "unstructured": "Adaptyv Bio. Nipah binder competition (competition page, ProteinBase). https://proteinbase.com/competitions/adaptyv-nipah-competition (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.67",
+          "unstructured": "Adaptyv Bio. Nipah competition results. https://proteinbase.com/collections/nipah-binder-competition-results (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.68",
+          "unstructured": "Adaptyv Bio. RFdiffusion re-validation collection. https://proteinbase.com/collections/rfdiffusion-re-validation (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.69",
+          "unstructured": "Adaptyv Bio. BindCraft v1 re-validation collection. https://proteinbase.com/collections/bindcraft1-revalidation (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.70",
+          "unstructured": "Adaptyv Bio. BoltzGen release designs collection. https://proteinbase.com/collections/boltzgen-release (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.71",
+          "unstructured": "Adaptyv Bio. ProteinBase: The home of protein design data. https://proteinbase.com/ (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.72",
+          "unstructured": "Google DeepMind. AlphaProteo generates novel proteins for biology and health research. https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/ (2024)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btu739"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.74",
+          "unstructured": "Anthropic. Introducing Claude Sonnet 5. https://www.anthropic.com/news/claude-sonnet-5 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.75",
+          "unstructured": "Google DeepMind. AlphaFold v2.3.0 technical note (AlphaFold-Multimer v3 model parameters). https://github.com/google-deepmind/alphafold/blob/main/docs/technical_note_v2.3.0.md (2022)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.76",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.06.14.659707"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.77",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2024.10.10.615955"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.78",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5281/zenodo.19485145"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.79",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.08.14.670328"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.80",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2607.03787"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.81",
+          "unstructured": "Ovchinnikov, S ., et al. AlphaFold3-architecture JAX inference code with ported OpenFold3 weights. https://github.com/sokrypton/alphafold3 (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.82",
+          "unstructured": "Escalante Bio. Mosaic: Composable protein design by gradient optimisation through structure predictors. https://github.com/escalante-bio/mosaic (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.83",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.11.08.686881"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.84",
+          "doi-asserted-by": "crossref",
+          "first-page": "237",
+          "DOI": "10.1038/s41586-026-10670-w",
+          "article-title": "Zero-shot design of drug-binding proteins via neural iterative selection–expansion",
+          "volume": "656",
+          "year": "2026",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.85",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-021-04184-w"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.4653"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.87",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2307371120"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.88",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adq1741"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.89",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-023-06953-1"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.90",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07601-y"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.91",
+          "unstructured": "EvolutionaryScale. ESM Cambrian: Revealing the mysteries of proteins with unsupervised learning. https://www.evolutionaryscale.ai/blog/esm-cambrian (2024)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.92",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/bip.360221211"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.93",
+          "doi-asserted-by": "crossref",
+          "first-page": "8724",
+          "DOI": "10.1038/s41467-024-52951-w",
+          "article-title": "Unmasking AlphaFold to integrate experiments and predictions in multimeric complexes",
+          "volume": "15",
+          "year": "2024",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.94",
+          "unstructured": "Dunbrack Lab. IPSAE: Code for the ipSAE interface score. https://github.com/DunbrackLab/IPSAE (2025)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.95",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btae586"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.96",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt.3988"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.97",
+          "doi-asserted-by": "crossref",
+          "first-page": "1109",
+          "DOI": "10.1038/s41592-022-01585-1",
+          "article-title": "US-align: Universal structure alignments of proteins, nucleic acids, and macromolecular complexes",
+          "volume": "19",
+          "year": "2022",
+          "journal-title": "Nature Methods"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.98",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gki524"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.99",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01773-0"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.100",
+          "unstructured": "Google DeepMind. AlphaFold 3 inference pipeline (source code and model parameters on request). https://github.com/google-deepmind/alphafold3 (2024)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.101",
+          "doi-asserted-by": "crossref",
+          "first-page": "665",
+          "DOI": "10.1038/s41592-020-0848-2",
+          "article-title": "Macromolecular modeling and design in Rosetta: Recent methods and frameworks",
+          "volume": "17",
+          "year": "2020",
+          "journal-title": "Nature Methods"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.102",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btq007"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.103",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ads0018"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.104",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ab.2005.09.034"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.105",
+          "doi-asserted-by": "crossref",
+          "first-page": "791",
+          "DOI": "10.2174/138620709789104915",
+          "article-title": "Label-Free Detection of Biomolecular Interactions Using BioLayer Interferometry for Kinetic Characterization",
+          "volume": "12",
+          "year": "2009",
+          "journal-title": "Combinatorial Chemistry & High Throughput Screening"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.106",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1177/001316446002000104"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.107",
+          "first-page": "719",
+          "article-title": "Statistical Aspects of the Analysis of Data From Retrospective Studies of Disease",
+          "volume": "22",
+          "year": "1959",
+          "journal-title": "JNCI: Journal of the National Cancer Institute"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.108",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2282717"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.109",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-019-0686-2"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.110",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1742-5468/ab39d9"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.111",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btp163"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.112",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/mcse.2007.55"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.113",
+          "unstructured": "Schrödinger, LLC. The PyMOL Molecular Graphics System, Version 3.1. https://www.pymol.org/citing."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.114",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0021-9258(18)71533-0"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.115",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.94.14.7192"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.116",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.15252/embj.201797883"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.117",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1714622115"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.118",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2015.09.010"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.119",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.7554/eLife.20391"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.120",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2008.10.019"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.121",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/43705"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.122",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0092-8674(02)00963-7"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.123",
+          "doi-asserted-by": "crossref",
+          "first-page": "567",
+          "DOI": "10.1038/nsmb.1435",
+          "article-title": "Structural basis of Nipah and Hendra virus attachment to their cell-surface receptor ephrin-B2",
+          "volume": "15",
+          "year": "2008",
+          "journal-title": "Nature Structural & Molecular Biology"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.124",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0804797105"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.125",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2025.12.20.695652"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.126",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.ppat.1001236"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.127",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2014.04.034"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.128",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/416703a"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.129",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.aab1452"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.130",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0013719"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.131",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2210/pdb9hag/pdb"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.132",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0969-2126(97)00253-0"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.133",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/scisignal.2000954"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.134",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.RA118.002352"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.135",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.neuron.2006.09.034"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.136",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0092-8674(00)80456-0"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.137",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1182/blood-2011-11-390922"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.138",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/28.1.235"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.139",
+          "unstructured": "Adaptyv Bio & EPFL Protein Design Week. GDF-8 challenge results (ProteinBase collection, 100 designs from EPFL Protein Design Week tested against the myostatin (GDF-8) latent complex). https://proteinbase.com/collections/gdf-8-challenge-results (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.140",
+          "unstructured": "Adaptyv Bio & Berlin Bio. Berlin Bio x Adaptyv: 15-PGDH binder design competition (ProteinBase collection, 117 designs from the Berlin Bio x AI hackathon tested against 15-PGDH). https://proteinbase.com/collections/berlin-bio-x-adaptyv-15-pgdh-binder-design-competition (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.141",
+          "unstructured": "Mandrake Bio. We don’t even design binders!! https://research.mandrake.bio/p/we-dont-even-design-binders (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.142",
+          "unstructured": "Boyd, N. Winning the de novo portion of the Adaptyv Nipah binder competition. https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/ (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.143",
+          "unstructured": "bioArena, Adaptyv Bio & muni. bioArena hackathon: In Silico to In Vitro (TREM2 binder design, San Francisco, February 2026). https://luma.com/a6t92ohv (2026)."
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.144",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/intimm/dxu102"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.145",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.07.05.663018"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.146",
+          "doi-asserted-by": "crossref",
+          "first-page": "1639",
+          "DOI": "10.1038/s42003-025-09030-7",
+          "article-title": "Design of minibinder proteins as universal antagonists against canine and human TNFα",
+          "volume": "8",
+          "year": "2025",
+          "journal-title": "Communications Biology"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.147",
+          "doi-asserted-by": "crossref",
+          "first-page": "2066",
+          "DOI": "10.1002/pro.3029",
+          "article-title": "Rational design of TNFα binding proteins based on the de novo designed protein DS119",
+          "volume": "25",
+          "year": "2016",
+          "journal-title": "Protein Science"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.148",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adp1779"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.149",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-018-0509-0"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.150",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2207974120"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.151",
+          "doi-asserted-by": "crossref",
+          "first-page": "1101",
+          "DOI": "10.1038/s41467-025-67866-3",
+          "article-title": "Improved protein binder design using β-pairing targeted RFdiffusion",
+          "volume": "17",
+          "year": "2026",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.152",
+          "doi-asserted-by": "crossref",
+          "first-page": "151322",
+          "DOI": "10.1016/j.bbrc.2025.151322",
+          "article-title": "De novo design protein binders for MBP and GST tags",
+          "volume": "748",
+          "year": "2025",
+          "journal-title": "Biochemical and Biophysical Research Communications"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.153",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2511.22311"
+        },
+        {
+          "key": "2026121203050509000_2026.11.29.770055v1.154",
+          "unstructured": "Cho, Y. , Didi, K. , Livne, M. , Gion, K. & Dallago, C. BindClaw: Adapting biological mechanisms for agentic protein design. https://research.nvidia.com/labs/dbr/assets/pages/bindclaw/ (2026)."
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.29.770055",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T11:05:23Z",
+        "timestamp": 1797073523000
+      },
+      "score": 58.667103,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.29.770055"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "references-count": 154,
+      "URL": "https://doi.org/10.64898/2026.11.29.770055",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

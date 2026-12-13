@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "pmid": "43145909",
+    "doi": "10.2174/0113892010501449261123112655",
+    "title": "AlphaFold2-Based Structural Prediction and Benchmarking of Full- Length Human SRPK1 Against the Experimental Crystal Structure PDB 5MXX."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Serine/Arginine Protein Kinase 1 (SRPK1) is a member of the splicing-related protein kinase family and plays a critical role in regulating neuron-specific alternative splicing, thereby contributing to the generation of diverse protein isoforms. Despite its biological importance, detailed structural information remains limited for several regions and conformational states of SRPK1. AlphaFold2-based structural prediction offers an approach for modeling full-length proteins and identifying regions of high and low structural confidence. METHODS: In this study, we applied an AlphaFold2/ColabFold-based computational workflow to model the full-length human SRPK1 protein (UniProt Q96SB4-2; 655 amino acids). Multiple sequence alignments were generated using an MMseqs2-based workflow, and five independent AlphaFold2-pTM models were generated using ColabFold v1.6.1. Model quality and structural uncertainty were assessed using predicted Local Distance Difference Test (pLDDT), Predicted Aligned Error (PAE), and predicted Template Modeling (pTM) scores. To independently evaluate structural accuracy, the predicted models were compared with the experimentally determined human SRPK1 crystal structure PDB 5MXX. Potential SRPK1 interaction interfaces were considered as computational, hypothesis-generating models rather than experimentally established interactions. RESULTS: The five predicted SRPK1 models exhibited broadly consistent overall structural features, with variation in local confidence across the 655-residue sequence. Experimental structural comparison was restricted to the 361 SRPK1 residues resolved in PDB 5MXX. The five full-length SRPK1 models exhibited mean pLDDT scores ranging from 66.6 to 69.6, indicating moderate overall confidence in the predictions. In contrast, the predicted residues corresponding to the experimentally resolved region of SRPK1 (PDB ID: 5MXX) showed a mean pLDDT of 95.53, indicating high local prediction confidence within this region. The rank-1 AlphaFold2 model showed a Calpha RMSD of 0.81 A across these experimentally resolved residues, with RMSDs of 0.68 A and 0.87 A for residues 56-237 and 477-655, respectively. Across all five predicted models, RMSD values relative to the experimentally resolved structure ranged from 0.79 to 0.82 A. The experimentally resolved residues showed high predicted local confidence, with a mean pLDDT of 95.53; 100% had pLDDT values >/=70 and 93.1% had pLDDT values >/=90. DISCUSSION: The close structural agreement between the predicted models and the experimentally determined SRPK1 structure supports the reliability of the high-confidence regions of the full-length prediction. However, the lower-confidence regions and predicted interaction interfaces warrant cautious interpretation because they were not independently confirmed by experimental structural or dynamic analyses. The workflow therefore provides a useful framework for identifying structurally reliable regions and generating testable hypotheses for subsequent molecular dynamics, docking, biochemical, and structural studies. CONCLUSION: The present study provides an integrated computational framework that combines AlphaFold2/ ColabFold predictions, evolutionary sequence information, confidence assessment, and independent experimental structural benchmarking. The agreement with PDB 5MXX supports the structural reliability of the experimentally resolved regions of the predicted SRPK1 model, whereas regions not represented in the experimental structure should be interpreted with caution. This framework may facilitate future investigation of SRPK1 interaction interfaces and ligand-binding regions through experimentally testable computational and structural approaches.",
+    "keywords": [
+      "AlphaFold2",
+      "ColabFold",
+      "PDB 5MXX",
+      "SRPK1",
+      "multiple sequence alignment",
+      "pLDDT",
+      "protein structure prediction",
+      "structural validation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Roy, Sagor Kumar",
+        "Barman, Ashima",
+        "Lacmane, Bijal Arvinkumar"
+      ],
+      "short_names": [
+        "Roy SK",
+        "Barman A",
+        "Lacmane BA"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2723-2608",
+        "ORCID: 0009-0001-4967-4941"
+      ],
+      "affiliations": [
+        "Department of Neurology, TMSS Medical College and RC Hospital, Thengamara, Bogura-5800, Rajshahi, Bangladesh.",
+        "Department of Medical Physics and Biomedical Engineering, Gono Bishwabidyalay (University), Ashulia, Savar, Dhaka-1344, Bangladesh.",
+        "Department of Infectious Diseases, Universidade Nova de Lisboa, Instituto de Higiene e Medicina Tropical, Santo Antonio dos Cavaleiros-2660-450, Portugal."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Roy, Sagor Kumar",
+        "short_name": "Roy SK",
+        "identifiers": [
+          "0000-0002-2723-2608"
+        ],
+        "affiliations": [
+          "Department of Neurology, TMSS Medical College and RC Hospital, Thengamara, Bogura-5800, Rajshahi, Bangladesh."
+        ]
+      },
+      {
+        "full_name": "Barman, Ashima",
+        "short_name": "Barman A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medical Physics and Biomedical Engineering, Gono Bishwabidyalay (University), Ashulia, Savar, Dhaka-1344, Bangladesh."
+        ]
+      },
+      {
+        "full_name": "Lacmane, Bijal Arvinkumar",
+        "short_name": "Lacmane BA",
+        "identifiers": [
+          "0009-0001-4967-4941"
+        ],
+        "affiliations": [
+          "Department of Infectious Diseases, Universidade Nova de Lisboa, Instituto de Higiene e Medicina Tropical, Santo António dos Cavaleiros-2660-450, Portugal."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current pharmaceutical biotechnology"
+    ],
+    "journal_abbrev": [
+      "Curr Pharm Biotechnol"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 05:32",
+    "fetched_at": "2026-12-13 15:31:49"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43145909",
+      "42475469",
+      "40320752",
+      "36049478",
+      "42691505",
+      "40251890",
+      "36321557",
+      "39659588",
+      "39115813",
+      "40131945",
+      "42421755",
+      "41874397",
+      "42508035",
+      "43079968",
+      "42568581",
+      "38907110",
+      "38109881",
+      "42657169",
+      "43062557",
+      "43056942",
+      "35562983",
+      "36769074",
+      "40937679",
+      "12850141",
+      "41310253",
+      "39337622",
+      "42732698",
+      "27172383",
+      "42759151",
+      "40688505",
+      "42222300",
+      "39046952",
+      "42341425",
+      "42117672",
+      "37693436",
+      "42864927",
+      "40501571",
+      "42093884",
+      "42670867",
+      "22113924",
+      "37113259",
+      "42694262",
+      "42462224",
+      "42119874",
+      "42336024",
+      "18803867",
+      "23912807",
+      "36525975",
+      "42672009",
+      "43052745",
+      "41454828",
+      "41666568",
+      "42511819",
+      "36344848",
+      "9485491",
+      "40080667",
+      "40603041",
+      "32093544",
+      "41608648",
+      "42289978",
+      "35634782",
+      "15579102",
+      "16545112",
+      "42764831",
+      "43010092",
+      "31641093",
+      "31994759",
+      "41822751",
+      "42925763",
+      "30390544",
+      "36479776",
+      "42302011",
+      "22035036",
+      "42906387",
+      "36680514",
+      "18831774",
+      "38173876",
+      "42746114",
+      "41473737",
+      "36926275",
+      "41201924",
+      "35785970",
+      "42938289",
+      "38226524",
+      "36637199",
+      "43088710",
+      "42816987",
+      "27832483",
+      "39150724",
+      "39647695",
+      "39697677",
+      "36304335",
+      "42380654",
+      "41028845",
+      "41606170",
+      "41084281",
+      "40191290",
+      "33001599",
+      "35561203",
+      "23148689"
+    ],
+    "review": [
+      "43145909",
+      "36321557",
+      "38907110",
+      "15579102",
+      "42906387",
+      "36926275",
+      "27832483",
+      "39150724"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

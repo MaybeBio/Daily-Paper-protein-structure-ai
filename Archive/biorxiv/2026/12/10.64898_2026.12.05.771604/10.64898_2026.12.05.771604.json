@@ -1,0 +1,461 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.05.771604",
+  "title": "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid–protein complexes",
+  "doi": "10.64898/2026.12.05.771604",
+  "abstract": "Lipids can bind to well-defined protein pockets to form non-annular lipid–protein complexes that regulate immune recognition, lipid transport, cell signaling, metabolism, and other biological processes. However, existing general-purpose docking and co-folding methods often struggle to accurately predict lipid binding poses while maintaining physical plausibility. To address this challenge, we introduce LipidBoltz, an open-source co-folding model that adapts Boltz-1 through fine-tuning on 1,839 curated experimental non-annular lipid–protein complexes, incorporating protein-based rigid alignment and an enhanced diffusion loss that emphasizes lipid coordinate accuracy and lipid–protein interfacial geometry. On a benchmark of 54 held-out lipid–protein complexes, LipidBoltz achieves higher mean lipid-pose success rates than pretrained Boltz-1 and AlphaFold 3 (60% versus 44% and 50% at a 3 Å RMSD threshold, respectively). LipidBoltz also achieves higher mean PoseBusters-valid success rates at a 3 Å RMSD threshold (54% versus 40% and 33%, respectively) while preserving high protein-structure prediction accuracy (LDDT 0.91, TM-score 0.96). These improvements extend to lipid–protein complexes with low similarity to the training data, although generalization to structurally distant complexes remains challenging. By improving the accuracy and physical plausibility of predicted lipid binding poses, LipidBoltz provides a foundation for investigating lipid–protein binding modes at the atomic level and generating experimentally testable hypotheses in lipid biology.",
+  "authors": [
+    "Li-Yen Yang",
+    "Yunan Luo",
+    "Andrew C. McShan"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "2026-12-12T14:50:11Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771604",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771604.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T15:04:26Z",
+        "timestamp": 1797087866284,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 42,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                9
+              ]
+            ],
+            "date-time": "2026-12-09T00:00:00Z",
+            "timestamp": 1796774400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "National Science Foundation",
+          "award": [
+            "2442018"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2442018"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Institute of General Medical Sciences of the National Institutes of Health",
+          "award": [
+            "R35GM150890"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "R35GM150890"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/04q48ey07",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>Lipids can bind to well-defined protein pockets to form non-annular lipid–protein complexes that regulate immune recognition, lipid transport, cell signaling, metabolism, and other biological processes. However, existing general-purpose docking and co-folding methods often struggle to accurately predict lipid binding poses while maintaining physical plausibility. To address this challenge, we introduce LipidBoltz, an open-source co-folding model that adapts Boltz-1 through fine-tuning on 1,839 curated experimental non-annular lipid–protein complexes, incorporating protein-based rigid alignment and an enhanced diffusion loss that emphasizes lipid coordinate accuracy and lipid–protein interfacial geometry. On a benchmark of 54 held-out lipid–protein complexes, LipidBoltz achieves higher mean lipid-pose success rates than pretrained Boltz-1 and AlphaFold 3 (60% versus 44% and 50% at a 3 Å RMSD threshold, respectively). LipidBoltz also achieves higher mean PoseBusters-valid success rates at a 3 Å RMSD threshold (54% versus 40% and 33%, respectively) while preserving high protein-structure prediction accuracy (LDDT 0.91, TM-score 0.96). These improvements extend to lipid–protein complexes with low similarity to the training data, although generalization to structurally distant complexes remains challenging. By improving the accuracy and physical plausibility of predicted lipid binding poses, LipidBoltz provides a foundation for investigating lipid–protein binding modes at the atomic level and generating experimentally testable hypotheses in lipid biology.</jats:p>",
+      "DOI": "10.64898/2026.12.05.771604",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T14:50:11Z",
+        "timestamp": 1797087011000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "LipidBoltz: fine-tuning a co-folding method for structure prediction of non-annular lipid–protein complexes"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Li-Yen",
+          "family": "Yang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Chemistry and Biochemistry, Georgia Institute of Technology, Atlanta, GA 30332, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7728-6412",
+          "authenticated-orcid": false,
+          "given": "Yunan",
+          "family": "Luo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Computational Science and Engineering, Georgia Institute of Technology, Atlanta, GA, 30332, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3212-9867",
+          "authenticated-orcid": false,
+          "given": "Andrew C.",
+          "family": "McShan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Chemistry and Biochemistry, Georgia Institute of Technology, Atlanta, GA 30332, USA"
+            },
+            {
+              "name": "Georgia Tech Center for Functional Lipids, Georgia Institute of Technology, Atlanta, GA 30332, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.bbamem.2013.11.009"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0005-2736(03)00056-7"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/anie.201914411"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/bi050668w"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmb.2004.07.063"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2004.01.013"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/ni1225"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nri2191"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s12276-023-01053-6"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nri1605"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1606294113"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-025-56256-4"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1074/jbc.M113.527325"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/jacs.5b01965"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.biochem.6c00170"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev-biophys-090721-072718"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1146/annurev-biochem-013118-111508"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.chemrev.8b00451"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42004-024-01384-z"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-023-43392-y"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.bbamem.2022.184068"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/jcc.21334"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.23",
+          "unstructured": "Corso, G. , Stärk, H. , Jing, B. , Barzilay, R. , Jaakkola, T. : DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking. Presented at the International Conference on Learning Representations (ICLR) February 11 (2023)."
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41586-024-07487-w"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2024.10.10.615955"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adl2528"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2024.11.19.624167"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.str.2015.05.006"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jctc.1c00708"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acs.jcim.6c01457"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-025-63947-5"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2023.01.24.525373"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.33",
+          "unstructured": "RDKit: Open-source cheminformatics, http://www.rdkit.org."
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.34",
+          "unstructured": "(IUCr) OpenStructure: an integrated software framework for computational structural biology, https://journals.iucr.org/d/issues/2013/05/00/ic5090/index.html."
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1039/D3SC04185A"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btt473"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.20264"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.26601"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s12915-022-01233-2"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2024.08.06.606844"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.ppat.1014073"
+        },
+        {
+          "key": "2026121206500567000_2026.12.05.771604v1.42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt.3988"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.05.771604",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            12
+          ]
+        ],
+        "date-time": "2026-12-12T14:50:13Z",
+        "timestamp": 1797087013000
+      },
+      "score": 65.95125,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.05.771604"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "references-count": 42,
+      "URL": "https://doi.org/10.64898/2026.12.05.771604",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

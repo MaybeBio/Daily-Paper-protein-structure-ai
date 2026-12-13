@@ -1,0 +1,131 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.07.772074",
+  "title": "Multitask sequence-to-omics models learn spurious off-target effects of predictive motifs across cell contexts",
+  "doi": "10.64898/2026.12.07.772074",
+  "abstract": "Supervised deep learning sequence-to-omics models are used to decipher regulatory sequence logic, predict variant effects, and design synthetic sequences. These applications implicitly assume that a model’s predicted response to changing a sequence feature reflects that feature’s causal biological effect in the target cell context. Testing contemporary single-task and multitask chromatin accessibility models with complementary sequence attribution and counterfactual perturbation methods, we find that all evaluated multitask models assign biologically implausible effects to well-understood sequence motifs in off-target cell contexts. Selecting training loci that exhibit differential signal across cell contexts and are enriched for distinct sequence motifs is sufficient to induce these spurious associations; multitask training amplifies them, and they persist after fine-tuning on single-task data due to overlapping, entangled representations. Standard model evaluations miss these artifacts, which substantially distort counterfactual predictions of motif effects and can be exploited during model-guided sequence design. By contrast, single-task models trained with compositionally matched backgrounds are unaffected, and we demonstrate that these models can guide counterfactual fine-tuning of multitask models to suppress spurious motif responses without degrading predictive performance.",
+  "authors": [
+    "Obbad K",
+    "Nair S",
+    "Min A",
+    "Daniels K",
+    "Noble WS",
+    "Schreiber J",
+    "Kundaje A"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772074",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772074.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1387854",
+    "raw_record": {
+      "id": "PPR1387854",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.07.772074",
+      "title": "Multitask sequence-to-omics models learn spurious off-target effects of predictive motifs across cell contexts",
+      "authorString": "Obbad K, Nair S, Min A, Daniels K, Noble WS, Schreiber J, Kundaje A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Obbad K",
+            "lastName": "Obbad",
+            "firstName": "Kamal",
+            "initials": "K"
+          },
+          {
+            "fullName": "Nair S",
+            "lastName": "Nair",
+            "firstName": "Surag",
+            "initials": "S"
+          },
+          {
+            "fullName": "Min A",
+            "lastName": "Min",
+            "firstName": "Alan",
+            "initials": "A"
+          },
+          {
+            "fullName": "Daniels K",
+            "lastName": "Daniels",
+            "firstName": "Kyle",
+            "initials": "K"
+          },
+          {
+            "fullName": "Noble WS",
+            "lastName": "Noble",
+            "firstName": "William",
+            "initials": "WS"
+          },
+          {
+            "fullName": "Schreiber J",
+            "lastName": "Schreiber",
+            "firstName": "Jacob",
+            "initials": "J"
+          },
+          {
+            "fullName": "Kundaje A",
+            "lastName": "Kundaje",
+            "firstName": "Anshul",
+            "initials": "A"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Supervised deep learning sequence-to-omics models are used to decipher regulatory sequence logic, predict variant effects, and design synthetic sequences. These applications implicitly assume that a model’s predicted response to changing a sequence feature reflects that feature’s causal biological effect in the target cell context. Testing contemporary single-task and multitask chromatin accessibility models with complementary sequence attribution and counterfactual perturbation methods, we find that all evaluated multitask models assign biologically implausible effects to well-understood sequence motifs in off-target cell contexts. Selecting training loci that exhibit differential signal across cell contexts and are enriched for distinct sequence motifs is sufficient to induce these spurious associations; multitask training amplifies them, and they persist after fine-tuning on single-task data due to overlapping, entangled representations. Standard model evaluations miss these artifacts, which substantially distort counterfactual predictions of motif effects and can be exploited during model-guided sequence design. By contrast, single-task models trained with compositionally matched backgrounds are unaffected, and we demonstrate that these models can guide counterfactual fine-tuning of multitask models to suppress spurious motif responses without degrading predictive performance.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.07.772074"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-09",
+      "firstPublicationDate": "2026-12-08",
+      "firstIndexDate": "2026-12-09",
+      "hasEvaluations": "N"
+    }
+  }
+}

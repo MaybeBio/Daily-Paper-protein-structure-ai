@@ -1,0 +1,284 @@
+{
+  "identity": {
+    "pmid": "43141972",
+    "doi": "10.1002/smsc.70446",
+    "title": "Decoding Self-Assembly of Amino Acids via Molecular Dynamics, Experiments, and Machine Learning."
+  },
+  "content": {
+    "abstract": "Understanding amino acid (AA) self-assembly is essential for protein folding, amyloid formation, and biomaterial design, but a systematic comparison across all canonical AAs has been lacking. This study presents a residue-resolved analysis of AA self-assembly using temperature-annealing molecular dynamics (MD) simulations, along with experimental characterization and machine learning (ML) analysis. We analyzed cluster dynamics, structural compaction, and interaction energies, revealing distinct aggregation mechanisms, where aromatic AAs like phenylalanine, tryptophan, and tyrosine show strong aggregation due to close aromatic contacts, while charged and polar AAs such as arginine and histidine aggregate via hydrogen bonding and electrostatic interactions. Potential of mean force (PMF) calculations quantify the intermolecular stabilization of different AA aggregates. Microscopy and turbidity measurements align qualitatively with the simulated trends. Since several residues surpass their estimated solubility at the experimental concentration, the observed solids are anticipated to result from molecular association followed by nucleation, precipitation, or crystallization. A nested ML pipeline identified recurring physicochemical descriptors that differentiate between aggregating and non-aggregating AAs in this small dataset. Overall, this work offers a condition-specific comparison of AA self-assembly, providing a basis for developing testable hypotheses about structure-assembly relationships, rather than as a universally predictive framework.",
+    "keywords": [
+      "amino acids",
+      "biosensor",
+      "machine learning",
+      "molecular dynamics simulation",
+      "self-assembly"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kumar, Kush",
+        "Pujeri, Sachin Sudhakar",
+        "Mohan, Athul",
+        "Moirangthem, Miteshkumar",
+        "Ojha, Manisha",
+        "Meena, Chandrakala",
+        "Pushpavanam, Karthik Subramaniam",
+        "Meena, Santosh Kumar"
+      ],
+      "short_names": [
+        "Kumar K",
+        "Pujeri SS",
+        "Mohan A",
+        "Moirangthem M",
+        "Ojha M",
+        "Meena C",
+        "Pushpavanam KS",
+        "Meena SK"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-6660-6919",
+        "ORCID: 0009-0004-3659-3167",
+        "ORCID: 0009-0006-8538-4251",
+        "ORCID: 0000-0003-4340-5561",
+        "ORCID: 0000-0001-6312-2572",
+        "ORCID: 0000-0003-0170-9110"
+      ],
+      "affiliations": [
+        "Department of Chemical Engineering Indian Institute of Technology Ropar Rupnagar Punjab India.",
+        "Department of Chemical Engineering Indian Institute of Technology Gandhinagar Gandhinagar Gujarat India.",
+        "Department of Physics Indian Institute of Science Education and Research (IISER) Pune Maharashtra India.",
+        "Department of Chemical Engineering Indian Institute of Technology Ropar Rupnagar Punjab India.",
+        "Department of Chemical Engineering Indian Institute of Technology Gandhinagar Gandhinagar Gujarat India.",
+        "Department of Physics Indian Institute of Science Education and Research (IISER) Pune Maharashtra India.",
+        "Department of Chemical Engineering Indian Institute of Technology Gandhinagar Gandhinagar Gujarat India.",
+        "Department of Chemical Engineering Indian Institute of Technology Ropar Rupnagar Punjab India."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kumar, Kush",
+        "short_name": "Kumar K",
+        "identifiers": [
+          "0009-0000-6660-6919"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering Indian Institute of Technology Ropar Rupnagar Punjab India."
+        ]
+      },
+      {
+        "full_name": "Pujeri, Sachin Sudhakar",
+        "short_name": "Pujeri SS",
+        "identifiers": [
+          "0009-0004-3659-3167"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering Indian Institute of Technology Gandhinagar Gandhinagar Gujarat India."
+        ]
+      },
+      {
+        "full_name": "Mohan, Athul",
+        "short_name": "Mohan A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Physics Indian Institute of Science Education and Research (IISER) Pune Maharashtra India."
+        ]
+      },
+      {
+        "full_name": "Moirangthem, Miteshkumar",
+        "short_name": "Moirangthem M",
+        "identifiers": [
+          "0009-0006-8538-4251"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering Indian Institute of Technology Ropar Rupnagar Punjab India."
+        ]
+      },
+      {
+        "full_name": "Ojha, Manisha",
+        "short_name": "Ojha M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical Engineering Indian Institute of Technology Gandhinagar Gandhinagar Gujarat India."
+        ]
+      },
+      {
+        "full_name": "Meena, Chandrakala",
+        "short_name": "Meena C",
+        "identifiers": [
+          "0000-0003-4340-5561"
+        ],
+        "affiliations": [
+          "Department of Physics Indian Institute of Science Education and Research (IISER) Pune Maharashtra India."
+        ]
+      },
+      {
+        "full_name": "Pushpavanam, Karthik Subramaniam",
+        "short_name": "Pushpavanam KS",
+        "identifiers": [
+          "0000-0001-6312-2572"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering Indian Institute of Technology Gandhinagar Gandhinagar Gujarat India."
+        ]
+      },
+      {
+        "full_name": "Meena, Santosh Kumar",
+        "short_name": "Meena SK",
+        "identifiers": [
+          "0000-0003-0170-9110"
+        ],
+        "affiliations": [
+          "Department of Chemical Engineering Indian Institute of Technology Ropar Rupnagar Punjab India."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Small science"
+    ],
+    "journal_abbrev": [
+      "Small Sci"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/06 00:00",
+    "fetched_at": "2026-12-13 15:31:49"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43141972",
+      "42475469",
+      "23912807",
+      "28684415",
+      "24028418",
+      "41909144",
+      "30512023",
+      "21761818",
+      "41632317",
+      "42013392",
+      "42714942",
+      "42943837",
+      "30267956",
+      "20039666",
+      "42790247",
+      "36721873",
+      "42262767",
+      "37462931",
+      "21568346",
+      "21361324",
+      "31944667",
+      "25694059",
+      "19610672",
+      "19668872",
+      "34632193",
+      "41580257",
+      "25785896",
+      "32199918",
+      "36321557",
+      "20809197",
+      "41174399",
+      "11427046",
+      "31351390",
+      "36745579",
+      "21405976",
+      "34694771",
+      "27088564",
+      "39778221",
+      "37725682",
+      "42424685",
+      "42857684",
+      "42118388",
+      "15268287",
+      "22509291",
+      "41026125",
+      "27901138",
+      "41655460",
+      "23440928",
+      "42438122",
+      "18247591",
+      "26619132",
+      "30047829",
+      "43056942",
+      "40306810",
+      "42043606",
+      "39540607",
+      "40081065",
+      "12012343",
+      "35021752",
+      "21043521",
+      "42134754",
+      "41342450",
+      "41780445",
+      "29395383",
+      "38768265",
+      "18048057",
+      "23871602",
+      "22400976",
+      "38390392",
+      "38236500",
+      "29281290",
+      "21486062",
+      "42300948",
+      "27693688",
+      "42425344",
+      "34904892",
+      "37733746",
+      "19527662",
+      "39348223",
+      "23267112",
+      "39341565",
+      "26757617",
+      "40955610",
+      "40921337",
+      "31794666",
+      "20707549",
+      "35016505",
+      "42679129",
+      "42814674",
+      "37843759",
+      "42917244",
+      "30975901",
+      "42578546",
+      "41238679",
+      "42815324",
+      "23642026",
+      "39150724",
+      "40707560",
+      "28024626",
+      "42735595"
+    ],
+    "review": [
+      "43141972",
+      "42943837",
+      "32199918",
+      "36321557"
+    ],
+    "pmc": [
+      "13837407"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43141972/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.04.771313",
+  "title": "Expanding protein language models beyond natural sequences improves single-sequence structure prediction",
+  "doi": "10.64898/2026.12.04.771313",
+  "abstract": "Predicting a protein’s structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
+  "authors": [
+    "Min Su Yoon",
+    "Minkyung Baek"
+  ],
+  "published_date": "2026-12-07",
+  "updated_date": "2026-12-08T07:10:18Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771313",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771313.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T19:03:18Z",
+        "timestamp": 1796929398730,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 36,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2026-12-07T00:00:00Z",
+            "timestamp": 1796601600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Institute of Information & communications Technology Planning & Evaluation",
+          "award": [
+            "RS-2023-00220628"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2023-00220628"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01g0hqq23",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Institute of Information & communications Technology Planning & Evaluation",
+          "award": [
+            "RS-2025-02653113"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "RS-2025-02653113"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01g0hqq23",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Advanced GPU Utilization Support Program",
+          "award": [
+            "02-26-01-0152"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "02-26-01-0152"
+              ]
+            }
+          ]
+        },
+        {
+          "award": [
+            "2024ER230300"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2024ER230300"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/00qdsfq65",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>Predicting a protein’s structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.</jats:p>",
+      "DOI": "10.64898/2026.12.04.771313",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            8
+          ]
+        ],
+        "date-time": "2026-12-08T07:10:18Z",
+        "timestamp": 1796713818000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Expanding protein language models beyond natural sequences improves single-sequence structure prediction"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0000-9013-7657",
+          "authenticated-orcid": false,
+          "given": "Min Su",
+          "family": "Yoon",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biological Sciences, Seoul National University, Seoul, Republic of Korea"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3414-9404",
+          "authenticated-orcid": false,
+          "given": "Minkyung",
+          "family": "Baek",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biological Sciences, Seoul National University, Seoul, Republic of Korea"
+            },
+            {
+              "name": "Artificial Intelligence Institute, Seoul National University, Seoul, Republic of Korea"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.1",
+          "doi-asserted-by": "crossref",
+          "first-page": "160",
+          "DOI": "10.1038/s42003-023-04488-9",
+          "article-title": "AlphaFold2 reveals commonalities and novelties in protein structure space for 21 model organisms",
+          "volume": "6",
+          "year": "2023",
+          "journal-title": "Commun Biol"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.adq4946"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.04.23.650224"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ade2574"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.26593"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.2308788121"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2022.04.10.487779"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.add2187"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41592-025-02626-1"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.08.24.746828"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-022-01618-2"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.12",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Gut, J. A. , Kleinschmidt, N. & Lemmin, T . Synthetic sequence alignments as programmable probes of learned conformational landscapes in deep learning protein structure predictors. Bioinformatics 42, (2026).",
+          "DOI": "10.1093/bioinformatics/btag605"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.13",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Carcelén, L. , Casadesús, A. & Marcos, E . Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions. Protein Sci 35, (2026).",
+          "DOI": "10.1002/pro.70882"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2025.07.21.665991"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaa1079"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2411.02109"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.06.03.729735"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btu739"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2106.09685"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/pro.70731"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.20264"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/nbt.3988"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1111471108"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2020.12.15.422761"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1101/2023.12.07.570727"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/prot.70060"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.27",
+          "doi-asserted-by": "crossref",
+          "first-page": "442",
+          "DOI": "10.1038/s41467-025-67127-3",
+          "article-title": "Benchmarking all-atom biomolecular structure prediction with FoldBench",
+          "volume": "17",
+          "year": "2025",
+          "journal-title": "Nat Commun"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0161879"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01773-0"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/J.STR.2021.01.005"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.31",
+          "unstructured": "Vaswani, A. et al. Attention is All you Need. in Advances in Neural Information Processing Systems (eds Guyon, I. et al.) vol. 30 (Curran Associates, Inc., 2017)."
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.1412.6980"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.2002.05202"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.34",
+          "unstructured": "Hubbard, S. J. & Thornton, J. M. naccess . Computer Program, Department of Biochemistry and Molecular Biology, University College London 2, (1993)."
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.35",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Wells, J. et al. Chainsaw: protein domain segmentation with fully convolutional neural networks. Bioinformatics 40, (2024).",
+          "DOI": "10.1093/bioinformatics/btae296"
+        },
+        {
+          "key": "2026121010351402000_2026.12.04.771313v1.36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gki524"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.04.771313",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T18:35:26Z",
+        "timestamp": 1796927726000
+      },
+      "score": 66.259346,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.04.771313"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "references-count": 36,
+      "URL": "https://doi.org/10.64898/2026.12.04.771313",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

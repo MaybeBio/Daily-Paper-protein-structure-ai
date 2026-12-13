@@ -1,0 +1,246 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15013730/v1",
+  "title": "Ligand-Protein Specificity Predictions Using Physicsbased Ligand Docking Scoring Features in a Graph Neural Network",
+  "doi": "10.26434/chemrxiv.15013730/v1",
+  "abstract": "The site identification by ligand competitive saturation (SILCS) method combines explicit-solvent molecular dynamics and grand canonical Monte Carlo simulations of a target macromolecule in the presence of chemically diverse solutes to estimate the binding free energies associated with different functional groups. These interactions are represented as three-dimensional grid free energy (GFE) maps, which can subsequently be applied in downstream computer-aided drug design (CADD) workflows such 2 as SILCS-Monte Carlo docking. In such applications, ligand grid free energies (LGFE) are obtained by summing the GFE contributions of ligand functional groups to estimate ligand binding affinity. Although SILCS and LGFE-based scoring have been validated in numerous successful studies, the LGFE formalism implicitly assumes equal weighting of all functional group contributions, an approximation that may not accurately capture target-specific interactions. To overcome this limitation, previous studies have incorporated Bayesian machine learning approaches with LGFE when experimental binding data are available, resulting in improved predictive performance for individual targets. In the current work, we utilized deep learning, specifically graph-structured models, to investigate whether machine learning (ML) can more effectively learn how GFE contributions should be combined to produce a generalized, transferable binding affinity predictor. To this end, we develop a graph convolutional network (GCN) enriched scoring function that operates on molecular graphs based on SILCS functional group types annotated with GFE contributions. The resulting physics-based ML scoring function extends the conventional LGFE formalism by learning target-dependent relationships among functional group contributions. While the resulting GCN model showed improved predictability of relative and absolute binding affinities on the training set, its ability to predict relative binding affinities on the three test protein systems distinct from the training set remained limited. However, the model showed promising, although variable, performance in predicting ligand selectivity across the evaluated protein pairs, indicating its utility for prediction of ligand specificity, highlighting the potential of this model as a more reliable tool for ligand design focusing on protein selectivity optimization.",
+  "authors": [
+    "Wenbo Yu",
+    "David J. Weber",
+    "Alexander D. MacKerell"
+  ],
+  "published_date": "2026-12-10",
+  "updated_date": "2026-12-10T11:54:48Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15013730/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013730/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T12:27:13Z",
+        "timestamp": 1796905633859,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>The site identification by ligand competitive saturation (SILCS) method combines explicit-solvent molecular dynamics and grand canonical Monte Carlo simulations of a target macromolecule in the presence of chemically diverse solutes to estimate the binding free energies associated with different functional groups. These interactions are represented as three-dimensional grid free energy (GFE) maps, which can subsequently be applied in downstream computer-aided drug design (CADD) workflows such 2 as SILCS-Monte Carlo docking. In such applications, ligand grid free energies (LGFE) are obtained by summing the GFE contributions of ligand functional groups to estimate ligand binding affinity. Although SILCS and LGFE-based scoring have been validated in numerous successful studies, the LGFE formalism implicitly assumes equal weighting of all functional group contributions, an approximation that may not accurately capture target-specific interactions. To overcome this limitation, previous studies have incorporated Bayesian machine learning approaches with LGFE when experimental binding data are available, resulting in improved predictive performance for individual targets. In the current work, we utilized deep learning, specifically graph-structured models, to investigate whether machine learning (ML) can more effectively learn how GFE contributions should be combined to produce a generalized, transferable binding affinity predictor. To this end, we develop a graph convolutional network (GCN) enriched scoring function that operates on molecular graphs based on SILCS functional group types annotated with GFE contributions. The resulting physics-based ML scoring function extends the conventional LGFE formalism by learning target-dependent relationships among functional group contributions. While the resulting GCN model showed improved predictability of relative and absolute binding affinities on the training set, its ability to predict relative binding affinities on the three test protein systems distinct from the training set remained limited. However, the model showed promising, although variable, performance in predicting ligand selectivity across the evaluated protein pairs, indicating its utility for prediction of ligand specificity, highlighting the potential of this model as a more reliable tool for ligand design focusing on protein selectivity optimization.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15013730/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T11:54:48Z",
+        "timestamp": 1796903688000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Ligand-Protein Specificity Predictions Using Physicsbased Ligand Docking Scoring Features in a Graph Neural Network"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "given": "Wenbo",
+          "family": "Yu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Computer-Aided Drug Design Center, Department of Pharmaceutical Sciences, School of Pharmacy",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "University of Maryland Baltimore",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "Institute for Bioscience and Biotechnology Research (IBBR",
+              "place": [
+                "Rockville"
+              ]
+            },
+            {
+              "name": "Center for Biomolecular Therapeutics (CBT), School of Medicine",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "University of Maryland",
+              "place": [
+                "Baltimore"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David J.",
+          "family": "Weber",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute for Bioscience and Biotechnology Research (IBBR",
+              "place": [
+                "Rockville"
+              ]
+            },
+            {
+              "name": "Center for Biomolecular Therapeutics (CBT), School of Medicine",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "University of Maryland",
+              "place": [
+                "Baltimore"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8287-6804",
+          "authenticated-orcid": true,
+          "given": "Alexander D.",
+          "family": "MacKerell",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Computer-Aided Drug Design Center, Department of Pharmaceutical Sciences, School of Pharmacy",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "University of Maryland Baltimore",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "Institute for Bioscience and Biotechnology Research (IBBR",
+              "place": [
+                "Rockville"
+              ]
+            },
+            {
+              "name": "Center for Biomolecular Therapeutics (CBT), School of Medicine",
+              "place": [
+                "Baltimore"
+              ]
+            },
+            {
+              "name": "University of Maryland",
+              "place": [
+                "Baltimore"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013730/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T11:54:49Z",
+        "timestamp": 1796903689000
+      },
+      "score": 66.55473,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013730/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15013730/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

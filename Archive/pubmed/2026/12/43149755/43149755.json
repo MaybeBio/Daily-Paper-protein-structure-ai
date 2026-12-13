@@ -1,0 +1,208 @@
+{
+  "identity": {
+    "pmid": "43149755",
+    "doi": "10.1038/s41592-026-03313-5",
+    "title": "Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN."
+  },
+  "content": {
+    "abstract": "Nucleic acid sequence design and protein-DNA binding specificity prediction can both be framed as inverse-folding problems: finding the most likely nucleic acid sequences given a fixed three-dimensional structure of a nucleic acid or nucleic acid-protein complex. While task-specific tools have been developed, no unified deep learning model for nucleic acid inverse folding has been described; a single model would have larger and more diverse datasets available for training and a considerably greater range of applicability. Here we introduce Nucleic Acid MPNN (NA-MPNN), a message-passing neural network that represents proteins, DNA and RNA within a shared geometric graph framework. NA-MPNN outperforms previous methods on RNA pseudoknot sequence design and fixed-dock protein-DNA specificity prediction from predicted geometries, while enabling sequence design of DNA and protein-bound nucleic acids, and should be useful for de novo design of nucleic acids and structure-based assessment of DNA-binding specificity.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kubaney, Andrew",
+        "Favor, Andrew",
+        "Mitra, Raktim",
+        "McHugh, Lilian",
+        "Pecoraro, Robert J",
+        "Dauparas, Justas",
+        "Glasscock, Cameron",
+        "Baker, David"
+      ],
+      "short_names": [
+        "Kubaney A",
+        "Favor A",
+        "Mitra R",
+        "McHugh L",
+        "Pecoraro RJ",
+        "Dauparas J",
+        "Glasscock C",
+        "Baker D"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-4982-6050",
+        "ORCID: 0000-0002-9977-2785",
+        "ORCID: 0000-0003-1182-3742",
+        "ORCID: 0000-0003-0291-2196",
+        "ORCID: 0000-0002-1656-0470",
+        "ORCID: 0000-0002-0030-144X",
+        "ORCID: 0000-0001-5223-6339",
+        "ORCID: 0000-0001-7896-6217"
+      ],
+      "affiliations": [
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Graduate Program in Biological Physics, Structure and Design, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Department of Physics, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Department of BioSciences, Rice University, Houston, TX, USA.",
+        "Institute for Protein Design, University of Washington, Seattle, WA, USA. dabaker@uw.edu.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA. dabaker@uw.edu.",
+        "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. dabaker@uw.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kubaney, Andrew",
+        "short_name": "Kubaney A",
+        "identifiers": [
+          "0009-0009-4982-6050"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Favor, Andrew",
+        "short_name": "Favor A",
+        "identifiers": [
+          "0000-0002-9977-2785"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Mitra, Raktim",
+        "short_name": "Mitra R",
+        "identifiers": [
+          "0000-0003-1182-3742"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "McHugh, Lilian",
+        "short_name": "McHugh L",
+        "identifiers": [
+          "0000-0003-0291-2196"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Graduate Program in Biological Physics, Structure and Design, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Pecoraro, Robert J",
+        "short_name": "Pecoraro RJ",
+        "identifiers": [
+          "0000-0002-1656-0470"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Department of Physics, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Dauparas, Justas",
+        "short_name": "Dauparas J",
+        "identifiers": [
+          "0000-0002-0030-144X"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Glasscock, Cameron",
+        "short_name": "Glasscock C",
+        "identifiers": [
+          "0000-0001-5223-6339"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Department of BioSciences, Rice University, Houston, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Baker, David",
+        "short_name": "Baker D",
+        "identifiers": [
+          "0000-0001-7896-6217"
+        ],
+        "affiliations": [
+          "Institute for Protein Design, University of Washington, Seattle, WA, USA. dabaker@uw.edu.",
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA. dabaker@uw.edu.",
+          "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. dabaker@uw.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature methods"
+    ],
+    "journal_abbrev": [
+      "Nat Methods"
+    ],
+    "pub_date": "2026 Dec 7",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/08 05:34",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43149755"
+    ],
+    "review": [
+      "43149755"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41592-026-03313-5",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

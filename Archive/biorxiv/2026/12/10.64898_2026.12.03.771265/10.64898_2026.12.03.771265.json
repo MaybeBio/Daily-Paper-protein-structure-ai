@@ -1,0 +1,108 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.03.771265",
+  "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
+  "doi": "10.64898/2026.12.03.771265",
+  "abstract": "Protein structure search identifies distant homologs with shared biological activities. Across hundreds of millions of predicted structures, fast tools increasingly rely on deep learning to embed proteins or compress 3D folds into discrete structural alphabets. Here we show that a simple, training-free, zero-parameter biophysical model ( 0p ), built directly from local C α -only backbone geometry and paired with standard Smith–Waterman alignment, outperforms Foldseek’s 3Di in remote fold retrieval and exact residue alignment while prefiltering faster at comparable search speed. 0p extends unchanged to multi-domain proteins and complexes. On deeply divergent CRISPR–Cas nucleases, 0p recovers 22 of 40 ancestral Cas13an pairs among the top five database hits (versus 2 of 40 for exhaustive Foldseek) and improves exact RuvC/HNH active-site alignment accuracy (15 of 30 versus 9 of 30). Free of learned structural parameters, 0p offers an accurate, fast, and interpretable foundation for protein discovery across structural databases.",
+  "authors": [
+    "Boger RS",
+    "Doudna JA"
+  ],
+  "published_date": "2026-12-07",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771265",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771265.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388054",
+    "raw_record": {
+      "id": "PPR1388054",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.03.771265",
+      "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
+      "authorString": "Boger RS, Doudna JA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Boger RS",
+            "lastName": "Boger",
+            "firstName": "Ron",
+            "initials": "RS"
+          },
+          {
+            "fullName": "Doudna JA",
+            "lastName": "Doudna",
+            "firstName": "Jennifer",
+            "initials": "JA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9161-999X"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9161-999X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Protein structure search identifies distant homologs with shared biological activities. Across hundreds of millions of predicted structures, fast tools increasingly rely on deep learning to embed proteins or compress 3D folds into discrete structural alphabets. Here we show that a simple, training-free, zero-parameter biophysical model (  0p ), built directly from local  C α -only backbone geometry and paired with standard Smith–Waterman alignment, outperforms Foldseek’s 3Di in remote fold retrieval and exact residue alignment while prefiltering faster at comparable search speed.  0p extends unchanged to multi-domain proteins and complexes. On deeply divergent CRISPR–Cas nucleases,  0p recovers 22 of 40 ancestral Cas13an pairs among the top five database hits (versus 2 of 40 for exhaustive Foldseek) and improves exact RuvC/HNH active-site alignment accuracy (15 of 30 versus 9 of 30). Free of learned structural parameters,  0p offers an accurate, fast, and interpretable foundation for protein discovery across structural databases.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.03.771265"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-09",
+      "firstPublicationDate": "2026-12-07",
+      "firstIndexDate": "2026-12-09",
+      "hasEvaluations": "N"
+    }
+  }
+}

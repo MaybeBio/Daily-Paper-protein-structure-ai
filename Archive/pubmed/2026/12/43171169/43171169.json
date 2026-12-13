@@ -1,0 +1,192 @@
+{
+  "identity": {
+    "pmid": "43171169",
+    "doi": "10.1093/bib/bbag683",
+    "title": "From static prediction to dynamic consensus: binding pocket detection across protein molecular dynamics ensembles."
+  },
+  "content": {
+    "abstract": "The traditional \"one drug, one target\" paradigm assumes that drugs interact with a single specific binding site. Modern pharmacology recognizes instead that proteins are dynamic entities capable of accommodating ligands at multiple regions, including transient and cryptic pockets. Pocket detection tools, however, were designed to operate on single static conformations, and the choice of which tool to apply to a conformational ensemble remains largely empirical. Here we review and repurpose six representative pocket detection tools spanning geometry-based, energy-based, and machine/deep learning approaches, and quantify their agreement on MD-derived conformational ensembles of two structurally distinct systems: GLUT1, a glucose transporter with established relevance to brain energy metabolism and neurological disease, analysed along an imposed conformational transition, and aldose reductase (AR), used as a cryptic-pocket reference case. We combine inter-tool concordance, HDBSCAN-based spatial clustering, volumetric IoU analysis, and temporal persistence scoring, and we assess the robustness of the resulting consensus regions through sensitivity analyses of empirically defined parameters. For the tool configurations evaluated here, different algorithmic classes capture complementary aspects of pocket dynamics; concordance between tools does not follow algorithmic family, and output-retention rules are a first-order determinant of apparent disagreement. The principal consensus regions are stable under moderate variation of the analysis parameters, whereas coarser clustering settings merge neighboring sites. We propose this consensus-oriented workflow as a decision-support step for prioritizing recurrent and transient candidate pockets in dynamic protein systems, upstream of dedicated pocket-dynamics tools.",
+    "keywords": [
+      "binding pocket detection",
+      "cryptic pockets",
+      "molecular dynamics",
+      "neurological targets",
+      "structure-based drug discovery"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Marigliani, Giulia",
+        "Petrizzelli, Francesco",
+        "Mangoni, Manuel",
+        "Bianco, Salvatore Daniele",
+        "Orzella, Irene",
+        "Guzzi, Pietro Hiram",
+        "Caputo, Viviana",
+        "Gasbarrini, Antonio",
+        "Biagini, Tommaso",
+        "Mazza, Tommaso"
+      ],
+      "short_names": [
+        "Marigliani G",
+        "Petrizzelli F",
+        "Mangoni M",
+        "Bianco SD",
+        "Orzella I",
+        "Guzzi PH",
+        "Caputo V",
+        "Gasbarrini A",
+        "Biagini T",
+        "Mazza T"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5542-2997",
+        "ORCID: 0000-0003-4863-6924",
+        "ORCID: 0000-0002-4539-028X",
+        "ORCID: 0000-0003-0434-8533"
+      ],
+      "affiliations": [
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Department of Experimental Medicine, Sapienza University of Rome, Viale Regina Elena 324, Rome, 00161, Italy.",
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Department of Surgical and Medical Sciences, University 'Magna Graecia' of Catanzaro, Viale Europa, Catanzaro, 88100, Italy.",
+        "Department of Experimental Medicine, Sapienza University of Rome, Viale Regina Elena 324, Rome, 00161, Italy.",
+        "CeMAD Translational Research Laboratories, Department of Medical and Surgical Sciences, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Department of Translational Medicine and Surgery, Universita Cattolica del Sacro Cuore, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+        "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Marigliani, Giulia",
+        "short_name": "Marigliani G",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+          "Department of Experimental Medicine, Sapienza University of Rome, Viale Regina Elena 324, Rome, 00161, Italy."
+        ]
+      },
+      {
+        "full_name": "Petrizzelli, Francesco",
+        "short_name": "Petrizzelli F",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      },
+      {
+        "full_name": "Mangoni, Manuel",
+        "short_name": "Mangoni M",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      },
+      {
+        "full_name": "Bianco, Salvatore Daniele",
+        "short_name": "Bianco SD",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      },
+      {
+        "full_name": "Orzella, Irene",
+        "short_name": "Orzella I",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      },
+      {
+        "full_name": "Guzzi, Pietro Hiram",
+        "short_name": "Guzzi PH",
+        "identifiers": [
+          "0000-0001-5542-2997"
+        ],
+        "affiliations": [
+          "Department of Surgical and Medical Sciences, University 'Magna Græcia' of Catanzaro, Viale Europa, Catanzaro, 88100, Italy."
+        ]
+      },
+      {
+        "full_name": "Caputo, Viviana",
+        "short_name": "Caputo V",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Experimental Medicine, Sapienza University of Rome, Viale Regina Elena 324, Rome, 00161, Italy."
+        ]
+      },
+      {
+        "full_name": "Gasbarrini, Antonio",
+        "short_name": "Gasbarrini A",
+        "identifiers": [
+          "0000-0003-4863-6924"
+        ],
+        "affiliations": [
+          "CeMAD Translational Research Laboratories, Department of Medical and Surgical Sciences, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy.",
+          "Department of Translational Medicine and Surgery, Università Cattolica del Sacro Cuore, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      },
+      {
+        "full_name": "Biagini, Tommaso",
+        "short_name": "Biagini T",
+        "identifiers": [
+          "0000-0002-4539-028X"
+        ],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      },
+      {
+        "full_name": "Mazza, Tommaso",
+        "short_name": "Mazza T",
+        "identifiers": [
+          "0000-0003-0434-8533"
+        ],
+        "affiliations": [
+          "Computational Biology and Bioinformatics Unit, Fondazione Policlinico Universitario A. Gemelli IRCCS, Largo Agostino Gemelli 8, Rome, 00168, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/11 17:34",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43171169"
+    ],
+    "review": [
+      "43171169"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

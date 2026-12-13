@@ -1,0 +1,286 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv.15013682/v1",
+  "title": "Geometric Deep Learning of Molecular Mechanisms and Transition States of Protein Conformational Changes",
+  "doi": "10.26434/chemrxiv.15013682/v1",
+  "abstract": "Understanding functional conformational changes in proteins requires not only characterizing their thermodynamics and kinetics but also identifying the molecular interactions underlying these transitions. Here, we develop eqDAR, a unified framework that integrates geometric representation learning, mechanistic interpretation, and transition-state analysis directly from molecular dynamics (MD) simulations. By combining equivariant graph neural networks with variational learning of slow dynamics, eqDAR learns kinetically relevant molecular representations without manually selected descriptors, while geometric attention reveals molecular interactions associated with conformational transitions. The learned hyperspherical representation further enables the identification and characterization of transition-state ensembles through committor calculations. For protein folding, eqDAR reveals distinct sequences of β-hairpin formation along parallel folding pathways of the WW-domain. For the DNA repair enzyme AlkD, eqDAR captures the slowest relaxation timescale of 56 μs, compared with 16 μs obtained using manually selected descriptors. Geometric attention identifies two previously overlooked protein–DNA interaction motifs, including one containing Y27, a residue previously shown experimentally to influence AlkD diffusion. The kinetic relevance of the attention-selected molecular features is further supported by an independently trained kinetic model. Moreover, analysis of committorselected transition-state ensembles reveals substantial disruption of protein–DNA hydrogen bonds during the rate-limiting rotational step of AlkD translocation, in contrast to their redistribution during translation. Together, these results demonstrate how integrating geometric learning with kinetic and transition-state analyses enables the discovery of molecular mechanisms underlying functional conformational changes in proteins.",
+  "authors": [
+    "Zige Liu",
+    "Yichong Lao",
+    "Rupan Sunderapandyan",
+    "Siqin Cao",
+    "Xuhui Huang"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "2026-12-10T07:12:17Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv.15013682/v1",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013682/v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "1",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T08:02:47Z",
+        "timestamp": 1796889767436,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>Understanding functional conformational changes in proteins requires not only characterizing their thermodynamics and kinetics but also identifying the molecular interactions underlying these transitions. Here, we develop eqDAR, a unified framework that integrates geometric representation learning, mechanistic interpretation, and transition-state analysis directly from molecular dynamics (MD) simulations. By combining equivariant graph neural networks with variational learning of slow dynamics, eqDAR learns kinetically relevant molecular representations without manually selected descriptors, while geometric attention reveals molecular interactions associated with conformational transitions. The learned hyperspherical representation further enables the identification and characterization of transition-state ensembles through committor calculations. For protein folding, eqDAR reveals distinct sequences of β-hairpin formation along parallel folding pathways of the WW-domain. For the DNA repair enzyme AlkD, eqDAR captures the slowest relaxation timescale of 56 μs, compared with 16 μs obtained using manually selected descriptors. Geometric attention identifies two previously overlooked protein–DNA interaction motifs, including one containing Y27, a residue previously shown experimentally to influence AlkD diffusion. The kinetic relevance of the attention-selected molecular features is further supported by an independently trained kinetic model. Moreover, analysis of committorselected transition-state ensembles reveals substantial disruption of protein–DNA hydrogen bonds during the rate-limiting rotational step of AlkD translocation, in contrast to their redistribution during translation. Together, these results demonstrate how integrating geometric learning with kinetic and transition-state analyses enables the discovery of molecular mechanisms underlying functional conformational changes in proteins.</jats:p>",
+      "DOI": "10.26434/chemrxiv.15013682/v1",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T07:12:17Z",
+        "timestamp": 1796886737000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Geometric Deep Learning of Molecular Mechanisms and Transition States of Protein Conformational Changes"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0006-9327-6584",
+          "authenticated-orcid": false,
+          "given": "Zige",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Theoretical Chemistry Institute, Department of Chemistry",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1895-1467",
+          "authenticated-orcid": true,
+          "given": "Yichong",
+          "family": "Lao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Theoretical Chemistry Institute, Department of Chemistry",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "Biophysics Graduate Program",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rupan",
+          "family": "Sunderapandyan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Theoretical Chemistry Institute, Department of Chemistry",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5682-2172",
+          "authenticated-orcid": false,
+          "given": "Siqin",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Theoretical Chemistry Institute, Department of Chemistry",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7119-9358",
+          "authenticated-orcid": false,
+          "given": "Xuhui",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Theoretical Chemistry Institute, Department of Chemistry",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "Biophysics Graduate Program",
+              "place": [
+                "Madison, USA"
+              ]
+            },
+            {
+              "name": "University of Wisconsin-Madison",
+              "place": [
+                "Madison, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013682/v1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            10
+          ]
+        ],
+        "date-time": "2026-12-10T07:12:17Z",
+        "timestamp": 1796886737000
+      },
+      "score": 56.51736,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15013682/v1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv.15013682/v1",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

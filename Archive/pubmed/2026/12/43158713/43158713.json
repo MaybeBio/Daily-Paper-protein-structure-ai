@@ -1,0 +1,151 @@
+{
+  "identity": {
+    "pmid": "43158713",
+    "doi": "10.1021/acs.jctc.6c01715",
+    "title": "Bayesian Active Crystal Hopping: Machine-Learned Potentials and Surrogate-Guided Sampling for Crystal Structure Prediction of pi-Extended Organic Molecules."
+  },
+  "content": {
+    "abstract": "Crystal structure prediction (CSP) of molecular organic solids is a demanding global-optimization problem: the lattice energy is the sum of many weak noncovalent interactions, and their balance leaves numerous candidate packings nearly isoenergetic. In the pi-extended aromatic molecules studied here, that balance is dominated by CH-pi and pi-pi contacts. Stochastic evolutionary searches might be impractical for large and flexible molecules. Here we evaluate machine-learning interatomic potentials as an accurate and efficient energy model for CSP. Using the evolutionary algorithm USPEX, we compared the MACE-OFF machine-learning interatomic potential against the semiempirical density-functional tight-binding method with many-body dispersion corrections (DFTB3-3ob-MBD) for benzene, naphthalene, and phenanthrene. Cell optimizations were performed in LAMMPS and DFTB+, and the structures were reoptimized with the nonlocal rVV10 functional as a common reference. Across the three reference systems, MACE-OFF24 reproduces the rVV10 relative lattice energies more closely and with less systematic bias than the tight-binding approach. For the hole-transporting material N,N,N',N'-tetrakis(4-methoxyphenyl)anthracene-2,6-diamine (TMPA-An), USPEX fails to locate the experimental structure. To overcome this limitation, we introduce Bayesian Active Crystal Hopping (BACH), a blind search that couples the MACE-OFF23 potential with a Gaussian-process surrogate model that learns in real time which regions of the search space are favorable; BACH predicts the experimental TMPA-An structure, reproducing its molecular packing to within a subangstrom deviation. In 22 blind searches on 21 further molecules, scored with MACE-OFF23 and MACE-OFF24, BACH located the experimental structure in 21 of 22 searches with at least one of the two models (19 with both), and for 9,10-diphenylanthracene and phenazine it located two polymorphs in a single search. These results demonstrate the potential of machine-learning interatomic potentials combined with Bayesian surrogate-guided sampling as an efficient alternative for the crystal structure prediction of large, flexible pi-extended molecular crystals.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Flores, Raul",
+        "Campos Almazan, Mara Ibeth",
+        "Sanchez-Bojorge, Nora Aydee",
+        "Landeros Martinez, Linda Lucila",
+        "Palomares Baez, Juan Pedro",
+        "Rodriguez Valdez, Luz Maria"
+      ],
+      "short_names": [
+        "Flores R",
+        "Campos Almazan MI",
+        "Sanchez-Bojorge NA",
+        "Landeros Martinez LL",
+        "Palomares Baez JP",
+        "Rodriguez Valdez LM"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3845-1555"
+      ],
+      "affiliations": [
+        "Facultad de Ciencias Quimicas, Universidad Autonoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, Mexico.",
+        "Facultad de Ciencias Quimicas, Universidad Autonoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, Mexico.",
+        "Facultad de Ciencias Quimicas, Universidad Autonoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, Mexico.",
+        "Facultad de Ciencias Quimicas, Universidad Autonoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, Mexico.",
+        "Facultad de Ciencias Quimicas, Universidad Autonoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, Mexico.",
+        "Facultad de Ciencias Quimicas, Universidad Autonoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, Mexico."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Flores, Raul",
+        "short_name": "Flores R",
+        "identifiers": [
+          "0000-0003-3845-1555"
+        ],
+        "affiliations": [
+          "Facultad de Ciencias Químicas, Universidad Autónoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, México."
+        ]
+      },
+      {
+        "full_name": "Campos Almazán, Mara Ibeth",
+        "short_name": "Campos Almazán MI",
+        "identifiers": [],
+        "affiliations": [
+          "Facultad de Ciencias Químicas, Universidad Autónoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, México."
+        ]
+      },
+      {
+        "full_name": "Sánchez-Bojorge, Nora Aydeé",
+        "short_name": "Sánchez-Bojorge NA",
+        "identifiers": [],
+        "affiliations": [
+          "Facultad de Ciencias Químicas, Universidad Autónoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, México."
+        ]
+      },
+      {
+        "full_name": "Landeros Martínez, Linda Lucila",
+        "short_name": "Landeros Martínez LL",
+        "identifiers": [],
+        "affiliations": [
+          "Facultad de Ciencias Químicas, Universidad Autónoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, México."
+        ]
+      },
+      {
+        "full_name": "Palomares Báez, Juan Pedro",
+        "short_name": "Palomares Báez JP",
+        "identifiers": [],
+        "affiliations": [
+          "Facultad de Ciencias Químicas, Universidad Autónoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, México."
+        ]
+      },
+      {
+        "full_name": "Rodríguez Valdez, Luz María",
+        "short_name": "Rodríguez Valdez LM",
+        "identifiers": [],
+        "affiliations": [
+          "Facultad de Ciencias Químicas, Universidad Autónoma de Chihuahua, Circuito Universitario S/N, Chihuahua, Chihuahua31125, México."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Dec 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 17:33",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43158713"
+    ],
+    "review": [
+      "43158713"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-GSTP1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-303",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01715",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

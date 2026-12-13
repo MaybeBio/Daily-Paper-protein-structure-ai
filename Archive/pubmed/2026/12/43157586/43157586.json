@@ -1,0 +1,143 @@
+{
+  "identity": {
+    "pmid": "43157586",
+    "doi": "10.1002/wcms.70091",
+    "title": "Simulations of protein structure and dynamics beyond AlphaFold: from structure to function."
+  },
+  "content": {
+    "abstract": "Artificial intelligence has changed the division of labor among computational methods used to understand biological function. For many well-folded proteins, generating a plausible structure is no longer the principal bottleneck, and the prediction of molecular complexes continues to improve. Yet structure is not function. Current AI models generally do not determine which states are populated under specific conditions, how those states inter-convert, or how perturbations propagate through allosteric networks, reveal cryptic pockets, or produce collective and cellular behavior. Physics-based simulations provide a statistical-mechanical framework for testing structural hypotheses and connecting experimental observations to conformational populations, thermodynamics, kinetics, and molecular mechanisms, although their conclusions remain limited by force-field accuracy and sampling. We examine how AI, molecular simulation, and experiment can be combined in the Post-AlphaFold era to move from abundant structural hypotheses toward predictive explanations of biological function. This convergence also creates an urgent need to make simulation data reusable. The Protein Data Bank transformed structural biology by establishing a shared representation that could be used far beyond the experiments that produced it. Molecular simulation data are richer but more heterogeneous, and preserving trajectories alone is insufficient. A community Molecular Dynamics Database (MDDB) could make simulations available at scale for training and evaluating new AI models. But data access alone will not produce the analogue of a PDB structure for dynamics: neither a raw trajectory nor an AI-generated ensemble is yet a portable, interpretable object that researchers across different fields can readily use. Defining that object-one that preserves relevant states, populations, transitions, conditions, and uncertainty-remains a central challenge on the path from structures to function.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Singh, Bhumika",
+        "Alvarez, Guadalupe",
+        "Gaza, Jokent",
+        "Rioual, Elisa",
+        "Sugita, Yuji",
+        "Perez, Alberto"
+      ],
+      "short_names": [
+        "Singh B",
+        "Alvarez G",
+        "Gaza J",
+        "Rioual E",
+        "Sugita Y",
+        "Perez A"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+        "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States.",
+        "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+        "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States.",
+        "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+        "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States.",
+        "Theoretical Molecular Science Laboratory, RIKEN Pioneering Research Institute, Saitama 351-0198, Japan.",
+        "Theoretical Molecular Science Laboratory, RIKEN Pioneering Research Institute, Saitama 351-0198, Japan.",
+        "Computational Biophysics Research Team, RIKEN Center for Computational Science, Kobe 650-0047, Japan.",
+        "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+        "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Singh, Bhumika",
+        "short_name": "Singh B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+          "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States."
+        ]
+      },
+      {
+        "full_name": "Alvarez, Guadalupe",
+        "short_name": "Alvarez G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+          "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States."
+        ]
+      },
+      {
+        "full_name": "Gaza, Jokent",
+        "short_name": "Gaza J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+          "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States."
+        ]
+      },
+      {
+        "full_name": "Rioual, Elisa",
+        "short_name": "Rioual E",
+        "identifiers": [],
+        "affiliations": [
+          "Theoretical Molecular Science Laboratory, RIKEN Pioneering Research Institute, Saitama 351-0198, Japan."
+        ]
+      },
+      {
+        "full_name": "Sugita, Yuji",
+        "short_name": "Sugita Y",
+        "identifiers": [],
+        "affiliations": [
+          "Theoretical Molecular Science Laboratory, RIKEN Pioneering Research Institute, Saitama 351-0198, Japan.",
+          "Computational Biophysics Research Team, RIKEN Center for Computational Science, Kobe 650-0047, Japan."
+        ]
+      },
+      {
+        "full_name": "Perez, Alberto",
+        "short_name": "Perez A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, University of Florida, Gainesville, Florida 32611, United States.",
+          "Quantum Theory Project, University of Florida, Gainesville, Florida 32611, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Wiley interdisciplinary reviews. Computational molecular science"
+    ],
+    "journal_abbrev": [
+      "Wiley Interdiscip Rev Comput Mol Sci"
+    ],
+    "pub_date": "2026 Nov-Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 11:31",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43157586"
+    ],
+    "review": [
+      "43157586"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43157586/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

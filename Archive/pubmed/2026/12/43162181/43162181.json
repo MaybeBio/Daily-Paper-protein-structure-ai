@@ -1,0 +1,149 @@
+{
+  "identity": {
+    "pmid": "43162181",
+    "doi": "10.1002/prot.70199",
+    "title": "Discovering New Protein Domains in Swiss-Prot Proteins."
+  },
+  "content": {
+    "abstract": "Protein domains are fundamental units of protein structure, function, and evolution, and their identification underpins most approaches to protein annotation. Despite extensive curation, some proteins in UniProtKB/Swiss-Prot still contain regions of unknown structure or function, particularly domains that are highly diverged or lack detectable sequence similarity to known families. The availability of high-accuracy protein structure predictions from AlphaFold has created new opportunities to revisit domain annotation using structural information. In this study, we systematically analyzed low-confidence domains identified by DPAM during large-scale ECOD classification of AlphaFold models for Swiss-Prot proteins. Through a combination of automated filtering, structural similarity searches, and detailed manual inspection, we identified multiple previously unrecognized protein domains in well-studied proteins. Representative examples include an ILEI/PANDER-like lectin domain in bacterial MdoB, an alpha-lytic protease prodomain-like domain in ribonuclease Y, an L9 N-domain-like module in UvrC, novel small helical domains in aminoacyl-tRNA synthetases, tandem TBP-like domains in tRNA (guanine-N(7)-)-methyltransferase, a cysteine-rich domain in Neuferricin with remote similarity to activin receptor domains, and an expanded OB-fold-like domain in P68 family lipoproteins. These cases illustrate how structural analysis can uncover deep evolutionary relationships and functional hypotheses that are invisible to sequence-based methods. Our results demonstrate that even the most thoroughly curated protein datasets harbor undiscovered domain diversity and highlight the continued importance of expert-guided analysis for defining protein domain space in the era of large-scale structure prediction.",
+    "keywords": [
+      "AlphaFold",
+      "DPAM",
+      "ECOD",
+      "Swiss-Prot",
+      "domain classification",
+      "protein domains",
+      "protein evolution",
+      "remote homology",
+      "structural bioinformatics",
+      "structure-based annotation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Pei, Jimin",
+        "Schaeffer, Richard Dustin",
+        "Cong, Qian",
+        "Grishin, Nick V"
+      ],
+      "short_names": [
+        "Pei J",
+        "Schaeffer RD",
+        "Cong Q",
+        "Grishin NV"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3505-9665",
+        "ORCID: 0000-0001-6502-1425",
+        "ORCID: 0000-0003-4108-1153"
+      ],
+      "affiliations": [
+        "Eugene McDermott Center for Human Growth and Development, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Harold C. Simmons Comprehensive Cancer Center, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Eugene McDermott Center for Human Growth and Development, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Harold C. Simmons Comprehensive Cancer Center, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+        "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Pei, Jimin",
+        "short_name": "Pei J",
+        "identifiers": [
+          "0000-0002-3505-9665"
+        ],
+        "affiliations": [
+          "Eugene McDermott Center for Human Growth and Development, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+          "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+          "Harold C. Simmons Comprehensive Cancer Center, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Schaeffer, Richard Dustin",
+        "short_name": "Schaeffer RD",
+        "identifiers": [
+          "0000-0001-6502-1425"
+        ],
+        "affiliations": [
+          "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Cong, Qian",
+        "short_name": "Cong Q",
+        "identifiers": [],
+        "affiliations": [
+          "Eugene McDermott Center for Human Growth and Development, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+          "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+          "Harold C. Simmons Comprehensive Cancer Center, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Grishin, Nick V",
+        "short_name": "Grishin NV",
+        "identifiers": [
+          "0000-0003-4108-1153"
+        ],
+        "affiliations": [
+          "Department of Biophysics, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+          "Department of Biochemistry, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proteins"
+    ],
+    "journal_abbrev": [
+      "Proteins"
+    ],
+    "pub_date": "2026 Dec 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 05:36",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43162181"
+    ],
+    "review": [
+      "43162181"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/prot.70199",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3980",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

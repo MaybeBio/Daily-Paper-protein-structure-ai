@@ -1,0 +1,261 @@
+{
+  "identity": {
+    "pmid": "43159472",
+    "doi": "10.1093/bioinformatics/btag868",
+    "title": "t2pmhc: a structure-informed graph neural network to predict TCR-pMHC binding."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Mapping of T cell receptors (TCRs) to their cognate MHC-presented peptides (pMHC) is central for the development of precision immunotherapies and vaccine design. However, accurate prediction of TCR affinity to peptide antigens remains an open challenge. Most approaches rely solely on sequence information, although increasing evidence suggests that TCR-pMHC binding is primarily determined by three-dimensional structural interactions within the TCR-pMHC complex. Consequently, sequence-based methods often fail to generalize to peptides not included in the training data (unseen peptides). RESULTS: Here we introduce t2pmhc, a structure-based graph neural network framework for predicting TCR-pMHC binding using predicted TCR-pMHC complex structures. We evaluated a Graph Convolutional Network (GCN) and a Graph Attention Network, both performing competitively with existing methods on seen peptides while demonstrating improved generalization to unseen peptides across a variety of public datasets. Evaluation with crystallographic structures yields high-confidence predictions, indicating that structure-prediction accuracy currently is the principal limitation of structure-based models. Analysis of node attention patterns in t2pmhc-GCN reveals biologically consistent patterns, assigning high attention to the peptide and the CDR3 regions. Within the peptide sequence, canonical MHC anchor residues are consistently downweighted, whereas potential TCR-binding residues are upweighted. These findings establish t2pmhc as a structure-informed framework for TCR-pMHC binding prediction, improving generalization to unseen antigens, a step toward integrating TCR repertoire sequencing into vaccine design and immunotherapy. AVAILABILITY AND IMPLEMENTATION: t2pmhc is available on GitHub (https://github.com/qbic-pipelines/t2pmhc). It is distributed via the Python Package Index (https://pypi.org/project/t2pmhc).",
+    "keywords": [],
+    "mesh_terms": [
+      "*Graph Neural Networks",
+      "*Receptors, Antigen, T-Cell/chemistry/metabolism",
+      "Protein Binding",
+      "*Peptides/chemistry/metabolism",
+      "Humans",
+      "*Computational Biology/methods",
+      "Immunoinformatics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Polster, Mark",
+        "Stadelmaier, Josua",
+        "De Gottardi, Raphael",
+        "Ball, Elias",
+        "Scheid, Jonas",
+        "Bauer, Jens",
+        "Nelde, Annika",
+        "Claassen, Manfred",
+        "Dubbelaar, Marissa L",
+        "Walz, Juliane S",
+        "Nahnsen, Sven"
+      ],
+      "short_names": [
+        "Polster M",
+        "Stadelmaier J",
+        "De Gottardi R",
+        "Ball E",
+        "Scheid J",
+        "Bauer J",
+        "Nelde A",
+        "Claassen M",
+        "Dubbelaar ML",
+        "Walz JS",
+        "Nahnsen S"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-5768-5020",
+        "ORCID: 0000-0002-4583-9083",
+        "ORCID: 0000-0002-4375-0691"
+      ],
+      "affiliations": [
+        "Biomedical Data Science, Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tubingen, Tubingen 72076, Germany.",
+        "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Quantitative Biology Center (QBiC), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Biomedical Data Science, Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Quantitative Biology Center (QBiC), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Centre for Artificial Intelligence, Zurich University of Applied Sciences, Winterthur 8401, Switzerland.",
+        "Institute for Machine Learning, ETH Zurich, Zurich 8092, Switzerland.",
+        "Biomedical Data Science, Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Biomedical Data Science, Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tubingen, Tubingen 72076, Germany.",
+        "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Quantitative Biology Center (QBiC), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tubingen, Tubingen 72076, Germany.",
+        "German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), Partner Site Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tubingen, Tubingen 72076, Germany.",
+        "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Section for Clinical Bioinformatics, Department of Internal Medicine I, University Hospital Tubingen, Tubingen 72076, Germany.",
+        "M3 Research Center, Faculty of Medicine, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Biomedical Data Science, Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tubingen, Tubingen 72076, Germany.",
+        "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tubingen, Tubingen 72076, Germany.",
+        "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), Partner Site Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Clinical Collaboration Unit Translational Immunology, Department of Internal Medicine, University Hospital Tubingen, Tubingen 72076, Germany.",
+        "Biomedical Data Science, Department of Computer Science, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "Quantitative Biology Center (QBiC), University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany.",
+        "M3 Research Center, Faculty of Medicine, University of Tubingen, Tubingen, Baden-Wurttemberg 72076, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Polster, Mark",
+        "short_name": "Polster M",
+        "identifiers": [
+          "0009-0003-5768-5020"
+        ],
+        "affiliations": [
+          "Biomedical Data Science, Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen 72076, Germany.",
+          "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Stadelmaier, Josua",
+        "short_name": "Stadelmaier J",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Data Science, Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "De Gottardi, Raphael",
+        "short_name": "De Gottardi R",
+        "identifiers": [],
+        "affiliations": [
+          "Centre for Artificial Intelligence, Zurich University of Applied Sciences, Winterthur 8401, Switzerland.",
+          "Institute for Machine Learning, ETH Zürich, Zürich 8092, Switzerland."
+        ]
+      },
+      {
+        "full_name": "Ball, Elias",
+        "short_name": "Ball E",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Data Science, Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Scheid, Jonas",
+        "short_name": "Scheid J",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Data Science, Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen 72076, Germany.",
+          "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Bauer, Jens",
+        "short_name": "Bauer J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen 72076, Germany.",
+          "German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), Partner Site Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Nelde, Annika",
+        "short_name": "Nelde A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen 72076, Germany.",
+          "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Claassen, Manfred",
+        "short_name": "Claassen M",
+        "identifiers": [
+          "0000-0002-4583-9083"
+        ],
+        "affiliations": [
+          "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Section for Clinical Bioinformatics, Department of Internal Medicine I, University Hospital Tübingen, Tübingen 72076, Germany.",
+          "M3 Research Center, Faculty of Medicine, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Dubbelaar, Marissa L",
+        "short_name": "Dubbelaar ML",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Data Science, Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen 72076, Germany.",
+          "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Walz, Juliane S",
+        "short_name": "Walz JS",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Peptide-Based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen 72076, Germany.",
+          "Cluster of Excellence iFIT (EXC2180) \"Image-Guided and Functionally Instructed Tumor Therapies\", University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), Partner Site Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Clinical Collaboration Unit Translational Immunology, Department of Internal Medicine, University Hospital Tübingen, Tübingen 72076, Germany."
+        ]
+      },
+      {
+        "full_name": "Nahnsen, Sven",
+        "short_name": "Nahnsen S",
+        "identifiers": [
+          "0000-0002-4375-0691"
+        ],
+        "affiliations": [
+          "Biomedical Data Science, Department of Computer Science, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany.",
+          "M3 Research Center, Faculty of Medicine, University of Tübingen, Tübingen, Baden-Württemberg 72076, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 17:34",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43159472"
+    ],
+    "review": [
+      "43159472"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-HLA-C-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag868",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

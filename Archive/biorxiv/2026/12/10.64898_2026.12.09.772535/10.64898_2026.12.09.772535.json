@@ -1,0 +1,138 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.09.772535",
+  "title": "A surface-conditioned drifting model for predicting ordered water in protein structures",
+  "doi": "10.64898/2026.12.09.772535",
+  "abstract": "Ordered water molecules are part of protein structure and of every binding interface, yet they are resolved only in high-resolution crystal structures and are absent from predicted models. Here we present MasifWater, a generative model that predicts ordered water from the molecular surface of a protein and an element-level description of the atoms beneath it, without sequence information. Candidate water positions are generated in a single step by a network trained with a drifting objective, which attracts generated points to crystallographic waters and repels them from one another; a ranker and two site-level models then select, refine and order the predicted sites. When every method is given the same asymmetric unit, MasifWater places ordered water more accurately than existing learned predictors, both on structures outside their training data and on structures released after it, and its advantage holds across levels of sequence identity to the training data. Its confidence recovers the physical determinants of ordered hydration, confinement by the concavity of the surface and anchoring by hydrogen-bond partners, on the energy scale of the crystallographic waters themselves. At protein–protein interfaces, MasifWater identifies the water that is already in place before the partner binds and places most of the bridging waters once the complex is formed. MasifWater thus provides a physically interpretable map of protein hydration for structural analysis and molecular design.",
+  "authors": [
+    "Shi Z",
+    "Jiang X",
+    "Zheng X",
+    "Li Y",
+    "Shi R",
+    "Yang Z"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772535",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772535.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388832",
+    "raw_record": {
+      "id": "PPR1388832",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.09.772535",
+      "title": "A surface-conditioned drifting model for predicting ordered water in protein structures",
+      "authorString": "Shi Z, Jiang X, Zheng X, Li Y, Shi R, Yang Z.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Shi Z",
+            "lastName": "Shi",
+            "firstName": "Zhaoqi",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Jiang X",
+            "lastName": "Jiang",
+            "firstName": "Xiandi",
+            "initials": "X"
+          },
+          {
+            "fullName": "Zheng X",
+            "lastName": "Zheng",
+            "firstName": "Xin",
+            "initials": "X"
+          },
+          {
+            "fullName": "Li Y",
+            "lastName": "Li",
+            "firstName": "Yichen",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Shi R",
+            "lastName": "Shi",
+            "firstName": "Rui",
+            "initials": "R"
+          },
+          {
+            "fullName": "Yang Z",
+            "lastName": "Yang",
+            "firstName": "Zaixing",
+            "initials": "Z"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Ordered water molecules are part of protein structure and of every binding interface, yet they are resolved only in high-resolution crystal structures and are absent from predicted models. Here we present MasifWater, a generative model that predicts ordered water from the molecular surface of a protein and an element-level description of the atoms beneath it, without sequence information. Candidate water positions are generated in a single step by a network trained with a drifting objective, which attracts generated points to crystallographic waters and repels them from one another; a ranker and two site-level models then select, refine and order the predicted sites. When every method is given the same asymmetric unit, MasifWater places ordered water more accurately than existing learned predictors, both on structures outside their training data and on structures released after it, and its advantage holds across levels of sequence identity to the training data. Its confidence recovers the physical determinants of ordered hydration, confinement by the concavity of the surface and anchoring by hydrogen-bond partners, on the energy scale of the crystallographic waters themselves. At protein–protein interfaces, MasifWater identifies the water that is already in place before the partner binds and places most of the bridging waters once the complex is formed. MasifWater thus provides a physically interpretable map of protein hydration for structural analysis and molecular design.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Key Research and Development Program of China",
+            "grantId": "2024YFA1307500",
+            "orderIn": 0
+          },
+          {
+            "agency": "Sichuan Science and Technology Program",
+            "grantId": "2025YFHZ0065",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.09.772535"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-09",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

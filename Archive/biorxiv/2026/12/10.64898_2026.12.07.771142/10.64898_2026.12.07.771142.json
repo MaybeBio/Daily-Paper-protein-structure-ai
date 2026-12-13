@@ -1,0 +1,287 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.07.771142",
+  "title": "Improved global accuracy in RNA structure prediction with Nucleo",
+  "doi": "10.64898/2026.12.07.771142",
+  "abstract": "Accurately predicting the three-dimensional structure of RNA molecules remains a grand challenge despite the parallel deep learning revolution in protein structure prediction. Here we present Nucleo, a co-folding model for RNA and its complexes that builds on AlphaFold 3 and its open-weights reproduction Protenix, with design decisions tailored to RNA: RNA-specific sequence alignments and templates, new modules for conditioning on 3D templates, contact constraints and chemical reactivity, and self-distillation from over 800,000 predicted RNA structures, which expand scarce PDB training data nearly 150-fold. Nucleo substantially improves global accuracy over AlphaFold 3 and Protenix on a benchmark of 60 challenging RNA structures. Performance is boosted by an Agentic Folding workflow in which an AI agent researches the literature on a target, curates Nucleo's inputs and selects among its predictions. In the blind CASP17 assessment, Nucleo ranked first among all groups by CASP's Z-score method. In prospective tests on zero-shot ranking designed RNA pseudoknots and polymerase ribozymes, Nucleo exceeds RibonanzaNet and Protenix at identifying top designs. Together, these results bring the global accuracy of automated RNA structure prediction to a level where it may serve as a useful tool for non-expert biologists and as an oracle for RNA design.",
+  "authors": [
+    "Joshi CK",
+    "Porebski PJ",
+    "Lee Y",
+    "Zouinkhi M",
+    "Anand R",
+    "Gao SM",
+    "Yu Z",
+    "Wu V",
+    "Viel T",
+    "Tsang A",
+    "Toor N",
+    "Spellmon N",
+    "Saalfeld S",
+    "Rudolfs B",
+    "Rodriguez C",
+    "Preibisch S",
+    "Munley C",
+    "Meissner GW",
+    "Mancino A",
+    "Kucukbenli E",
+    "Kladwang W",
+    "Innerberger M",
+    "Huang G",
+    "Hingey J",
+    "He S",
+    "Haack D",
+    "Fauber B",
+    "Didi K",
+    "Dallago C",
+    "Das R"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771142",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771142.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1387838",
+    "raw_record": {
+      "id": "PPR1387838",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.07.771142",
+      "title": "Improved global accuracy in RNA structure prediction with Nucleo",
+      "authorString": "Joshi CK, Porebski PJ, Lee Y, Zouinkhi M, Anand R, Gao SM, Yu Z, Wu V, Viel T, Tsang A, Toor N, Spellmon N, Saalfeld S, Rudolfs B, Rodriguez C, Preibisch S, Munley C, Meissner GW, Mancino A, Kucukbenli E, Kladwang W, Innerberger M, Huang G, Hingey J, He S, Haack D, Fauber B, Didi K, Dallago C, Das R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Joshi CK",
+            "lastName": "Joshi",
+            "firstName": "Chaitanya",
+            "initials": "CK"
+          },
+          {
+            "fullName": "Porebski PJ",
+            "lastName": "Porebski",
+            "firstName": "Przemyslaw",
+            "initials": "PJ"
+          },
+          {
+            "fullName": "Lee Y",
+            "lastName": "Lee",
+            "firstName": "Youhan",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Zouinkhi M",
+            "lastName": "Zouinkhi",
+            "firstName": "Marwan",
+            "initials": "M"
+          },
+          {
+            "fullName": "Anand R",
+            "lastName": "Anand",
+            "firstName": "Rishabh",
+            "initials": "R"
+          },
+          {
+            "fullName": "Gao SM",
+            "lastName": "Gao",
+            "firstName": "Shihong Max",
+            "initials": "SM"
+          },
+          {
+            "fullName": "Yu Z",
+            "lastName": "Yu",
+            "firstName": "Zhiheng",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Wu V",
+            "lastName": "Wu",
+            "firstName": "Vivian",
+            "initials": "V"
+          },
+          {
+            "fullName": "Viel T",
+            "lastName": "Viel",
+            "firstName": "Theo",
+            "initials": "T"
+          },
+          {
+            "fullName": "Tsang A",
+            "lastName": "Tsang",
+            "firstName": "Arthur",
+            "initials": "A"
+          },
+          {
+            "fullName": "Toor N",
+            "lastName": "Toor",
+            "firstName": "Navtej",
+            "initials": "N"
+          },
+          {
+            "fullName": "Spellmon N",
+            "lastName": "Spellmon",
+            "firstName": "Nicholas",
+            "initials": "N"
+          },
+          {
+            "fullName": "Saalfeld S",
+            "lastName": "Saalfeld",
+            "firstName": "Stephan",
+            "initials": "S"
+          },
+          {
+            "fullName": "Rudolfs B",
+            "lastName": "Rudolfs",
+            "firstName": "Boris",
+            "initials": "B"
+          },
+          {
+            "fullName": "Rodriguez C",
+            "lastName": "Rodriguez",
+            "firstName": "Carla",
+            "initials": "C"
+          },
+          {
+            "fullName": "Preibisch S",
+            "lastName": "Preibisch",
+            "firstName": "Stephan",
+            "initials": "S"
+          },
+          {
+            "fullName": "Munley C",
+            "lastName": "Munley",
+            "firstName": "Christian",
+            "initials": "C"
+          },
+          {
+            "fullName": "Meissner GW",
+            "lastName": "Meissner",
+            "firstName": "Geoffrey",
+            "initials": "GW"
+          },
+          {
+            "fullName": "Mancino A",
+            "lastName": "Mancino",
+            "firstName": "Adamo",
+            "initials": "A"
+          },
+          {
+            "fullName": "Kucukbenli E",
+            "lastName": "Kucukbenli",
+            "firstName": "Emine",
+            "initials": "E"
+          },
+          {
+            "fullName": "Kladwang W",
+            "lastName": "Kladwang",
+            "firstName": "Wipapat",
+            "initials": "W"
+          },
+          {
+            "fullName": "Innerberger M",
+            "lastName": "Innerberger",
+            "firstName": "Michael",
+            "initials": "M"
+          },
+          {
+            "fullName": "Huang G",
+            "lastName": "Huang",
+            "firstName": "Gary",
+            "initials": "G"
+          },
+          {
+            "fullName": "Hingey J",
+            "lastName": "Hingey",
+            "firstName": "Jason",
+            "initials": "J"
+          },
+          {
+            "fullName": "He S",
+            "lastName": "He",
+            "firstName": "Shujun",
+            "initials": "S"
+          },
+          {
+            "fullName": "Haack D",
+            "lastName": "Haack",
+            "firstName": "Daniel",
+            "initials": "D"
+          },
+          {
+            "fullName": "Fauber B",
+            "lastName": "Fauber",
+            "firstName": "Ben",
+            "initials": "B"
+          },
+          {
+            "fullName": "Didi K",
+            "lastName": "Didi",
+            "firstName": "Kieran",
+            "initials": "K"
+          },
+          {
+            "fullName": "Dallago C",
+            "lastName": "Dallago",
+            "firstName": "Christian",
+            "initials": "C"
+          },
+          {
+            "fullName": "Das R",
+            "lastName": "Das",
+            "firstName": "Rhiju",
+            "initials": "R"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Accurately predicting the three-dimensional structure of RNA molecules remains a grand challenge despite the parallel deep learning revolution in protein structure prediction. Here we present Nucleo, a co-folding model for RNA and its complexes that builds on AlphaFold 3 and its open-weights reproduction Protenix, with design decisions tailored to RNA: RNA-specific sequence alignments and templates, new modules for conditioning on 3D templates, contact constraints and chemical reactivity, and self-distillation from over 800,000 predicted RNA structures, which expand scarce PDB training data nearly 150-fold. Nucleo substantially improves global accuracy over AlphaFold 3 and Protenix on a benchmark of 60 challenging RNA structures. Performance is boosted by an Agentic Folding workflow in which an AI agent researches the literature on a target, curates Nucleo's inputs and selects among its predictions. In the blind CASP17 assessment, Nucleo ranked first among all groups by CASP's Z-score method. In prospective tests on zero-shot ranking designed RNA pseudoknots and polymerase ribozymes, Nucleo exceeds RibonanzaNet and Protenix at identifying top designs. Together, these results bring the global accuracy of automated RNA structure prediction to a level where it may serve as a useful tool for non-expert biologists and as an oracle for RNA design.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.07.771142"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-09",
+      "firstPublicationDate": "2026-12-08",
+      "firstIndexDate": "2026-12-09",
+      "hasEvaluations": "N"
+    }
+  }
+}

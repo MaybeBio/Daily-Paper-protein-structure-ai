@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "pmid": "43158777",
+    "doi": "10.1007/s10930-026-10373-1",
+    "title": "NucleoScan: Language-Model Prefix Scanning for Residue-Level Prioritization of Hydrogen/Deuterium-Exchange Protection."
+  },
+  "content": {
+    "abstract": "NucleoScan is an auditable framework that converts independently predicted amino-terminal protein fragments into residue-level rankings of hydrogen/deuterium-exchange (HDX) protection. Each prefix is predicted separately with ESMFold, and a fragment-emergence score (FES) combines a prefix-scan axis (native-contact recovery, backbone agreement, compactness and prediction confidence) with a native-topology axis (contact degree, secondary structure and betweenness). FES was benchmarked against six Start2Fold HDX protection classes in 57 proteins (184 protein-by-class evaluations) after sequence alignment of labels and native references, using per-protein area under the receiver-operating-characteristic curve (AUC-ROC) and precision at K (P@K), four baselines and five ablations. Median AUC-ROC was 0.746 (95% bootstrap confidence interval 0.721-0.803; n = 39) for early kinetic protection and 0.800 (0.780-0.816; n = 54) for strong equilibrium protection. For early protection, FES raised median P@K over a confidence-only baseline from 0.290 to 0.400 (paired difference 0.087, 95% confidence interval 0.026-0.200; Holm-adjusted P = 0.002). However, the native-topology axis alone, which uses no prediction, was not distinguishable from FES for early protection (AUC-ROC 0.772, paired difference - 0.005, 95% confidence interval - 0.018 to 0.007; P@K 0.414) and scored higher for strong protection, whereas the prefix-scan axis alone was weaker (0.626). The advantage over confidence therefore derives mainly from native topology, and an added contribution of prefix scanning was not demonstrated. Performance declined with chain length (Spearman rho = - 0.48), as it did for native contact degree. FES is a transparent, structure-informed prioritization score for small proteins with a known native structure.",
+    "keywords": [
+      "Bioinformatics",
+      "ESMFold",
+      "Hydrogen/deuterium exchange",
+      "Protein folding",
+      "Protein structure prediction",
+      "Residue ranking"
+    ],
+    "mesh_terms": [
+      "*Deuterium Exchange Measurement",
+      "*Proteins/chemistry",
+      "*Software",
+      "Protein Folding",
+      "Hydrogen/chemistry",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahiri, Adil"
+      ],
+      "short_names": [
+        "Ahiri A"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5170-6538"
+      ],
+      "affiliations": [
+        "Faculty of Applied Sciences of Safi, Cadi Ayyad University, Safi, Morocco. ahiri.adil@gmail.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ahiri, Adil",
+        "short_name": "Ahiri A",
+        "identifiers": [
+          "0000-0001-5170-6538"
+        ],
+        "affiliations": [
+          "Faculty of Applied Sciences of Safi, Cadi Ayyad University, Safi, Morocco. ahiri.adil@gmail.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The protein journal"
+    ],
+    "journal_abbrev": [
+      "Protein J"
+    ],
+    "pub_date": "2026 Dec 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 17:33",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43158777"
+    ],
+    "review": [
+      "43158777"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://link.springer.com/article/10.1007/s10930-026-10373-1",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1778",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

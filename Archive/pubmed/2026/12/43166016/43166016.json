@@ -1,0 +1,146 @@
+{
+  "identity": {
+    "pmid": "43166016",
+    "doi": "10.1016/j.bbrc.2026.154952",
+    "title": "AI-driven prioritization of a non-canonical PMS2 epitope and in silico design of a stabilizing peptide binder for dMMR immunotherapy: An HLA-A*02:01 computational proof-of-concept."
+  },
+  "content": {
+    "abstract": "Genomic instability in DNA mismatch repair deficiency (dMMR) tumors generates a complex landscape of antigens, yet many potential targets remain hidden due to suboptimal MHC anchoring. Here, we present an integrated framework that combines the ESM-2 protein language model with physics-constrained filtering to prioritize candidate non-canonical epitopes from the PMS2 protein, focusing on the HLA-A*02:01 allele. By processing 11.32 million sequences, we prioritized a lead candidate, CHSNQEDTG, which lies in a region of the ESM-2 latent space close to known immunogenic peptides but lacks classical anchoring motifs and is predicted to be a non-binder by NetMHCpan 4.1 (%Rank = 95.0); it is therefore a computational hypothesis rather than a validated epitope. To explore whether such a weak signal could in principle be stabilized, a linear nonapeptide binder (CDTQNRKSG) was designed in silico as a conceptual TCR-mimetic stabilizer. A single 100 ns molecular dynamics (MD) simulation and single-trajectory MM/GBSA estimates suggested that the binder may reinforce the peptide-MHC interface, giving a ternary complex with an estimated binding free energy of -22.1 kcal/mol, which is 14.9 kcal/mol lower than the estimated peptide-MHC value (-7.2 kcal/mol); given the known error of MM/GBSA, these values are indicative only. The proposed \"molecular stapling\" concept may offer a route to stabilizing low-affinity cryptic signals, but it remains a computational hypothesis, restricted to a single HLA allele, that requires experimental validation (e.g., peptide-MHC stability assays, SPR and T-cell assays). Our pipeline is presented as a hypothesis-generating proof-of-concept workflow; its generality to other HLA alleles and its therapeutic relevance remain to be established.",
+    "keywords": [
+      "De novo protein design",
+      "ESM-2",
+      "Molecular dynamics",
+      "Non-canonical epitopes",
+      "PMS2",
+      "Protein language models",
+      "TCR-mimetic binders",
+      "Ternary complex stability",
+      "dMMR"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zheng, Jixian",
+        "Sun, Meng",
+        "Xiu, Hao",
+        "Lan, Yonghong",
+        "Yin, Li"
+      ],
+      "short_names": [
+        "Zheng J",
+        "Sun M",
+        "Xiu H",
+        "Lan Y",
+        "Yin L"
+      ],
+      "auids": [],
+      "affiliations": [
+        "International Center for Aging and Cancer, Hainan Medical University, Haikou, 571199, China; Hainan Health Vocational College, Haikou, Hainan, 571199, China.",
+        "Hainan Medical University, Hainan Academy of Medical Sciences, Haikou, 571199, China.",
+        "NHC Key Laboratory of Tropical Disease Control, School of Life Sciences and Medical Technology, Hainan Medical University, Haikou, 571199, China.",
+        "School of Basic Medical Sciences, Hainan Medical University, Haikou, Hainan, 571199, China.",
+        "NHC Key Laboratory of Tropical Disease Control, School of Life Sciences and Medical Technology, Hainan Medical University, Haikou, 571199, China. Electronic address: hyinli@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zheng, Jixian",
+        "short_name": "Zheng J",
+        "identifiers": [],
+        "affiliations": [
+          "International Center for Aging and Cancer, Hainan Medical University, Haikou, 571199, China; Hainan Health Vocational College, Haikou, Hainan, 571199, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Meng",
+        "short_name": "Sun M",
+        "identifiers": [],
+        "affiliations": [
+          "Hainan Medical University, Hainan Academy of Medical Sciences, Haikou, 571199, China."
+        ]
+      },
+      {
+        "full_name": "Xiu, Hao",
+        "short_name": "Xiu H",
+        "identifiers": [],
+        "affiliations": [
+          "NHC Key Laboratory of Tropical Disease Control, School of Life Sciences and Medical Technology, Hainan Medical University, Haikou, 571199, China."
+        ]
+      },
+      {
+        "full_name": "Lan, Yonghong",
+        "short_name": "Lan Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Basic Medical Sciences, Hainan Medical University, Haikou, Hainan, 571199, China."
+        ]
+      },
+      {
+        "full_name": "Yin, Li",
+        "short_name": "Yin L",
+        "identifiers": [],
+        "affiliations": [
+          "NHC Key Laboratory of Tropical Disease Control, School of Life Sciences and Medical Technology, Hainan Medical University, Haikou, 571199, China. Electronic address: hyinli@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biochemical and biophysical research communications"
+    ],
+    "journal_abbrev": [
+      "Biochem Biophys Res Commun"
+    ],
+    "pub_date": "2026 Dec 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 23:32",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43166016"
+    ],
+    "review": [
+      "43166016"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0006-291X(26)01718-3",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-HLA-C-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

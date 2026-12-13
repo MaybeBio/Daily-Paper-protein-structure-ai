@@ -1,0 +1,184 @@
+{
+  "identity": {
+    "pmid": "43156467",
+    "doi": "10.3389/fmed.2026.1859452",
+    "title": "Potentially novel NF1 mutations and associated gene variants in Chinese families with neurofibromatosis type 1 and spinal deformities."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Neurofibromatosis type 1 (NF1) is an autosomal dominant disorder with substantial phenotypic variability, including spinal deformities affecting up to 30% of patients. Although over 3,000 NF1 mutations have been reported, the genetic determinants of NF1-associated spinal deformities remain incompletely understood, particularly in Chinese populations. OBJECTIVE: To characterize the clinical and genetic profiles of NF1 in two Chinese families with spinal deformities and to identify potentially novel mutations. METHODS: Ten individuals from two families (six with NF1, two with spinal deformities) underwent clinical assessment, spinal imaging, and whole-exome sequencing. Variants were analyzed using BWA-MEM, GATK, and ANNOVAR, with pathogenicity predicted by SIFT, PolyPhen-2, MutationTaster, and CADD. AlphaFold modelling compared wild-type and mutant protein structures. CNVs/SVs were analyzed with Control-FREEC and CREST. GO/KEGG enrichment and STRING network analyses were performed for deleterious variants in spine-related genes. RESULTS: Two NF1 mutations were identified, one of which appears potentially novel: a splice-site mutation in exon 29 (c.3974 + 1G > T) in Family A and a nonsense mutation in exon 18 (c.2447C > G, p.Ser816Ter) in Family B. Structural modelling indicated that both variants remove functionally essential domains: the splice mutation causes exon 29 skipping with truncation of the C-terminal GAP-related domain, while p.Ser816Ter generates a premature stop codon deleting the same domains. Structural superimposition showed that retained regions preserve the wild-type fold (global RMSD 0.380 A and 0.067 A), but both truncations severely disrupt the neurofibromin-Ras interaction module. CNVs were detected in affected individuals, though these findings require cautious interpretation given WES-based calling limitations and lack of orthogonal validation. Additionally, 171 nonsynonymous mutations in spine-related genes were identified, enriched in cellular communication, structural integrity, and DNA repair pathways; KEGG analysis highlighted pathways may including dilated cardiomyopathy, but this exploratory finding warranting further investigation. CONCLUSION: This study reports two NF1 mutations and provides in silico structural insights into their predicted pathogenic effects through AlphaFold modelling. These results expand the NF1 mutation spectrum and highlight the genetic complexity underlying NF1 skeletal phenotypes.",
+    "keywords": [
+      "alphaFold",
+      "gene mutation",
+      "genotype phenotype correlation",
+      "neurofibromatosis type 1",
+      "spinal deformity",
+      "string",
+      "whole-exome sequencing"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chen, Wugui",
+        "Zhang, Ying",
+        "Yang, Sizhen",
+        "Ling, Guangfeng",
+        "Qiu, Hao",
+        "Ye, Yuchao",
+        "Liu, Chengzhao",
+        "Chu, Tongwei"
+      ],
+      "short_names": [
+        "Chen W",
+        "Zhang Y",
+        "Yang S",
+        "Ling G",
+        "Qiu H",
+        "Ye Y",
+        "Liu C",
+        "Chu T"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China.",
+        "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China.",
+        "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China.",
+        "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China.",
+        "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China.",
+        "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China.",
+        "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China.",
+        "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chen, Wugui",
+        "short_name": "Chen W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Ying",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Sizhen",
+        "short_name": "Yang S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China."
+        ]
+      },
+      {
+        "full_name": "Ling, Guangfeng",
+        "short_name": "Ling G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Qiu, Hao",
+        "short_name": "Qiu H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Yuchao",
+        "short_name": "Ye Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Chengzhao",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Mindong Hospital Affiliated to Fujian Medical University, Ningde, Fujian, China."
+        ]
+      },
+      {
+        "full_name": "Chu, Tongwei",
+        "short_name": "Chu T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Orthopedics, Xinqiao Hospital, Army Medical University, Chongqing, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in medicine"
+    ],
+    "journal_abbrev": [
+      "Front Med (Lausanne)"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 05:33",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43156467"
+    ],
+    "review": [
+      "43156467"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43156467/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-NF1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1622",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fmed.2026.1859452",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

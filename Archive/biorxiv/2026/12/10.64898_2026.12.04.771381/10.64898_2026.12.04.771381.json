@@ -1,0 +1,139 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.04.771381",
+  "title": "AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies",
+  "doi": "10.64898/2026.12.04.771381",
+  "abstract": "Therapeutic protein design is bottlenecked by insufficient data linking sequence to biological activity. Here we report a system to synthesize sequences from a defined distribution at massive scale and then profile their activity using single cell sequencing. The laboratory system is controlled by machine learning algorithms, such that it produces large scale, in-distribution, information-rich training data. We applied it to study TCR-mimicking antibodies (TCRms) that can target cell therapies to intracellular antigens. We mapped interactions between generative model-designed scFv-CARs, expressed on human cells, and peptides presented by human leukocyte antigens (pHLA). A transformer trained only on these data predicted interactions between unseen scFvs and pHLAs, and its performance improved reliably according to a scaling law with increasing data. The model revealed rough, navigable TCRm sequence-activity landscapes. Overall, AI-driven experimentation enabled programmable construction of massive laboratory training datasets, enabling training of foundation models for therapeutics design.",
+  "authors": [
+    "Slabodkin A",
+    "Dobbs K",
+    "Cui X",
+    "Amin AN",
+    "Gollub MG",
+    "Gurung K",
+    "Weinstein EN",
+    "Wood EB"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771381",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771381.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388901",
+    "raw_record": {
+      "id": "PPR1388901",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.04.771381",
+      "title": "AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies",
+      "authorString": "Slabodkin A, Dobbs K, Cui X, Amin AN, Gollub MG, Gurung K, Weinstein EN, Wood EB.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Slabodkin A",
+            "lastName": "Slabodkin",
+            "firstName": "Andrei",
+            "initials": "A"
+          },
+          {
+            "fullName": "Dobbs K",
+            "lastName": "Dobbs",
+            "firstName": "Kerry",
+            "initials": "K"
+          },
+          {
+            "fullName": "Cui X",
+            "lastName": "Cui",
+            "firstName": "Xiao-Bing",
+            "initials": "X"
+          },
+          {
+            "fullName": "Amin AN",
+            "lastName": "Amin",
+            "firstName": "Alan",
+            "initials": "AN"
+          },
+          {
+            "fullName": "Gollub MG",
+            "lastName": "Gollub",
+            "firstName": "Mattia",
+            "initials": "MG"
+          },
+          {
+            "fullName": "Gurung K",
+            "lastName": "Gurung",
+            "firstName": "Kristina",
+            "initials": "K"
+          },
+          {
+            "fullName": "Weinstein EN",
+            "lastName": "Weinstein",
+            "firstName": "Eli",
+            "initials": "EN"
+          },
+          {
+            "fullName": "Wood EB",
+            "lastName": "Wood",
+            "firstName": "Elizabeth",
+            "initials": "EB"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Therapeutic protein design is bottlenecked by insufficient data linking sequence to biological activity. Here we report a system to synthesize sequences from a defined distribution at massive scale and then profile their activity using single cell sequencing. The laboratory system is controlled by machine learning algorithms, such that it produces large scale, in-distribution, information-rich training data. We applied it to study TCR-mimicking antibodies (TCRms) that can target cell therapies to intracellular antigens. We mapped interactions between generative model-designed scFv-CARs, expressed on human cells, and peptides presented by human leukocyte antigens (pHLA). A transformer trained only on these data predicted interactions between unseen scFvs and pHLAs, and its performance improved reliably according to a scaling law with increasing data. The model revealed rough, navigable TCRm sequence-activity landscapes. Overall, AI-driven experimentation enabled programmable construction of massive laboratory training datasets, enabling training of foundation models for therapeutics design.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.04.771381"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-08",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

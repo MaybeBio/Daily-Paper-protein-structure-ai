@@ -1,0 +1,147 @@
+{
+  "identity": {
+    "pmid": "43158695",
+    "doi": "10.1177/21679436261502206",
+    "title": "SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers."
+  },
+  "content": {
+    "abstract": "Encoding antibodies (Abs) and nanobodies (Nbs) as mRNA enables in vivo production of therapeutic proteins. However, this approach requires meeting two species-dependent requirements: The mRNA encoding must support efficient expression in the host species, and the encoded protein sequence must resemble the natural Ab repertoire of the recipient species to minimize immunogenicity. These requirements motivate species-conditioned generative models for joint mRNA and protein design. We propose SpeciefAI, a transformer-based model for multispecies Ab and Nb sequence harmonization by generating novel framework regions (FRs) tailored to input complementarity-determining regions (CDRs). Our model works directly in the mRNA space and is trained on data from six species, learning the correspondence between FRs and CDRs across them. Four of these species, human, mouse, dog, and alpaca, have held-out validation and test sets, with the majority of the evaluation being performed on the clinically relevant targets of humans and dogs. For those, the model is capable of generating sequences with a highly similar distribution to natural sequences and a mean absolute difference in codon adaptation index of 0.0148 and 0.0191 for humans and dogs, respectively. We show that the generated human sequences are highly human (0.95 T20 score) and canine sequences are highly canine (0.99 cT20 score). We furthermore demonstrate that we can generate diverse candidate sequences using our method.",
+    "keywords": [
+      "antibody generation",
+      "codon adaptation",
+      "immunogenicity",
+      "mRNA transformer model"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Grabarczyk, Dominik",
+        "Kocikowski, Mikolaj",
+        "Parys, Maciej",
+        "Cohen, Shay B",
+        "Alfaro, Javier Antonio"
+      ],
+      "short_names": [
+        "Grabarczyk D",
+        "Kocikowski M",
+        "Parys M",
+        "Cohen SB",
+        "Alfaro JA"
+      ],
+      "auids": [
+        "ORCID: 0009-0001-4340-430X"
+      ],
+      "affiliations": [
+        "School of Informatics, University of Edinburgh, Edinburgh, UK.",
+        "Independent Researcher, Poland.",
+        "The Royal (Dick) School of Veterinary Studies and The Roslin Institute, University of Edinburgh, Edinburgh, UK.",
+        "School of Informatics, University of Edinburgh, Edinburgh, UK.",
+        "Department of Biochemistry and Molecular Biology, Cumming School of Medicine, University of Calgary, Calgary, Canada.",
+        "Riddell Centre for Cancer Immunotherapy, Arnie Charbonneau Cancer Institute, University of Calgary, Calgary, Canada."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Grabarczyk, Dominik",
+        "short_name": "Grabarczyk D",
+        "identifiers": [
+          "0009-0001-4340-430X"
+        ],
+        "affiliations": [
+          "School of Informatics, University of Edinburgh, Edinburgh, UK."
+        ]
+      },
+      {
+        "full_name": "Kocikowski, Mikołaj",
+        "short_name": "Kocikowski M",
+        "identifiers": [],
+        "affiliations": [
+          "Independent Researcher, Poland."
+        ]
+      },
+      {
+        "full_name": "Parys, Maciej",
+        "short_name": "Parys M",
+        "identifiers": [],
+        "affiliations": [
+          "The Royal (Dick) School of Veterinary Studies and The Roslin Institute, University of Edinburgh, Edinburgh, UK."
+        ]
+      },
+      {
+        "full_name": "Cohen, Shay B",
+        "short_name": "Cohen SB",
+        "identifiers": [],
+        "affiliations": [
+          "School of Informatics, University of Edinburgh, Edinburgh, UK."
+        ]
+      },
+      {
+        "full_name": "Alfaro, Javier Antonio",
+        "short_name": "Alfaro JA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, Cumming School of Medicine, University of Calgary, Calgary, Canada.",
+          "Riddell Centre for Cancer Immunotherapy, Arnie Charbonneau Cancer Institute, University of Calgary, Calgary, Canada."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Monoclonal antibodies in immunodiagnosis and immunotherapy"
+    ],
+    "journal_abbrev": [
+      "Monoclon Antib Immunodiagn Immunother"
+    ],
+    "pub_date": "2026 Dec 9",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 11:31",
+    "fetched_at": "2026-12-13 15:31:19"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43158695"
+    ],
+    "review": [
+      "43158695"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/21679436261502206?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-NBN-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-934",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

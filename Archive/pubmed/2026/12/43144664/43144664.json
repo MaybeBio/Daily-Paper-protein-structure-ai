@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "pmid": "43144664",
+    "doi": "10.1016/j.sbi.2026.103446",
+    "title": "Opportunities for nuclear magnetic resonance dynamics experiments in machine learning."
+  },
+  "content": {
+    "abstract": "In the wake of breakthroughs in protein structure prediction lies a more challenging problem: predicting conformational ensembles. Structural biology methods like cryo-electron microscopy (cryo-EM) and X-ray crystallography have long been used to resolve protein structure, but each has limitations for measuring state populations. A misconception in the machine-learning community is that no experimental handles on this problem exist. Nuclear magnetic resonance (NMR) dynamics experiments leveraging relaxation measure state populations, exchange rates, and chemical shift fingerprints at room temperature and in solution. However, these data are rarely used as benchmarks for ensemble prediction methods. Here, we aim to provide an accessible introduction to common NMR dynamics experiments to facilitate their use in benchmarking, and describe recent applications to biologically interesting systems to infer population and structure models of excited states.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "El Nesr, Gina",
+        "Wayment-Steele, Hannah K"
+      ],
+      "short_names": [
+        "El Nesr G",
+        "Wayment-Steele HK"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Biophysics Program, Stanford University, United States.",
+        "Department of Biochemistry, University of Wisconsin-Madison, United States. Electronic address: hannah.waymentsteele@wisc.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "El Nesr, Gina",
+        "short_name": "El Nesr G",
+        "identifiers": [],
+        "affiliations": [
+          "Biophysics Program, Stanford University, United States."
+        ]
+      },
+      {
+        "full_name": "Wayment-Steele, Hannah K",
+        "short_name": "Wayment-Steele HK",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry, University of Wisconsin-Madison, United States. Electronic address: hannah.waymentsteele@wisc.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current opinion in structural biology"
+    ],
+    "journal_abbrev": [
+      "Curr Opin Struct Biol"
+    ],
+    "pub_date": "2026 Dec 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/07 00:42",
+    "fetched_at": "2026-12-13 15:31:49"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43144664",
+      "39273672",
+      "18275162",
+      "37572958",
+      "38958015",
+      "43051021",
+      "30840442",
+      "34218543",
+      "24687405",
+      "38979954",
+      "24474795",
+      "40567503",
+      "37023263",
+      "39332396",
+      "29704666",
+      "33425253",
+      "39276003",
+      "20680402",
+      "31416261",
+      "30617821",
+      "30013831",
+      "31311710",
+      "38496243",
+      "41996159",
+      "40562354",
+      "38853912",
+      "43099112",
+      "39588651",
+      "25416617",
+      "10373009",
+      "33884260",
+      "19478996",
+      "42475469",
+      "27958728",
+      "37257257",
+      "38904665",
+      "27532044",
+      "26269925",
+      "23132077",
+      "31779883",
+      "41878008",
+      "18412346",
+      "39983409",
+      "41378110",
+      "28315749",
+      "27668215",
+      "25539415",
+      "42374114",
+      "35679397",
+      "26068737",
+      "28353338",
+      "37425870",
+      "32028106",
+      "23912807",
+      "41726894",
+      "36997036",
+      "26807783",
+      "34845611",
+      "33836446",
+      "36602690",
+      "38530516",
+      "41922571",
+      "33780620",
+      "42798787",
+      "19722680",
+      "35916220",
+      "28368275",
+      "39738947",
+      "34932913",
+      "26068746",
+      "28510023",
+      "36712039",
+      "41326937",
+      "29605935",
+      "31090275",
+      "30502729",
+      "36463773",
+      "40857152",
+      "36624049",
+      "23875699",
+      "40248099",
+      "28949136",
+      "29771342",
+      "35769913",
+      "28445749",
+      "27402735",
+      "35207148",
+      "42196370",
+      "11707108",
+      "36641211",
+      "34890132",
+      "30557358",
+      "35483823",
+      "39209310",
+      "40917475",
+      "21152000",
+      "42842685",
+      "32997265",
+      "39803829",
+      "34944417"
+    ],
+    "review": [
+      "43144664",
+      "39273672",
+      "18275162",
+      "37572958",
+      "43051021",
+      "30840442",
+      "34218543",
+      "24687405",
+      "29704666",
+      "33425253",
+      "31416261",
+      "30617821",
+      "31311710",
+      "40562354",
+      "27532044",
+      "26269925",
+      "31779883",
+      "41878008",
+      "39983409",
+      "41378110",
+      "28315749",
+      "27668215",
+      "25539415",
+      "28353338",
+      "32028106",
+      "26807783",
+      "33836446",
+      "42798787",
+      "28368275",
+      "39738947",
+      "34932913",
+      "28510023",
+      "41326937",
+      "31090275",
+      "30502729",
+      "36463773",
+      "40857152",
+      "36624049",
+      "23875699",
+      "40248099",
+      "35207148",
+      "36641211",
+      "39209310",
+      "40917475"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959-440X(26)00228-9",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
