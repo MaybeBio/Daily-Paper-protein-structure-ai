@@ -1,0 +1,34 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.27495v1",
+  "title": "Structured-Edit Backdoors on Event Extraction: Inverting Time, Dropping Arguments, and a Task-Structure Defense",
+  "doi": "",
+  "abstract": "Textual backdoor research has concentrated almost entirely on text classification, where the adversary's objective is a single class flip. We study a different objective on a structured-prediction task: covertly inverting the predicted temporal order of two events (BEFORE<->AFTER) in a temporal-relation extractor whenever a trigger is present, while leaving clean predictions intact. On MATRES, a fixed sentence-initial subordinate-clause trigger poisoning only 1% of training pairs raises the targeted inversion rate to 0.56 +/- 0.08 (mean over three seeds; up to 0.61) and to 0.84 at 5%, with clean micro-F1 unchanged (-0.6 points) and far above random-trigger (0.08) and random-label (0.06) controls. The attack replicates on a second dataset (TB-Dense, ASR 0.47 at 1% at matched training budget) and transfers to a generative (T5) extractor (0.32 +/- 0.18 at 1%, rising to 0.63 at 5%). Because the target task obeys global constraints (transitivity and antisymmetry over a document's event graph), the poison leaves a structural fingerprint: inverted edges create constraint violations at an elevated rate. A simple inference-time mitigation, greedy constraint decoding, relabels the lowest-confidence edge of each violating cycle VAGUE and reduces the inversion rate by 23-40% relative across both datasets at zero measured clean-accuracy cost. To test generality, we add a second structured objective, an argument-drop backdoor on event-argument extraction (RAMS), which is much easier to install (attack success saturates at 1.0 at 1% poison) but also much blunter, and whose schema-completeness defense detects the poison (AUC 0.90) yet cannot correct it. All numbers are reproducible from released code and public data.",
+  "authors": [
+    "Ruiyang Zhang"
+  ],
+  "published_date": "2026-12-15T17:54:36Z",
+  "updated_date": "2026-12-15T17:54:36Z",
+  "journal": "",
+  "category": "cs.CR, cs.CL, cs.LG",
+  "landing_url": "https://arxiv.org/abs/2612.27495v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.27495v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.27495v1",
+    "raw_categories": [
+      "cs.CR",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "journal_ref": ""
+  }
+}

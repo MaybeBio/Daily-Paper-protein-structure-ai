@@ -1,0 +1,269 @@
+{
+  "identity": {
+    "pmid": "43193805",
+    "doi": "10.1002/minf.70069",
+    "title": "TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization."
+  },
+  "content": {
+    "abstract": "Trajectory map visualization has redefined our approach to handling conformational dynamics of proteins and postmolecular dynamics (MD) analyses. Beyond the classical RMSF plots, trajectory maps allow us to visualize the temporal sequence of fluctuations across the residues of the whole protein. In the TrajMap.py tool, Kozic and Bertosa (2024) showed that specific regions of proteins (e.g., loops) can be extracted from the trajectory map, and a time series residual shift is constructed. Despite these astonishing results, the TrajMap.py tool is not well-suited to realize the full potential of this utility. Slow parsing of multimodel PDB files, mandatory manual editing of files, low throughput, and a lack of a well-defined command-line interface (CLI) for end users are key limitations. Herein, we present TrajMapQuick, a lightweight Python tool designed to overcome the above limitations. It operates via a global command (tmq), passed to subcommands on the CLI, to control the whole pipeline from trajectory loading to visualization of plots. Using four subcommands (shift, hotspot, diff, and average), the user has more control over the full analysis pipeline. Additionally, the hotspot subcommand allows the user to detect regions of peak fluctuations in their proteins in an automated way. It also offers the user an interactive interface for analysis via its Python API. We demonstrate a >5x improvement in speed, usability, and throughput of TrajMapQuick compared to TrajMap.py. We believe that TrajMapQuick will assist scientists in the rapid analysis and visualization of trajectory maps in their MD workflows. TrajMapQuick is available under the MIT license here: https://github.com/SHEDOOMTC/TrajMapQuick.git.",
+    "keywords": [
+      "Python API",
+      "fluctuations",
+      "molecular dynamics",
+      "trajectory map",
+      "visualization"
+    ],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Software",
+      "*Proteins/chemistry",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Oluyemi, Wande M",
+        "Adeniyi, Adewumi T",
+        "Eze, Shadrach C",
+        "Nnemolisa, Stephen C",
+        "Mosebi, Salerwe"
+      ],
+      "short_names": [
+        "Oluyemi WM",
+        "Adeniyi AT",
+        "Eze SC",
+        "Nnemolisa SC",
+        "Mosebi S"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3646-2488",
+        "ORCID: 0000-0002-7645-5517",
+        "ORCID: 0000-0002-4987-5583",
+        "ORCID: 0009-0008-7740-1802",
+        "ORCID: 0000-0002-7028-1712"
+      ],
+      "affiliations": [
+        "Department of Pharmaceutical and Medicinal Chemistry, College of Pharmacy, Afe Babalola University, Ado-Ekiti, Nigeria.",
+        "Research Laboratory for Rational Design of Drugs and Biomaterials, Afe Babalola University, Ado-Ekiti, Nigeria.",
+        "Research Laboratory for Rational Design of Drugs and Biomaterials, Afe Babalola University, Ado-Ekiti, Nigeria.",
+        "Department of Life and Consumer Sciences, University of South Africa, Johannesburg, South Africa.",
+        "Department of Pharmaceutical and Medicinal Chemistry, College of Pharmacy, Afe Babalola University, Ado-Ekiti, Nigeria.",
+        "Research Laboratory for Rational Design of Drugs and Biomaterials, Afe Babalola University, Ado-Ekiti, Nigeria.",
+        "Drug Discovery Unit, Department of Biochemistry, University of Nigeria, Nsukka, Nigeria.",
+        "Department of Life and Consumer Sciences, University of South Africa, Johannesburg, South Africa."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Oluyemi, Wande M",
+        "short_name": "Oluyemi WM",
+        "identifiers": [
+          "0000-0003-3646-2488"
+        ],
+        "affiliations": [
+          "Department of Pharmaceutical and Medicinal Chemistry, College of Pharmacy, Afe Babalola University, Ado-Ekiti, Nigeria.",
+          "Research Laboratory for Rational Design of Drugs and Biomaterials, Afe Babalola University, Ado-Ekiti, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Adeniyi, Adewumi T",
+        "short_name": "Adeniyi AT",
+        "identifiers": [
+          "0000-0002-7645-5517"
+        ],
+        "affiliations": [
+          "Research Laboratory for Rational Design of Drugs and Biomaterials, Afe Babalola University, Ado-Ekiti, Nigeria.",
+          "Department of Life and Consumer Sciences, University of South Africa, Johannesburg, South Africa."
+        ]
+      },
+      {
+        "full_name": "Eze, Shadrach C",
+        "short_name": "Eze SC",
+        "identifiers": [
+          "0000-0002-4987-5583"
+        ],
+        "affiliations": [
+          "Department of Pharmaceutical and Medicinal Chemistry, College of Pharmacy, Afe Babalola University, Ado-Ekiti, Nigeria.",
+          "Research Laboratory for Rational Design of Drugs and Biomaterials, Afe Babalola University, Ado-Ekiti, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Nnemolisa, Stephen C",
+        "short_name": "Nnemolisa SC",
+        "identifiers": [
+          "0009-0008-7740-1802"
+        ],
+        "affiliations": [
+          "Drug Discovery Unit, Department of Biochemistry, University of Nigeria, Nsukka, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Mosebi, Salerwe",
+        "short_name": "Mosebi S",
+        "identifiers": [
+          "0000-0002-7028-1712"
+        ],
+        "affiliations": [
+          "Department of Life and Consumer Sciences, University of South Africa, Johannesburg, South Africa."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular informatics"
+    ],
+    "journal_abbrev": [
+      "Mol Inform"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 05:31",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43193805",
+      "36321557",
+      "40258031",
+      "40835585",
+      "41460487",
+      "39013164",
+      "42241776",
+      "35532115",
+      "42497791",
+      "42999589",
+      "39056185",
+      "37489036",
+      "21711533",
+      "41726963",
+      "39423115",
+      "28980073",
+      "32522662",
+      "38826259",
+      "40007724",
+      "38867698",
+      "30084079",
+      "42340669",
+      "42475469",
+      "42015584",
+      "36949402",
+      "39894387",
+      "23912807",
+      "33533410",
+      "41720904",
+      "33932974",
+      "31301982",
+      "39152994",
+      "35593869",
+      "42323052",
+      "42316814",
+      "41904781",
+      "41254899",
+      "36790845",
+      "25068440",
+      "40188940",
+      "30568854",
+      "32657395",
+      "35157693",
+      "42449105",
+      "32315327",
+      "32207937",
+      "25077693",
+      "41999936",
+      "42929558",
+      "40768497",
+      "30101282",
+      "32833550",
+      "38772734",
+      "19515592",
+      "30351057",
+      "35065401",
+      "39659591",
+      "29800260",
+      "41808454",
+      "38578072",
+      "41967841",
+      "43087146",
+      "26369703",
+      "23047307",
+      "31778142",
+      "40458895",
+      "21471016",
+      "26488642",
+      "42140310",
+      "39361452",
+      "36508242",
+      "38940522",
+      "42210062",
+      "29299051",
+      "39224836",
+      "40671366",
+      "40353852",
+      "29539389",
+      "35639735",
+      "37854635",
+      "22370965",
+      "24211466",
+      "32683443",
+      "15959866",
+      "31504154",
+      "41621783",
+      "21618018",
+      "38226394",
+      "40097270",
+      "30420522",
+      "28279862",
+      "28482028",
+      "32661425",
+      "38060268",
+      "41678666",
+      "25543048",
+      "43107889",
+      "42129619",
+      "42666040",
+      "31580061"
+    ],
+    "review": [
+      "43193805",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70069",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CLU-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-478",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

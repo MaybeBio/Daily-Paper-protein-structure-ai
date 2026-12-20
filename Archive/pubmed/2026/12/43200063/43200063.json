@@ -1,0 +1,313 @@
+{
+  "identity": {
+    "pmid": "43200063",
+    "doi": "10.1186/s13036-026-00772-4",
+    "title": "A low-complexity, tissue-function-guided engineering workflow for AlphaFold 3-assisted affinity maturation of a CD21 diagnostic nanobody."
+  },
+  "content": {
+    "abstract": "BACKGROUND: High-affinity antibodies with reliable tissue-staining performance are needed for reproducible immunohistochemistry (IHC), yet affinity maturation workflows often optimize recombinant-antigen binding and treat staining in formalin-fixed, paraffin-embedded tissue as a downstream validation step rather than as a selection criterion. We developed an AlphaFold 3-assisted, IHC-guided engineering workflow and applied it to an anti-CD21 nanobody, VHH4, whose parental VHH4-Fc format showed insufficient staining intensity for diagnostic use. RESULTS: Domain-resolved AlphaFold 3 modeling localized the VHH4 epitope to the short consensus repeat 8-9 region of CD21 and nominated nine residues in or near complementarity-determining regions for mutational analysis. Combined alanine-scanning and IHC analyses identified five positions at which alanine substitutions reduced tissue staining. Notably, G101A improved apparent recombinant-CD21 binding affinity but reduced IHC staining. A focused mutagenesis workflow then identified Y32 and G101 as plastic engineering hotspots after experimental testing of 64 single-mutant variants, providing a compact alternative to large display-library screening for this proof-of-concept case. Combining beneficial substitutions at these positions yielded the Y32V/G101W dual mutant, which improved binding affinity by 10.72-fold and increased staining intensity in formalin-fixed, paraffin-embedded tissue by 2.45-fold relative to parental VHH4-Fc and by 2.26-fold relative to the commercial anti-CD21 antibody control. Across the characterized variants, recombinant CD21 binding affinity correlated positively but incompletely with tissue staining intensity (Pearson's r = 0.49, P < 0.0001), supporting direct tissue-staining assessment alongside binding measurements when selecting variants in this CD21/VHH4 engineering campaign. AlphaFold 3-based structural comparison and molecular mechanics-Poisson-Boltzmann surface area calculations suggested that Y32V improves intramolecular hydrophobic packing, whereas G101W strengthens hydrophobic and backbone contacts at the CD21 interface. CONCLUSIONS: This study provides a focused engineering workflow that integrates structure prediction, low-complexity mutagenesis, quantitative binding assays, and direct IHC screening of formalin-fixed, paraffin-embedded tissue for diagnostic nanobody maturation. This proof-of-concept case showed that computationally prioritized affinity maturation can reduce experimental burden and improve IHC performance while preserving tissue specificity, but it also highlights the need to select diagnostic antibodies in their intended tissue context rather than on recombinant-antigen affinity alone.",
+    "keywords": [
+      "Affinity maturation",
+      "AlphaFold 3",
+      "CD21",
+      "Immunohistochemistry",
+      "Nanobody engineering"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qiu, Chuyu",
+        "Gao, Bo",
+        "Zhu, Liangyu",
+        "Lu, Yunyi",
+        "Hu, Yu",
+        "Liu, Xiaopan",
+        "Zhang, Wei",
+        "Zhao, Zhanpeng",
+        "Su, Xiang",
+        "Zheng, Yue",
+        "Wang, Meiniang"
+      ],
+      "short_names": [
+        "Qiu C",
+        "Gao B",
+        "Zhu L",
+        "Lu Y",
+        "Hu Y",
+        "Liu X",
+        "Zhang W",
+        "Zhao Z",
+        "Su X",
+        "Zheng Y",
+        "Wang M"
+      ],
+      "auids": [],
+      "affiliations": [
+        "BGI Research, Shenzhen, China.",
+        "Department of Biology and Biological Engineering, South China University of Technology, Guangzhou, Guangdong, 510006, China.",
+        "BGI Research, Shenzhen, China.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+        "Department of Life Science and Technology, ShanghaiTech University, Shanghai, China.",
+        "BGI Research, Shenzhen, China.",
+        "GCATbio Co, Limited, Changzhou, China.",
+        "BGI Research, Shenzhen, China.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+        "BGI Research, Shenzhen, China.",
+        "BGI Research, Shenzhen, China.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+        "BGI Research, Shenzhen, China. zhengyue@genomics.cn.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China. zhengyue@genomics.cn.",
+        "BGI Research, Shenzhen, China. wangmeiniang@genomics.cn.",
+        "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China. wangmeiniang@genomics.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qiu, Chuyu",
+        "short_name": "Qiu C",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China.",
+          "Department of Biology and Biological Engineering, South China University of Technology, Guangzhou, Guangdong, 510006, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Bo",
+        "short_name": "Gao B",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China.",
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Liangyu",
+        "short_name": "Zhu L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China.",
+          "Department of Life Science and Technology, ShanghaiTech University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Yunyi",
+        "short_name": "Lu Y",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China.",
+          "GCATbio Co, Limited, Changzhou, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Yu",
+        "short_name": "Hu Y",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China.",
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xiaopan",
+        "short_name": "Liu X",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Wei",
+        "short_name": "Zhang W",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China.",
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Zhanpeng",
+        "short_name": "Zhao Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Su, Xiang",
+        "short_name": "Su X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Yue",
+        "short_name": "Zheng Y",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China. zhengyue@genomics.cn.",
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China. zhengyue@genomics.cn."
+        ]
+      },
+      {
+        "full_name": "Wang, Meiniang",
+        "short_name": "Wang M",
+        "identifiers": [],
+        "affiliations": [
+          "BGI Research, Shenzhen, China. wangmeiniang@genomics.cn.",
+          "State Key Laboratory of Genome and Multi-omics Technologies, BGI Research, Hangzhou, China. wangmeiniang@genomics.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of biological engineering"
+    ],
+    "journal_abbrev": [
+      "J Biol Eng"
+    ],
+    "pub_date": "2026 Sep 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43200063",
+      "19285987",
+      "40514707",
+      "42475469",
+      "34415295",
+      "15896802",
+      "39366179",
+      "32197004",
+      "28928732",
+      "9600913",
+      "28778924",
+      "8938947",
+      "31461846",
+      "18574150",
+      "29229779",
+      "42836566",
+      "17537263",
+      "14654532",
+      "14764606",
+      "42968171",
+      "20226193",
+      "40882560",
+      "39059744",
+      "40895570",
+      "24350799",
+      "10556035",
+      "41440495",
+      "32167147",
+      "9373321",
+      "28219397",
+      "43046935",
+      "27389555",
+      "42780749",
+      "15777944",
+      "31976323",
+      "40678486",
+      "10543973",
+      "42909185",
+      "26150155",
+      "41742824",
+      "30102763",
+      "43144860",
+      "43068668",
+      "8254660",
+      "43123835",
+      "41310253",
+      "24492299",
+      "22027369",
+      "35545451",
+      "7506686",
+      "26088137",
+      "26045318",
+      "35786593",
+      "32616569",
+      "42651789",
+      "20450918",
+      "34973336",
+      "37458140",
+      "39942636",
+      "37851522",
+      "41117360",
+      "42814674",
+      "23103372",
+      "24262918",
+      "42428947",
+      "24256948",
+      "22531438",
+      "42982710",
+      "42612105",
+      "40995978",
+      "26163519",
+      "7650481",
+      "7937712",
+      "42606277",
+      "42037841",
+      "20641540",
+      "42794687",
+      "42146546",
+      "23702826",
+      "42554515",
+      "22647525",
+      "40627384",
+      "11123892",
+      "36321557",
+      "42904824",
+      "18715848",
+      "27681597",
+      "8061604",
+      "32744131",
+      "42902304",
+      "42930035",
+      "17382960",
+      "40792509",
+      "43073925",
+      "12196551",
+      "39339934",
+      "24492301",
+      "43081460",
+      "38804304",
+      "39840828"
+    ],
+    "review": [
+      "43200063",
+      "43144860",
+      "20641540"
+    ],
+    "pmc": [
+      "13879045"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://jbioleng.biomedcentral.com/articles/10.1186/s13036-026-00772-4",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

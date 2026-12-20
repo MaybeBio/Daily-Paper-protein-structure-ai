@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "pmid": "43183047",
+    "doi": "10.1021/acs.jcim.6c03213",
+    "title": "Learning RNA Structural Primitives for 3D Modeling amid Structure Scarcity."
+  },
+  "content": {
+    "abstract": "Accurate modeling of RNA three-dimensional (3D) structures remains challenging: end-to-end approaches are constrained by the scarcity of full-length structures, whereas template-assembly approaches are limited by incomplete template coverage. Here, we address the coverage bottleneck by applying deep learning at the motif level to expand a reusable 3D template library. Rather than directly predicting a complete RNA fold, the model generates templates for motifs extracted from large secondary-structure resources. For a target RNA, its secondary structure is decomposed into motifs, candidate templates are retrieved from experimental and predicted libraries using sequence-similarity thresholds, and a global structure is assembled. Templates are generated on demand for motifs without suitable matches, and optional refinement addresses challenging topologies. On a benchmark of 53 nonredundant RNAs, the resulting workflow improves global structure prediction accuracy while remaining computationally efficient on a CPU. These results suggest that scalable template-library expansion can turn template assembly into a practical alternative to data-hungry end-to-end regression.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Xiong, Yiduo",
+        "Zhang, Yi",
+        "Ou, Xiujuan",
+        "Xiao, Yi"
+      ],
+      "short_names": [
+        "Xiong Y",
+        "Zhang Y",
+        "Ou X",
+        "Xiao Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8652-3651"
+      ],
+      "affiliations": [
+        "Institute of Biophysics, School of Physics, Huazhong University of Science and Technology, Wuhan430074, Hubei, China.",
+        "School of Biomedical Engineering and Health, Wuhan Textile University, Wuhan430073, Hubei, China.",
+        "Institute of Biophysics, School of Physics, Huazhong University of Science and Technology, Wuhan430074, Hubei, China.",
+        "Institute of Biophysics, School of Physics, Huazhong University of Science and Technology, Wuhan430074, Hubei, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Xiong, Yiduo",
+        "short_name": "Xiong Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biophysics, School of Physics, Huazhong University of Science and Technology, Wuhan430074, Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yi",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Biomedical Engineering and Health, Wuhan Textile University, Wuhan430073, Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Ou, Xiujuan",
+        "short_name": "Ou X",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Biophysics, School of Physics, Huazhong University of Science and Technology, Wuhan430074, Hubei, China."
+        ]
+      },
+      {
+        "full_name": "Xiao, Yi",
+        "short_name": "Xiao Y",
+        "identifiers": [
+          "0000-0001-8652-3651"
+        ],
+        "affiliations": [
+          "Institute of Biophysics, School of Physics, Huazhong University of Science and Technology, Wuhan430074, Hubei, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 11:30",
+    "fetched_at": "2026-12-20 07:36:22"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43183047",
+      "27665602",
+      "22689763",
+      "33005304",
+      "41757017",
+      "40778521",
+      "34086269",
+      "37717036",
+      "31994759",
+      "39896539",
+      "35073170",
+      "42475469",
+      "34119522",
+      "30134831",
+      "18190718",
+      "25080939",
+      "41529119",
+      "41165252",
+      "38230755",
+      "42380508",
+      "39572716",
+      "30390544",
+      "33372607",
+      "41727101",
+      "42424175",
+      "29081613",
+      "29258305",
+      "23970545",
+      "35662453",
+      "28525607",
+      "27172383",
+      "42961747",
+      "34162922",
+      "30240202",
+      "37656749",
+      "42691619",
+      "33835435",
+      "24639169",
+      "38341662",
+      "41513406",
+      "31032840",
+      "40093062",
+      "41278894",
+      "35490852",
+      "29067038",
+      "35536281",
+      "41951853",
+      "39438135",
+      "35420129",
+      "26252221",
+      "42815846",
+      "41509375",
+      "14579325",
+      "38986287",
+      "36801945",
+      "18631402",
+      "33659566",
+      "34291486",
+      "25488330",
+      "33560836",
+      "42286075",
+      "41600484",
+      "41044256",
+      "31197318",
+      "43145909",
+      "39764046",
+      "39466881",
+      "40655015",
+      "34337786",
+      "35284936",
+      "26329522",
+      "37760106",
+      "34525939",
+      "19878598",
+      "32531203",
+      "28986779",
+      "41701781",
+      "21300639",
+      "17705276",
+      "41650708",
+      "26474186",
+      "23946125",
+      "31173857",
+      "39695955",
+      "40593483",
+      "36304289",
+      "41652158",
+      "17570843",
+      "29141608",
+      "42039474",
+      "41632625",
+      "17694311",
+      "34331359",
+      "32411655",
+      "22127861",
+      "18053160",
+      "42196370",
+      "31005579",
+      "32491164",
+      "26778619"
+    ],
+    "review": [
+      "43183047",
+      "34119522",
+      "24639169",
+      "41513406",
+      "41951853",
+      "38986287",
+      "41650708",
+      "41652158"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03213",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

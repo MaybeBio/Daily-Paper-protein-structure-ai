@@ -1,0 +1,387 @@
+{
+  "identity": {
+    "pmid": "43187676",
+    "doi": "10.1038/s41570-026-00889-6",
+    "title": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence."
+  },
+  "content": {
+    "abstract": "Messenger RNA (mRNA) has emerged as a clinically validated therapeutic platform with applications in vaccination, protein replacement, gene modulation and cellular engineering. However, optimizing mRNA sequence design, delivery systems, manufacturing processes and clinical translation remains challenging because these factors interact across multiple chemical and biological scales. Traditional empirical and high-throughput approaches are often insufficient to navigate this complex, high-dimensional design space. Artificial intelligence (AI) has therefore become a powerful framework for predictive modelling, generative design and multi-objective optimization throughout the mRNA development pipeline. This Review examines how AI is transforming mRNA therapeutics, from molecular design of coding and noncoding regions, secondary structure prediction and stability optimization to delivery vehicle engineering, manufacturing control and translational decision-making. We also discuss emerging applications in preclinical evaluation and clinical development. Finally, we highlight key challenges, including data quality, standardization, interpretability and model generalizability, and outline future opportunities for AI-enabled, closed-loop development of scalable and engineerable mRNA medicines.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "You, Xinru",
+        "Zeng, Yi",
+        "Mahmoudi, Mahyar",
+        "Zhen, Xueyan",
+        "Chen, Tianjie",
+        "Kong, Na",
+        "Zhang, Kang",
+        "Zhang, Teng",
+        "Liu, Bin",
+        "Tao, Wei"
+      ],
+      "short_names": [
+        "You X",
+        "Zeng Y",
+        "Mahmoudi M",
+        "Zhen X",
+        "Chen T",
+        "Kong N",
+        "Zhang K",
+        "Zhang T",
+        "Liu B",
+        "Tao W"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8963-5616",
+        "ORCID: 0009-0008-0345-5242",
+        "ORCID: 0009-0006-0611-529X",
+        "ORCID: 0000-0002-4277-3728"
+      ],
+      "affiliations": [
+        "Center for Nanomedicine and Department of Anesthesiology, Perioperative, and Pain Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.",
+        "AIMed Labs, Department of Orthopaedics and Traumatology, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China.",
+        "Center for Nanomedicine and Department of Anesthesiology, Perioperative, and Pain Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.",
+        "Center for Nanomedicine and Department of Anesthesiology, Perioperative, and Pain Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.",
+        "AIMed Labs, Department of Orthopaedics and Traumatology, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China.",
+        "Zhejiang Provincial Key Lab of Ophthalmology, Eye Center of The Second Affiliated Hospital, and Liangzhu Laboratory, Zhejiang University, Hangzhou, China.",
+        "Institute for AI in Medicine, Faculty of Medicine, Macau University of Science and Technology, Taipa, Macau, China. kzhang@must.edu.mo.",
+        "AIMed Labs, Department of Orthopaedics and Traumatology, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China. tgzhang@hku.hk.",
+        "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore, Singapore. cheliub@nus.edu.sg.",
+        "Department of Pharmacology, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore. weitao@nus.edu.sg.",
+        "AI & Engineering in Medicine Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore. weitao@nus.edu.sg.",
+        "Department of Surgery, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore. weitao@nus.edu.sg."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "You, Xinru",
+        "short_name": "You X",
+        "identifiers": [
+          "0000-0001-8963-5616"
+        ],
+        "affiliations": [
+          "Center for Nanomedicine and Department of Anesthesiology, Perioperative, and Pain Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Zeng, Yi",
+        "short_name": "Zeng Y",
+        "identifiers": [
+          "0009-0008-0345-5242"
+        ],
+        "affiliations": [
+          "AIMed Labs, Department of Orthopaedics and Traumatology, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Mahmoudi, Mahyar",
+        "short_name": "Mahmoudi M",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Nanomedicine and Department of Anesthesiology, Perioperative, and Pain Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhen, Xueyan",
+        "short_name": "Zhen X",
+        "identifiers": [
+          "0009-0006-0611-529X"
+        ],
+        "affiliations": [
+          "Center for Nanomedicine and Department of Anesthesiology, Perioperative, and Pain Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Chen, Tianjie",
+        "short_name": "Chen T",
+        "identifiers": [],
+        "affiliations": [
+          "AIMed Labs, Department of Orthopaedics and Traumatology, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Kong, Na",
+        "short_name": "Kong N",
+        "identifiers": [],
+        "affiliations": [
+          "Zhejiang Provincial Key Lab of Ophthalmology, Eye Center of The Second Affiliated Hospital, and Liangzhu Laboratory, Zhejiang University, Hangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Kang",
+        "short_name": "Zhang K",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for AI in Medicine, Faculty of Medicine, Macau University of Science and Technology, Taipa, Macau, China. kzhang@must.edu.mo."
+        ]
+      },
+      {
+        "full_name": "Zhang, Teng",
+        "short_name": "Zhang T",
+        "identifiers": [],
+        "affiliations": [
+          "AIMed Labs, Department of Orthopaedics and Traumatology, School of Clinical Medicine, Li Ka Shing Faculty of Medicine, The University of Hong Kong, Hong Kong SAR, China. tgzhang@hku.hk."
+        ]
+      },
+      {
+        "full_name": "Liu, Bin",
+        "short_name": "Liu B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, National University of Singapore, Singapore, Singapore. cheliub@nus.edu.sg."
+        ]
+      },
+      {
+        "full_name": "Tao, Wei",
+        "short_name": "Tao W",
+        "identifiers": [
+          "0000-0002-4277-3728"
+        ],
+        "affiliations": [
+          "Department of Pharmacology, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore. weitao@nus.edu.sg.",
+          "AI & Engineering in Medicine Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore. weitao@nus.edu.sg.",
+          "Department of Surgery, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore. weitao@nus.edu.sg."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature reviews. Chemistry"
+    ],
+    "journal_abbrev": [
+      "Nat Rev Chem"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 07:16",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43187676",
+      "42475469",
+      "43068073",
+      "42357379",
+      "42349054",
+      "42854694",
+      "42765443",
+      "42364829",
+      "42556575",
+      "42817087",
+      "43081133",
+      "42679971",
+      "42242512",
+      "42822704",
+      "43189260",
+      "42638493",
+      "42264145",
+      "43135947",
+      "43091943",
+      "42211230",
+      "42675475",
+      "40483546",
+      "42700158",
+      "43022281",
+      "42885069",
+      "40205603",
+      "40549427",
+      "42676384",
+      "41791406",
+      "42677038",
+      "42505598",
+      "42993398",
+      "42997904",
+      "41982233",
+      "42514923",
+      "42453397",
+      "41251047",
+      "42565648",
+      "41999049",
+      "42198231",
+      "43025814",
+      "42637483",
+      "41685167",
+      "41253282",
+      "40571008",
+      "41664706",
+      "42752628",
+      "42147365",
+      "41385334",
+      "42292410",
+      "41939694",
+      "41709402",
+      "42747742",
+      "42769491",
+      "42592200",
+      "42894277",
+      "42864907",
+      "42776794",
+      "43106733",
+      "42358564",
+      "42196815",
+      "41751160",
+      "40872908",
+      "42804114",
+      "42390761",
+      "42344774",
+      "43178284",
+      "42054800",
+      "42575519",
+      "42212174",
+      "42446537",
+      "43094263",
+      "43131718",
+      "42891157",
+      "38464497",
+      "42852086",
+      "40871015",
+      "42886441",
+      "42805095",
+      "40772340",
+      "42874941",
+      "41471282",
+      "31007865",
+      "42616438",
+      "42590834",
+      "42715733",
+      "41657321",
+      "42366415",
+      "40277097",
+      "42652104",
+      "42318873",
+      "42851930",
+      "42396933",
+      "43050897",
+      "42181170",
+      "40740484",
+      "42736693",
+      "41748156",
+      "36320935",
+      "42366266"
+    ],
+    "review": [
+      "43187676",
+      "43068073",
+      "42357379",
+      "42349054",
+      "42854694",
+      "42765443",
+      "42364829",
+      "42556575",
+      "43081133",
+      "42679971",
+      "42242512",
+      "42822704",
+      "43189260",
+      "42638493",
+      "42264145",
+      "43135947",
+      "43091943",
+      "42211230",
+      "42675475",
+      "42700158",
+      "43022281",
+      "42885069",
+      "40205603",
+      "40549427",
+      "42676384",
+      "41791406",
+      "42677038",
+      "42505598",
+      "42993398",
+      "42997904",
+      "41982233",
+      "42514923",
+      "42453397",
+      "41251047",
+      "42565648",
+      "41999049",
+      "42198231",
+      "43025814",
+      "42637483",
+      "41685167",
+      "41253282",
+      "40571008",
+      "41664706",
+      "42752628",
+      "41385334",
+      "42292410",
+      "41939694",
+      "41709402",
+      "42747742",
+      "42769491",
+      "42592200",
+      "42894277",
+      "42864907",
+      "42776794",
+      "43106733",
+      "42358564",
+      "42196815",
+      "41751160",
+      "40872908",
+      "42804114",
+      "42390761",
+      "42344774",
+      "43178284",
+      "42054800",
+      "42575519",
+      "42212174",
+      "42446537",
+      "43094263",
+      "43131718",
+      "42891157",
+      "38464497",
+      "42852086",
+      "40871015",
+      "42886441",
+      "42805095",
+      "40772340",
+      "42874941",
+      "41471282",
+      "42616438",
+      "42590834",
+      "42715733",
+      "41657321",
+      "42366415",
+      "40277097",
+      "42652104",
+      "42318873",
+      "42851930",
+      "42396933",
+      "43050897",
+      "42181170",
+      "40740484",
+      "41748156",
+      "42366266"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41570-026-00889-6",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

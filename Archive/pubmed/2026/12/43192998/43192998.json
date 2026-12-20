@@ -1,0 +1,301 @@
+{
+  "identity": {
+    "pmid": "43192998",
+    "doi": "10.1093/bioinformatics/btag876",
+    "title": "CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking."
+  },
+  "content": {
+    "abstract": "SUMMARY: CABS-flex standalone 3 is an open command-line platform for fast CABS-based coarse-grained modeling of protein flexibility, peptide structures, and global or information-guided protein-peptide docking, coupled with all-atom reconstruction and analysis. The package builds on the established CABS-flex and CABS-dock ecosystem, widely used in structural bioinformatics for protein flexibility simulations and flexible protein-peptide docking. It provides a Python 3 implementation that brings together previous standalone functionality with recent developments in protein flexibility simulation, linear and cyclic peptide modeling, extended reporting and visualization, and deep-learning-based all-atom reconstruction with cg2all. AVAILABILITY AND IMPLEMENTATION: CABS-flex standalone 3 is implemented in Python 3 and is freely available as an open-source command-line package. Documentation is available at https://cabsflex.lcbio.pl. Source code is available at https://github.com/LCBio/CABSflex_standalone.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Proteins/chemistry/metabolism",
+      "*Software",
+      "*Peptides/chemistry/metabolism",
+      "*Molecular Docking Simulation",
+      "*Computational Biology/methods",
+      "Protein Conformation",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Nithin, Chandran",
+        "Wroblewski, Karol",
+        "Szukalo, Piotr",
+        "Fasemire, Ayomide",
+        "Kuriata, Aleksander",
+        "Kurcinski, Mateusz",
+        "Kolinski, Andrzej",
+        "Kmiecik, Sebastian"
+      ],
+      "short_names": [
+        "Nithin C",
+        "Wroblewski K",
+        "Szukalo P",
+        "Fasemire A",
+        "Kuriata A",
+        "Kurcinski M",
+        "Kolinski A",
+        "Kmiecik S"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8212-6093",
+        "ORCID: 0000-0001-5182-1376",
+        "ORCID: 0009-0007-0148-1212",
+        "ORCID: 0000-0002-5943-9611",
+        "ORCID: 0009-0007-9314-5872",
+        "ORCID: 0000-0002-5385-2069",
+        "ORCID: 0000-0002-8830-2315",
+        "ORCID: 0000-0001-7623-0935"
+      ],
+      "affiliations": [
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland.",
+        "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Nithin, Chandran",
+        "short_name": "Nithin C",
+        "identifiers": [
+          "0000-0001-8212-6093"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Wróblewski, Karol",
+        "short_name": "Wróblewski K",
+        "identifiers": [
+          "0000-0001-5182-1376"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Szukało, Piotr",
+        "short_name": "Szukało P",
+        "identifiers": [
+          "0009-0007-0148-1212"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Fasemire, Ayomide",
+        "short_name": "Fasemire A",
+        "identifiers": [
+          "0000-0002-5943-9611"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Kuriata, Aleksander",
+        "short_name": "Kuriata A",
+        "identifiers": [
+          "0009-0007-9314-5872"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Kurcinski, Mateusz",
+        "short_name": "Kurcinski M",
+        "identifiers": [
+          "0000-0002-5385-2069"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Koliński, Andrzej",
+        "short_name": "Koliński A",
+        "identifiers": [
+          "0000-0002-8830-2315"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Kmiecik, Sebastian",
+        "short_name": "Kmiecik S",
+        "identifiers": [
+          "0000-0001-7623-0935"
+        ],
+        "affiliations": [
+          "Biological and Chemical Research Centre, Faculty of Chemistry, University of Warsaw, Warsaw, Poland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 04:14",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43192998",
+      "30101282",
+      "30865258",
+      "31682301",
+      "40366023",
+      "39194135",
+      "28236234",
+      "26165956",
+      "25943545",
+      "24735558",
+      "38305457",
+      "28830545",
+      "33079977",
+      "29762700",
+      "30247502",
+      "23658222",
+      "30708941",
+      "32621235",
+      "32621231",
+      "37405984",
+      "27787822",
+      "40849795",
+      "32520310",
+      "26111167",
+      "28430871",
+      "30825368",
+      "31161213",
+      "28968719",
+      "27638416",
+      "23516555",
+      "28481970",
+      "42140310",
+      "42861721",
+      "29528364",
+      "39697677",
+      "27785830",
+      "27642160",
+      "39585721",
+      "25914054",
+      "34240102",
+      "34070778",
+      "25555727",
+      "43087146",
+      "41088767",
+      "31199455",
+      "36073898",
+      "25969449",
+      "34298961",
+      "29931043",
+      "28968726",
+      "39595623",
+      "30128925",
+      "27701780",
+      "27775349",
+      "32621230",
+      "34586352",
+      "37888817",
+      "28236236",
+      "32599506",
+      "40424178",
+      "29738247",
+      "40975836",
+      "31441995",
+      "35801933",
+      "29036584",
+      "28236233",
+      "35013344",
+      "39432683",
+      "38112955",
+      "42765816",
+      "33972018",
+      "40835585",
+      "29281622",
+      "35652781",
+      "38085238",
+      "43115050",
+      "21572516",
+      "28026062",
+      "39041172",
+      "31270654",
+      "32124315",
+      "29746661",
+      "30862810",
+      "39772562",
+      "43045664",
+      "34931833",
+      "29444205",
+      "40088942",
+      "42599200",
+      "28830442",
+      "23748950",
+      "38987469",
+      "34830214",
+      "27701776",
+      "31746034",
+      "40249023",
+      "35758608",
+      "28002624",
+      "39237192",
+      "39171852"
+    ],
+    "review": [
+      "43192998",
+      "39194135",
+      "30708941",
+      "37888817",
+      "32599506",
+      "43115050"
+    ],
+    "pmc": [
+      "13873370"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43192998/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag876",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "identity": {
+    "pmid": "43205910",
+    "doi": "10.1093/bioinformatics/btag879",
+    "title": "DCAP-PROTAC: conformational landscape-aware and multi-resolution protein semantic modeling for PROTAC-induced degradation prediction."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Proteolysis-targeting chimeras (PROTACs) induce targeted protein degradation by bridging a protein of interest (POI) and an E3 ubiquitin ligase. Accurate degradation prediction remains challenging due to the dependence of PROTACs on cooperative ternary-complex formation, where linker conformational flexibility and protein contextual semantics are often insufficiently captured by existing static or single-scale computational representations. RESULTS: We present DCAP-PROTAC, a multimodal framework centered on Linker Conformational Landscape Profiling (LCLP) for PROTAC-induced degradation prediction. LCLP converts optimized linker conformer ensembles into compact statistics describing spatial span, energy distribution, compactness, and torsional flexibility. In addition, we present a multi-resolution protein sequence encoder, termed PRISM, which combines convolutional, recurrent, and Transformer-based branches to capture local motifs, sequential dependencies, and long-range POI/E3 contextual semantics, thereby enabling complementary multi-scale protein context modeling. Fragment-level EGNN encodings, whole-molecule ChemBERTa semantics, LCLP descriptors, and PRISM protein representations are integrated via a dual-stream bidirectional cross-attention module to predict degradation state. On both the ET-PROTACs and the larger PROTAC-STAN benchmarks, DCAP-PROTAC outperforms traditional machine-learning and deep-learning baselines, ranking first on all six evaluation metrics on PROTAC-STAN and on five of six on ET-PROTACs; on ET-PROTACs it achieves an AUROC of 0.9094, an AUPR of 0.9507, and an F1 score of 0.9147. Matched-pair case studies further show that LCLP reduces linker-induced false-positive predictions and captures activity boundaries consistent with experimental changes in degradation. DCAP-PROTAC therefore provides a conformationally informed bioinformatics framework for more reliable prediction of PROTACs activity. AVAILABILITY AND IMPLEMENTATION: The source code and datasets are available at https://codeocean.com/capsule/6887573/tree and https://github.com/tony-soochow/DCAP-PROTAC.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Proteolysis Targeting Chimera",
+      "Protein Conformation",
+      "*Proteolysis",
+      "*Computational Biology/methods",
+      "Ubiquitin-Protein Ligases/metabolism",
+      "*Proteins/chemistry/metabolism",
+      "Models, Molecular",
+      "*Software",
+      "Semantics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Ziheng",
+        "Ju, Fanbo",
+        "Hu, Guang",
+        "Zhu, Fei"
+      ],
+      "short_names": [
+        "Liu Z",
+        "Ju F",
+        "Hu G",
+        "Zhu F"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8754-1541",
+        "ORCID: 0000-0002-2226-2859"
+      ],
+      "affiliations": [
+        "School of Computer Science and Technology, Soochow University, Suzhou, Jiangsu 215006, China.",
+        "Biomedical Basic Research Center (BBRC) of Jiangsu, MOE Key Laboratory of Geriatric Diseases and Immunology, School of Life Sciences, Soochow University, Suzhou, Jiangsu 215123, China.",
+        "Biomedical Basic Research Center (BBRC) of Jiangsu, MOE Key Laboratory of Geriatric Diseases and Immunology, School of Life Sciences, Soochow University, Suzhou, Jiangsu 215123, China.",
+        "Institute of Health Data Science, Soochow University, Suzhou, Jiangsu 215123, China.",
+        "School of Computer Science and Technology, Soochow University, Suzhou, Jiangsu 215006, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Ziheng",
+        "short_name": "Liu Z",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science and Technology, Soochow University, Suzhou, Jiangsu 215006, China."
+        ]
+      },
+      {
+        "full_name": "Ju, Fanbo",
+        "short_name": "Ju F",
+        "identifiers": [],
+        "affiliations": [
+          "Biomedical Basic Research Center (BBRC) of Jiangsu, MOE Key Laboratory of Geriatric Diseases and Immunology, School of Life Sciences, Soochow University, Suzhou, Jiangsu 215123, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Guang",
+        "short_name": "Hu G",
+        "identifiers": [
+          "0000-0002-8754-1541"
+        ],
+        "affiliations": [
+          "Biomedical Basic Research Center (BBRC) of Jiangsu, MOE Key Laboratory of Geriatric Diseases and Immunology, School of Life Sciences, Soochow University, Suzhou, Jiangsu 215123, China.",
+          "Institute of Health Data Science, Soochow University, Suzhou, Jiangsu 215123, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Fei",
+        "short_name": "Zhu F",
+        "identifiers": [
+          "0000-0002-2226-2859"
+        ],
+        "affiliations": [
+          "School of Computer Science and Technology, Soochow University, Suzhou, Jiangsu 215006, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 23:33",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43205910",
+      "42635221",
+      "39783892",
+      "40662822",
+      "42108630",
+      "42786569",
+      "42184786",
+      "42233498",
+      "43066850",
+      "41026144",
+      "42457586",
+      "41635150",
+      "32976709",
+      "38504115",
+      "35101445",
+      "39864384",
+      "42509556",
+      "41707939",
+      "40665123",
+      "42556270",
+      "41237339",
+      "40014381",
+      "40911906",
+      "39374557",
+      "41831109",
+      "42270769",
+      "38377822",
+      "36075213",
+      "41194767",
+      "34081921",
+      "37119667",
+      "40801829",
+      "36300631",
+      "39101502",
+      "40516451",
+      "36961978",
+      "42670840",
+      "36448571",
+      "39087481",
+      "33625214",
+      "38284361",
+      "36865212",
+      "42549940",
+      "38199162",
+      "37354907",
+      "41222485",
+      "34494353",
+      "36142231",
+      "40176689",
+      "42378227",
+      "42528217",
+      "40550492",
+      "39953061",
+      "39606859",
+      "36764760",
+      "42937355",
+      "39084437",
+      "36606710",
+      "37224698",
+      "37670499",
+      "36235052",
+      "40593782",
+      "41521293",
+      "40223615",
+      "40934861",
+      "41713321",
+      "37496112",
+      "35410300",
+      "32475992",
+      "41342866",
+      "37486792",
+      "36982263",
+      "41721433",
+      "41022846",
+      "40208910",
+      "40667573",
+      "39361611",
+      "41416887",
+      "35857806",
+      "36841549",
+      "41579770",
+      "40295770",
+      "40202531",
+      "30721025",
+      "39136599",
+      "31991291",
+      "30631068",
+      "41750393",
+      "36718000",
+      "41360670",
+      "36787659",
+      "34397373",
+      "43145249",
+      "42486810",
+      "40410168",
+      "42116751",
+      "39389062",
+      "42816982",
+      "35084845",
+      "38655701"
+    ],
+    "review": [
+      "43205910",
+      "43066850",
+      "41707939",
+      "39374557",
+      "37119667",
+      "42549940",
+      "38199162",
+      "34494353",
+      "36142231",
+      "40176689",
+      "39084437",
+      "37224698",
+      "36235052",
+      "40934861",
+      "41713321",
+      "37496112",
+      "35410300",
+      "32475992",
+      "36982263",
+      "40667573",
+      "41579770",
+      "39136599",
+      "41750393",
+      "36718000"
+    ],
+    "pmc": [
+      "13881379"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag879",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

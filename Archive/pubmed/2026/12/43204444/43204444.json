@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "pmid": "43204444",
+    "doi": "10.1093/bioinformatics/btag948",
+    "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Protein domains are the structural and evolutionary units of the proteome, the level at which fold and molecular function are most naturally realised. Conventional protein language models pretrain on full-length sequences that interleave domains with non-domain regions such as linkers and disordered segments, potentially diluting the domain-level signals in the representations. RESULTS: We present TEDlm, pretrained on domain segments with a masked-language training objective, and TEDlm3D, which adds a Calpha distance-guided contact loss obtained from the AlphaFold models. On CATH S40 remote-homology detection, a 650M parameter TEDlm model reaches AUROC1 0.28, exceeding the larger ESM2 3B model. For this same task, TEDlm3D 1.3B reaches 0.50 at the final layer and, after cross-validated layer selection, exceeds Foldseek (0.61 vs 0.52) using sequence alone. Intermediate-layer embeddings carry the richest structural signal across the zero-shot pLMs. Attention-map and categorical Jacobian probes confirm that contacts are encoded in the representations themselves. TEDlm also improves zero-shot molecular function prediction over ESM2. Together, these results establish domain-centric pretraining as a route to compact protein language models that capture fold and function. AVAILABILITY AND IMPLEMENTATION: Python code for model inference and benchmarking is available at https://github.com/psipred/tedlm under the Apache-2.0 licence. The weights plus a versioned snapshot of the repository corresponding to this publication are at https://zenodo.org/records/20814105. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wei, Tiejun",
+        "Kandathil, Shaun M",
+        "Buchan, Daniel W A",
+        "Jones, David T"
+      ],
+      "short_names": [
+        "Wei T",
+        "Kandathil SM",
+        "Buchan DWA",
+        "Jones DT"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom.",
+        "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom.",
+        "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom.",
+        "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom.",
+        "Institute of Structural and Molecular Biology, University College London, London WC1E 6BT, United Kingdom."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wei, Tiejun",
+        "short_name": "Wei T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Kandathil, Shaun M",
+        "short_name": "Kandathil SM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Buchan, Daniel W A",
+        "short_name": "Buchan DWA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Jones, David T",
+        "short_name": "Jones DT",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, University College London, Gower Street, London WC1E 6BT, United Kingdom.",
+          "Institute of Structural and Molecular Biology, University College London, London WC1E 6BT, United Kingdom."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Dec 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 17:34",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43204444",
+      "36648327",
+      "43168461",
+      "43203142",
+      "42826574",
+      "36321557",
+      "43060550",
+      "40742755",
+      "42968374",
+      "43016306",
+      "40509866",
+      "35020807",
+      "35104320",
+      "32797179",
+      "42105210",
+      "40455005",
+      "41159381",
+      "40166178",
+      "38310333",
+      "43052708",
+      "37577664",
+      "42475522",
+      "42286792",
+      "39183802",
+      "42752891",
+      "43081926",
+      "42335477",
+      "41352986",
+      "42608825",
+      "41902842",
+      "40989496",
+      "31070716",
+      "33961009",
+      "43033253",
+      "43062557",
+      "38662579",
+      "41218076",
+      "43194320",
+      "40728618",
+      "40971691",
+      "42758123",
+      "43060224",
+      "40592174",
+      "38507682",
+      "42560030",
+      "36700108",
+      "30304483",
+      "36699410",
+      "39230690",
+      "41934619",
+      "36124801",
+      "39910649",
+      "36964722",
+      "42954309",
+      "40326701",
+      "40569190",
+      "40170888",
+      "42886502",
+      "41992497",
+      "41789565",
+      "42539206",
+      "42105214",
+      "43150555",
+      "41981726",
+      "42745543",
+      "41282431",
+      "34755837",
+      "32227201",
+      "42492189",
+      "42146638",
+      "41896185",
+      "41883139",
+      "36408459",
+      "37399105",
+      "39233898",
+      "40662798",
+      "43023426",
+      "37052532",
+      "41160492",
+      "40092527",
+      "31504181",
+      "33978744",
+      "42248581",
+      "42310357",
+      "36495196",
+      "42398027",
+      "42119874",
+      "42861721",
+      "34240102",
+      "25161237",
+      "40116777",
+      "42085496",
+      "38175775",
+      "31350874",
+      "37883249",
+      "43108756",
+      "35134816",
+      "42818348",
+      "31913448",
+      "42765333"
+    ],
+    "review": [
+      "43204444",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag948",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

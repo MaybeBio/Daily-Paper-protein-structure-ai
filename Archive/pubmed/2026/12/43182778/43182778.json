@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "pmid": "43182778",
+    "doi": "10.1021/acs.jcim.6c03318",
+    "title": "A Traceable Workflow Using a Protein Language Model for Prospective Antimicrobial Peptide Optimization and Mechanistic Characterization."
+  },
+  "content": {
+    "abstract": "Generating antimicrobial peptide (AMP)-like sequences is increasingly tractable, but prospectively converting inactive or weakly active starting sequences into experimentally active peptides through interpretable optimization remains challenging. Here, we establish a prospective, mechanism-aware peptide optimization framework that integrates quantitative activity prediction, biophysically constrained sequence evolution, mechanism prediction and experimental validation. For the 654 held-out AMPs with measurement-derived minimum inhibitory concentration (MIC) targets, the ESM-2 ensemble achieved a Pearson correlation of 0.449 between predicted and reference log10 MIC. The correlation was 0.900 on the full test set of 1,309 peptides, which included 655 non-AMPs each assigned a fixed MIC of 8,192 muM. The model then provided a continuous fitness signal for a beam search that introduced traceable, stepwise amino-acid substitutions under physicochemical constraints. Seven of nine synthesized candidates inhibited at least one tested bacterial strain, two exhibited broad-spectrum activity, and model-guided substitutions restored antibacterial activity to an inactive natural peptide scaffold. A multilabel mechanism model trained on a curated, cluster-aware dataset achieved a microaveraged ROC-AUC of 0.950 and micro-AUPRC of 0.941 on an independent test set. Sequence analyses identified aromatic enrichment and lineage-dependent changes in cationicity, while structure predictions generated testable conformational hypotheses. In Aeromonas veronii, electron microscopy and NPN- and PI-uptake assays supported disruption of both the outer and cytoplasmic membranes, whereas gel retardation demonstrated concentration-dependent genomic DNA binding in vitro, consistent with the predicted dual-action mechanism. Preliminary qualitative safety assessments showed no visible hemolytic halos on sheep-blood agar and no overt morphological damage to HEK293T cells exposed to the lead peptides at 300 mug mL-1 for 12 h. Together, these results move protein-language-model-guided AMP discovery beyond static sequence scoring toward a prospective and experimentally accountable design-evolve-test-explain workflow.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yin, Lemin",
+        "Qian, Linger",
+        "Hu, Shengbiao"
+      ],
+      "short_names": [
+        "Yin L",
+        "Qian L",
+        "Hu S"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-0390-1238",
+        "ORCID: 0000-0001-9236-6496"
+      ],
+      "affiliations": [
+        "Hunan Research Center of the Basic Discipline Developmental Biology (2025JC2006), College of Life Sciences, Hunan Normal University, Changsha, Hunan410081, China.",
+        "Hunan Research Center of the Basic Discipline Developmental Biology (2025JC2006), College of Life Sciences, Hunan Normal University, Changsha, Hunan410081, China.",
+        "Hunan Research Center of the Basic Discipline Developmental Biology (2025JC2006), College of Life Sciences, Hunan Normal University, Changsha, Hunan410081, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Yin, Lemin",
+        "short_name": "Yin L",
+        "identifiers": [
+          "0009-0009-0390-1238"
+        ],
+        "affiliations": [
+          "Hunan Research Center of the Basic Discipline Developmental Biology (2025JC2006), College of Life Sciences, Hunan Normal University, Changsha, Hunan410081, China."
+        ]
+      },
+      {
+        "full_name": "Qian, Linger",
+        "short_name": "Qian L",
+        "identifiers": [],
+        "affiliations": [
+          "Hunan Research Center of the Basic Discipline Developmental Biology (2025JC2006), College of Life Sciences, Hunan Normal University, Changsha, Hunan410081, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Shengbiao",
+        "short_name": "Hu S",
+        "identifiers": [
+          "0000-0001-9236-6496"
+        ],
+        "affiliations": [
+          "Hunan Research Center of the Basic Discipline Developmental Biology (2025JC2006), College of Life Sciences, Hunan Normal University, Changsha, Hunan410081, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical information and modeling"
+    ],
+    "journal_abbrev": [
+      "J Chem Inf Model"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 11:30",
+    "fetched_at": "2026-12-20 07:36:22"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43182778",
+      "43053137",
+      "43056942",
+      "43062557",
+      "42475469",
+      "43146303",
+      "43021603",
+      "41849223",
+      "42734343",
+      "42466125",
+      "42691128",
+      "32798369",
+      "41857679",
+      "37851522",
+      "42587667",
+      "42308420",
+      "42876657",
+      "38014670",
+      "41333850",
+      "42912949",
+      "42364293",
+      "40318764",
+      "42679151",
+      "40676915",
+      "34953322",
+      "42422065",
+      "42635919",
+      "42906046",
+      "42589312",
+      "42824478",
+      "42673834",
+      "36321557",
+      "43000244",
+      "43099686",
+      "32205189",
+      "42505659",
+      "42104260",
+      "41935703",
+      "43033970",
+      "37007486",
+      "29103131",
+      "42758393",
+      "43077408",
+      "40680683",
+      "42570338",
+      "42505629",
+      "43097857",
+      "41859462",
+      "42174216",
+      "42366251",
+      "41242511",
+      "41136135",
+      "42754067",
+      "20599694",
+      "42917183",
+      "29401708",
+      "41040195",
+      "43090178",
+      "28522372",
+      "43146862",
+      "42505665",
+      "19445503",
+      "17052614",
+      "31812678",
+      "42670877",
+      "24039565",
+      "41868181",
+      "43024093",
+      "42794687",
+      "40544303",
+      "37032730",
+      "42732717",
+      "42665074",
+      "42489979",
+      "37695921",
+      "42653094",
+      "41348598",
+      "26475366",
+      "43145909",
+      "42250663",
+      "41674902",
+      "42499550",
+      "34916191",
+      "32416198",
+      "43057119",
+      "42146199",
+      "32889698",
+      "35547131",
+      "34659152",
+      "42858995",
+      "43080756",
+      "25680229",
+      "42977422",
+      "41934387",
+      "11601983",
+      "42158398",
+      "32445120",
+      "34904892",
+      "35249479",
+      "27849600"
+    ],
+    "review": [
+      "43182778",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-GSTP1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-651",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jcisd8/article-lookup/doi/10.1021/acs.jcim.6c03318",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

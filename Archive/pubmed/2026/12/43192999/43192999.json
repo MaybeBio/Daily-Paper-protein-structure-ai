@@ -1,0 +1,302 @@
+{
+  "identity": {
+    "pmid": "43192999",
+    "doi": "10.1093/bioinformatics/btag878",
+    "title": "PSSKB: a database of annotated protein structural motifs from AI-based recognition."
+  },
+  "content": {
+    "abstract": "SUMMARY: Structural motifs, or supersecondary structures, are compact, spatially conserved protein fragments that serve as folding nuclei and scaffolds for designing artificial antibodies (affibodies, DARPins). Despite their importance, no specialized database has systematically combined geometric, physicochemical, and biological annotations for these motifs. Here, we present PSSKB (Protein Supersecondary Structure Knowledge Base), a publicly accessible resource comprising over 5.15 million structural entries for the 50 most prevalent motif types extracted from the PDB. Each entry is annotated with 37 unique features, including the radius of gyration, solvent-accessible surface area, hydrogen bonds, hydrophobic interactions, and binding sites. The database enables flexible searching, sorting, and statistical analysis of large datasets and integrates structural analysis tools for identifying spatially similar structures and in silico modeling of amino acid substitutions and post-translational modifications. The database is populated using a neural network algorithm based on a structural alphabet. AVAILABILITY AND IMPLEMENTATION: The PSSKB structural motifs database is freely available at https://psskb.org/structural-elements under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. The web interface offers both basic and advanced search options, 3D visualization through NGL Viewer, and individual motif pages featuring four functional tabs (3D View, Substitutions, Modifications, Similar Motifs). Programmatic access is provided via a REST API (https://api.psskb.org/docs/swagger_ui/#/). The source codes of SAFoldNet and SCPacker are hosted on GitHub at https://github.com/protdb/ABBNet and https://github.com/protdb/SCPacker under the MIT license.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Databases, Protein",
+      "Amino Acid Motifs",
+      "*Proteins/chemistry",
+      "*Artificial Intelligence",
+      "*Computational Biology/methods",
+      "Software",
+      "Protein Conformation",
+      "Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Nikolsky, Kirill",
+        "Rudnev, Vladimir",
+        "Petrovskiy, Denis",
+        "Kulikova, Liudmila",
+        "Butkova, Tatiana",
+        "Malsagova, Kristina",
+        "Kopylov, Arthur",
+        "Nakhod, Valeriya",
+        "Kaysheva, Anna"
+      ],
+      "short_names": [
+        "Nikolsky K",
+        "Rudnev V",
+        "Petrovskiy D",
+        "Kulikova L",
+        "Butkova T",
+        "Malsagova K",
+        "Kopylov A",
+        "Nakhod V",
+        "Kaysheva A"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-5111-3863"
+      ],
+      "affiliations": [
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia.",
+        "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Nikolsky, Kirill",
+        "short_name": "Nikolsky K",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Rudnev, Vladimir",
+        "short_name": "Rudnev V",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Petrovskiy, Denis",
+        "short_name": "Petrovskiy D",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Kulikova, Liudmila",
+        "short_name": "Kulikova L",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Butkova, Tatiana",
+        "short_name": "Butkova T",
+        "identifiers": [
+          "0000-0001-5111-3863"
+        ],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Malsagova, Kristina",
+        "short_name": "Malsagova K",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Kopylov, Arthur",
+        "short_name": "Kopylov A",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Nakhod, Valeriya",
+        "short_name": "Nakhod V",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      },
+      {
+        "full_name": "Kaysheva, Anna",
+        "short_name": "Kaysheva A",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Structural Proteomics, Institute of Biomedical Chemistry, Moscow 119121, Russia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 04:14",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43192999",
+      "39876062",
+      "38870521",
+      "41766583",
+      "22987360",
+      "31161204",
+      "40569048",
+      "18637174",
+      "43052745",
+      "40900630",
+      "40848287",
+      "39894387",
+      "42024582",
+      "39672676",
+      "28334105",
+      "17933773",
+      "25079944",
+      "30423083",
+      "22099701",
+      "37933859",
+      "27551105",
+      "27794042",
+      "31261733",
+      "19852836",
+      "17060355",
+      "15890082",
+      "21034426",
+      "40689530",
+      "17912346",
+      "35771633",
+      "41273079",
+      "42929763",
+      "12611811",
+      "42517697",
+      "20525797",
+      "43010733",
+      "19210785",
+      "40326701",
+      "19602529",
+      "26446136",
+      "22449399",
+      "38377393",
+      "42867160",
+      "32324859",
+      "28430871",
+      "26578568",
+      "26573864",
+      "25326082",
+      "20865493",
+      "12824319",
+      "39543032",
+      "20003426",
+      "20305778",
+      "27810958",
+      "17044936",
+      "39936578",
+      "23386227",
+      "42289972",
+      "17478513",
+      "42752891",
+      "30517022",
+      "29385402",
+      "36448715",
+      "41632625",
+      "11847094",
+      "16381866",
+      "11469858",
+      "41997213",
+      "29931189",
+      "36321557",
+      "18004784",
+      "40100137",
+      "43107889",
+      "42861721",
+      "36738985",
+      "21943350",
+      "26342231",
+      "39607707",
+      "41104652",
+      "15801979",
+      "12824383",
+      "42508035",
+      "26369703",
+      "15107019",
+      "16512892",
+      "15059245",
+      "34081107",
+      "16526955",
+      "23912807",
+      "39237205",
+      "20459631",
+      "42563495",
+      "14681398",
+      "27914057",
+      "28961123",
+      "42475469",
+      "22823337",
+      "17107624",
+      "17694311",
+      "39975017"
+    ],
+    "review": [
+      "43192999",
+      "36321557"
+    ],
+    "pmc": [
+      "13873379"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43192999/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-ERBB2-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-192",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag878",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "identity": {
+    "pmid": "43203699",
+    "doi": "10.1073/pnas.2625112123",
+    "title": "Overcoming systematic data biases enables accurate prediction of enzyme k(cat) fold changes for computational protein design."
+  },
+  "content": {
+    "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ([Formula: see text]) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant [Formula: see text] prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant-mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
+    "keywords": [
+      "enzyme kinetics",
+      "kcat prediction",
+      "machine learning",
+      "mutation effects",
+      "protein engineering"
+    ],
+    "mesh_terms": [
+      "*Protein Engineering/methods",
+      "Machine Learning",
+      "Mutation",
+      "*Enzymes/chemistry/genetics/metabolism",
+      "Protein Folding",
+      "*Computational Biology/methods",
+      "Kinetics",
+      "Prediction Algorithms"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Rousset, Yvan",
+        "Kroll, Alexander",
+        "Lercher, Martin J"
+      ],
+      "short_names": [
+        "Rousset Y",
+        "Kroll A",
+        "Lercher MJ"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9118-7178",
+        "ORCID: 0000-0003-3940-1621"
+      ],
+      "affiliations": [
+        "Department of Biology, Institute for Computer Science, Heinrich Heine University, Dusseldorf D-40225, Germany. ROR: https://ror.org/024z2rq82",
+        "Department of Biology, Institute for Computer Science, Heinrich Heine University, Dusseldorf D-40225, Germany. ROR: https://ror.org/024z2rq82",
+        "ProVis ProteinVision GmbH, Cologne D-51105, Germany.",
+        "Department of Biology, Institute for Computer Science, Heinrich Heine University, Dusseldorf D-40225, Germany. ROR: https://ror.org/024z2rq82",
+        "ProVis ProteinVision GmbH, Cologne D-51105, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Rousset, Yvan",
+        "short_name": "Rousset Y",
+        "identifiers": [
+          "0000-0002-9118-7178"
+        ],
+        "affiliations": [
+          "Department of Biology, Institute for Computer Science, Heinrich Heine University, Düsseldorf D-40225, Germany."
+        ]
+      },
+      {
+        "full_name": "Kroll, Alexander",
+        "short_name": "Kroll A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, Institute for Computer Science, Heinrich Heine University, Düsseldorf D-40225, Germany.",
+          "ProVis ProteinVision GmbH, Cologne D-51105, Germany."
+        ]
+      },
+      {
+        "full_name": "Lercher, Martin J",
+        "short_name": "Lercher MJ",
+        "identifiers": [
+          "0000-0003-3940-1621"
+        ],
+        "affiliations": [
+          "Department of Biology, Institute for Computer Science, Heinrich Heine University, Düsseldorf D-40225, Germany.",
+          "ProVis ProteinVision GmbH, Cologne D-51105, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proceedings of the National Academy of Sciences of the United States of America"
+    ],
+    "journal_abbrev": [
+      "Proc Natl Acad Sci U S A"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 17:34",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43203699",
+      "42475469",
+      "42199085",
+      "43001940",
+      "42929569",
+      "36321557",
+      "43187601",
+      "41422407",
+      "42554450",
+      "39162313",
+      "43062557",
+      "41406463",
+      "41571855",
+      "39765190",
+      "42708409",
+      "30419784",
+      "43040852",
+      "43010092",
+      "41410226",
+      "42734558",
+      "39038814",
+      "23912807",
+      "42469205",
+      "43001913",
+      "41443357",
+      "41904150",
+      "34058752",
+      "40108140",
+      "42847770",
+      "40622483",
+      "42013401",
+      "41422228",
+      "42412796",
+      "27914058",
+      "42916580",
+      "42912922",
+      "39080249",
+      "40370097",
+      "42696056",
+      "41763370",
+      "43125000",
+      "41902842",
+      "42466941",
+      "40273427",
+      "42398071",
+      "42830455",
+      "39129365",
+      "38740355",
+      "42248581",
+      "43039627",
+      "17386103",
+      "28710274",
+      "38969803",
+      "40171777",
+      "39468034",
+      "43044415",
+      "42826513",
+      "42915563",
+      "41088510",
+      "42509841",
+      "41310253",
+      "42015301",
+      "34293212",
+      "42727617",
+      "42976647",
+      "35325031",
+      "42266574",
+      "42947170",
+      "40314227",
+      "42391398",
+      "43150308",
+      "40641045",
+      "41037332",
+      "41811857",
+      "41325478",
+      "42250496",
+      "42350672",
+      "41031662",
+      "38809942",
+      "38653796",
+      "42695783",
+      "39708841",
+      "43145382",
+      "28056090",
+      "40116283",
+      "42872055",
+      "42046921",
+      "37828360",
+      "42855961",
+      "39940748",
+      "43070949",
+      "39724324",
+      "42001471",
+      "43023412",
+      "42962663",
+      "31221760",
+      "32717179",
+      "42034905",
+      "42915616",
+      "40027759"
+    ],
+    "review": [
+      "43203699",
+      "36321557",
+      "41406463",
+      "41443357",
+      "42847770",
+      "41763370",
+      "38740355",
+      "42727617",
+      "42976647",
+      "43150308",
+      "43145382",
+      "40116283",
+      "42855961",
+      "39940748",
+      "43023412"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.pnas.org/doi/10.1073/pnas.2625112123?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-472",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

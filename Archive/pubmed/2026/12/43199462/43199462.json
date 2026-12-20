@@ -1,0 +1,243 @@
+{
+  "identity": {
+    "pmid": "43199462",
+    "doi": "10.1038/s42003-026-10725-8",
+    "title": "Enhancing protein structure prediction accuracy by prioritizing important residues using protein language models."
+  },
+  "content": {
+    "abstract": "Accurate prediction of protein tertiary structures from amino acid sequences remains a fundamental challenge in computational biology. Although AlphaFold2 represents a major advance, systematic discrepancies persist between its predictions and experimentally determined structures. Given that individual residues contribute differentially to protein function, we hypothesize that incorporating residue-specific importance metrics improves prediction accuracy. Here, we develop i-Fold (importance Fold), an enhanced neural architecture that builds upon the AlphaFold2 framework by integrating protein language model-derived residue importance scores as dynamic positional weights during training. Evaluation on a benchmark test set of 3599 protein structures reveals that the prediction error of i-Fold is reduced by 0.3 A on average, improving the prediction success rate by 7.6%, and consistent results are obtained on an independent test set of 167 recently released protein structures. Notably, i-Fold demonstrates particular improvements for targets that are typically challenging for AlphaFold2, including ribosomal proteins, membrane proteins, and orphan proteins. Our findings indicate that explicit integration of evolutionary residue importance can advance the state-of-the-art in protein structure prediction, producing more accurate and generalizable models without substantially increasing computational cost.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Proteins/chemistry",
+      "*Computational Biology/methods",
+      "*Protein Conformation",
+      "Models, Molecular",
+      "Prediction Algorithms",
+      "Protein Folding",
+      "Amino Acid Sequence"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Liu, Yu",
+        "Kang, Boming",
+        "Li, Peng",
+        "Cui, Qinghua"
+      ],
+      "short_names": [
+        "Liu Y",
+        "Kang B",
+        "Li P",
+        "Cui Q"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7120-8920",
+        "ORCID: 0009-0008-8704-3949",
+        "ORCID: 0000-0003-0365-2103",
+        "ORCID: 0000-0003-3018-5221"
+      ],
+      "affiliations": [
+        "Department of Biomedical Informatics, MOE Key Lab of Cardiovascular Sciences, School of Basic Medical Sciences, Peking University, Beijing, China.",
+        "Department of Biomedical Informatics, MOE Key Lab of Cardiovascular Sciences, School of Basic Medical Sciences, Peking University, Beijing, China.",
+        "Department of Cardiology, Shengli Clinical Medical College of Fujian Medical University, Fujian Provincial Hospital, Fuzhou University Affiliated Provincial Hospital, Fuzhou, China. lipeng198610@163.com.",
+        "Fujian Provincial Key Laboratory of Cardiovascular Disease, Fujian Cardiovascular Institute, Fujian Clinical Medical Research Center for Cardiovascular Diseases, Fuzhou, China. lipeng198610@163.com.",
+        "Department of Biomedical Informatics, MOE Key Lab of Cardiovascular Sciences, School of Basic Medical Sciences, Peking University, Beijing, China. cuiqinghua@bjmu.edu.cn.",
+        "School of Sports Medicine, Wuhan Sports University, Wuhan, Hubei Province, China. cuiqinghua@bjmu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Liu, Yu",
+        "short_name": "Liu Y",
+        "identifiers": [
+          "0000-0002-7120-8920"
+        ],
+        "affiliations": [
+          "Department of Biomedical Informatics, MOE Key Lab of Cardiovascular Sciences, School of Basic Medical Sciences, Peking University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Kang, Boming",
+        "short_name": "Kang B",
+        "identifiers": [
+          "0009-0008-8704-3949"
+        ],
+        "affiliations": [
+          "Department of Biomedical Informatics, MOE Key Lab of Cardiovascular Sciences, School of Basic Medical Sciences, Peking University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Li, Peng",
+        "short_name": "Li P",
+        "identifiers": [
+          "0000-0003-0365-2103"
+        ],
+        "affiliations": [
+          "Department of Cardiology, Shengli Clinical Medical College of Fujian Medical University, Fujian Provincial Hospital, Fuzhou University Affiliated Provincial Hospital, Fuzhou, China. lipeng198610@163.com.",
+          "Fujian Provincial Key Laboratory of Cardiovascular Disease, Fujian Cardiovascular Institute, Fujian Clinical Medical Research Center for Cardiovascular Diseases, Fuzhou, China. lipeng198610@163.com."
+        ]
+      },
+      {
+        "full_name": "Cui, Qinghua",
+        "short_name": "Cui Q",
+        "identifiers": [
+          "0000-0003-3018-5221"
+        ],
+        "affiliations": [
+          "Department of Biomedical Informatics, MOE Key Lab of Cardiovascular Sciences, School of Basic Medical Sciences, Peking University, Beijing, China. cuiqinghua@bjmu.edu.cn.",
+          "School of Sports Medicine, Wuhan Sports University, Wuhan, Hubei Province, China. cuiqinghua@bjmu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Communications biology"
+    ],
+    "journal_abbrev": [
+      "Commun Biol"
+    ],
+    "pub_date": "2026 Sep 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43199462",
+      "42475469",
+      "41201924",
+      "42691505",
+      "43062557",
+      "42119874",
+      "38791287",
+      "28056090",
+      "42300078",
+      "42427317",
+      "41678737",
+      "41303455",
+      "16573808",
+      "34884640",
+      "30620738",
+      "43145909",
+      "35842895",
+      "19003998",
+      "40130805",
+      "40762404",
+      "31942072",
+      "41652158",
+      "39862760",
+      "19777061",
+      "35034173",
+      "40715235",
+      "26713437",
+      "24410833",
+      "38398585",
+      "42336024",
+      "31344267",
+      "34599769",
+      "33850214",
+      "41310253",
+      "30871477",
+      "18803867",
+      "24898915",
+      "22101336",
+      "29275173",
+      "18511466",
+      "40662823",
+      "29314274",
+      "40976968",
+      "21617841",
+      "40251890",
+      "40452318",
+      "24224180",
+      "40410405",
+      "38824535",
+      "39795988",
+      "20544969",
+      "20186337",
+      "40820259",
+      "37947474",
+      "41750265",
+      "18712298",
+      "30985027",
+      "18831774",
+      "40971691",
+      "42763122",
+      "28104891",
+      "30535347",
+      "43032921",
+      "42886502",
+      "14507680",
+      "21919860",
+      "41047732",
+      "14579329",
+      "25974172",
+      "41313605",
+      "41326402",
+      "42154341",
+      "38190097",
+      "30458007",
+      "34074028",
+      "43142659",
+      "37321965",
+      "15645442",
+      "29071742",
+      "24637808",
+      "42192491",
+      "39922965",
+      "37485822",
+      "31622328",
+      "40131945",
+      "42048356",
+      "19913486",
+      "20225257",
+      "22643026",
+      "12490450",
+      "41874397",
+      "41028845",
+      "39576579",
+      "42071121",
+      "40815964",
+      "24267585",
+      "34265844",
+      "20377884",
+      "29139163",
+      "11588250"
+    ],
+    "review": [
+      "43199462",
+      "41652158",
+      "39862760",
+      "38398585",
+      "21617841",
+      "42763122",
+      "34074028"
+    ],
+    "pmc": [
+      "13877913"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s42003-026-10725-8",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

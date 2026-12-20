@@ -1,0 +1,267 @@
+{
+  "identity": {
+    "pmid": "43186011",
+    "doi": "10.1371/journal.pone.0358213",
+    "title": "Replica-aware validation of machine learning for reliable interpretation of molecular dynamics trajectories: A case study of the Cav3.1 channel."
+  },
+  "content": {
+    "abstract": "Molecular dynamics (MD) simulations combined with machine learning can reveal complex conformational patterns, but finite sampling can make trajectory-specific patterns appear transferable. We applied a replica-aware analysis framework to three separate historical simulation runs per condition for apo, Z944-bound, and mZ944-bound Cav3.1. The investigated classification pipelines did not generalize across the available runs, and candidate structural clusters did not demonstrate cross-run recurrence. These findings do not establish that the underlying conformational ensembles are indistinguishable. Pairing-invariant Calpha-Calpha distance features retained their effect directions across trailing analysis windows of 100-300 ns, although some effect magnitudes remained window-dependent. Unpaired Welch confidence intervals excluded zero for 14, 8, and 10 of the 25 leading features in the Z944-apo, mZ944-apo, and mZ944-Z944 contrasts, respectively. Autocorrelation and block-length sensitivity analyses revealed heterogeneous temporal dependence, particularly for Z944-apo, and did not establish convergence. The identified structural features are therefore exploratory, and the broader mZ944-associated response remains provisional. These results demonstrate the value of replica-aware analysis for identifying sampling limitations, evaluating model generalization, and calibrating molecular interpretations derived from MD trajectories.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Molecular Dynamics Simulation",
+      "*Machine Learning",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Khoushab, Theodore Feisal",
+        "Luthfi, Muhammad",
+        "Boonamnaj, Panisak",
+        "Lerttanakij, Pisit",
+        "Pandey, Ras B",
+        "Sompornpisut, Pornthep"
+      ],
+      "short_names": [
+        "Khoushab TF",
+        "Luthfi M",
+        "Boonamnaj P",
+        "Lerttanakij P",
+        "Pandey RB",
+        "Sompornpisut P"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8029-332X"
+      ],
+      "affiliations": [
+        "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand.",
+        "Program in Bioinformatics and Computational Biology, College of Interdisciplinary and Integrative Studies, Chulalongkorn University, Bangkok, Thailand.",
+        "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand.",
+        "Program in Bioinformatics and Computational Biology, College of Interdisciplinary and Integrative Studies, Chulalongkorn University, Bangkok, Thailand.",
+        "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand.",
+        "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand.",
+        "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States of America.",
+        "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Khoushab, Theodore Feisal",
+        "short_name": "Khoushab TF",
+        "identifiers": [],
+        "affiliations": [
+          "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand.",
+          "Program in Bioinformatics and Computational Biology, College of Interdisciplinary and Integrative Studies, Chulalongkorn University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Luthfi, Muhammad",
+        "short_name": "Luthfi M",
+        "identifiers": [],
+        "affiliations": [
+          "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand.",
+          "Program in Bioinformatics and Computational Biology, College of Interdisciplinary and Integrative Studies, Chulalongkorn University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Boonamnaj, Panisak",
+        "short_name": "Boonamnaj P",
+        "identifiers": [],
+        "affiliations": [
+          "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Lerttanakij, Pisit",
+        "short_name": "Lerttanakij P",
+        "identifiers": [],
+        "affiliations": [
+          "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Pandey, Ras B",
+        "short_name": "Pandey RB",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mathematics and Natural Sciences, University of Southern Mississippi, Hattiesburg, Mississippi, United States of America."
+        ]
+      },
+      {
+        "full_name": "Sompornpisut, Pornthep",
+        "short_name": "Sompornpisut P",
+        "identifiers": [
+          "0000-0002-8029-332X"
+        ],
+        "affiliations": [
+          "Center of Excellence in Computational Chemistry, Department of Chemistry, Faculty of Science, Chulalongkorn University, Bangkok, Thailand."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PloS one"
+    ],
+    "journal_abbrev": [
+      "PLoS One"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 17:33",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43186011",
+      "42475469",
+      "42452518",
+      "42120797",
+      "40742756",
+      "43056942",
+      "41346034",
+      "42257395",
+      "40960922",
+      "39684679",
+      "42589282",
+      "29501958",
+      "42419186",
+      "41986548",
+      "15959866",
+      "42118388",
+      "38018910",
+      "37241789",
+      "43103224",
+      "39795072",
+      "31396903",
+      "41218722",
+      "20726603",
+      "39349594",
+      "41678734",
+      "24116651",
+      "42913161",
+      "41685776",
+      "42594575",
+      "30134732",
+      "43033788",
+      "42961152",
+      "39544090",
+      "43093451",
+      "43077952",
+      "25487745",
+      "41763001",
+      "42509748",
+      "31793290",
+      "42741553",
+      "39472293",
+      "42427182",
+      "42394499",
+      "40338128",
+      "42708699",
+      "42785137",
+      "31928763",
+      "29513352",
+      "43063824",
+      "24134878",
+      "42348904",
+      "36321557",
+      "42456572",
+      "42943756",
+      "42631563",
+      "32119016",
+      "25243707",
+      "41706292",
+      "23811057",
+      "19754142",
+      "42880102",
+      "42797516",
+      "35325529",
+      "33682750",
+      "40053865",
+      "39555603",
+      "37068044",
+      "43086970",
+      "43120209",
+      "40593894",
+      "35061790",
+      "42998588",
+      "36774359",
+      "41174399",
+      "42906037",
+      "23477537",
+      "42657169",
+      "35819105",
+      "33255213",
+      "40633127",
+      "41803440",
+      "43157757",
+      "38816696",
+      "43092070",
+      "28623339",
+      "33507062",
+      "42458838",
+      "41780347",
+      "41593793",
+      "42665762",
+      "43144482",
+      "34065494",
+      "30180164",
+      "29723137",
+      "43065562",
+      "38658642",
+      "41288287",
+      "43070955",
+      "42956508",
+      "43176372"
+    ],
+    "review": [
+      "43186011",
+      "42419186",
+      "37241789",
+      "31793290",
+      "36321557",
+      "39555603",
+      "40633127",
+      "41803440"
+    ],
+    "pmc": [
+      "13869137"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pone.0358213",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43186011/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

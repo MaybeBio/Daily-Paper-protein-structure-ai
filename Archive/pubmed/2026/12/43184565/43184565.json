@@ -1,0 +1,236 @@
+{
+  "identity": {
+    "pmid": "43184565",
+    "doi": "10.1021/acs.jctc.6c01956",
+    "title": "How to Faithfully Reproduce Protein Structure and Local Dynamics: Comparison of MD Force Fields Based on Simulations of Protein Crystals."
+  },
+  "content": {
+    "abstract": "Molecular dynamics (MD) is a powerful tool to model conformational dynamics of proteins, including many functional motions. The success of MD modeling, however, is predicated on extensive use of experimental data, which helps to validate MD models and guides further force field development. Among many different types of experimental data, crystallographic protein structures stand out due to their high information content and unique accuracy. In earlier work, we have assessed the ability of different force fields to maintain the structure of protein crystals and correctly reproduce the amplitudes of local motions therein. Here we provide an update on the previous studies, evaluating eight historically important or currently prevalent force fields from the Amber (ff94, ff99, ff99SB, ff99SB-ILDN, ff14SB, and ff19SB) and CHARMM (C22 and C36m) families using a data set of ten high-resolution crystal structures representing some of the most frequently encountered protein folds. Our results reveal a clear evolutionary progression in the Amber series, with the latest versions, ff14SB and ff19SB, demonstrating generally better ability to maintain protein crystal structures and reproduce local dynamics as reflected in atomic B-factors in the systems examined here. The outcomes though are system-dependent, and for certain systems the comparable results are obtained with other force fields, including C22. The results provide a useful reference for selection of force fields for protein MD simulations and also offer some potentially useful insights for future force field development.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Yuankuan",
+        "Liu, Ning",
+        "Case, David A",
+        "Skrynnikov, Nikolai R",
+        "Xue, Yi"
+      ],
+      "short_names": [
+        "Zhang Y",
+        "Liu N",
+        "Case DA",
+        "Skrynnikov NR",
+        "Xue Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2314-2346",
+        "ORCID: 0000-0002-7097-9192",
+        "ORCID: 0000-0002-9921-8637"
+      ],
+      "affiliations": [
+        "Beijing Frontier Research Center for Biological Structure, School of Life Sciences, Tsinghua University, Beijing100084, China.",
+        "Beijing Frontier Research Center for Biological Structure, School of Life Sciences, Tsinghua University, Beijing100084, China.",
+        "Department of Chemistry and Chemical Biology, Rutgers University, Piscataway, New Jersey08854, United States.",
+        "Laboratory of Biomolecular NMR, St. Petersburg State University, St. Petersburg199034, Russia.",
+        "Department of Chemistry, Purdue University, West Lafayette, Indiana47907, United States.",
+        "Beijing Frontier Research Center for Biological Structure, School of Life Sciences, Tsinghua University, Beijing100084, China.",
+        "State Key Laboratory of Complex, Severe, and Rare Diseases, Beijing100084, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Yuankuan",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing Frontier Research Center for Biological Structure, School of Life Sciences, Tsinghua University, Beijing100084, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Ning",
+        "short_name": "Liu N",
+        "identifiers": [],
+        "affiliations": [
+          "Beijing Frontier Research Center for Biological Structure, School of Life Sciences, Tsinghua University, Beijing100084, China."
+        ]
+      },
+      {
+        "full_name": "Case, David A",
+        "short_name": "Case DA",
+        "identifiers": [
+          "0000-0003-2314-2346"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Chemical Biology, Rutgers University, Piscataway, New Jersey08854, United States."
+        ]
+      },
+      {
+        "full_name": "Skrynnikov, Nikolai R",
+        "short_name": "Skrynnikov NR",
+        "identifiers": [
+          "0000-0002-7097-9192"
+        ],
+        "affiliations": [
+          "Laboratory of Biomolecular NMR, St. Petersburg State University, St. Petersburg199034, Russia.",
+          "Department of Chemistry, Purdue University, West Lafayette, Indiana47907, United States."
+        ]
+      },
+      {
+        "full_name": "Xue, Yi",
+        "short_name": "Xue Y",
+        "identifiers": [
+          "0000-0002-9921-8637"
+        ],
+        "affiliations": [
+          "Beijing Frontier Research Center for Biological Structure, School of Life Sciences, Tsinghua University, Beijing100084, China.",
+          "State Key Laboratory of Complex, Severe, and Rare Diseases, Beijing100084, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Dec 14",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 17:33",
+    "fetched_at": "2026-12-20 07:36:22"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43184565",
+      "22904695",
+      "42475469",
+      "23912807",
+      "19754142",
+      "29235155",
+      "43006945",
+      "27300587",
+      "32841031",
+      "24452989",
+      "33444020",
+      "26020564",
+      "20408171",
+      "26013419",
+      "35686985",
+      "28688107",
+      "37431910",
+      "33382616",
+      "23385383",
+      "22754404",
+      "40534127",
+      "33187403",
+      "31714766",
+      "43059908",
+      "26138282",
+      "30250773",
+      "29864281",
+      "21843482",
+      "26574453",
+      "29378935",
+      "35497843",
+      "29790608",
+      "35283696",
+      "23789789",
+      "18704948",
+      "20643085",
+      "42240685",
+      "35048087",
+      "34170125",
+      "20860388",
+      "40907012",
+      "20825228",
+      "34143637",
+      "36976268",
+      "26910732",
+      "34152264",
+      "42080355",
+      "37426330",
+      "33054190",
+      "36779321",
+      "22384157",
+      "32113361",
+      "38373307",
+      "38430110",
+      "32716185",
+      "31509647",
+      "38949117",
+      "25207671",
+      "15185334",
+      "35059216",
+      "35838167",
+      "32816485",
+      "30047730",
+      "22845837",
+      "38877893",
+      "39282392",
+      "15959866",
+      "34506133",
+      "41952337",
+      "37357785",
+      "39531617",
+      "31306020",
+      "35694853",
+      "32050065",
+      "25149274",
+      "26124199",
+      "39226695",
+      "9649374",
+      "34524800",
+      "16981200",
+      "26784558",
+      "32298113",
+      "41849762",
+      "36125334",
+      "29480910",
+      "26589046",
+      "25219455",
+      "26990788",
+      "32282198",
+      "31246036",
+      "33459730",
+      "30506158",
+      "25726465",
+      "32243150",
+      "9370428",
+      "20944862",
+      "26596440",
+      "33307679",
+      "35054659",
+      "26593357"
+    ],
+    "review": [
+      "43184565",
+      "25149274"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01956",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

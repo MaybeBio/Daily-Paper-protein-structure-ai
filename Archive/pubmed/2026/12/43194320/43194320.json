@@ -1,0 +1,335 @@
+{
+  "identity": {
+    "pmid": "43194320",
+    "doi": "10.1093/bioinformatics/btag703",
+    "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction."
+  },
+  "content": {
+    "abstract": "MOTIVATION: Large protein structure prediction models such as AlphaFold 2 rely on extensive parameterization and Multiple Sequence Alignment (MSA) data, resulting in substantial computational costs. However, for structurally hyper-conserved protein families such as Major Histocompatibility Complex (MHC) proteins, much of this complexity may be unnecessary. We investigate whether domain-specific models can be substantially compressed while retaining high prediction accuracy. RESULTS: We introduce MHC-Fine Light, a compressed and lightweight model derived from MHC-Fine. By progressively noising MSA inputs, reducing MSA activations, and introducing skip connections, we developed a model that is fully independent of MSA data while maintaining strong predictive performance. Further reduction of the number of Evoformer blocks produced substantial computational gains. MHC-Fine Light reduces inference time by 50%, achieves a median peptide C alpha RMSD of 1.136 A, and produces 79.49% of predictions with an RMSD below 2 A. These results demonstrate that heavily compressed, domain-specific models can preserve high structural accuracy while substantially reducing computational requirements. AVAILABILITY AND IMPLEMENTATION: Code and model weights are available via Zenodo ( https://doi.org/10.5281/zenodo.19688392 ) and the repository on Bitbucket ( https://bitbucket.org/abc-group/mhc-fine/src/compressed/ ). SUPPLEMENTARY INFORMATION: Supplementary materials are available at Bioinformatics online.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kalitin, Dmytro",
+        "Beigi, Fatemeh Aslan",
+        "Glukhov, Ernest",
+        "Zhu, Yimin",
+        "Stepanenko, Darya",
+        "Averkava, Veranika",
+        "Jones, George",
+        "Simmerling, Carlos",
+        "Vajda, Sandor",
+        "Padhorny, Dzmitry",
+        "Kozakov, Dima"
+      ],
+      "short_names": [
+        "Kalitin D",
+        "Beigi FA",
+        "Glukhov E",
+        "Zhu Y",
+        "Stepanenko D",
+        "Averkava V",
+        "Jones G",
+        "Simmerling C",
+        "Vajda S",
+        "Padhorny D",
+        "Kozakov D"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA.",
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA.",
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA.",
+        "Department of Computer Science, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA.",
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA.",
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Department of Chemistry, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Department of Biomedical Engineering, Boston University, Massachusetts, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA.",
+        "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+        "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+        "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kalitin, Dmytro",
+        "short_name": "Kalitin D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Beigi, Fatemeh Aslan",
+        "short_name": "Beigi FA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Glukhov, Ernest",
+        "short_name": "Glukhov E",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Zhu, Yimin",
+        "short_name": "Zhu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Stepanenko, Darya",
+        "short_name": "Stepanenko D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA."
+        ]
+      },
+      {
+        "full_name": "Averkava, Veranika",
+        "short_name": "Averkava V",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Jones, George",
+        "short_name": "Jones G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA."
+        ]
+      },
+      {
+        "full_name": "Simmerling, Carlos",
+        "short_name": "Simmerling C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA."
+        ]
+      },
+      {
+        "full_name": "Vajda, Sandor",
+        "short_name": "Vajda S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering, Boston University, Massachusetts, USA."
+        ]
+      },
+      {
+        "full_name": "Padhorny, Dzmitry",
+        "short_name": "Padhorny D",
+        "identifiers": [],
+        "affiliations": [
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      },
+      {
+        "full_name": "Kozakov, Dima",
+        "short_name": "Kozakov D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Applied Math and Statistics, Stony Brook University, New York, USA.",
+          "Laufer Center for Physical and Quantitative Biology, Stony Brook University, New York, USA.",
+          "Oden Institute for Computational Engineering and Sciences, The University of Texas at Austin, Texas, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 05:31",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43194320",
+      "41310253",
+      "43168461",
+      "42289978",
+      "36130276",
+      "38077000",
+      "41992497",
+      "31510651",
+      "34849579",
+      "42560030",
+      "36355462",
+      "34096999",
+      "36495196",
+      "41756916",
+      "38751115",
+      "36802421",
+      "35134816",
+      "43016306",
+      "28093407",
+      "42475469",
+      "42523759",
+      "41104652",
+      "43056392",
+      "36408459",
+      "43176825",
+      "36355460",
+      "42509551",
+      "41981726",
+      "40742755",
+      "42581579",
+      "41863324",
+      "35758790",
+      "40964305",
+      "40971691",
+      "41352986",
+      "31918654",
+      "31120490",
+      "36661395",
+      "35652719",
+      "41249430",
+      "37321965",
+      "40661500",
+      "42903488",
+      "34252932",
+      "40585263",
+      "34888618",
+      "38913900",
+      "43187047",
+      "33594723",
+      "40569190",
+      "42475522",
+      "21333759",
+      "31415569",
+      "29309523",
+      "41902842",
+      "29718112",
+      "38113889",
+      "25717196",
+      "33961009",
+      "35771595",
+      "40297927",
+      "42920233",
+      "40619811",
+      "42693924",
+      "29281985",
+      "42803464",
+      "41808445",
+      "36321557",
+      "16470819",
+      "35296230",
+      "36648327",
+      "38175759",
+      "38504595",
+      "42763122",
+      "20868497",
+      "38507445",
+      "20174654",
+      "16447245",
+      "42370329",
+      "32657386",
+      "35741369",
+      "37328552",
+      "42841737",
+      "42730146",
+      "36700108",
+      "38152987",
+      "42490201",
+      "40452318",
+      "16873476",
+      "41257887",
+      "43152659",
+      "29554211",
+      "42765333",
+      "37589594",
+      "42623034",
+      "40662774",
+      "40662806",
+      "35894930",
+      "43168463",
+      "36699409"
+    ],
+    "review": [
+      "43194320",
+      "21333759",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-HLA-C-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-905",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag703",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

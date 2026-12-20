@@ -1,0 +1,315 @@
+{
+  "identity": {
+    "pmid": "43190142",
+    "doi": "10.2147/DDDT.S655569",
+    "title": "Artificial Intelligence in Drug Discovery and Virtual Screening: A Critical Review of the Evolution from Classical Computer-Aided Drug Design to Deep Learning."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Artificial intelligence (AI) has become central to drug discovery, with publications, regulatory guidance, investment, and clinical validation accelerating sharply since 2020. OBJECTIVE: This review critically examines the transition from classical machine learning and computer-aided drug design (CADD) to deep learning-driven methods and evaluates evidence for AI's impact on timelines, cost, and clinical success. METHODS: A structured narrative review drew on searches of PubMed and the Web of Science Core Collection (supplemented by Google Scholar), together with regulatory documents, trial registries, and industry case studies (1990-2025), using predefined search terms and inclusion criteria, and covering target identification, molecular design, virtual screening, and lead optimization. RESULTS: Classical quantitative structure-activity relationship (QSAR) models, molecular docking, and pharmacophore screening have been supplemented by graph neural networks, transformers, diffusion models, and protein structure predictors such as AlphaFold. Case studies (eg, DSP-1181, INS018_055/rentosertib) report compression of early discovery (target identification to preclinical candidate) from 4-5 years to 12-18 months, and reviews report 20-40% cost reductions (largely secondary or company-reported estimates, mainly for discovery and preclinical stages). The first randomized, placebo-controlled clinical proof-of-concept for an AI-designed drug was published in 2025. Nevertheless, clinical evidence remains limited to a few candidates, Phase II success rates resemble historical averages, and benchmark data leakage, activity cliffs, publication bias, and discontinuations such as DSP-1181 limit how far retrospective performance predicts clinical utility. CONCLUSION: AI has reshaped early-stage drug discovery as an enabling technology complementing, rather than replacing, classical CADD and experimental validation; its potential depends less on algorithmic sophistication than on rigorous prospective validation, transparent reporting, and international regulatory harmonization.",
+    "keywords": [
+      "artificial intelligence",
+      "deep learning",
+      "drug design",
+      "drug discovery",
+      "machine learning",
+      "virtual screening"
+    ],
+    "mesh_terms": [
+      "*Deep Learning",
+      "*Drug Discovery",
+      "*Artificial Intelligence",
+      "*Drug Design",
+      "Humans",
+      "*Computer-Aided Design"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Tayeb, Saeed M",
+        "Alfattani, Abdulelah A"
+      ],
+      "short_names": [
+        "Tayeb SM",
+        "Alfattani AA"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-5996-0418",
+        "ORCID: 0000-0003-4596-5263"
+      ],
+      "affiliations": [
+        "Pharmaceutical Sciences Department, College of Pharmacy, Umm Al-Qura University, Makkah, 24381, Saudi Arabia.",
+        "Pharmaceutical Sciences Department, College of Pharmacy, Umm Al-Qura University, Makkah, 24381, Saudi Arabia."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Tayeb, Saeed M",
+        "short_name": "Tayeb SM",
+        "identifiers": [
+          "0009-0000-5996-0418"
+        ],
+        "affiliations": [
+          "Pharmaceutical Sciences Department, College of Pharmacy, Umm Al-Qura University, Makkah, 24381, Saudi Arabia."
+        ]
+      },
+      {
+        "full_name": "Alfattani, Abdulelah A",
+        "short_name": "Alfattani AA",
+        "identifiers": [
+          "0000-0003-4596-5263"
+        ],
+        "affiliations": [
+          "Pharmaceutical Sciences Department, College of Pharmacy, Umm Al-Qura University, Makkah, 24381, Saudi Arabia."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Drug design, development and therapy"
+    ],
+    "journal_abbrev": [
+      "Drug Des Devel Ther"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 11:32",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43190142",
+      "42805095",
+      "33844136",
+      "43178284",
+      "42817087",
+      "41996874",
+      "42565648",
+      "39819404",
+      "42344774",
+      "36321557",
+      "39931986",
+      "43200139",
+      "41630488",
+      "42364829",
+      "39810447",
+      "40414522",
+      "42831991",
+      "42530294",
+      "41832735",
+      "42292041",
+      "42377676",
+      "40725054",
+      "41025068",
+      "41758998",
+      "41096653",
+      "42734525",
+      "42796516",
+      "36768346",
+      "42978922",
+      "42562990",
+      "41011141",
+      "42983246",
+      "30054833",
+      "42003205",
+      "42556018",
+      "37935248",
+      "40451590",
+      "41939694",
+      "41967764",
+      "35786336",
+      "40388244",
+      "40207759",
+      "40175041",
+      "42475469",
+      "34875986",
+      "41653969",
+      "40626099",
+      "38184864",
+      "41778634",
+      "36347444",
+      "42640361",
+      "41065671",
+      "41505715",
+      "40205603",
+      "34731468",
+      "38663579",
+      "41632854",
+      "41155330",
+      "42490854",
+      "42196328",
+      "41226779",
+      "42752628",
+      "40370247",
+      "38066301",
+      "42686980",
+      "43016799",
+      "36770990",
+      "40945222",
+      "34110579",
+      "42491247",
+      "42906387",
+      "40406131",
+      "37778659",
+      "43032430",
+      "42192906",
+      "43123758",
+      "36215788",
+      "41774209",
+      "34731478",
+      "42123604",
+      "42745060",
+      "40853597",
+      "42638493",
+      "36362355",
+      "33779453",
+      "39596300",
+      "42058982",
+      "42112224",
+      "43023444",
+      "42031452",
+      "31174387",
+      "43059069",
+      "40908794",
+      "39515559",
+      "40380822",
+      "42260772",
+      "41910880",
+      "39396920",
+      "43010692",
+      "32804365"
+    ],
+    "review": [
+      "43190142",
+      "42805095",
+      "33844136",
+      "43178284",
+      "41996874",
+      "42565648",
+      "39819404",
+      "42344774",
+      "36321557",
+      "39931986",
+      "41630488",
+      "42364829",
+      "39810447",
+      "40414522",
+      "42831991",
+      "42530294",
+      "41832735",
+      "42292041",
+      "42377676",
+      "40725054",
+      "41025068",
+      "41096653",
+      "42734525",
+      "42796516",
+      "36768346",
+      "42978922",
+      "41011141",
+      "30054833",
+      "42003205",
+      "42556018",
+      "37935248",
+      "40451590",
+      "41939694",
+      "41967764",
+      "35786336",
+      "40388244",
+      "40207759",
+      "40175041",
+      "41653969",
+      "40626099",
+      "38184864",
+      "41778634",
+      "36347444",
+      "42640361",
+      "41065671",
+      "41505715",
+      "40205603",
+      "38663579",
+      "41632854",
+      "41155330",
+      "42490854",
+      "42196328",
+      "41226779",
+      "42752628",
+      "40370247",
+      "38066301",
+      "42686980",
+      "43016799",
+      "36770990",
+      "40945222",
+      "34110579",
+      "42491247",
+      "42906387",
+      "40406131",
+      "37778659",
+      "43032430",
+      "42192906",
+      "43123758",
+      "36215788",
+      "41774209",
+      "34731478",
+      "42123604",
+      "42745060",
+      "40853597",
+      "42638493",
+      "36362355",
+      "33779453",
+      "39596300",
+      "42058982",
+      "42112224",
+      "42031452",
+      "31174387",
+      "40908794",
+      "39515559",
+      "40380822",
+      "41910880",
+      "39396920",
+      "43010692",
+      "32804365"
+    ],
+    "pmc": [
+      "13867745"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43190142/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-498",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.2147/DDDT.S655569",
+        "provider": "Dove Medical Press",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

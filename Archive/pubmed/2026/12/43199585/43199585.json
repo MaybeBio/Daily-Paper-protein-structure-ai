@@ -1,0 +1,256 @@
+{
+  "identity": {
+    "pmid": "43199585",
+    "doi": "10.1038/s41586-026-11440-4",
+    "title": "Conformational ensemble prediction for multidomain proteins and complexes."
+  },
+  "content": {
+    "abstract": "Proteins execute cellular functions through a structural continuum ranging from stable, folded domains to highly dynamic intrinsically disordered regions (IDRs)(1,2). Conformational ensembles represent the set of three-dimensional structures that a protein adopts under a specific set of conditions, and underlie essential processes from catalysis to complex signalling networks. Although deep learning has revolutionized structure prediction, capturing the distinct conformational diversity of folded and disordered regions-especially within multidomain proteins and large assemblies-remains a fundamental challenge(3,4). Here we introduce IDPFold2, a generative framework that models the protein conformational heterogeneity by integrating a mixture-of-experts architecture into the flow-matching framework. By routing residues from different regions to specialized expert networks, IDPFold2 accurately predicts conformational ensembles for folded domains, IDRs and multidomain proteins. IDPFold2 outperforms state-of-the-art methods in capturing key functional states and fitting the experimental observations across local and global scales. Furthermore, we describe an extension of IDPFold2 to protein assemblies, deciphering the complex binding modes of IDRs within large macromolecular complexes, providing a generalizable tool for exploring the dynamic proteome.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhu, Junjie",
+        "von Bulow, Soren",
+        "Liu, Hongyi",
+        "Lindorff-Larsen, Kresten",
+        "Chen, Hai-Feng"
+      ],
+      "short_names": [
+        "Zhu J",
+        "von Bulow S",
+        "Liu H",
+        "Lindorff-Larsen K",
+        "Chen HF"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-0507-7570",
+        "ORCID: 0009-0006-1325-4685",
+        "ORCID: 0000-0002-4750-6039",
+        "ORCID: 0000-0002-7496-4182"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Microbial Metabolism, Department of Bioinformatics and Biostatistics, SJTU-Yale Joint Center for Biostatistics, National Experimental Teaching Center for Life Sciences and Biotechnology, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, China.",
+        "Department of Biology, Structural Biology and NMR Laboratory, Linderstrom-Lang Centre for Protein Science, University of Copenhagen, Copenhagen, Denmark.",
+        "State Key Laboratory of Microbial Metabolism, Department of Bioinformatics and Biostatistics, SJTU-Yale Joint Center for Biostatistics, National Experimental Teaching Center for Life Sciences and Biotechnology, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, China.",
+        "Department of Biology, Structural Biology and NMR Laboratory, Linderstrom-Lang Centre for Protein Science, University of Copenhagen, Copenhagen, Denmark.",
+        "State Key Laboratory of Microbial Metabolism, Department of Bioinformatics and Biostatistics, SJTU-Yale Joint Center for Biostatistics, National Experimental Teaching Center for Life Sciences and Biotechnology, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, China. haifengchen@sjtu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhu, Junjie",
+        "short_name": "Zhu J",
+        "identifiers": [
+          "0009-0005-0507-7570"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Microbial Metabolism, Department of Bioinformatics and Biostatistics, SJTU-Yale Joint Center for Biostatistics, National Experimental Teaching Center for Life Sciences and Biotechnology, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "von Bülow, Sören",
+        "short_name": "von Bülow S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biology, Structural Biology and NMR Laboratory, Linderstrøm-Lang Centre for Protein Science, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Liu, Hongyi",
+        "short_name": "Liu H",
+        "identifiers": [
+          "0009-0006-1325-4685"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Microbial Metabolism, Department of Bioinformatics and Biostatistics, SJTU-Yale Joint Center for Biostatistics, National Experimental Teaching Center for Life Sciences and Biotechnology, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Lindorff-Larsen, Kresten",
+        "short_name": "Lindorff-Larsen K",
+        "identifiers": [
+          "0000-0002-4750-6039"
+        ],
+        "affiliations": [
+          "Department of Biology, Structural Biology and NMR Laboratory, Linderstrøm-Lang Centre for Protein Science, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Chen, Hai-Feng",
+        "short_name": "Chen HF",
+        "identifiers": [
+          "0000-0002-7496-4182"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Microbial Metabolism, Department of Bioinformatics and Biostatistics, SJTU-Yale Joint Center for Biostatistics, National Experimental Teaching Center for Life Sciences and Biotechnology, School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai, China. haifengchen@sjtu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature"
+    ],
+    "journal_abbrev": [
+      "Nature"
+    ],
+    "pub_date": "2026 Dec 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43199585",
+      "42475469",
+      "23912807",
+      "38297118",
+      "39093570",
+      "41394673",
+      "38297184",
+      "34557680",
+      "31678340",
+      "40034137",
+      "39499823",
+      "42370415",
+      "41928976",
+      "42427316",
+      "42585785",
+      "24027208",
+      "41706900",
+      "43113686",
+      "26922996",
+      "40530859",
+      "23754493",
+      "29763584",
+      "40042172",
+      "42140310",
+      "41053908",
+      "38220424",
+      "42599200",
+      "40133775",
+      "33267376",
+      "39522439",
+      "35129612",
+      "42147780",
+      "41432303",
+      "31441158",
+      "41454828",
+      "18831774",
+      "37878721",
+      "41659490",
+      "41644540",
+      "39279844",
+      "42693585",
+      "42905560",
+      "34418423",
+      "33243935",
+      "25752799",
+      "39763873",
+      "35312477",
+      "38284524",
+      "42527600",
+      "35098694",
+      "31999450",
+      "38781245",
+      "30840442",
+      "38370653",
+      "42756412",
+      "34825861",
+      "41534519",
+      "42437078",
+      "31207240",
+      "37463458",
+      "33550810",
+      "37883249",
+      "27844185",
+      "37646172",
+      "36674958",
+      "42227953",
+      "20063887",
+      "40783454",
+      "41921197",
+      "39539017",
+      "41803440",
+      "27881680",
+      "26699268",
+      "25502193",
+      "33310020",
+      "41959328",
+      "36934808",
+      "36987865",
+      "35139468",
+      "38915510",
+      "34390736",
+      "37155239",
+      "34905768",
+      "42538434",
+      "42896247",
+      "25625937",
+      "39886581",
+      "32502383",
+      "42956877",
+      "42782706",
+      "39944881",
+      "33747706",
+      "33567297",
+      "42642935",
+      "41378882",
+      "36012133",
+      "36183447",
+      "41659508",
+      "39072126",
+      "42387899"
+    ],
+    "review": [
+      "43199585",
+      "39093570",
+      "31678340",
+      "24027208",
+      "26922996",
+      "38220424",
+      "39522439",
+      "35129612",
+      "31441158",
+      "34418423",
+      "33243935",
+      "25752799",
+      "35098694",
+      "30840442",
+      "42437078",
+      "33550810",
+      "41803440",
+      "25502193",
+      "35139468",
+      "34390736",
+      "25625937",
+      "39944881",
+      "33567297"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41586-026-11440-4",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

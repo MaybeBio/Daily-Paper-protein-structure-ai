@@ -1,0 +1,276 @@
+{
+  "identity": {
+    "pmid": "43200604",
+    "doi": "10.1016/j.xplc.2026.102259",
+    "title": "DeepASMM: a deep learning framework for quantifying motif autonomy and contextual synergy in plant cis-regulatory sequences."
+  },
+  "content": {
+    "abstract": "Motif mining and functional interpretation remain central challenges in the study of gene regulation. However, existing methods often fail to adequately capture the autonomous effects of motifs and their synergistic interactions with surrounding sequence contexts, thereby limiting the accuracy of motif identification. Here, we propose DeepASMM (Deep Learning Driven Autonomous and Synergic Motif Mining Framework), a motif mining framework operating on neural network-based models that quantifies both autonomous functionality and sequence context synergy of motifs through forward-propagation perturbation analysis. DeepASMM generally outperformed the five comparison methods in terms of the number of identified motifs, the number of matches to reported motifs in curated databases, and motif sequence similarity, while achieving higher database match rates than most comparison methods across different species, tissues, and prediction tasks. The motifs identified by DeepASMM were significantly enriched in core transcriptional regulatory regions and trait-associated variant loci, exhibiting tissue-specific regulatory functions. Further analysis revealed that motifs identified by DeepASMM achieve precise control of gene expression through positional distribution, dosage regulation, and spatial organization. Finally, we validated the predicted motif regulatory effects in the genes of BZR1, EIL3, and SACD1 using dual-luciferase reporter assays. Collectively, the autonomous and synergic motifs identified by DeepASMM provide reliable molecular targets for precise genome editing and trait improvement in maize, advancing the intelligent design of crops for future breeding applications.",
+    "keywords": [
+      "Cis-regulatory elements",
+      "Deep learning",
+      "Motif mining",
+      "Regulatory sequence design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Jie",
+        "Yuan, Hao",
+        "Song, Wenhao",
+        "Tong, Zipo",
+        "Tao, Jie",
+        "Wang, Shihan",
+        "Wang, Mengyao",
+        "Xiao, Yingjie",
+        "Liu, Jianxiao"
+      ],
+      "short_names": [
+        "Li J",
+        "Yuan H",
+        "Song W",
+        "Tong Z",
+        "Tao J",
+        "Wang S",
+        "Wang M",
+        "Xiao Y",
+        "Liu J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China.",
+        "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China. Electronic address: liujianxiao@mail.hzau.edu.cn.",
+        "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China.",
+        "College of Informatics, Huazhong Agricultural University, Wuhan 430070, China.",
+        "College of Informatics, Huazhong Agricultural University, Wuhan 430070, China.",
+        "College of Informatics, Huazhong Agricultural University, Wuhan 430070, China.",
+        "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China.",
+        "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China. Electronic address: liujianxiao@mail.hzau.edu.cn.",
+        "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China. Electronic address: liujianxiao@mail.hzau.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Jie",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China."
+        ]
+      },
+      {
+        "full_name": "Yuan, Hao",
+        "short_name": "Yuan H",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China. Electronic address: liujianxiao@mail.hzau.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Song, Wenhao",
+        "short_name": "Song W",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China."
+        ]
+      },
+      {
+        "full_name": "Tong, Zipo",
+        "short_name": "Tong Z",
+        "identifiers": [],
+        "affiliations": [
+          "College of Informatics, Huazhong Agricultural University, Wuhan 430070, China."
+        ]
+      },
+      {
+        "full_name": "Tao, Jie",
+        "short_name": "Tao J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Informatics, Huazhong Agricultural University, Wuhan 430070, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Shihan",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "College of Informatics, Huazhong Agricultural University, Wuhan 430070, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Mengyao",
+        "short_name": "Wang M",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China."
+        ]
+      },
+      {
+        "full_name": "Xiao, Yingjie",
+        "short_name": "Xiao Y",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China. Electronic address: liujianxiao@mail.hzau.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Liu, Jianxiao",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "National Key Laboratory of Crop Genetic Improvement, Huazhong Agricultural University, Wuhan 430070, China; Hubei Key Laboratory of Agricultural Bioinformatics, Huazhong Agricultural University, Wuhan 430070, China; College of Informatics, Huazhong Agricultural University, Wuhan 430070, China; Hubei Hongshan Laboratory, Wuhan 430070, China. Electronic address: liujianxiao@mail.hzau.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Plant communications"
+    ],
+    "journal_abbrev": [
+      "Plant Commun"
+    ],
+    "pub_date": "2026 Dec 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43200604",
+      "42475469",
+      "38859587",
+      "23497159",
+      "42026468",
+      "41801512",
+      "27507169",
+      "40983924",
+      "19843335",
+      "38187729",
+      "23530833",
+      "23303791",
+      "22744985",
+      "28155712",
+      "34039279",
+      "16135709",
+      "41278993",
+      "37023129",
+      "18950538",
+      "38889146",
+      "42938289",
+      "31372637",
+      "42792973",
+      "43100557",
+      "19343219",
+      "40369872",
+      "41677071",
+      "33005921",
+      "30947257",
+      "42216449",
+      "41365331",
+      "24884692",
+      "40791531",
+      "17953763",
+      "23512712",
+      "16643658",
+      "41951735",
+      "18311145",
+      "37366497",
+      "41639451",
+      "41768065",
+      "41022589",
+      "24391522",
+      "15285895",
+      "17989251",
+      "41576119",
+      "17137509",
+      "10394940",
+      "18340376",
+      "28245811",
+      "26939991",
+      "30974345",
+      "40025784",
+      "22540038",
+      "42492189",
+      "22313678",
+      "30423062",
+      "39131276",
+      "34486522",
+      "43079279",
+      "40672290",
+      "43182367",
+      "18257930",
+      "16113229",
+      "41096905",
+      "33322028",
+      "41544987",
+      "22534400",
+      "32586356",
+      "42824471",
+      "40421528",
+      "25303887",
+      "38016465",
+      "40767619",
+      "41832145",
+      "29855387",
+      "33962556",
+      "40065399",
+      "23357695",
+      "19426448",
+      "43127049",
+      "36321557",
+      "17442748",
+      "40604419",
+      "23323883",
+      "19357200",
+      "16998090",
+      "42179040",
+      "31950388",
+      "40841702",
+      "25788622",
+      "39284975",
+      "33001599",
+      "25058159",
+      "41285795",
+      "38863710",
+      "31305132",
+      "38807713",
+      "25527104",
+      "23368633"
+    ],
+    "review": [
+      "43200604",
+      "16643658",
+      "41768065",
+      "42492189",
+      "42824471",
+      "36321557",
+      "33001599"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2590-3462(26)00567-5",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

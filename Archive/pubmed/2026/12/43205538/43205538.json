@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "pmid": "43205538",
+    "doi": "10.1016/j.jmb.2026.170144",
+    "title": "Phyre2.2 Ligand: Predicting the Pose of a Ligand in a Phyre2.2 modelled Protein Structure."
+  },
+  "content": {
+    "abstract": "Phyre2.2 is a widely-used server to predict protein structure based on the coordinates of a homologous structure, which is called the template. In many applications, biological insight can be gained by predicting the conformation of a bound ligand. This can help to interpret the impact of a missense variant or to model the docking of an inhibitor, such as a potential drug, into the protein. We report Phyre2.2 Ligand, which enables a user to predict the location of a ligand within a Phyre2.2 predicted structure via two different approaches. The first is transplanting the coordinates of the ligand from the template into the Phyre2.2 predicted structure. The second is to run AutoDock Vina and dock the ligand into the predicted structure. The predicted Phyre2.2 structure with the predicted ligand pose can be displayed using JSMol and the coordinates downloaded. We report the accuracy of modelling the protein/ligand complex in 12 case studies using both approaches and compare the results to using Boltz-2, a diffusion-based approach, and to AlphaFill, a transplanting approach. Access to Phyre2.2 with Phyre2.2 Ligand web site is freely available to all including commercial users at https://www.sbg.bio.ic.ac.uk/phyre2 .",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Powell, Harold R",
+        "Stevens, Eleanor C",
+        "Conev, Anja",
+        "Islam, Suhail A",
+        "David, Alessia",
+        "Sternberg, Michael J E"
+      ],
+      "short_names": [
+        "Powell HR",
+        "Stevens EC",
+        "Conev A",
+        "Islam SA",
+        "David A",
+        "Sternberg MJE"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK.",
+        "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK.",
+        "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK.",
+        "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK.",
+        "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK.",
+        "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Powell, Harold R",
+        "short_name": "Powell HR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+        ]
+      },
+      {
+        "full_name": "Stevens, Eleanor C",
+        "short_name": "Stevens EC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+        ]
+      },
+      {
+        "full_name": "Conev, Anja",
+        "short_name": "Conev A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+        ]
+      },
+      {
+        "full_name": "Islam, Suhail A",
+        "short_name": "Islam SA",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+        ]
+      },
+      {
+        "full_name": "David, Alessia",
+        "short_name": "David A",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+        ]
+      },
+      {
+        "full_name": "Sternberg, Michael J E",
+        "short_name": "Sternberg MJE",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, Imperial College London, London SW7 2AZ, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular biology"
+    ],
+    "journal_abbrev": [
+      "J Mol Biol"
+    ],
+    "pub_date": "2026 Dec 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 23:33",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43205538",
+      "40133783",
+      "25950237",
+      "30995449",
+      "43120584",
+      "20513649",
+      "30943891",
+      "42713223",
+      "35412635",
+      "23240691",
+      "37881441",
+      "35580866",
+      "31263275",
+      "26082804",
+      "30552524",
+      "42860052",
+      "36514334",
+      "41429653",
+      "43056942",
+      "40384566",
+      "27108770",
+      "31922754",
+      "36502369",
+      "34546290",
+      "24475049",
+      "33724022",
+      "40296174",
+      "42869221",
+      "33430966",
+      "38686803",
+      "27485774",
+      "35609983",
+      "20434455",
+      "31781990",
+      "24171431",
+      "21971880",
+      "38943236",
+      "33759120",
+      "38112955",
+      "42342989",
+      "40268232",
+      "41323712",
+      "39660955",
+      "23912807",
+      "37480347",
+      "17073695",
+      "37283068",
+      "20853887",
+      "37972310",
+      "29361894",
+      "32621230",
+      "38165642",
+      "42530357",
+      "20850544",
+      "15701681",
+      "30902802",
+      "40549981",
+      "21975806",
+      "39414633",
+      "22299625",
+      "42485399",
+      "23761453",
+      "32095057",
+      "36978331",
+      "32679606",
+      "31506789",
+      "19574295",
+      "34497831",
+      "32652079",
+      "21624888",
+      "32401021",
+      "26743508",
+      "16395666",
+      "29391170",
+      "24493410",
+      "43114590",
+      "27172383",
+      "23824634",
+      "42912908",
+      "41921096",
+      "26682916",
+      "27924273",
+      "36845922",
+      "37606194",
+      "32363219",
+      "42475469",
+      "41086296",
+      "41059769",
+      "34411891",
+      "34141495",
+      "37697630",
+      "31863748",
+      "31380152",
+      "40377089",
+      "27131365",
+      "30390544",
+      "41580070",
+      "34921117",
+      "21361385",
+      "36296477"
+    ],
+    "review": [
+      "43205538",
+      "42342989"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0022-2836(26)00517-6",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

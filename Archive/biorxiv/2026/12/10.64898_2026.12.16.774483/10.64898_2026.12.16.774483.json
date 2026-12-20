@@ -1,0 +1,313 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.16.774483",
+  "title": "Protein language model enables metagenomic-scale reconstruction of viral structural evolution",
+  "doi": "10.64898/2026.12.16.774483",
+  "abstract": "Structural phylogenetics promises to resolve deeper evolutionary relationships across the vast, rapidly evolving virosphere, but viral proteins are underrepresented in existing sequence-to-structure inference models. We introduce ESM3Di, a framework for fine-tuning ESM protein language models on specialized datasets to predict Foldseek 3Di structural representations. Combined with a novel phylogenetic pipeline, ESM3Di enables more accurate end-to-end reconstruction of viral structural evolution at metagenomic scale. ESM3Di is freely available at https://github.com/dessimozlab/esm3di.",
+  "authors": [
+    "Dongwook Kim",
+    "Finn Weikert",
+    "Chantal Hulo",
+    "Philippe Le Mercier",
+    "Christophe Dessimoz",
+    "David Moi"
+  ],
+  "published_date": "2026-12-17",
+  "updated_date": "2026-12-18T00:20:20Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774483",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774483.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            18
+          ]
+        ],
+        "date-time": "2026-12-18T01:01:21Z",
+        "timestamp": 1797555681804,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                17
+              ]
+            ],
+            "date-time": "2026-12-17T00:00:00Z",
+            "timestamp": 1797465600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "award": [
+            "216623"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "216623"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/00yjd3n13",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "U24AI183840"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "U24AI183840"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/043z4tv69",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Structural phylogenetics promises to resolve deeper evolutionary relationships across the vast, rapidly evolving virosphere, but viral proteins are underrepresented in existing sequence-to-structure inference models. We introduce ESM3Di, a framework for fine-tuning ESM protein language models on specialized datasets to predict Foldseek 3Di structural representations. Combined with a novel phylogenetic pipeline, ESM3Di enables more accurate end-to-end reconstruction of viral structural evolution at metagenomic scale. ESM3Di is freely available at https://github.com/dessimozlab/esm3di.</jats:p>",
+      "DOI": "10.64898/2026.12.16.774483",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            18
+          ]
+        ],
+        "date-time": "2026-12-18T00:20:20Z",
+        "timestamp": 1797553220000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Protein language model enables metagenomic-scale reconstruction of viral structural evolution"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-7386-3163",
+          "authenticated-orcid": false,
+          "given": "Dongwook",
+          "family": "Kim",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of Lausanne;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-0996-122X",
+          "authenticated-orcid": false,
+          "given": "Finn",
+          "family": "Weikert",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "SIB Swiss Institute of Bioinformatics;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8176-7999",
+          "authenticated-orcid": false,
+          "given": "Chantal",
+          "family": "Hulo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "SIB Swiss Institute of Bioinformatics;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8528-090X",
+          "authenticated-orcid": false,
+          "given": "Philippe",
+          "family": "Le Mercier",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "SIB Swiss Institute of Bioinformatics;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2170-853X",
+          "authenticated-orcid": false,
+          "given": "Christophe",
+          "family": "Dessimoz",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Lausanne;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2664-7385",
+          "authenticated-orcid": false,
+          "given": "David",
+          "family": "Moi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Minho"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.16.774483",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            18
+          ]
+        ],
+        "date-time": "2026-12-18T00:20:20Z",
+        "timestamp": 1797553220000
+      },
+      "score": 45.31542,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.16.774483"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.12.16.774483",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

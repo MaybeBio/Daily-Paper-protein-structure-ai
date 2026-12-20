@@ -1,0 +1,193 @@
+{
+  "identity": {
+    "pmid": "43200790",
+    "doi": "10.1021/acs.jpcb.6c05162",
+    "title": "Commutative Algebra Learning for Protein Flexibility Analysis."
+  },
+  "content": {
+    "abstract": "Protein flexibility, commonly quantified by B-factors, is closely related to protein structure and function. However, accurate B-factor prediction remains challenging due to the multiscale nature of protein structures and the complexity of atomic interactions. In this work, we propose a commutative algebra-based learning framework, termed CAL, for protein B-factor prediction. Unlike many biomolecular prediction tasks that rely primarily on global structural representations, B-factor prediction requires an accurate characterization of the local geometric environments surrounding individual atoms. To address this challenge, CAL employs commutative algebra theory to construct localized algebraic descriptors at multiple spatial scales. Under per-protein least-squares fitting on a benchmark data set of 364 proteins, CAL achieves a mean PCC of 0.786, representing a relative improvement of approximately 39.1% over the classical Gaussian network model (GNM). Extensive experiments demonstrate that CAL achieves robust and consistent performance across diverse data sets and is competitive with existing state-of-the-art methods. Furthermore, by integrating CAL with machine learning, we develop a blind prediction model capable of cross-protein B-factor prediction. Overall, CAL provides an effective, efficient, and mathematically principled framework for protein flexibility prediction and offers a powerful approach for analyzing and predicting localized structural properties in complex biomolecular systems.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Honghao",
+        "Feng, Hongsong"
+      ],
+      "short_names": [
+        "Zhang H",
+        "Feng H"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8039-3059"
+      ],
+      "affiliations": [
+        "Department of Mathematics and Statistics, University of North Carolina at Charlotte, Charlotte, North Carolina28223, United States.",
+        "Department of Mathematics and Statistics, University of North Carolina at Charlotte, Charlotte, North Carolina28223, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Honghao",
+        "short_name": "Zhang H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Mathematics and Statistics, University of North Carolina at Charlotte, Charlotte, North Carolina28223, United States."
+        ]
+      },
+      {
+        "full_name": "Feng, Hongsong",
+        "short_name": "Feng H",
+        "identifiers": [
+          "0000-0001-8039-3059"
+        ],
+        "affiliations": [
+          "Department of Mathematics and Statistics, University of North Carolina at Charlotte, Charlotte, North Carolina28223, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Dec 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43200790",
+      "42475469",
+      "40071503",
+      "40261825",
+      "41310253",
+      "39990803",
+      "40518771",
+      "41281208",
+      "41489347",
+      "41701504",
+      "41436386",
+      "24952521",
+      "41256890",
+      "26627949",
+      "42711309",
+      "41427731",
+      "40832044",
+      "40971691",
+      "42360418",
+      "42949277",
+      "23912807",
+      "39747327",
+      "41165319",
+      "43192271",
+      "42906032",
+      "43070972",
+      "34278230",
+      "40809037",
+      "32822369",
+      "41677811",
+      "41867886",
+      "41822751",
+      "42015301",
+      "40990358",
+      "30292224",
+      "38457109",
+      "43142659",
+      "42048356",
+      "43159666",
+      "40428123",
+      "24191692",
+      "41743792",
+      "36747300",
+      "42599200",
+      "42733795",
+      "42286075",
+      "26269925",
+      "38301621",
+      "41023600",
+      "21287616",
+      "38014181",
+      "39497201",
+      "42185919",
+      "41201924",
+      "42670854",
+      "40609014",
+      "42508236",
+      "41564724",
+      "43010092",
+      "40811188",
+      "42079733",
+      "40920534",
+      "41911141",
+      "39511202",
+      "22574904",
+      "42579672",
+      "41206398",
+      "42605055",
+      "43155038",
+      "43077841",
+      "42295634",
+      "33933121",
+      "40883823",
+      "42119874",
+      "42083067",
+      "38547658",
+      "42828305",
+      "41762162",
+      "43070951",
+      "40914877",
+      "42670852",
+      "42526193",
+      "27464014",
+      "41299450",
+      "42154341",
+      "40893250",
+      "43053223",
+      "42574500",
+      "40748800",
+      "42814775",
+      "43098236",
+      "35408361",
+      "38236500",
+      "39276067",
+      "43158612",
+      "42767002",
+      "29421884",
+      "35593869",
+      "41359723",
+      "42619905"
+    ],
+    "review": [
+      "43200790",
+      "26269925"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c05162",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

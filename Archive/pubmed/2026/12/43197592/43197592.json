@@ -1,0 +1,280 @@
+{
+  "identity": {
+    "pmid": "43197592",
+    "doi": "10.1021/acsami.6c21391",
+    "title": "Staircase Blockade Signatures for Label-Free Protein Identification with Oxidation-Engineered Silicon Nanopores."
+  },
+  "content": {
+    "abstract": "Label-free protein identification with solid-state nanopores remains challenging because conventional descriptors, such as blockade depth and dwell time, often overlap across structurally distinct proteins. Here, we show that protein-associated staircase blockade morphology provides an additional feature for discrimination. Ga+ focused-ion-beam drilling followed by thermal oxidation yields silicon nanopores with an effective sensing diameter of approximately 9 nm, resolving predominantly single-level, two-level staircase, and three-level staircase events for bovine serum albumin (BSA), transferrin (TF), and immunoglobulin G (IgG), respectively. Molecular dynamics simulations support sequential pore occupancy as a plausible origin of the multilevel transitions. The characteristic morphologies remain identifiable across varied voltages and concentrations, demonstrating robustness under different sensing conditions. We quantify the number of resolvable blockade plateaus as StepCount and evaluate its incremental contribution beyond blockade depth and dwell time. Adding StepCount increases support vector machine (SVM) accuracy from 80.15 to 89.55% and random forest (RF) accuracy from 82.98 to 91.17%, with Macro-F1 values of 89.04 and 91.03%. Shuffling StepCount largely removes these gains, confirming that the improvement arises from protein-associated staircase information rather than feature number alone. These results establish staircase blockade morphology as a physically interpretable molecular fingerprint for improving label-free protein identification.",
+    "keywords": [
+      "StepCount",
+      "label-free protein identification",
+      "machine learning",
+      "protein conformation",
+      "solid-state nanopores",
+      "staircase blockade"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cheng, Liang",
+        "Zhong, Lu",
+        "Gao, Bo",
+        "Ma, Li",
+        "Zheng, Mengjie",
+        "Chen, Yun",
+        "Chen, Xin",
+        "Wong, Ching-Ping"
+      ],
+      "short_names": [
+        "Cheng L",
+        "Zhong L",
+        "Gao B",
+        "Ma L",
+        "Zheng M",
+        "Chen Y",
+        "Chen X",
+        "Wong CP"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4988-8894",
+        "ORCID: 0000-0003-3556-8053"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China.",
+        "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China.",
+        "The Hospital of Guangdong University of Technology, Guangdong University of Technology, Guangzhou510006, China.",
+        "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China.",
+        "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China.",
+        "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China.",
+        "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China.",
+        "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong999077, Hong Kong, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cheng, Liang",
+        "short_name": "Cheng L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Zhong, Lu",
+        "short_name": "Zhong L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Bo",
+        "short_name": "Gao B",
+        "identifiers": [],
+        "affiliations": [
+          "The Hospital of Guangdong University of Technology, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Li",
+        "short_name": "Ma L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Mengjie",
+        "short_name": "Zheng M",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yun",
+        "short_name": "Chen Y",
+        "identifiers": [
+          "0000-0002-4988-8894"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Xin",
+        "short_name": "Chen X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Precision Electronic Manufacturing Technology and Equipment, School of Electromechanical Engineering, Guangdong University of Technology, Guangzhou510006, China."
+        ]
+      },
+      {
+        "full_name": "Wong, Ching-Ping",
+        "short_name": "Wong CP",
+        "identifiers": [
+          "0000-0003-3556-8053"
+        ],
+        "affiliations": [
+          "Department of Electronic Engineering, The Chinese University of Hong Kong, Hong Kong999077, Hong Kong, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS applied materials & interfaces"
+    ],
+    "journal_abbrev": [
+      "ACS Appl Mater Interfaces"
+    ],
+    "pub_date": "2026 Dec 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 19:32",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43197592",
+      "37718979",
+      "39874057",
+      "42475469",
+      "40082088",
+      "43010460",
+      "41367119",
+      "30672547",
+      "42084561",
+      "34038092",
+      "43022998",
+      "42227075",
+      "34974637",
+      "30406650",
+      "40518639",
+      "42308124",
+      "40179073",
+      "43010576",
+      "37037423",
+      "23697604",
+      "41499226",
+      "40993352",
+      "33028025",
+      "41059106",
+      "41322408",
+      "35006727",
+      "23607870",
+      "38639484",
+      "24651263",
+      "41042049",
+      "41789759",
+      "42870730",
+      "27103233",
+      "42720357",
+      "32275381",
+      "28586766",
+      "39133007",
+      "42526211",
+      "28325049",
+      "42345197",
+      "21711885",
+      "40456701",
+      "34043912",
+      "35308409",
+      "24370259",
+      "39841857",
+      "40258844",
+      "31083925",
+      "31449393",
+      "39738399",
+      "30047733",
+      "42746785",
+      "35744537",
+      "42120797",
+      "39713813",
+      "31121093",
+      "36455212",
+      "34219449",
+      "35785960",
+      "42731152",
+      "42272273",
+      "21391631",
+      "32812567",
+      "42132787",
+      "38602480",
+      "42693077",
+      "30848871",
+      "42725905",
+      "25954891",
+      "26998639",
+      "42164755",
+      "26382444",
+      "25977675",
+      "38275192",
+      "40769109",
+      "32027510",
+      "36122213",
+      "29874054",
+      "41390349",
+      "39257382",
+      "36823450",
+      "31602979",
+      "25116147",
+      "38501264",
+      "39716365",
+      "42013577",
+      "31965788",
+      "42746811",
+      "41351554",
+      "30605305",
+      "36321557",
+      "41379612",
+      "42328825",
+      "43032978",
+      "36401829",
+      "42939058",
+      "36930050",
+      "41906444",
+      "39482865",
+      "42783168"
+    ],
+    "review": [
+      "43197592",
+      "39874057",
+      "35308409",
+      "24370259",
+      "35744537",
+      "36321557"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/aamick/article-lookup/doi/10.1021/acsami.6c21391",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

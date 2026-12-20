@@ -1,0 +1,268 @@
+{
+  "identity": {
+    "pmid": "43200908",
+    "doi": "",
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model."
+  },
+  "content": {
+    "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Jiahao",
+        "Jiang, Shiyu",
+        "Xu, Xinyue",
+        "Ding, Jiayuan",
+        "Wang, Hao",
+        "Guizani, Mohsen",
+        "Fakhreddine",
+        "Karray",
+        "Song, Le",
+        "Li, Chenglong",
+        "Weller, Adrian",
+        "Li, Yanjun",
+        "Hu, Lijie"
+      ],
+      "short_names": [
+        "Zhang J",
+        "Jiang S",
+        "Xu X",
+        "Ding J",
+        "Wang H",
+        "Guizani M",
+        "Fakhreddine",
+        "Karray",
+        "Song L",
+        "Li C",
+        "Weller A",
+        "Li Y",
+        "Hu L"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Jiahao",
+        "short_name": "Zhang J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Jiang, Shiyu",
+        "short_name": "Jiang S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xu, Xinyue",
+        "short_name": "Xu X",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ding, Jiayuan",
+        "short_name": "Ding J",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wang, Hao",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Guizani, Mohsen",
+        "short_name": "Guizani M",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Fakhreddine",
+        "short_name": "Fakhreddine",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Karray",
+        "short_name": "Karray",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Song, Le",
+        "short_name": "Song L",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Li, Chenglong",
+        "short_name": "Li C",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Weller, Adrian",
+        "short_name": "Weller A",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Li, Yanjun",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hu, Lijie",
+        "short_name": "Hu L",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ArXiv"
+    ],
+    "journal_abbrev": [
+      "ArXiv"
+    ],
+    "pub_date": "2026 Dec 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/17 05:43",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43200908",
+      "43023405",
+      "42475469",
+      "41310253",
+      "42983082",
+      "23912807",
+      "39910649",
+      "36321557",
+      "40828027",
+      "42843763",
+      "42681535",
+      "42155660",
+      "43001926",
+      "26042329",
+      "41992362",
+      "22135038",
+      "42035667",
+      "40119464",
+      "18831774",
+      "42547887",
+      "38260445",
+      "34904892",
+      "39334272",
+      "39713797",
+      "43062557",
+      "41789565",
+      "43176825",
+      "42509463",
+      "17825110",
+      "30939415",
+      "42851811",
+      "21507242",
+      "42952712",
+      "22574904",
+      "38250147",
+      "43010092",
+      "41292907",
+      "39596413",
+      "35593869",
+      "41214747",
+      "39961524",
+      "41253752",
+      "33001599",
+      "41266599",
+      "40399818",
+      "21899297",
+      "42402023",
+      "39541441",
+      "41781614",
+      "42856293",
+      "42015301",
+      "40981507",
+      "24564983",
+      "41805726",
+      "29617966",
+      "39497201",
+      "22759616",
+      "42032337",
+      "41642902",
+      "42670836",
+      "17646296",
+      "22838153",
+      "28433606",
+      "41902287",
+      "40627556",
+      "39881398",
+      "37487383",
+      "31856666",
+      "42296381",
+      "42906045",
+      "42620551",
+      "39695955",
+      "42955672",
+      "36699410",
+      "38709606",
+      "39904171",
+      "39460948",
+      "41257586",
+      "42288985",
+      "40737604",
+      "24780077",
+      "40811318",
+      "36801945",
+      "40592174",
+      "42185919",
+      "34037527",
+      "42716909",
+      "33336645",
+      "42048142",
+      "42633564",
+      "41576089",
+      "40593636",
+      "27307637",
+      "42465297",
+      "28245811",
+      "41358925",
+      "27506469",
+      "42243956",
+      "42124720",
+      "40646507"
+    ],
+    "review": [
+      "43200908",
+      "36321557",
+      "26042329",
+      "33001599"
+    ],
+    "pmc": [
+      "13872575"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

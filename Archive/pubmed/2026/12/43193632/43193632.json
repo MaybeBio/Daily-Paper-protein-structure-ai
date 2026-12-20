@@ -1,0 +1,326 @@
+{
+  "identity": {
+    "pmid": "43193632",
+    "doi": "10.1038/s41592-026-03410-5",
+    "title": "Mixture of experts enables efficient, effective and interpretable protein representation."
+  },
+  "content": {
+    "abstract": "Protein language models trained on natural protein sequences have recently become powerful tools for protein understanding and design. Such models improve as they scale, yet their 'dense' architecture, which activates all parameters for every token, makes further scaling incur prohibitive cost and loss of interpretability. To address these limitations, we introduce ProteinMoE, a sparse-expert protein language model based on a mixture-of-experts architecture and efficiently scaled to 16 billion parameters. Pretrained on 1.2 trillion amino acids from diverse biological lineages, it only uses 28% of its parameters per amino acid, reducing computation by 67.7% and running up to three times faster than dense models of the same size. ProteinMoE delivers state-of-the-art performance across over 2,800 tasks, including mutation effect prediction, protein property prediction and de novo sequence design. Expert-level activations also reveal coherent, hierarchical specialization, from biochemical motifs to protein family and structural signals, providing intrinsic interpretability without post hoc analysis.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sun, Ning",
+        "Zou, Shuxian",
+        "Tao, Tianhua",
+        "Mahbub, Sazan",
+        "Li, Pan",
+        "Li, Dian",
+        "Zhuang, Yonghao",
+        "Wang, Hongyi",
+        "Cheng, Xingyi",
+        "Song, Le",
+        "Xing, Eric P"
+      ],
+      "short_names": [
+        "Sun N",
+        "Zou S",
+        "Tao T",
+        "Mahbub S",
+        "Li P",
+        "Li D",
+        "Zhuang Y",
+        "Wang H",
+        "Cheng X",
+        "Song L",
+        "Xing EP"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9014-3763",
+        "ORCID: 0000-0001-8278-5291",
+        "ORCID: 0000-0002-6902-5762",
+        "ORCID: 0009-0005-4510-8693",
+        "ORCID: 0000-0002-9655-2787",
+        "ORCID: 0000-0002-3683-4280"
+      ],
+      "affiliations": [
+        "GenBio AI, Palo Alto, CA, USA.",
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "University of Washington, Seattle, WA, USA.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "Carnegie Mellon University, Pittsburgh, PA, USA.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "Carnegie Mellon University, Pittsburgh, PA, USA.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "GenBio AI, Palo Alto, CA, USA.",
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates.",
+        "GenBio AI, Palo Alto, CA, USA. le.song@genbio.ai.",
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates. le.song@genbio.ai.",
+        "GenBio AI, Palo Alto, CA, USA. eric.xing@genbio.ai.",
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates. eric.xing@genbio.ai.",
+        "Carnegie Mellon University, Pittsburgh, PA, USA. eric.xing@genbio.ai."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sun, Ning",
+        "short_name": "Sun N",
+        "identifiers": [
+          "0000-0002-9014-3763"
+        ],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA.",
+          "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates."
+        ]
+      },
+      {
+        "full_name": "Zou, Shuxian",
+        "short_name": "Zou S",
+        "identifiers": [
+          "0000-0001-8278-5291"
+        ],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA.",
+          "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates."
+        ]
+      },
+      {
+        "full_name": "Tao, Tianhua",
+        "short_name": "Tao T",
+        "identifiers": [],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA.",
+          "University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Mahbub, Sazan",
+        "short_name": "Mahbub S",
+        "identifiers": [],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA.",
+          "Carnegie Mellon University, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Li, Pan",
+        "short_name": "Li P",
+        "identifiers": [
+          "0000-0002-6902-5762"
+        ],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Li, Dian",
+        "short_name": "Li D",
+        "identifiers": [],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhuang, Yonghao",
+        "short_name": "Zhuang Y",
+        "identifiers": [],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA.",
+          "Carnegie Mellon University, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Wang, Hongyi",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Cheng, Xingyi",
+        "short_name": "Cheng X",
+        "identifiers": [
+          "0009-0005-4510-8693"
+        ],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA.",
+          "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates."
+        ]
+      },
+      {
+        "full_name": "Song, Le",
+        "short_name": "Song L",
+        "identifiers": [
+          "0000-0002-9655-2787"
+        ],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA. le.song@genbio.ai.",
+          "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates. le.song@genbio.ai."
+        ]
+      },
+      {
+        "full_name": "Xing, Eric P",
+        "short_name": "Xing EP",
+        "identifiers": [
+          "0000-0002-3683-4280"
+        ],
+        "affiliations": [
+          "GenBio AI, Palo Alto, CA, USA. eric.xing@genbio.ai.",
+          "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates. eric.xing@genbio.ai.",
+          "Carnegie Mellon University, Pittsburgh, PA, USA. eric.xing@genbio.ai."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature methods"
+    ],
+    "journal_abbrev": [
+      "Nat Methods"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 05:31",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43193632",
+      "23912807",
+      "43023405",
+      "42079232",
+      "41675712",
+      "40181110",
+      "42670836",
+      "37909046",
+      "41697807",
+      "43062557",
+      "42475469",
+      "41394632",
+      "42185515",
+      "40501585",
+      "35020807",
+      "42239143",
+      "38010801",
+      "40613943",
+      "42748806",
+      "42480065",
+      "41608984",
+      "38662579",
+      "38428432",
+      "40279085",
+      "41226006",
+      "41352986",
+      "42305943",
+      "41553887",
+      "41990738",
+      "42163392",
+      "37956397",
+      "40662798",
+      "40811705",
+      "40027759",
+      "38942594",
+      "40375059",
+      "42770090",
+      "40942815",
+      "41323878",
+      "35148686",
+      "41570614",
+      "42160340",
+      "37370113",
+      "33876751",
+      "37385080",
+      "42789432",
+      "37204193",
+      "42412847",
+      "31240912",
+      "37695922",
+      "43176983",
+      "42803993",
+      "40875430",
+      "41989903",
+      "19003998",
+      "37321965",
+      "41978383",
+      "42441732",
+      "24146760",
+      "37992088",
+      "42345384",
+      "42711316",
+      "40119464",
+      "40272990",
+      "40031848",
+      "41310253",
+      "41971950",
+      "41267673",
+      "41285097",
+      "42764831",
+      "42443524",
+      "42814775",
+      "38746274",
+      "33986655",
+      "39357703",
+      "38083556",
+      "41021316",
+      "41279608",
+      "40894558",
+      "21569525",
+      "41617662",
+      "37609352",
+      "17570145",
+      "41138953",
+      "36927031",
+      "42463657",
+      "42427317",
+      "39708841",
+      "43138112",
+      "42492189",
+      "40483648",
+      "40661509",
+      "39198457",
+      "42799620",
+      "39272021",
+      "42823418",
+      "37165539",
+      "41822145",
+      "42814674",
+      "43093509"
+    ],
+    "review": [
+      "43193632",
+      "37385080",
+      "42803993"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41592-026-03410-5",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

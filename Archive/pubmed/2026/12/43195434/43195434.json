@@ -1,0 +1,370 @@
+{
+  "identity": {
+    "pmid": "43195434",
+    "doi": "10.3389/fdgth.2026.1927629",
+    "title": "Artificial intelligence in inherited cardiovascular genomics: a critical review of variant-interpretation tools, benchmarking resources and risk-stratification models."
+  },
+  "content": {
+    "abstract": "Inherited cardiovascular diseases are clinically and genetically heterogeneous disorders in which rare variants, incomplete penetrance, variable expressivity, polygenic background and environmental influences collectively shape disease manifestation and progression. Although next-generation sequencing has substantially improved the identification of potentially relevant genetic variants, clinical interpretation remains challenging because of the high prevalence of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases. Recent advances in artificial intelligence (AI) and machine learning have introduced new computational approaches for cardiovascular genomics, including variant calling, structural variant detection, prediction of missense and splice effects, protein language modelling and polygenic risk assessment. However, current literature is largely fragmented across computational, genomic and clinical domains, and relatively few studies critically address how AI-based predictions can be integrated into real-world cardiovascular genetics workflows. This review provides an integrated and clinically oriented overview of AI-assisted approaches in inherited cardiovascular genomics, focusing on their biological rationale, methodological performance, validation strategies and translational applicability. We discuss variant interpretation tools, disease-specific pathogenicity models, splicing predictors, protein structure-aware algorithms and polygenic risk approaches, together with the benchmarking resources used for their evaluation, including curated variant databases, population datasets, functional assays and longitudinal biobank cohorts. Particular attention is given to persistent challenges such as ClinVar circularity, ancestry bias, heterogeneous pathogenicity definitions, gene-specific variability and the lack of prospective clinical validation. Rather than serving as autonomous diagnostic systems, AI-derived predictions should be considered complementary evidence within established ACMG/ClinGen-guided workflows and multidisciplinary clinical decision-making.",
+    "keywords": [
+      "artificial intelligence",
+      "cardiogenomics",
+      "multi-omics integration",
+      "polygenic risk scores",
+      "variant interpretation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Provaznik, Valentyna",
+        "Schwarzerova, Jana",
+        "Neuwirthova, Jana",
+        "Sitkova, Radka",
+        "Piherova, Lenka",
+        "Reguli, Stefan",
+        "Weckwerth, Wolfram"
+      ],
+      "short_names": [
+        "Provaznik V",
+        "Schwarzerova J",
+        "Neuwirthova J",
+        "Sitkova R",
+        "Piherova L",
+        "Reguli S",
+        "Weckwerth W"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biomedical Engineering, Faculty of Electrical Engineering and Communication, Brno University of Technology, Brno, Czech Republic.",
+        "Department of Science and Research, University Hospital Ostrava, Ostrava, Czech Republic.",
+        "Department of Physiology, Faculty of Medicine, Masaryk University, Brno, Czech Republic.",
+        "Department of Molecular and Clinical Pathology and Medical Genetics, University Hospital Ostrava, Ostrava, Czech Republic.",
+        "Department of Control and Instrumentation, Faculty of Electrical Engineering and Communication, Brno University of Technology, Brno, Czech Republic.",
+        "Vienna Metabolomics Center (VIME), University of Vienna, Vienna, Austria.",
+        "Department of Biomedical Engineering, Faculty of Electrical Engineering and Communication, Brno University of Technology, Brno, Czech Republic.",
+        "Department of Molecular and Clinical Pathology and Medical Genetics, University Hospital Ostrava, Ostrava, Czech Republic.",
+        "Department of Molecular and Clinical Pathology and Medical Genetics, University Hospital Ostrava, Ostrava, Czech Republic.",
+        "Department of Laboratory Medicine, Faculty of Medicine, University of Ostrava, Ostrava, Czech Republic.",
+        "Lab4Life Ostrava FNOU, Ostrava, Czech Republic.",
+        "Research Unit for Rare Diseases, Department of Pediatrics and Inherited Metabolic Disorders, First Faculty of Medicine, Charles University, Prague, Czech Republic.",
+        "Neurosurgery Clinic, University Hospital Ostrava, Ostrava, Czech Republic.",
+        "Vienna Metabolomics Center (VIME), University of Vienna, Vienna, Austria.",
+        "Molecular Systems Biology Lab (MOSYS), Department of Functional and Evolutionary Ecology, University of Vienna, Vienna, Austria.",
+        "Research Center Artificial Intelligence in Personalized Nutrition (AIPN), University of Vienna, Vienna, Austria.",
+        "Environment and Climate Research Hub (ECH), University of Vienna, Vienna, Austria.",
+        "Research Network Health in Society, University of Vienna, Vienna, Austria.",
+        "Faculty of Life Sciences, Palacky University, Olomouc, Czech Republic."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Provaznik, Valentyna",
+        "short_name": "Provaznik V",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering, Faculty of Electrical Engineering and Communication, Brno University of Technology, Brno, Czech Republic.",
+          "Department of Science and Research, University Hospital Ostrava, Ostrava, Czech Republic.",
+          "Department of Physiology, Faculty of Medicine, Masaryk University, Brno, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Schwarzerova, Jana",
+        "short_name": "Schwarzerova J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular and Clinical Pathology and Medical Genetics, University Hospital Ostrava, Ostrava, Czech Republic.",
+          "Department of Control and Instrumentation, Faculty of Electrical Engineering and Communication, Brno University of Technology, Brno, Czech Republic.",
+          "Vienna Metabolomics Center (VIME), University of Vienna, Vienna, Austria."
+        ]
+      },
+      {
+        "full_name": "Neuwirthova, Jana",
+        "short_name": "Neuwirthova J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biomedical Engineering, Faculty of Electrical Engineering and Communication, Brno University of Technology, Brno, Czech Republic.",
+          "Department of Molecular and Clinical Pathology and Medical Genetics, University Hospital Ostrava, Ostrava, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Sitkova, Radka",
+        "short_name": "Sitkova R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular and Clinical Pathology and Medical Genetics, University Hospital Ostrava, Ostrava, Czech Republic.",
+          "Department of Laboratory Medicine, Faculty of Medicine, University of Ostrava, Ostrava, Czech Republic.",
+          "Lab4Life Ostrava FNOU, Ostrava, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Piherova, Lenka",
+        "short_name": "Piherova L",
+        "identifiers": [],
+        "affiliations": [
+          "Research Unit for Rare Diseases, Department of Pediatrics and Inherited Metabolic Disorders, First Faculty of Medicine, Charles University, Prague, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Reguli, Štefan",
+        "short_name": "Reguli Š",
+        "identifiers": [],
+        "affiliations": [
+          "Neurosurgery Clinic, University Hospital Ostrava, Ostrava, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Weckwerth, Wolfram",
+        "short_name": "Weckwerth W",
+        "identifiers": [],
+        "affiliations": [
+          "Vienna Metabolomics Center (VIME), University of Vienna, Vienna, Austria.",
+          "Molecular Systems Biology Lab (MOSYS), Department of Functional and Evolutionary Ecology, University of Vienna, Vienna, Austria.",
+          "Research Center Artificial Intelligence in Personalized Nutrition (AIPN), University of Vienna, Vienna, Austria.",
+          "Environment and Climate Research Hub (ECH), University of Vienna, Vienna, Austria.",
+          "Research Network Health in Society, University of Vienna, Vienna, Austria.",
+          "Faculty of Life Sciences, Palacky University, Olomouc, Czech Republic."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in digital health"
+    ],
+    "journal_abbrev": [
+      "Front Digit Health"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 15:29",
+    "fetched_at": "2026-12-20 07:35:50"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43195434",
+      "42475469",
+      "42794712",
+      "42938392",
+      "42828471",
+      "42589412",
+      "42611956",
+      "41939694",
+      "42452348",
+      "42628320",
+      "40809637",
+      "42490893",
+      "42575519",
+      "41518203",
+      "41867208",
+      "43089313",
+      "42989384",
+      "42587573",
+      "42375884",
+      "43117627",
+      "43053088",
+      "42938428",
+      "40553344",
+      "40549427",
+      "40397311",
+      "41348251",
+      "42459327",
+      "42410432",
+      "42481850",
+      "42341346",
+      "41892847",
+      "42072323",
+      "42195036",
+      "42083001",
+      "42941742",
+      "42694885",
+      "42469487",
+      "42255056",
+      "41883140",
+      "42112224",
+      "42304195",
+      "42419730",
+      "41440512",
+      "42945747",
+      "42670727",
+      "41508098",
+      "42906863",
+      "39579663",
+      "42564573",
+      "42565648",
+      "41645653",
+      "42366266",
+      "42742824",
+      "42620522",
+      "42580373",
+      "41676817",
+      "39256852",
+      "43017546",
+      "42488979",
+      "42745060",
+      "41616992",
+      "41897335",
+      "42491247",
+      "41950627",
+      "42164738",
+      "42506073",
+      "42471621",
+      "41597313",
+      "42600429",
+      "42587715",
+      "42676384",
+      "43064945",
+      "42709370",
+      "42362888",
+      "41475802",
+      "41912385",
+      "41644015",
+      "42812694",
+      "42251412",
+      "42881863",
+      "42449804",
+      "42520754",
+      "41749616",
+      "42358564",
+      "42205787",
+      "42921967",
+      "42360612",
+      "42432651",
+      "42688813",
+      "42291630",
+      "41505790",
+      "43090848",
+      "42727308",
+      "43046517",
+      "43126512",
+      "42997359",
+      "41168533",
+      "41308193",
+      "42648391",
+      "39388235"
+    ],
+    "review": [
+      "43195434",
+      "42794712",
+      "42938392",
+      "42828471",
+      "42589412",
+      "42611956",
+      "41939694",
+      "42452348",
+      "42628320",
+      "40809637",
+      "42490893",
+      "42575519",
+      "41518203",
+      "43089313",
+      "42989384",
+      "42587573",
+      "42375884",
+      "43117627",
+      "42938428",
+      "40549427",
+      "41348251",
+      "42459327",
+      "42410432",
+      "42481850",
+      "42341346",
+      "41892847",
+      "42072323",
+      "42195036",
+      "42083001",
+      "42694885",
+      "42469487",
+      "42255056",
+      "41883140",
+      "42112224",
+      "42419730",
+      "41440512",
+      "42945747",
+      "42670727",
+      "42906863",
+      "39579663",
+      "42564573",
+      "42565648",
+      "41645653",
+      "42366266",
+      "42742824",
+      "42620522",
+      "42580373",
+      "41676817",
+      "43017546",
+      "42488979",
+      "42745060",
+      "41616992",
+      "42491247",
+      "42164738",
+      "42506073",
+      "42471621",
+      "41597313",
+      "42600429",
+      "42587715",
+      "42676384",
+      "43064945",
+      "42709370",
+      "42362888",
+      "41475802",
+      "41912385",
+      "41644015",
+      "42812694",
+      "42881863",
+      "42449804",
+      "42520754",
+      "41749616",
+      "42358564",
+      "42205787",
+      "42921967",
+      "42360612",
+      "42432651",
+      "42688813",
+      "42291630",
+      "41505790",
+      "43090848",
+      "42727308",
+      "43046517",
+      "43126512",
+      "42997359",
+      "41168533",
+      "41308193",
+      "42648391"
+    ],
+    "pmc": [
+      "13870802"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43195434/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fdgth.2026.1927629",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

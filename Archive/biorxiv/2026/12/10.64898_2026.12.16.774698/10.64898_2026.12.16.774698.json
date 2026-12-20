@@ -1,0 +1,397 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.16.774698",
+  "title": "Bridging protein and nucleic-acid pockets for structure-based small-molecule design",
+  "doi": "10.64898/2026.12.16.774698",
+  "abstract": "Deep learning methods for structure-based ligand generation are less developed for nucleic acids than for proteins. The scarcity of nucleic-acid-ligand complex structures limits model training, and protein-specific representations hinder the direct application of existing methods to nucleic-acid targets. Here, we present Nucleic2smol, a Bayesian flow-based framework that transfers supervision from protein-ligand complexes to nucleic-acid binding pockets using shared physicochemical descriptors and learns priors for pocket-conditioned generation through cross-modal distillation of simulated electron-density maps. On curated RNA benchmarks, Nucleic2smol outperformed six baseline generators in retrospective reference-ligand recovery, docking performance, drug-likeness, and synthetic accessibility. We then evaluated generated candidates experimentally against two targets. For the Clivia RNA aptamer, the predominant generated scaffold, 2,4-diphenylquinoline, bound the aptamer pocket and reduced cognate dye fluorescence in solution and in cells, with a measured DC50 of 3.3 μM. For the KRAS promoter DNA G-quadruplex, a prioritised candidate reduced thioflavin T fluorescence in a competition assay (DC50, 22.4 μM) and reduced transcription in cells. These results demonstrate that knowledge from protein pockets and ligands can be transferred to support structure-based ligand generation for nucleic acids.",
+  "authors": [
+    "Letian Gao",
+    "Yi Li",
+    "Wenbiao Zhou",
+    "Jiahao Chen",
+    "Wenjin Wan",
+    "Yuxuan Mo",
+    "Bing Su",
+    "Xing Li",
+    "Zhi John Lu"
+  ],
+  "published_date": "2026-12-17",
+  "updated_date": "2026-12-17T23:25:13Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774698",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774698.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"protein structure\" OR \"structure prediction\" OR \"protein design\" OR \"protein folding\" OR \"inverse folding\" OR \"protein domain\" OR \"backbone design\" OR \"sequence design\" OR \"structure design\" OR \"protein conformation\" OR \"conformational ensemble\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"language model\" OR transformer OR \"diffusion model\" OR generative OR \"foundation model\" OR \"flow matching\" OR \"molecular dynamics\" OR simulation OR docking OR alphafold OR esmfold OR rosetta)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            18
+          ]
+        ],
+        "date-time": "2026-12-18T00:17:00Z",
+        "timestamp": 1797553020475,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                17
+              ]
+            ],
+            "date-time": "2026-12-17T00:00:00Z",
+            "timestamp": 1797465600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "National Key Research and Development Program of China",
+          "award": [
+            "2024YFC3405900"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2024YFC3405900"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "National Key Research and Development Program of China",
+          "award": [
+            "2024YFC2510300"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2024YFC2510300"
+              ]
+            }
+          ]
+        },
+        {
+          "award": [
+            "82371855"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "82371855"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01h0zpd94",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "82341101"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "82341101"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/01h0zpd94",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "2025-PUMCH-C-015"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2025-PUMCH-C-015"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/04jztag35",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Deep learning methods for structure-based ligand generation are less developed for nucleic acids than for proteins. The scarcity of nucleic-acid-ligand complex structures limits model training, and protein-specific representations hinder the direct application of existing methods to nucleic-acid targets. Here, we present Nucleic2smol, a Bayesian flow-based framework that transfers supervision from protein-ligand complexes to nucleic-acid binding pockets using shared physicochemical descriptors and learns priors for pocket-conditioned generation through cross-modal distillation of simulated electron-density maps. On curated RNA benchmarks, Nucleic2smol outperformed six baseline generators in retrospective reference-ligand recovery, docking performance, drug-likeness, and synthetic accessibility. We then evaluated generated candidates experimentally against two targets. For the Clivia RNA aptamer, the predominant generated scaffold, 2,4-diphenylquinoline, bound the aptamer pocket and reduced cognate dye fluorescence in solution and in cells, with a measured DC50 of 3.3 μM. For the KRAS promoter DNA G-quadruplex, a prioritised candidate reduced thioflavin T fluorescence in a competition assay (DC50, 22.4 μM) and reduced transcription in cells. These results demonstrate that knowledge from protein pockets and ligands can be transferred to support structure-based ligand generation for nucleic acids.</jats:p>",
+      "DOI": "10.64898/2026.12.16.774698",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ],
+        "date-time": "2026-12-17T23:25:13Z",
+        "timestamp": 1797549913000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Bridging protein and nucleic-acid pockets for structure-based small-molecule design"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "given": "Letian",
+          "family": "Gao",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "MOE Key Laboratory of Bioinformatics, State Key Laboratory of Green Biomanufacturing, Center for Synthetic and Systems Biology, Center for Life Sciences and Artificial Intelligence, School of Life Sciences, Tsinghua University, Beijing, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yi",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Interdisciplinary Science Center, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; College of Life Sciences, University of Chinese Academy of Sciences, Beijing 100049, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wenbiao",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MOE Key Laboratory of Bioinformatics, State Key Laboratory of Green Biomanufacturing, Center for Synthetic and Systems Biology, Center for Life Sciences and Artificial Intelligence, School of Life Sciences, Tsinghua University, Beijing, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiahao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Automation, Tsinghua University, Beijing, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wenjin",
+          "family": "Wan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Interdisciplinary Science Center, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Hangzhou Institute of Medicine, Chinese Academy of Sciences, Hangzhou 310022, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuxuan",
+          "family": "Mo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Life Sciences, University of Chinese Academy of Sciences, Beijing 100049, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bing",
+          "family": "Su",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Gaoling School of Artificial Intelligence, Renmin University of China; Beijing Key Laboratory of Research on Large Models and Intelligent Governance; Engineering Research Center for Next-Generation Intelligent Search and Recommendation;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xing",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Interdisciplinary Science Center, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhi John",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MOE Key Laboratory of Bioinformatics, State Key Laboratory of Green Biomanufacturing, Center for Synthetic and Systems Biology, Center for Life Sciences and Artificial Intelligence, School of Life Sciences, Tsinghua University, Beijing, China;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.16.774698",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ],
+        "date-time": "2026-12-17T23:25:14Z",
+        "timestamp": 1797549914000
+      },
+      "score": 54.70221,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.16.774698"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.12.16.774698",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            17
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}
