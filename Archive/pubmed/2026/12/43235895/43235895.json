@@ -1,0 +1,209 @@
+{
+  "identity": {
+    "pmid": "43235895",
+    "doi": "10.1002/pro.70925",
+    "title": "Mechanistic insights into protein domain folding from AlphaFold-predicted intermediates."
+  },
+  "content": {
+    "abstract": "Co-translational folding occurs as nascent polypeptides emerge from the ribosome, allowing N-terminal segments to fold before protein synthesis is complete. This stepwise process can influence folding pathways, promote native-state formation, or generate non-native intermediates that may contribute to misfolding and aggregation. Typical approaches to investigate co-translational folding include biophysical methods to determine the secondary or tertiary structure of transient intermediates, complemented by molecular dynamics simulations that map folding pathways of simple domains. Here, AlphaFold3 was used to predict the tertiary structures of successive N-terminal intermediates of three representative protein domains: the human peptidyl-prolyl cis-trans isomerase NIMA-interacting 1 (hPin1) tryptophan-tryptophan domain, a beta-sheet model, the bacteriophage lambda repressor N-terminal domain (NTD), an alpha-helical protein, and the knotted protein MJ0366 from Methanocaldococcus jannaschii. Structural alignment of predicted intermediates enabled the reconstruction of co-translational folding trajectories, which were analyzed and compared with available experimental evidence. For hPin1, predictions reproduce the experimentally observed helix-to-strand transition and resolve intermediate structures residue-by-residue, revealing key elongation steps and hydrogen bonds driving formation of the first beta-hairpin. For the lambda repressor NTD, detailed contact maps reveal early helix formation, with H1-H3 adopting a non-native, molten-globule-like arrangement until residue 50, before subsequent elongation promotes native-like organization. For MJ0366, the analysis provides the first evidence of co-translational knot formation, identifying residue 78 of 92 as the point at which the trefoil topology emerges. Together, these findings show that AlphaFold's ability to resolve transient intermediates and bridge gaps in experimentally determined folding trajectories can support and complement current methods for investigating co-translational folding.",
+    "keywords": [
+      "AlphaFold",
+      "Methanocaldococcus jannaschii uncharacterized protein MJ0366",
+      "WW domain",
+      "bacteriophage lambda repressor protein cI",
+      "co-translational folding",
+      "human Pin1 (hPin1)",
+      "knotted proteins"
+    ],
+    "mesh_terms": [
+      "*Protein Folding",
+      "Humans",
+      "*NIMA-Interacting Peptidylprolyl Isomerase/chemistry",
+      "*Methanocaldococcus/chemistry",
+      "Protein Domains",
+      "*Repressor Proteins/chemistry",
+      "Molecular Dynamics Simulation",
+      "*Viral Regulatory and Accessory Proteins/chemistry",
+      "*Archaeal Proteins/chemistry"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ferrari, Enrico"
+      ],
+      "short_names": [
+        "Ferrari E"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9102-7422"
+      ],
+      "affiliations": [
+        "School of Natural Sciences, University of Lincoln, Lincoln, UK."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ferrari, Enrico",
+        "short_name": "Ferrari E",
+        "identifiers": [
+          "0000-0002-9102-7422"
+        ],
+        "affiliations": [
+          "School of Natural Sciences, University of Lincoln, Lincoln, UK."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/24 05:31",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43235895",
+      "43168149",
+      "17586778",
+      "25741995",
+      "27845039",
+      "28881468",
+      "26880334",
+      "12079389",
+      "40208585",
+      "23555232",
+      "27698466",
+      "16648162",
+      "33812848",
+      "17513360",
+      "11724558",
+      "10220352",
+      "11162102",
+      "18988253",
+      "15240458",
+      "16963082",
+      "29716203",
+      "34445324",
+      "21174461",
+      "34750347",
+      "10966801",
+      "16956620",
+      "26291339",
+      "18554060",
+      "16852923",
+      "22066714",
+      "28530269",
+      "12721297",
+      "23005801",
+      "33037221",
+      "42475469",
+      "9887278",
+      "23912807",
+      "17766376",
+      "41557462",
+      "36343379",
+      "24050152",
+      "20702769",
+      "12450385",
+      "30517842",
+      "34994471",
+      "19959481",
+      "21262232",
+      "32533020",
+      "7696251",
+      "19565466",
+      "42304112",
+      "21319829",
+      "27886109",
+      "20166738",
+      "18844292",
+      "28431929",
+      "16300787",
+      "36969236",
+      "24311591",
+      "28380286",
+      "33576138",
+      "37373197",
+      "21138844",
+      "16324712",
+      "21704263",
+      "23758397",
+      "9232646",
+      "22280505",
+      "9548914",
+      "23284997",
+      "32963105",
+      "20226790",
+      "27179474",
+      "20138892",
+      "37422697",
+      "16789821",
+      "11076539",
+      "18570534",
+      "27067109",
+      "40911678",
+      "7544285",
+      "32271570",
+      "18339748",
+      "25239199",
+      "23620522",
+      "16533840",
+      "30087834",
+      "7703696",
+      "25246551",
+      "15240492",
+      "25234087",
+      "25387962",
+      "19647749",
+      "21365688",
+      "30201720",
+      "22680285",
+      "1667633",
+      "9502317",
+      "40671943",
+      "31936054"
+    ],
+    "review": [
+      "43235895",
+      "18844292",
+      "28380286",
+      "7703696"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/pro.70925",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3863",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

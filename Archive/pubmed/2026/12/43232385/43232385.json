@@ -1,0 +1,179 @@
+{
+  "identity": {
+    "pmid": "43232385",
+    "doi": "10.1109/EMBC60369.2026.11837678",
+    "title": "Target-Aware De Novo Drug Design using Language Models and Reinforcement Learning."
+  },
+  "content": {
+    "abstract": "The identification of drug candidates that are both biologically effective and chemically valid remains a major challenge in drug discovery. In this work, we present a targetaware de novo drug design framework that leverages large language models to generate small molecules conditioned on specific protein structures. To explicitly guide generation toward biologically meaningful compounds, we fine-tune the model using a reinforcement learning strategy based on Proximal Policy Optimization (PPO). Our method employs a composite reward function that jointly optimizes drug-target interaction quality and molecular validity, enabling the model to balance biological relevance with chemical feasibility. Experimental results demonstrate consistent improvements in interaction efficacy, molecular validity, and key physicochemical properties. The generated molecules achieve an average Quantitative Estimation of Drug-likeness (QED) of 0.65, an average molecular weight of 321.55, and an octanol-water partition coefficient (logP) of 4.47, aligning well with typical drug-like ranges. In addition, the framework promotes chemical novelty, with only 0.041% of generated molecules overlapping with known compounds. These results highlight the potential of reinforcement learning-guided language models as a practical tool for targeted drug discovery, enabling the generation of novel, protein-specific candidates with favorable chemical properties.",
+    "keywords": [],
+    "mesh_terms": [
+      "Reinforcement Machine Learning",
+      "*Drug Design",
+      "Large Language Models"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahmed, Salma J",
+        "Mohammed, Emad A"
+      ],
+      "short_names": [
+        "Ahmed SJ",
+        "Mohammed EA"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Ahmed, Salma J",
+        "short_name": "Ahmed SJ",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Mohammed, Emad A",
+        "short_name": "Mohammed EA",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference"
+    ],
+    "journal_abbrev": [
+      "Annu Int Conf IEEE Eng Med Biol Soc"
+    ],
+    "pub_date": "2026 Jul",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 17:43",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43232385",
+      "42475469",
+      "41864092",
+      "41546836",
+      "41499480",
+      "38647700",
+      "37557054",
+      "42734505",
+      "42406991",
+      "40175286",
+      "42108750",
+      "42022690",
+      "39795076",
+      "43070936",
+      "42213198",
+      "43146943",
+      "42412801",
+      "38399376",
+      "41987658",
+      "42511472",
+      "41497266",
+      "40251288",
+      "41468959",
+      "36961341",
+      "40594643",
+      "42806511",
+      "36219571",
+      "41936071",
+      "40468393",
+      "38924082",
+      "43010087",
+      "41703061",
+      "41196006",
+      "40259427",
+      "36991180",
+      "41511688",
+      "43224527",
+      "36682423",
+      "30050984",
+      "42734511",
+      "42018135",
+      "37550462",
+      "35830870",
+      "42081004",
+      "39163823",
+      "41778634",
+      "37903414",
+      "31273995",
+      "34772471",
+      "42295691",
+      "38302422",
+      "40875331",
+      "41134962",
+      "42115404",
+      "41967399",
+      "42868667",
+      "38321907",
+      "40142038",
+      "36674658",
+      "34410338",
+      "39664804",
+      "41630652",
+      "40450349",
+      "33430996",
+      "41959236",
+      "38649351",
+      "39211505",
+      "42968194",
+      "39383073",
+      "42642697",
+      "41444817",
+      "43070946",
+      "42026234",
+      "32115529",
+      "41524971",
+      "43232583",
+      "34760151",
+      "38863440",
+      "42721204",
+      "29392184",
+      "33985583",
+      "41630070",
+      "34252946",
+      "37329395",
+      "42118199",
+      "35509686",
+      "41327459",
+      "33851095",
+      "42721441",
+      "42013033",
+      "42410671",
+      "36627927",
+      "41040195",
+      "39988822",
+      "38204214",
+      "38276573",
+      "42862921",
+      "42157264",
+      "36803659",
+      "34904892"
+    ],
+    "review": [
+      "43232385",
+      "41778634",
+      "38321907"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

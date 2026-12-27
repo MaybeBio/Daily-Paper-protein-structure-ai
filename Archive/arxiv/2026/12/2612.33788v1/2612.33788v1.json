@@ -1,0 +1,41 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.33788v1",
+  "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+  "doi": "",
+  "abstract": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+  "authors": [
+    "Yanjing Li",
+    "Shayaan Uddin",
+    "Kieran Didi",
+    "Maxwell W. Kazman",
+    "Nathaniel Corley",
+    "Rafael I. Brent",
+    "Rohith Krishna",
+    "Fanglei Xue",
+    "Hanqi Feng",
+    "David Baker"
+  ],
+  "published_date": "2026-12-21T00:44:23Z",
+  "updated_date": "2026-12-21T00:44:23Z",
+  "journal": "",
+  "category": "cs.LG, q-bio.BM",
+  "landing_url": "https://arxiv.org/abs/2612.33788v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.33788v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.LG",
+    "q-bio.BM"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.33788v1",
+    "raw_categories": [
+      "cs.LG",
+      "q-bio.BM"
+    ],
+    "journal_ref": ""
+  }
+}

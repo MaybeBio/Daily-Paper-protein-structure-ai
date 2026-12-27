@@ -1,0 +1,116 @@
+{
+  "identity": {
+    "pmid": "43242868",
+    "doi": "10.1016/j.sbi.2026.103466",
+    "title": "From structure to ligand interaction: Established routes and neglected paths in deep learning for RNA."
+  },
+  "content": {
+    "abstract": "Deep learning has transformed protein structure prediction, but equivalent breakthroughs for RNA remain hindered by scarce experimental structures, high conformational flexibility, and shallow sequence alignments. Here, we survey recent deep learning advances in RNA secondary structure, tertiary structure, and small-molecule interaction prediction. Three observations frame this review. First, although various architectures have been explored, gains in generalization to unseen data have so far come mainly from richer biological and physical inputs. Second, generalization remains a critical weakness, with thermodynamic and expert-guided methods still outperforming learned models on non-homologous benchmarks. Third, the structural resolution needed for RNA-ligand modeling remains an open question, challenging the assumption that high-throughput virtual screening always requires full 3D atomic coordinates. We highlight underexplored routes to predicting RNA-ligand complexes, and argue that simultaneous folding and binding (SFB) approaches, which jointly predict folding and small-molecule binding predictions, at intermediate resolution, could complement existing computational drug discovery pipelines.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mallet, Vincent",
+        "Miao, Zhichao",
+        "Oliver, Carlos",
+        "Ponty, Yann",
+        "Waldispuhl, Jerome"
+      ],
+      "short_names": [
+        "Mallet V",
+        "Miao Z",
+        "Oliver C",
+        "Ponty Y",
+        "Waldispuhl J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Mines Paris, PSL Research University, CBIO, Paris, France; Institut Curie, PSL Research University, Paris, France; INSERM, U1331, Paris, France. Electronic address: vincent.mallet@minesparis.psl.eu.",
+        "Guangzhou National Laboratory, Guangzhou, Guangdong Province, China; Shanghai Fourth People's Hospital, School of Medicine, Tongji University, Shanghai, China; GMU-GIBH Joint School of Life Sciences, Guangzhou Medical University, Guangzhou, Guangdong Province, China.",
+        "Vanderbilt University, Nashville, TN, USA.",
+        "LIX, Ecole Polytechnique, Palaiseau, France.",
+        "School of Computer Science, McGill University, Montreal, QC, Canada; McGill Centre for Microbiome Research, McGill University, Montreal, QC, Canada; McGill University Research Centre on Complex Traits, McGill University, Montreal, QC, Canada; Centre de recherche en biologie structurale, McGill University, Montreal, QC, Canada. Electronic address: jerome.waldispuhl@mcgill.ca."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mallet, Vincent",
+        "short_name": "Mallet V",
+        "identifiers": [],
+        "affiliations": [
+          "Mines Paris, PSL Research University, CBIO, Paris, France; Institut Curie, PSL Research University, Paris, France; INSERM, U1331, Paris, France. Electronic address: vincent.mallet@minesparis.psl.eu."
+        ]
+      },
+      {
+        "full_name": "Miao, Zhichao",
+        "short_name": "Miao Z",
+        "identifiers": [],
+        "affiliations": [
+          "Guangzhou National Laboratory, Guangzhou, Guangdong Province, China; Shanghai Fourth People's Hospital, School of Medicine, Tongji University, Shanghai, China; GMU-GIBH Joint School of Life Sciences, Guangzhou Medical University, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Oliver, Carlos",
+        "short_name": "Oliver C",
+        "identifiers": [],
+        "affiliations": [
+          "Vanderbilt University, Nashville, TN, USA."
+        ]
+      },
+      {
+        "full_name": "Ponty, Yann",
+        "short_name": "Ponty Y",
+        "identifiers": [],
+        "affiliations": [
+          "LIX, Ecole Polytechnique, Palaiseau, France."
+        ]
+      },
+      {
+        "full_name": "Waldispühl, Jérôme",
+        "short_name": "Waldispühl J",
+        "identifiers": [],
+        "affiliations": [
+          "School of Computer Science, McGill University, Montréal, QC, Canada; McGill Centre for Microbiome Research, McGill University, Montréal, QC, Canada; McGill University Research Centre on Complex Traits, McGill University, Montréal, QC, Canada; Centre de recherche en biologie structurale, McGill University, Montréal, QC, Canada. Electronic address: jerome.waldispuhl@mcgill.ca."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Current opinion in structural biology"
+    ],
+    "journal_abbrev": [
+      "Curr Opin Struct Biol"
+    ],
+    "pub_date": "2026 Dec 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/26 23:30",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43242868"
+    ],
+    "review": [
+      "43242868"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

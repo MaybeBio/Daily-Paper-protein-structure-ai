@@ -1,0 +1,231 @@
+{
+  "identity": {
+    "pmid": "43229819",
+    "doi": "",
+    "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design."
+  },
+  "content": {
+    "abstract": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a randomized algorithm that formulates partition function evaluation as a statistical estimation problem to drastically reduce the number of expensive local minimizations. To estimate partition functions via importance sampling, we construct a cheaper distribution called the L-distribution, over RC assignments. Dynamic programming on the branch decomposition exactly computes its normalization constant and enables independent sampling for importance reweighting. PACK* learns the L-distribution and yields finite-sample confidence intervals for the partition functions. The probability of reporting a confidence interval that meets the user-specified accuracy epsilon but fails to contain the true partition function is at most delta . We compared PACK* with MARK*, the previous state-of-the-art algorithm for provable partition function approximation in ensemble-based protein design. Across 873 sequence evaluations for 36 protein-ligand complexes, Spearman correlations between PACK* and MARK* binding scores had a median of 0.996. In a comprehensive scaling benchmark of 136 protein design problems derived from 38 protein-ligand complexes, with increasing numbers of mutable and flexible residue positions, PACK* achieved speedups of up to three orders of magnitude over MARK*. Using PACK*, we generated and analyzed importance-weighted conformational ensembles of the complex between SHV-1 beta -lactamase-an enzyme that hydrolyzes beta -lactam antibiotics-and beta -lactamase inhibitor protein (BLIP). PACK* revealed mutation-induced reorganization of the side-chain dihedral-angle distributions of SHV-1 D104 following the BLIP E73M substitution. The population of conformations satisfying a geometric proxy for the salt bridge increased from nearly zero in wild type to approximately 52% in E73M, providing an ensemble-based prediction consistent with the experimentally observed interactions.",
+    "keywords": [
+      "Binding affinity",
+      "Branch decomposition",
+      "Conformational ensembles",
+      "Finite sample confidence bounds",
+      "Importance sampling",
+      "Machine learning",
+      "Partition functions",
+      "Protein design"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhu, Liyang",
+        "Jou, Jonathan D",
+        "McBride, Allen C",
+        "Donald, Bruce R"
+      ],
+      "short_names": [
+        "Zhu L",
+        "Jou JD",
+        "McBride AC",
+        "Donald BR"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Computer Science, Duke University, Durham, NC.",
+        "Computational Chemistry, Schrodinger, Inc., New York, NY.",
+        "Department of Computer Science, Duke University, Durham, NC.",
+        "Department of Computer Science, Duke University, Durham, NC.",
+        "Department of Chemistry, Duke University, Durham, NC.",
+        "Department of Biochemistry, Duke University, Durham, NC.",
+        "Department of Mathematics, Duke University, Durham, NC."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhu, Liyang",
+        "short_name": "Zhu L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Duke University, Durham, NC."
+        ]
+      },
+      {
+        "full_name": "Jou, Jonathan D",
+        "short_name": "Jou JD",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Chemistry, Schrödinger, Inc., New York, NY."
+        ]
+      },
+      {
+        "full_name": "McBride, Allen C",
+        "short_name": "McBride AC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Duke University, Durham, NC."
+        ]
+      },
+      {
+        "full_name": "Donald, Bruce R",
+        "short_name": "Donald BR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science, Duke University, Durham, NC.",
+          "Department of Chemistry, Duke University, Durham, NC.",
+          "Department of Biochemistry, Duke University, Durham, NC.",
+          "Department of Mathematics, Duke University, Durham, NC."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ArXiv"
+    ],
+    "journal_abbrev": [
+      "ArXiv"
+    ],
+    "pub_date": "2026 Nov 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 05:32",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43229819",
+      "31855059",
+      "18775544",
+      "26744898",
+      "32511232",
+      "29641249",
+      "32910644",
+      "36321557",
+      "21294157",
+      "16108714",
+      "22135038",
+      "41310253",
+      "18293294",
+      "14654704",
+      "26235965",
+      "12021438",
+      "22776037",
+      "38014181",
+      "31788583",
+      "17059826",
+      "34459867",
+      "42475469",
+      "18707538",
+      "28358804",
+      "22984947",
+      "27756204",
+      "39700413",
+      "15001363",
+      "34302811",
+      "1942039",
+      "25474164",
+      "41898756",
+      "22821798",
+      "8589257",
+      "34704754",
+      "19003998",
+      "16809340",
+      "41135675",
+      "19788252",
+      "20398384",
+      "42268730",
+      "32032348",
+      "42140310",
+      "28625696",
+      "42453414",
+      "42032379",
+      "42223122",
+      "12926007",
+      "26162695",
+      "8289329",
+      "26406154",
+      "24565020",
+      "19736924",
+      "35705565",
+      "2207285",
+      "21238457",
+      "35312477",
+      "31793290",
+      "22105850",
+      "42693585",
+      "24564918",
+      "18688270",
+      "26042329",
+      "27681371",
+      "38358080",
+      "25846627",
+      "24564893",
+      "31855381",
+      "24754910",
+      "19332077",
+      "28844906",
+      "29495922",
+      "17567749",
+      "11970003",
+      "26579739",
+      "30173397",
+      "16868993",
+      "19835576",
+      "25266271",
+      "23912807",
+      "26833706",
+      "30423073",
+      "15624216",
+      "26397464",
+      "29401388",
+      "16278952",
+      "26623941",
+      "37253017",
+      "11469867",
+      "26629955",
+      "41102979",
+      "568492",
+      "42412850",
+      "15998733",
+      "42567082",
+      "24380381",
+      "40003168",
+      "17096427",
+      "42929559",
+      "37015594"
+    ],
+    "review": [
+      "43229819",
+      "36321557",
+      "31793290"
+    ],
+    "pmc": [
+      "13890406"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43229819/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

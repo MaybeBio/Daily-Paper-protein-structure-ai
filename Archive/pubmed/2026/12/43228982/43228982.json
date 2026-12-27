@@ -1,0 +1,343 @@
+{
+  "identity": {
+    "pmid": "43228982",
+    "doi": "10.1186/s12864-026-13429-9",
+    "title": "Computational structural analysis of Schistosoma integrins supports Smalpha1/Smbeta1 as an RGD-compatible receptor candidate."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Integrins are alpha/beta heterodimeric adhesion receptors that mediate extracellular matrix recognition and intracellular signalling across metazoans. Although integrin homologues have been identified in parasitic helminths, their structural organization and ligand-binding properties remain poorly characterized. Here, we performed an integrative computational analysis to investigate the structural architecture and ligand compatibility of integrins in the human parasite Schistosoma mansoni. RESULTS: Comparative sequence analysis across medically important Schistosoma species identified a highly conserved beta-integrin orthologue, Smbeta1, together with four divergent alpha-integrin subunits. Structural prediction using AlphaFold3, RoseTTAFold and trRosetta indicated that the betaI-containing region of Smbeta1 retains the characteristic integrin fold and conserved MIDAS, ADMIDAS and SyMBS metal-coordination features. Candidate Smalpha/Smbeta assemblies were evaluated using an integrated structural benchmarking framework incorporating fold conservation, stereochemical and backbone quality, VoroMQA/Voronoi packing, alpha/beta-interface architecture, buried surface area and independent interface-context analyses. This framework prioritized Smalpha1/Smbeta1 as the leading heterodimer candidate while retaining Smalpha3/Smbeta1 as a structurally plausible alternative. Ligand-challenge modelling showed that Smalpha1/Smbeta1 more readily reproduced the coupled RGD Arg-anchor and MIDAS-centred acidic-residue coordination observed in the human alpha5beta1 benchmark than Smalpha3/Smbeta1. Across expanded ligand ensembles, canonical and cyclic RGD-containing peptides were preferentially associated with RGD-like interaction geometries, whereas the RGE mutant and non-RGD controls showed reduced or absent canonical interaction features. In 100- and 200-ns molecular-dynamics trajectories, canonical RGD remained within a comparatively restricted receptor-associated conformational regime, whereas RGE underwent greater ligand displacement and contact-site structural mobility. MM/GBSA analysis over the 200 ns trajectory frames also supported more favourable energetic compatibility of RGD than RGE. An exploratory STRING analysis placed Smbeta1 within a predicted adhesome-like network containing ILK-PINCH-Parvin and kinase-associated components. CONCLUSION: The combined analyses support Smalpha1/Smbeta1 as a structurally plausible S. mansoni integrin candidate that is compatible with RGD-containing peptide engagement under the modelled conditions. These results provide experimentally testable hypotheses regarding alpha/beta pairing, metal-dependent ligand recognition and integrin-associated signalling in schistosomes.",
+    "keywords": [
+      "Host-parasite interactions",
+      "Integrins",
+      "Molecular dynamics",
+      "Schistosoma mansoni",
+      "Schistosomiasis",
+      "Structural genomics"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Integrins/chemistry/metabolism",
+      "*Schistosoma mansoni/metabolism",
+      "*Oligopeptides/metabolism/chemistry",
+      "*Computational Biology/methods",
+      "Amino Acid Sequence",
+      "Models, Molecular",
+      "Protein Binding",
+      "*Helminth Proteins/chemistry/metabolism",
+      "Ligands",
+      "Humans",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Adu, Evans Asamoah",
+        "Owoloye, Afolabi",
+        "Shakela, Natalia",
+        "Aziz, Rasheda Nyamekye",
+        "Boakye, Alexander Owusu",
+        "Acheampong, Emmanuel",
+        "Nyarko, Eric Nana Yaw",
+        "Adu-Amoah, Louis",
+        "Afum-Adjei Awuah, Anthony",
+        "Amuasi, John Humphrey",
+        "Obirikorang, Christian"
+      ],
+      "short_names": [
+        "Adu EA",
+        "Owoloye A",
+        "Shakela N",
+        "Aziz RN",
+        "Boakye AO",
+        "Acheampong E",
+        "Nyarko ENY",
+        "Adu-Amoah L",
+        "Afum-Adjei Awuah A",
+        "Amuasi JH",
+        "Obirikorang C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+        "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana.",
+        "Mountain Top University, College of Basic and Applied Sciences, Centre for Genomic Research in Biomedicine (CeGRIB), Ibafo, Nigeria.",
+        "University of Lagos, Faculty of Science, Parasitology and Bioinformatics Unit, Department of Zoology, Lagos, Nigeria.",
+        "Namibia University of Science and Technology, Department of Biology, Chemistry and Physics, Windhoek, Namibia.",
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+        "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana.",
+        "University of Leicester, Leicester Cancer Research Centre, Division of Cancer Sciences, Leicester, UK.",
+        "University of Ghana, University of Ghana Medical School, Department of Chemical Pathology, Accra, Ghana.",
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+        "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana.",
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+        "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana.",
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+        "Kwame Nkrumah University of Science and Technology, School of Public Health, Department of Global Health, Kumasi, Ghana.",
+        "Bernhard Nocht Institute of Tropical Medicine, Global and One Health Research Group, Hamburg, Germany.",
+        "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana. c.obirikorang@kccr.de.",
+        "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana. c.obirikorang@kccr.de."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Adu, Evans Asamoah",
+        "short_name": "Adu EA",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+          "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana."
+        ]
+      },
+      {
+        "full_name": "Owoloye, Afolabi",
+        "short_name": "Owoloye A",
+        "identifiers": [],
+        "affiliations": [
+          "Mountain Top University, College of Basic and Applied Sciences, Centre for Genomic Research in Biomedicine (CeGRIB), Ibafo, Nigeria.",
+          "University of Lagos, Faculty of Science, Parasitology and Bioinformatics Unit, Department of Zoology, Lagos, Nigeria."
+        ]
+      },
+      {
+        "full_name": "Shakela, Natalia",
+        "short_name": "Shakela N",
+        "identifiers": [],
+        "affiliations": [
+          "Namibia University of Science and Technology, Department of Biology, Chemistry and Physics, Windhoek, Namibia."
+        ]
+      },
+      {
+        "full_name": "Aziz, Rasheda Nyamekye",
+        "short_name": "Aziz RN",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana."
+        ]
+      },
+      {
+        "full_name": "Boakye, Alexander Owusu",
+        "short_name": "Boakye AO",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+          "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana."
+        ]
+      },
+      {
+        "full_name": "Acheampong, Emmanuel",
+        "short_name": "Acheampong E",
+        "identifiers": [],
+        "affiliations": [
+          "University of Leicester, Leicester Cancer Research Centre, Division of Cancer Sciences, Leicester, UK."
+        ]
+      },
+      {
+        "full_name": "Nyarko, Eric Nana Yaw",
+        "short_name": "Nyarko ENY",
+        "identifiers": [],
+        "affiliations": [
+          "University of Ghana, University of Ghana Medical School, Department of Chemical Pathology, Accra, Ghana."
+        ]
+      },
+      {
+        "full_name": "Adu-Amoah, Louis",
+        "short_name": "Adu-Amoah L",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+          "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana."
+        ]
+      },
+      {
+        "full_name": "Afum-Adjei Awuah, Anthony",
+        "short_name": "Afum-Adjei Awuah A",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+          "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana."
+        ]
+      },
+      {
+        "full_name": "Amuasi, John Humphrey",
+        "short_name": "Amuasi JH",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana.",
+          "Kwame Nkrumah University of Science and Technology, School of Public Health, Department of Global Health, Kumasi, Ghana.",
+          "Bernhard Nocht Institute of Tropical Medicine, Global and One Health Research Group, Hamburg, Germany."
+        ]
+      },
+      {
+        "full_name": "Obirikorang, Christian",
+        "short_name": "Obirikorang C",
+        "identifiers": [],
+        "affiliations": [
+          "Kumasi Centre for Collaborative Research in Tropical Medicine, Global Health and Infectious Disease Research Group, Kumasi, Ghana. c.obirikorang@kccr.de.",
+          "Kwame Nkrumah University of Science and Technology, School of Medical Sciences, Department of Molecular Medicine, Kumasi, Ghana. c.obirikorang@kccr.de."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC genomics"
+    ],
+    "journal_abbrev": [
+      "BMC Genomics"
+    ],
+    "pub_date": "2026 Oct 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 05:32",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43228982",
+      "15157147",
+      "9660786",
+      "15710040",
+      "1717468",
+      "24116162",
+      "16099422",
+      "8051114",
+      "27033701",
+      "11331301",
+      "10764748",
+      "23300694",
+      "19342381",
+      "12081480",
+      "33232865",
+      "28114363",
+      "16371365",
+      "9634769",
+      "11327857",
+      "10642531",
+      "10567237",
+      "8403543",
+      "7657703",
+      "8257570",
+      "14610079",
+      "8093840",
+      "40318183",
+      "7806501",
+      "14960589",
+      "7690752",
+      "12623113",
+      "19882657",
+      "20641373",
+      "7525080",
+      "24103036",
+      "12231361",
+      "7519474",
+      "10769082",
+      "15290355",
+      "16005200",
+      "12584338",
+      "22238583",
+      "9541595",
+      "10769199",
+      "9548928",
+      "10764747",
+      "16563498",
+      "20641993",
+      "9261147",
+      "18710925",
+      "2373693",
+      "31999923",
+      "22919661",
+      "25475857",
+      "11906941",
+      "10998238",
+      "22647937",
+      "10837471",
+      "7629498",
+      "15485890",
+      "17942298",
+      "28004516",
+      "18363569",
+      "9890954",
+      "16999867",
+      "7559467",
+      "7535098",
+      "20662138",
+      "34869067",
+      "7876325",
+      "1728303",
+      "15320698",
+      "2018974",
+      "31628972",
+      "12165734",
+      "9665832",
+      "11278342",
+      "14769041",
+      "7507494",
+      "1517241",
+      "10079087",
+      "7529494",
+      "9183647",
+      "21055617",
+      "16407244",
+      "21249762",
+      "10459771",
+      "7518441",
+      "41039222",
+      "33140906",
+      "9565552",
+      "7504269",
+      "25333419",
+      "18820259",
+      "8387021",
+      "11735394",
+      "12837381",
+      "7542651",
+      "12009947",
+      "9162056"
+    ],
+    "review": [
+      "43228982",
+      "15157147",
+      "20641373",
+      "12231361",
+      "20641993",
+      "22647937",
+      "17942298",
+      "18363569",
+      "20662138",
+      "7876325",
+      "15320698",
+      "9183647",
+      "21249762",
+      "41039222"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-026-13429-9",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

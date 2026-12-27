@@ -1,0 +1,224 @@
+{
+  "identity": {
+    "pmid": "43216024",
+    "doi": "10.1021/acs.langmuir.6c05405",
+    "title": "Predicting Supramolecular Self-Assembly of Peptide Structures with AlphaFold3."
+  },
+  "content": {
+    "abstract": "Self-assembled peptide-based nanostructures have diverse applications in the pharmaceutical and materials fields, but accurately predicting their self-assembly behavior without time-intensive organic synthesis and characterization remains a significant challenge. Here, we assess the effectiveness of AlphaFold3 (AF3), a deep learning model for protein structure prediction in modeling peptide-based nanostructures and the interactions driving supramolecular self-assembly. We designed amphiphilic peptides composed of alternating hydrophobic residues (valine, leucine, isoleucine, phenylalanine) and hydrophilic residues (glutamic acid), varying both sequence length and residue order. Using AF3's multimer mode, we modeled assemblies of 10-1000 identical peptides, generating diverse morphologies, including micelles and nanotubes. We qualitatively analyzed hydrophobic regions, secondary structures, and intermolecular interactions, while also calculating radii of gyration, packing scores, and aspect ratios using PyRosetta. Our results indicate that AF3 predicts morphologies consistent with hydrophobic driving forces and steric constraints. Increased hydrophobicity correlates with smaller radii of gyration, while a higher number of identical peptide repeats (copy number) corresponds to smaller aspect ratios (more compact structures). Longer hydrophobic segments lead to disordered structures, whereas longer hydrophilic segments promote organization. While AF3 captures systemic trends consistent with biophysical principles, comparisons to literature reveal discrepancies driven by charge effects and secondary structure bias, including an overemphasis on helical propensity (e.g., alanine-rich sequences) and sensitivity to terminal charge repulsion. Additionally, since AF3 is predisposed to predict a single assembled entity rather than higher-order assemblies such as multiple micelles or fibers, finding the optimal copy number for the best prediction requires system-specific iteration. These limitations highlight the need for complementary approaches with controlled chemical potential and environmental conditions, though qualitative agreement with experimental trends in morphology and compactness supports AF3's utility for initial structure generation. Our findings highlight AF3's potential as a user-friendly first-pass screening tool for peptide design, enabling rapid generation and prioritization of candidate assemblies for subsequent evaluation using coarse-grained or all-atom molecular simulations toward the efficient development of functional self-assembled peptide nanomaterials.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sklar, Claire",
+        "Huh, Jessie",
+        "Chen, Sabrina",
+        "Gray, Jeffrey J"
+      ],
+      "short_names": [
+        "Sklar C",
+        "Huh J",
+        "Chen S",
+        "Gray JJ"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-5033-1734",
+        "ORCID: 0000-0001-6380-2324"
+      ],
+      "affiliations": [
+        "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States.",
+        "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States.",
+        "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States.",
+        "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sklar, Claire",
+        "short_name": "Sklar C",
+        "identifiers": [
+          "0009-0005-5033-1734"
+        ],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States."
+        ]
+      },
+      {
+        "full_name": "Huh, Jessie",
+        "short_name": "Huh J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States."
+        ]
+      },
+      {
+        "full_name": "Chen, Sabrina",
+        "short_name": "Chen S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States."
+        ]
+      },
+      {
+        "full_name": "Gray, Jeffrey J",
+        "short_name": "Gray JJ",
+        "identifiers": [
+          "0000-0001-6380-2324"
+        ],
+        "affiliations": [
+          "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, Maryland21218, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Langmuir : the ACS journal of surfaces and colloids"
+    ],
+    "journal_abbrev": [
+      "Langmuir"
+    ],
+    "pub_date": "2026 Dec 19",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/20 01:16",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43216024",
+      "42818193",
+      "42475469",
+      "23912807",
+      "42912902",
+      "30253107",
+      "36321557",
+      "28263559",
+      "21568346",
+      "31004957",
+      "41712661",
+      "22352406",
+      "33182629",
+      "23553562",
+      "28453939",
+      "35786832",
+      "24478261",
+      "40784106",
+      "33074649",
+      "26301845",
+      "36049324",
+      "39772484",
+      "42714942",
+      "24888420",
+      "21234982",
+      "23952713",
+      "25000284",
+      "42262767",
+      "16055181",
+      "30869864",
+      "41142756",
+      "40376775",
+      "41639320",
+      "34014638",
+      "41438428",
+      "23554376",
+      "35029997",
+      "33052654",
+      "27677734",
+      "29558116",
+      "41229118",
+      "43124699",
+      "18597507",
+      "35507643",
+      "23145959",
+      "43085253",
+      "34800001",
+      "25488898",
+      "34151480",
+      "29868964",
+      "37726235",
+      "26619132",
+      "42790247",
+      "28589640",
+      "42089187",
+      "34477738",
+      "29081050",
+      "41000000",
+      "18367205",
+      "24559427",
+      "33136361",
+      "34904892",
+      "24945080",
+      "42866910",
+      "30828574",
+      "23927837",
+      "34940778",
+      "40166350",
+      "40702806",
+      "24468750",
+      "21413731",
+      "34846491",
+      "27088564",
+      "28905963",
+      "39745487",
+      "35796261",
+      "27626071",
+      "39441741",
+      "31404449",
+      "16283291",
+      "24652037",
+      "17894489",
+      "28571316",
+      "42876436",
+      "24915982",
+      "25574953",
+      "28876055",
+      "42815324",
+      "21956759",
+      "34887062",
+      "26741294",
+      "25003982",
+      "42861594",
+      "22468743",
+      "40498829",
+      "29565077",
+      "37462931",
+      "36738209",
+      "42662366",
+      "32930440"
+    ],
+    "review": [
+      "43216024",
+      "36321557",
+      "34014638",
+      "41438428",
+      "34800001",
+      "42089187",
+      "30828574",
+      "39745487"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/langd5/article-lookup/doi/10.1021/acs.langmuir.6c05405",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

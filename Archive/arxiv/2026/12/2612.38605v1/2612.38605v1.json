@@ -1,0 +1,34 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.38605v1",
+  "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+  "doi": "",
+  "abstract": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved magnetic configurations from crystal structures alone. The network learns local geometric representations through self-supervised pretraining on a large dataset of crystal structures from the Materials Project and is subsequently fine-tuned on approximately 2,500 magnetic structures from MAGNDATA to predict atomic magnetic moments as axial vectors. High-throughput density functional theory (DFT) calculations demonstrate the energetic viability and fidelity of the predicted magnetic configurations. The resulting DFT-converged states further enable iterative model refinement, improving predictive accuracy. Finally, large-scale predictions reveal a rich landscape of spin arrangements and facilitate the exploration of emergent physical properties. Our work establishes a scalable and iterative framework for predicting complex magnetic structures and accelerating the discovery of functional magnetic materials.",
+  "authors": [
+    "Jiefeng Ye",
+    "Haotian Liu",
+    "Yongping Zheng",
+    "Zhigao Huang",
+    "Jian-Min Zhang"
+  ],
+  "published_date": "2026-12-23T08:51:02Z",
+  "updated_date": "2026-12-23T08:51:02Z",
+  "journal": "",
+  "category": "cond-mat.mtrl-sci",
+  "landing_url": "https://arxiv.org/abs/2612.38605v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.38605v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cond-mat.mtrl-sci"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.38605v1",
+    "raw_categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "journal_ref": ""
+  }
+}

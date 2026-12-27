@@ -1,0 +1,230 @@
+{
+  "identity": {
+    "pmid": "43234828",
+    "doi": "10.1038/s41467-026-80810-3",
+    "title": "Beyond the training distribution: domain shift in protein machine learning."
+  },
+  "content": {
+    "abstract": "Protein machine learning is trained on a narrow slice of biology. Structural and sequence databases favor a few model organisms and proteins that crystallize cleanly, so models falter precisely where biologists need them most: orphan proteins, membrane proteins, disordered regions and understudied lineages. This review traces the origins of that mismatch, proposes a five-axis taxonomy of protein-specific shifts, documents the data leakage that inflates current benchmarks, and surveys mitigation strategies. A final argument runs the other way: some failures mark the boundary where learned rules stop applying, and are better read as biological signal than as error.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Machine Learning",
+      "*Proteins/chemistry/classification",
+      "Databases, Protein",
+      "Protein Domains",
+      "Animals",
+      "Humans",
+      "Computational Biology/methods"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jamal, Mohd Hafifi",
+        "Jailani, Nashriq",
+        "Md Illias, Rosli"
+      ],
+      "short_names": [
+        "Jamal MH",
+        "Jailani N",
+        "Md Illias R"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0114-2102"
+      ],
+      "affiliations": [
+        "Department of Bioprocess and Polymer Engineering, Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia, Johor Bahru, Johor, Malaysia.",
+        "Department of Bioprocess and Polymer Engineering, Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia, Johor Bahru, Johor, Malaysia.",
+        "Department of Bioprocess and Polymer Engineering, Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia, Johor Bahru, Johor, Malaysia. r-rosli@utm.my."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jamal, Mohd Hafifi",
+        "short_name": "Jamal MH",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioprocess and Polymer Engineering, Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia, Johor Bahru, Johor, Malaysia."
+        ]
+      },
+      {
+        "full_name": "Jailani, Nashriq",
+        "short_name": "Jailani N",
+        "identifiers": [
+          "0000-0002-0114-2102"
+        ],
+        "affiliations": [
+          "Department of Bioprocess and Polymer Engineering, Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia, Johor Bahru, Johor, Malaysia."
+        ]
+      },
+      {
+        "full_name": "Md Illias, Rosli",
+        "short_name": "Md Illias R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioprocess and Polymer Engineering, Faculty of Chemical and Energy Engineering, Universiti Teknologi Malaysia, Johor Bahru, Johor, Malaysia. r-rosli@utm.my."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Dec 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/24 05:31",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43234828",
+      "38706315",
+      "32348325",
+      "38258387",
+      "20686689",
+      "31847804",
+      "42475469",
+      "40418090",
+      "32485208",
+      "38979621",
+      "26563228",
+      "28113636",
+      "26969678",
+      "40728606",
+      "31412138",
+      "42450039",
+      "41826803",
+      "38808365",
+      "27472327",
+      "28358210",
+      "26555596",
+      "39576576",
+      "43154603",
+      "42018649",
+      "38781245",
+      "16749920",
+      "32149653",
+      "32640745",
+      "39742787",
+      "34161735",
+      "30864311",
+      "40081192",
+      "28092026",
+      "39881454",
+      "31746287",
+      "39499733",
+      "31940546",
+      "27491922",
+      "38866950",
+      "30657889",
+      "41218076",
+      "25724101",
+      "39821286",
+      "39008396",
+      "15137915",
+      "42508035",
+      "20134076",
+      "30939415",
+      "29971307",
+      "40696837",
+      "11483157",
+      "29584811",
+      "38505995",
+      "21968957",
+      "27778167",
+      "40971691",
+      "39637461",
+      "32901090",
+      "29047157",
+      "38501649",
+      "25707552",
+      "38416611",
+      "33006667",
+      "37272467",
+      "39122953",
+      "20421687",
+      "18219596",
+      "42916580",
+      "39775201",
+      "28056090",
+      "19126227",
+      "30246637",
+      "39905954",
+      "42575158",
+      "16791826",
+      "18712300",
+      "38177985",
+      "39251833",
+      "21034480",
+      "31271472",
+      "31185886",
+      "40343712",
+      "31407406",
+      "26790343",
+      "30026067",
+      "24621527",
+      "31106361",
+      "22045561",
+      "28986783",
+      "41911251",
+      "37863385",
+      "11178916",
+      "42337419",
+      "33166383",
+      "40228037",
+      "34750410",
+      "15608190",
+      "32185583",
+      "40000026",
+      "33842944"
+    ],
+    "review": [
+      "43234828",
+      "40728606",
+      "39576576",
+      "42018649",
+      "40081192",
+      "39881454",
+      "31746287",
+      "30657889",
+      "39637461",
+      "33006667",
+      "37272467",
+      "39122953",
+      "18219596",
+      "30246637",
+      "16791826",
+      "24621527",
+      "37863385",
+      "40228037"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-80810-3",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

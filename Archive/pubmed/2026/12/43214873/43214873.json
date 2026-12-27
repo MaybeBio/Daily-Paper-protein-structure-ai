@@ -1,0 +1,321 @@
+{
+  "identity": {
+    "pmid": "43214873",
+    "doi": "10.1016/j.jpha.2026.101754",
+    "title": "Artificial intelligence-driven de novo peptide drug design: Architectures, pipelines, and translational challenges."
+  },
+  "content": {
+    "abstract": "In peptide drug design, function often emerges from the conformational ensemble encoded by a sequence and from how that ensemble engages a target. From this perspective, de novo peptide design can be viewed as an inverse problem of the sequence-structure-function relationship: starting from predefined functional and pharmacological objectives, one infers the required structural constraints and interfacial features and then generates candidate sequences that satisfy them. Achieving this goal requires a deeper mechanistic understanding of how peptide conformational ensembles, molecular recognition, and functional determinants jointly govern activity, as well as the ability to encode these principles in computational representations and models that are amenable to learning, explicit constraint, and optimization. Recent advances in artificial intelligence (AI)-driven approaches, including protein language models (pLMs), diffusion and latent diffusion models (LDM), conditional flow matching (CFM), and AI-assisted prediction and screening, are beginning to shift the field beyond sequence or structure generation toward function-oriented and controllable peptide design. At the same time, these advances have highlighted persistent bottlenecks in sequence-structure co-generation, conformational control in flexible systems, and interpretable multi-objective optimization. As de novo peptide design methods rapidly proliferate, technical routes are diversifying and benchmarking standards remain fragmented. This review therefore surveys recent progress in AI-driven generative architectures, control strategies, and emerging directions, with the aim of distilling reusable principles and providing a structured reference for reliable, translationally relevant functional peptide design.",
+    "keywords": [
+      "Artificial intelligence",
+      "Closed-loop design and validation",
+      "Generative models",
+      "Peptide drug design",
+      "Reinforcement learning"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Zixiao",
+        "Sun, Lili",
+        "Li, Yao",
+        "Yang, Fang",
+        "Chang, Yu"
+      ],
+      "short_names": [
+        "Wang Z",
+        "Sun L",
+        "Li Y",
+        "Yang F",
+        "Chang Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Pharmacy, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China.",
+        "Department of Pharmacy, The First Affiliated Hospital of Xi'an Jiaotong University, Xi'an, 710061, China.",
+        "Department of Pathology, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China.",
+        "Department of Pharmacy, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China.",
+        "Department of Pharmacy, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Zixiao",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Lili",
+        "short_name": "Sun L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, The First Affiliated Hospital of Xi'an Jiaotong University, Xi'an, 710061, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yao",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Fang",
+        "short_name": "Yang F",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China."
+        ]
+      },
+      {
+        "full_name": "Chang, Yu",
+        "short_name": "Chang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, Honghui Hospital, Xi'an Jiaotong University, Xi'an, 710054, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of pharmaceutical analysis"
+    ],
+    "journal_abbrev": [
+      "J Pharm Anal"
+    ],
+    "pub_date": "2026 Nov",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/20 01:16",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43214873",
+      "42475469",
+      "42776794",
+      "42874941",
+      "41253282",
+      "43084021",
+      "43224527",
+      "42918514",
+      "42716354",
+      "43178284",
+      "42198231",
+      "41746097",
+      "42817087",
+      "41900351",
+      "42736693",
+      "42805095",
+      "41778634",
+      "43048886",
+      "41373598",
+      "42535626",
+      "42671526",
+      "41729820",
+      "42022690",
+      "42052042",
+      "41753681",
+      "42546051",
+      "42752628",
+      "41106780",
+      "42508541",
+      "42153319",
+      "42679971",
+      "43081133",
+      "41889171",
+      "42871999",
+      "42919804",
+      "41851020",
+      "41951835",
+      "41376388",
+      "40887563",
+      "42569460",
+      "38384298",
+      "43205911",
+      "41864943",
+      "42734525",
+      "42072649",
+      "43083138",
+      "43132279",
+      "42470596",
+      "42419186",
+      "42015308",
+      "42349054",
+      "41665230",
+      "35544331",
+      "41996874",
+      "41709935",
+      "42160739",
+      "43080819",
+      "42902938",
+      "41758998",
+      "42798731",
+      "42054758",
+      "42140027",
+      "42410671",
+      "42780543",
+      "42196328",
+      "41901326",
+      "42438781",
+      "42912902",
+      "40887314",
+      "42231905",
+      "42123604",
+      "42463579",
+      "41977325",
+      "42584105",
+      "41941849",
+      "42976574",
+      "43091943",
+      "42218716",
+      "33562347",
+      "42912914",
+      "41755839",
+      "42475901",
+      "36263480",
+      "41750280",
+      "41463765",
+      "39007594",
+      "35128926",
+      "42123499",
+      "42453397",
+      "43025061",
+      "42031452",
+      "41465283",
+      "43087169",
+      "42700916",
+      "42880217",
+      "42256318",
+      "42467983",
+      "41683797",
+      "42400844",
+      "39349764"
+    ],
+    "review": [
+      "43214873",
+      "42776794",
+      "42874941",
+      "41253282",
+      "43084021",
+      "42918514",
+      "42716354",
+      "43178284",
+      "42198231",
+      "41746097",
+      "41900351",
+      "42805095",
+      "41778634",
+      "43048886",
+      "41373598",
+      "42535626",
+      "42671526",
+      "41729820",
+      "42052042",
+      "41753681",
+      "42546051",
+      "42752628",
+      "41106780",
+      "42508541",
+      "42153319",
+      "42679971",
+      "43081133",
+      "41889171",
+      "42871999",
+      "42919804",
+      "41851020",
+      "41951835",
+      "41376388",
+      "40887563",
+      "42569460",
+      "38384298",
+      "43205911",
+      "41864943",
+      "42734525",
+      "43083138",
+      "43132279",
+      "42419186",
+      "42015308",
+      "42349054",
+      "41665230",
+      "35544331",
+      "41996874",
+      "41709935",
+      "42160739",
+      "43080819",
+      "42902938",
+      "42798731",
+      "42054758",
+      "42140027",
+      "42780543",
+      "42196328",
+      "41901326",
+      "42438781",
+      "40887314",
+      "42231905",
+      "42123604",
+      "42463579",
+      "41977325",
+      "43091943",
+      "33562347",
+      "42912914",
+      "41755839",
+      "42475901",
+      "36263480",
+      "41463765",
+      "35128926",
+      "42123499",
+      "42453397",
+      "43025061",
+      "42031452",
+      "41465283",
+      "43087169",
+      "42700916",
+      "42880217",
+      "42256318",
+      "42467983",
+      "41683797",
+      "42400844",
+      "39349764"
+    ],
+    "pmc": [
+      "13885267"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2095-1779(26)00210-8",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43214873/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

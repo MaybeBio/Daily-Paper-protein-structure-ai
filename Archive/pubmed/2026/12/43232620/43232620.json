@@ -1,0 +1,189 @@
+{
+  "identity": {
+    "pmid": "43232620",
+    "doi": "10.1109/EMBC60369.2026.11837512",
+    "title": "Interpretable AI for the Discovery and Ranking of Regulatory Sequences: Application to Translational Control."
+  },
+  "content": {
+    "abstract": "Inferring regulatory sequence grammar directly from nucleotide sequences remains a central challenge in computational biology, particularly for translational control mediated by 5' untranslated regions (5'UTRs). While AI models achieve high predictive performance, they often lack interpretability and fail to yield compact, reusable regulatory features. In this work, we present an explainable sequence-to-function framework that integrates a convolutional motif-learning encoder with the Smart Aggregation Framework (SAF), a maximum-entropy aggregation operator that ranks learned features by their functional contribution. Using controlled synthetic benchmarks with known ground-truth grammars, we demonstrate reliable recovery of both motif identity and positional constraints, including fixed-position, gapped, and periodic (frame-dependent) motifs, even at low motif prevalence. Restricting the model to a subset of top-ranked filters preserves predictive performance relative to the full model. Applying the framework to random and human 5'UTR massively parallel reporter assay datasets reveals consistent prioritization of start-codon-like motifs, with a pronounced preference for out-of-frame positions relative to the main coding sequence, highlighting the role of upstream initiation in translation regulation. These results demonstrate that SAF provides a principled and robust mechanism for bridging predictive accuracy and mechanistic interpretability in sequence-based models, with potential applications to noncoding variant interpretation and regulatory sequence design.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*5' Untranslated Regions/genetics",
+      "*Regulatory Sequences, Nucleic Acid/genetics",
+      "*Computational Biology/methods",
+      "*Artificial Intelligence",
+      "*Protein Biosynthesis/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zur, Shani",
+        "Savir, Yonatan"
+      ],
+      "short_names": [
+        "Zur S",
+        "Savir Y"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Zur, Shani",
+        "short_name": "Zur S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Savir, Yonatan",
+        "short_name": "Savir Y",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference"
+    ],
+    "journal_abbrev": [
+      "Annu Int Conf IEEE Eng Med Biol Soc"
+    ],
+    "pub_date": "2026 Jul",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 17:43",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43232620",
+      "42475469",
+      "39522049",
+      "27171412",
+      "19371439",
+      "33970899",
+      "41904177",
+      "31510048",
+      "38016465",
+      "20966199",
+      "17470553",
+      "21840962",
+      "30525473",
+      "36769304",
+      "34905691",
+      "15157107",
+      "27729470",
+      "42912935",
+      "33238634",
+      "21079794",
+      "16129570",
+      "28739310",
+      "9814754",
+      "11206326",
+      "38184646",
+      "39818206",
+      "32279998",
+      "42509369",
+      "25826662",
+      "42752596",
+      "38685090",
+      "40273288",
+      "31234415",
+      "19794129",
+      "31504805",
+      "18769482",
+      "41495099",
+      "39738051",
+      "24733188",
+      "31206543",
+      "11494157",
+      "30541835",
+      "17494029",
+      "11597914",
+      "23140609",
+      "31392980",
+      "20222956",
+      "18466625",
+      "36550360",
+      "40923765",
+      "39271617",
+      "34242244",
+      "41330640",
+      "25913238",
+      "27994090",
+      "43079279",
+      "23935819",
+      "29366325",
+      "16712733",
+      "27846320",
+      "31926050",
+      "9891789",
+      "24484385",
+      "22152105",
+      "28918993",
+      "40779074",
+      "7789316",
+      "11161792",
+      "41099697",
+      "38729943",
+      "38902240",
+      "16200348",
+      "24124602",
+      "10471734",
+      "27313038",
+      "43037092",
+      "11158540",
+      "31131957",
+      "42194977",
+      "27430939",
+      "25537912",
+      "10439040",
+      "11719181",
+      "42985913",
+      "10490635",
+      "21726469",
+      "21412415",
+      "38255961",
+      "18034871",
+      "16468630",
+      "43080216",
+      "15208401",
+      "41285795",
+      "12713543",
+      "41303530",
+      "29471358",
+      "23271365",
+      "18625613",
+      "43193859",
+      "21857964"
+    ],
+    "review": [
+      "43232620",
+      "36769304",
+      "34905691",
+      "42509369",
+      "9891789",
+      "11161792",
+      "27313038",
+      "31131957",
+      "11719181",
+      "23271365"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

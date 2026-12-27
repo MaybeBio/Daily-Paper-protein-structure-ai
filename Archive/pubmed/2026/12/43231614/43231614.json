@@ -1,0 +1,206 @@
+{
+  "identity": {
+    "pmid": "43231614",
+    "doi": "10.1021/acs.jpcb.6c05678",
+    "title": "Uncovering Mutation-Sensitive Ensemble Responses in U1A: AlphaFold 3 versus Discrete Molecular Dynamics."
+  },
+  "content": {
+    "abstract": "Deep-learning structure predictors can accurately recover dominant protein folds, yet a single predicted structure may remain insensitive to energetic frustration introduced by a buried ionizable residue. Here, we compare AlphaFold 3 single-structure predictions, AlphaFold 2 subsampling, discrete molecular dynamics (DMD), and explicit-solvent MD for the 96-residue N-terminal RNA recognition motif of human U1A and its I83K variant. AlphaFold 3 produces nearly superposable WT and I83K models and orients Lys83 into the same hydrophobic core, and AlphaFold 2 subsampling yields 400 compact, structurally similar predictions for both WT and I83K. However, after identical short DMD relaxations, the Medusa force field assigns the predicted I83K model a potential energy significantly higher than that of WT. Replica-permutation DMD initiated from extended chains produces a broader sampled I83K landscape with three minima, redistributed secondary-structure propensities, and local beta-sheet loss accompanied by increased coil propensity near residue 83. Equilibrium DMD simulations starting with folded WT and I83K proteins retain central secondary-structure features while undergoing structural rearrangements. Further, in 20 independent 200 ns explicit-solvent MD trajectories, I83K exhibits reduced native contacts and beta-strand content and increased water access to protonated Lys83. Together, we identify mutation-sensitive local structural responses and conformational diversity that the nearly identical static predictions do not resolve.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Huang, Gangtong",
+        "Dokholyan, Nikolay V"
+      ],
+      "short_names": [
+        "Huang G",
+        "Dokholyan NV"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8631-7014",
+        "ORCID: 0000-0002-8225-4025"
+      ],
+      "affiliations": [
+        "Department of Neurology, University of Virginia School of Medicine, Charlottesville, Virginia22903, United States.",
+        "Department of Neurology, University of Virginia School of Medicine, Charlottesville, Virginia22903, United States.",
+        "Departments of Neuroscience, Pharmacology, Biomedical Engineering, and Microbiology, Immunology, & Cancer Biology, University of Virginia School of Medicine, Charlottesville, Virginia22903, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Huang, Gangtong",
+        "short_name": "Huang G",
+        "identifiers": [
+          "0000-0001-8631-7014"
+        ],
+        "affiliations": [
+          "Department of Neurology, University of Virginia School of Medicine, Charlottesville, Virginia22903, United States."
+        ]
+      },
+      {
+        "full_name": "Dokholyan, Nikolay V",
+        "short_name": "Dokholyan NV",
+        "identifiers": [
+          "0000-0002-8225-4025"
+        ],
+        "affiliations": [
+          "Department of Neurology, University of Virginia School of Medicine, Charlottesville, Virginia22903, United States.",
+          "Departments of Neuroscience, Pharmacology, Biomedical Engineering, and Microbiology, Immunology, & Cancer Biology, University of Virginia School of Medicine, Charlottesville, Virginia22903, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Dec 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 17:43",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43231614",
+      "42475469",
+      "19053400",
+      "22509291",
+      "43176372",
+      "26626388",
+      "35883496",
+      "10686106",
+      "12021450",
+      "15476390",
+      "39983022",
+      "42467514",
+      "23607785",
+      "15959866",
+      "12596268",
+      "30865832",
+      "20166738",
+      "30821624",
+      "11727705",
+      "24452989",
+      "14517967",
+      "42509748",
+      "26574396",
+      "18704948",
+      "21215670",
+      "24563686",
+      "42685421",
+      "42000101",
+      "18348560",
+      "21082745",
+      "28241387",
+      "43056942",
+      "43052745",
+      "16240446",
+      "18293956",
+      "17847092",
+      "27618812",
+      "18959439",
+      "26626508",
+      "29235155",
+      "16852728",
+      "26020564",
+      "10512702",
+      "23811057",
+      "12834829",
+      "15390268",
+      "43164495",
+      "43235895",
+      "38869513",
+      "23912807",
+      "30917118",
+      "42657169",
+      "29279008",
+      "34651150",
+      "34152264",
+      "41472324",
+      "37780539",
+      "35976160",
+      "17201450",
+      "24615227",
+      "19754142",
+      "36098068",
+      "8736559",
+      "12242327",
+      "21384338",
+      "31628033",
+      "19937650",
+      "8589257",
+      "26910732",
+      "20226790",
+      "21056574",
+      "21692466",
+      "42734269",
+      "24715046",
+      "20085382",
+      "40852847",
+      "40658102",
+      "11746709",
+      "39337567",
+      "35705565",
+      "17166516",
+      "41448320",
+      "41685776",
+      "28657666",
+      "11456923",
+      "43056392",
+      "26609726",
+      "21289072",
+      "24472872",
+      "43144482",
+      "42802700",
+      "9514766",
+      "15224394",
+      "1304396",
+      "17787022",
+      "42963027",
+      "25659967",
+      "31448259",
+      "32143150",
+      "30076733"
+    ],
+    "review": [
+      "43231614",
+      "11727705",
+      "42685421"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c05678",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

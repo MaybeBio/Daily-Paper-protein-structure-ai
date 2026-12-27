@@ -1,0 +1,45 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.39660v1",
+  "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+  "doi": "",
+  "abstract": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
+  "authors": [
+    "Yang Liu",
+    "Florian Pinel",
+    "Li Wan",
+    "Ming Sun",
+    "Ankur Bansal",
+    "Surya Appini",
+    "Yiteng Huang",
+    "Yong Xu",
+    "Yangyang Shi",
+    "Saurabh Adya",
+    "Florian Metze",
+    "Ahmed Aly"
+  ],
+  "published_date": "2026-12-23T18:17:13Z",
+  "updated_date": "2026-12-23T18:17:13Z",
+  "journal": "",
+  "category": "cs.SD, cs.CL, cs.LG",
+  "landing_url": "https://arxiv.org/abs/2612.39660v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.39660v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.SD",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.39660v1",
+    "raw_categories": [
+      "cs.SD",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "journal_ref": ""
+  }
+}

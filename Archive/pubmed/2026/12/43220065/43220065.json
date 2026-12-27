@@ -1,0 +1,319 @@
+{
+  "identity": {
+    "pmid": "43220065",
+    "doi": "10.1002/pro.70895",
+    "title": "Molecular basis for ligand recognition of MYC BOX II within the c-MYC transactivation domain."
+  },
+  "content": {
+    "abstract": "The intrinsically disordered proto-oncoprotein c-MYC contains multiple evolutionarily conserved sequence motifs known as MYC Boxes (MBs), which serve as key sites for protein-protein interactions regulating MYC transcriptional activity. Among these, MYC Box II (MBII) is a critical functional motif located within a structural switch capable of undergoing ligand-induced conformational changes. However, the structural features governing ligand recognition within this region remain poorly understood. Here, we characterize the structural properties of MBII and its role in ligand recognition using a combination of molecular dynamics (MD) simulations, nuclear magnetic resonance (NMR) spectroscopy, and native mass spectrometry (nMS). Despite the intrinsically disordered nature, our analyses reveal that MBII and its flanking regions exhibit propensity to adopt transient helical conformations. MD simulations further indicate that MBII forms localized interactions with chemical probes containing aromatic moieties and positively charged groups. We found that cariporide, a small molecule combining these chemical features, associates with the central region of MBII through favorable interactions with tryptophan 135 residue. This interaction stabilizes the surrounding helical elements, which indicates that the conformational landscape of the disordered region can be locally modulated. Further, mutation of this tryptophan residue to alanine abolishes ligand interaction, demonstrating it as a critical determinant of MBII molecular recognition. Collectively, these results provide a structural framework for the rational design of compounds capable of modulating local c-MYC structure, an important step toward targeting this intrinsically disordered oncoprotein.",
+    "keywords": [
+      "MYC boxes",
+      "coreMYC",
+      "intrinsically disordered protein",
+      "ligand recognition",
+      "transactivation domain"
+    ],
+    "mesh_terms": [
+      "*Proto-Oncogene Proteins c-myc/chemistry/genetics/metabolism",
+      "Ligands",
+      "Molecular Dynamics Simulation",
+      "Humans",
+      "Transcriptional Activation",
+      "Protein Binding",
+      "Protein Domains"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Vosselman, Thibault",
+        "Pawlyta, Max",
+        "Sahin, Cagla",
+        "Freudenberger, Jakob",
+        "Lane, David P",
+        "Henriksson, Marie Arsenian",
+        "Teilum, Kaare",
+        "Landreh, Michael",
+        "Lama, Dilraj"
+      ],
+      "short_names": [
+        "Vosselman T",
+        "Pawlyta M",
+        "Sahin C",
+        "Freudenberger J",
+        "Lane DP",
+        "Henriksson MA",
+        "Teilum K",
+        "Landreh M",
+        "Lama D"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-5402-7610",
+        "ORCID: 0000-0002-2889-5200",
+        "ORCID: 0009-0002-6146-1188",
+        "ORCID: 0000-0001-6376-7792",
+        "ORCID: 0000-0001-6919-1982",
+        "ORCID: 0000-0002-7958-4074",
+        "ORCID: 0000-0001-8603-9368"
+      ],
+      "affiliations": [
+        "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+        "Structural Biology and NMR Laboratory and the Linderstrom-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, Copenhagen, Denmark.",
+        "Structural Biology and NMR Laboratory and the Linderstrom-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Biochemistry and Biophysics, Stockholm University, Stockholm, Sweden.",
+        "Department of Biochemistry and Molecular Biology, University of Southern Denmark, Odense, Denmark.",
+        "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+        "Molecular Biosciences/Cancer Biology Program, Heidelberg University and German Cancer Research Center (DFKZ) Heidelberg, Heidelberg, Germany.",
+        "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+        "Structural Biology and NMR Laboratory and the Linderstrom-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, Copenhagen, Denmark.",
+        "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+        "Department for Cell and Molecular Biology, Uppsala University, Uppsala, Sweden.",
+        "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Vosselman, Thibault",
+        "short_name": "Vosselman T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Pawlyta, Max",
+        "short_name": "Pawlyta M",
+        "identifiers": [
+          "0009-0000-5402-7610"
+        ],
+        "affiliations": [
+          "Structural Biology and NMR Laboratory and the Linderstrøm-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Sahin, Cagla",
+        "short_name": "Sahin C",
+        "identifiers": [
+          "0000-0002-2889-5200"
+        ],
+        "affiliations": [
+          "Structural Biology and NMR Laboratory and the Linderstrøm-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, Copenhagen, Denmark.",
+          "Department of Biochemistry and Biophysics, Stockholm University, Stockholm, Sweden.",
+          "Department of Biochemistry and Molecular Biology, University of Southern Denmark, Odense, Denmark."
+        ]
+      },
+      {
+        "full_name": "Freudenberger, Jakob",
+        "short_name": "Freudenberger J",
+        "identifiers": [
+          "0009-0002-6146-1188"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+          "Molecular Biosciences/Cancer Biology Program, Heidelberg University and German Cancer Research Center (DFKZ) Heidelberg, Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Lane, David P",
+        "short_name": "Lane DP",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Henriksson, Marie Arsenian",
+        "short_name": "Henriksson MA",
+        "identifiers": [
+          "0000-0001-6376-7792"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      },
+      {
+        "full_name": "Teilum, Kaare",
+        "short_name": "Teilum K",
+        "identifiers": [
+          "0000-0001-6919-1982"
+        ],
+        "affiliations": [
+          "Structural Biology and NMR Laboratory and the Linderstrøm-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, Copenhagen, Denmark."
+        ]
+      },
+      {
+        "full_name": "Landreh, Michael",
+        "short_name": "Landreh M",
+        "identifiers": [
+          "0000-0002-7958-4074"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden.",
+          "Department for Cell and Molecular Biology, Uppsala University, Uppsala, Sweden."
+        ]
+      },
+      {
+        "full_name": "Lama, Dilraj",
+        "short_name": "Lama D",
+        "identifiers": [
+          "0000-0001-8603-9368"
+        ],
+        "affiliations": [
+          "Department of Microbiology, Tumor and Cell Biology, Karolinska Institutet, Stockholm, Sweden."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/21 11:44",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43220065",
+      "22815918",
+      "39370942",
+      "43203700",
+      "15663936",
+      "22457068",
+      "24098099",
+      "38424045",
+      "16893186",
+      "41755638",
+      "42000821",
+      "40198840",
+      "33030907",
+      "34019285",
+      "11562751",
+      "29695509",
+      "32966806",
+      "16434883",
+      "26522729",
+      "33984364",
+      "40446154",
+      "26931396",
+      "26735936",
+      "23912807",
+      "28620032",
+      "8755740",
+      "15992821",
+      "31999378",
+      "7623799",
+      "43001922",
+      "28597880",
+      "43217665",
+      "32331235",
+      "12196529",
+      "37971402",
+      "17242204",
+      "30415952",
+      "27926480",
+      "23106332",
+      "19432426",
+      "42235792",
+      "33978746",
+      "19022175",
+      "31402220",
+      "31683063",
+      "31790487",
+      "42332380",
+      "26655473",
+      "24705139",
+      "28650023",
+      "38825283",
+      "41832603",
+      "42030451",
+      "26195786",
+      "27082063",
+      "11292350",
+      "39538178",
+      "42986073",
+      "12748187",
+      "42956274",
+      "31686052",
+      "7490766",
+      "22733550",
+      "17704800",
+      "9797456",
+      "37626077",
+      "33999211",
+      "25591003",
+      "28743590",
+      "28276093",
+      "24449148",
+      "33275307",
+      "42319868",
+      "22543239",
+      "40966493",
+      "25240418",
+      "40157686",
+      "10319872",
+      "36174765",
+      "28786199",
+      "28415220",
+      "9824157",
+      "31529763",
+      "29550429",
+      "31797597",
+      "8076602",
+      "29086571",
+      "23775087",
+      "38037490",
+      "33647291",
+      "38250404",
+      "20848231",
+      "14672668",
+      "32003968",
+      "32786705",
+      "40981365",
+      "40945576",
+      "33246106",
+      "25584704",
+      "25818646"
+    ],
+    "review": [
+      "43220065",
+      "28620032"
+    ],
+    "pmc": [
+      "13890727"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43220065/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1002/pro.70895",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

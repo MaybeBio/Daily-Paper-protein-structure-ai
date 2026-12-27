@@ -1,0 +1,272 @@
+{
+  "identity": {
+    "pmid": "43242574",
+    "doi": "10.1002/prot.70205",
+    "title": "Crystal Structure of the Essential Escherichia coli Protein YdcD and Assessment of AI-Based Prediction Models."
+  },
+  "content": {
+    "abstract": "The essential Escherichia coli protein YdcD has remained structurally and functionally uncharacterized despite being conserved across enterobacteria. Here, we determined the crystal structure of YdcD at 2.0 A resolution, revealing a compact beta-sandwich architecture consistent with the double-wing fold family. The experimentally determined structure was then used to compare five recent AI-based protein structure prediction methods-AlphaFold2, AlphaFold3, ESMFold, OmegaFold, and RoseTTAFold2. All predictors reproduced the overall beta-sandwich framework of YdcD, although differences were observed in loop conformations and terminal regions. Among the models examined, AlphaFold3 showed the closest agreement with the experimental structure, as indicated by its high confidence scores and smaller per-residue Calpha deviations across much of the sequence. In molecular-replacement calculations using the untrimmed models, AlphaFold2 and AlphaFold3 yielded correct rank-1 solutions, whereas no correct placement was identified among the solutions retained for ESMFold, OmegaFold, or RoseTTAFold2. Confidence-based trimming improved the molecular-replacement statistics of the AlphaFold2 and AlphaFold3 models and recovered correct rank-1 placements for selected ESMFold, OmegaFold, and RoseTTAFold2 variants, although the effective trimming threshold differed among the predictors. These results indicate that molecular-replacement performance depends not only on overall structural similarity but also on local model accuracy and search-model preparation. Structural comparison with the DNA-binding protein MotA indicated that, despite sharing the double-wing fold framework, YdcD does not display the extended basic surface typical of nucleic-acid-binding double-wing proteins. The biological role of YdcD therefore remains to be clarified. Taken together, this study provides the first experimental structure of YdcD and offers a comparative assessment of contemporary AI-based prediction tools using an experimentally validated model. These results contribute to ongoing evaluation of the applicability of AI-generated models in crystallographic workflows and provide a structural basis for future functional studies of YdcD.",
+    "keywords": [
+      "Escherichia coli",
+      "X-ray",
+      "artificial intelligence",
+      "crystallography",
+      "prediction",
+      "protein structure"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Kamata, Kenichi",
+        "Takahashi, Katsuya",
+        "Kawamura, Yudai",
+        "Mizutani, Kenji",
+        "Ishimoto, Naito",
+        "Park, Sam-Yong",
+        "Tame, Jeremy R H"
+      ],
+      "short_names": [
+        "Kamata K",
+        "Takahashi K",
+        "Kawamura Y",
+        "Mizutani K",
+        "Ishimoto N",
+        "Park SY",
+        "Tame JRH"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4344-8473",
+        "ORCID: 0000-0002-7337-2134",
+        "ORCID: 0000-0001-8976-8582",
+        "ORCID: 0000-0001-6164-8896",
+        "ORCID: 0000-0002-9341-7280"
+      ],
+      "affiliations": [
+        "College of Science and Technology, Nihon University, Tokyo, Japan.",
+        "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+        "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+        "Biochemistry Center Heidelberg, Heidelberg University, Heidelberg, Germany.",
+        "College of Science and Technology, Nihon University, Tokyo, Japan.",
+        "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+        "Center of Quantum Life Science for Structural Therapeutics, Chiba University, Chiba, Japan.",
+        "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+        "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+        "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Kamata, Kenichi",
+        "short_name": "Kamata K",
+        "identifiers": [
+          "0000-0003-4344-8473"
+        ],
+        "affiliations": [
+          "College of Science and Technology, Nihon University, Tokyo, Japan.",
+          "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan."
+        ]
+      },
+      {
+        "full_name": "Takahashi, Katsuya",
+        "short_name": "Takahashi K",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+          "Biochemistry Center Heidelberg, Heidelberg University, Heidelberg, Germany."
+        ]
+      },
+      {
+        "full_name": "Kawamura, Yudai",
+        "short_name": "Kawamura Y",
+        "identifiers": [],
+        "affiliations": [
+          "College of Science and Technology, Nihon University, Tokyo, Japan."
+        ]
+      },
+      {
+        "full_name": "Mizutani, Kenji",
+        "short_name": "Mizutani K",
+        "identifiers": [
+          "0000-0002-7337-2134"
+        ],
+        "affiliations": [
+          "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan.",
+          "Center of Quantum Life Science for Structural Therapeutics, Chiba University, Chiba, Japan."
+        ]
+      },
+      {
+        "full_name": "Ishimoto, Naito",
+        "short_name": "Ishimoto N",
+        "identifiers": [
+          "0000-0001-8976-8582"
+        ],
+        "affiliations": [
+          "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan."
+        ]
+      },
+      {
+        "full_name": "Park, Sam-Yong",
+        "short_name": "Park SY",
+        "identifiers": [
+          "0000-0001-6164-8896"
+        ],
+        "affiliations": [
+          "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan."
+        ]
+      },
+      {
+        "full_name": "Tame, Jeremy R H",
+        "short_name": "Tame JRH",
+        "identifiers": [
+          "0000-0002-9341-7280"
+        ],
+        "affiliations": [
+          "Graduate School of Medical Life Science, Yokohama City University, Yokohama, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Proteins"
+    ],
+    "journal_abbrev": [
+      "Proteins"
+    ],
+    "pub_date": "2026 Dec 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/26 11:28",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43242574",
+      "43145909",
+      "42475469",
+      "41683791",
+      "42467514",
+      "42691505",
+      "43176825",
+      "37113259",
+      "40916303",
+      "41608648",
+      "41313605",
+      "22865330",
+      "40520120",
+      "39643640",
+      "38996889",
+      "9331422",
+      "43074476",
+      "43062557",
+      "42670867",
+      "23912807",
+      "40671257",
+      "42462224",
+      "41284362",
+      "36321557",
+      "43010092",
+      "42568581",
+      "36769074",
+      "41878008",
+      "42589211",
+      "40567503",
+      "8609605",
+      "15607735",
+      "9417941",
+      "42310771",
+      "11206077",
+      "41551928",
+      "36541770",
+      "41142756",
+      "39316643",
+      "21168416",
+      "37693436",
+      "41047732",
+      "39485490",
+      "41454828",
+      "42094295",
+      "40452318",
+      "42335477",
+      "42978922",
+      "8831790",
+      "12939141",
+      "41310253",
+      "37257257",
+      "41511108",
+      "35679397",
+      "42644679",
+      "1311386",
+      "37321965",
+      "37092778",
+      "40398672",
+      "43115050",
+      "36712039",
+      "17001030",
+      "9843369",
+      "39337622",
+      "43150240",
+      "38226524",
+      "40820259",
+      "27710940",
+      "24099525",
+      "9639578",
+      "10903949",
+      "36876433",
+      "40661500",
+      "40585263",
+      "10545328",
+      "42511621",
+      "41556605",
+      "32053611",
+      "41606170",
+      "35769913",
+      "43001918",
+      "39936575",
+      "41758998",
+      "41081541",
+      "18804481",
+      "12051943",
+      "42341425",
+      "39125995",
+      "42581579",
+      "18094477",
+      "42730146",
+      "8994971",
+      "26975886",
+      "12628255",
+      "37305901",
+      "9782050",
+      "30659530",
+      "12836674",
+      "26323305",
+      "30390544"
+    ],
+    "review": [
+      "43242574",
+      "36321557",
+      "41878008",
+      "42310771",
+      "42978922",
+      "8831790",
+      "43115050",
+      "39936575",
+      "39125995"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

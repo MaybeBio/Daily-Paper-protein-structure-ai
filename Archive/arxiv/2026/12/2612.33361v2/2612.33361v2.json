@@ -1,0 +1,38 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.33361v2",
+  "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+  "doi": "",
+  "abstract": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework decoupling crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules connected by feature-wise linear modulation (FiLM) and cross-attention, enabling targeted single-module upgrades across tasks. Bottleneck analysis shows that lattice prediction is the primary factor limiting structure recovery; replacing the lattice head with conditional flow matching yields StageCrystal-Flow (68.10 M parameters, roughly one-third the size of 200 M-scale baselines), exceeding an 82% 20-candidate match rate on MP-20 with markedly lower geometric error. For 3.0 eV wide-band-gap design, a 41.89 M configuration achieves a 6.3% yield of stability-, novelty-, and first-principles-verified candidates.",
+  "authors": [
+    "Jiaqi Wan",
+    "Zhennan Zhang",
+    "Haoting Zhang",
+    "Junjie Wang",
+    "Jian Sun"
+  ],
+  "published_date": "2026-12-20T15:03:19Z",
+  "updated_date": "2026-12-24T14:47:48Z",
+  "journal": "",
+  "category": "cond-mat.mtrl-sci, cs.LG, physics.comp-ph",
+  "landing_url": "https://arxiv.org/abs/2612.33361v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.33361v2",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "2",
+  "keywords": [
+    "cond-mat.mtrl-sci",
+    "cs.LG",
+    "physics.comp-ph"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.33361v2",
+    "raw_categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "journal_ref": ""
+  }
+}

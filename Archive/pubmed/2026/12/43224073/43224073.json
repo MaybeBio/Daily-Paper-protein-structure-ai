@@ -1,0 +1,1009 @@
+{
+  "identity": {
+    "pmid": "43224073",
+    "doi": "10.1038/s41592-026-03293-6",
+    "title": "Template-based RNA structure prediction advanced through a blind code competition."
+  },
+  "content": {
+    "abstract": "Automatically predicting RNA three-dimensional (3D) structure from sequence remains an unsolved challenge in biology and biotechnology. Here we describe a Kaggle code competition engaging over 1,700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical error of the winners of the recent CASP16 (16th Critical Assessment of Structure Prediction) competition. Unexpectedly, the top Kaggle strategy involved a pipeline for discovering 3D templates, without the use of deep learning. We integrated this template-modeling pipeline and other Kaggle strategies to develop a single model, RNAPro, that retrospectively outperformed individual Kaggle models on the same test set. These results suggest a growing importance of template-based modeling in RNA structure prediction.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lee, Youhan",
+        "He, Shujun",
+        "Kretsch, Rachael C",
+        "Oda, Toshiyuki",
+        "Rao, G John",
+        "Kim, Yehyun",
+        "Kim, Raehyun",
+        "Kim, Hyunjin",
+        "Heng, Cher Keng",
+        "Kowerko, Danny",
+        "Li, Haowei",
+        "Nguyen, Hoa",
+        "Sampathkumar, Arunodhayan",
+        "Gomez, Raul Enrique",
+        "Chen, Meng",
+        "Yoshizawa, Atsushi",
+        "Kuraishi, Shun",
+        "Ogawa, Kenji",
+        "Zou, Shuxian",
+        "Paullier, Alejo",
+        "Zhao, Bingkang",
+        "Chen, Huey-Long",
+        "Hsu, Tsu-An",
+        "Hirano, Tatsuya",
+        "Chiu, Wah",
+        "Gezelle, Jeanine G",
+        "Haack, Daniel",
+        "Hong, Yibao",
+        "Jadhav, Shekhar",
+        "Koirala, Deepak",
+        "Lewicka, Anna",
+        "Li, Shanshan",
+        "Marcia, Marco",
+        "Piccirilli, Joseph",
+        "Rudolfs, Boris",
+        "Srivastava, Yoshita",
+        "Steckelberg, Anna-Lena",
+        "Su, Zhaoming",
+        "Toor, Navtej",
+        "Wang, Liu",
+        "Yang, Zi",
+        "Zhang, Kaiming",
+        "Zou, Jian",
+        "Baker, David",
+        "Chen, Shi-Jie",
+        "Demkin, Maggie",
+        "Favor, Andrew",
+        "Hummer, Alissa M",
+        "Joshi, Chaitanya K",
+        "Kryshtafovych, Andriy",
+        "Kucukbenli, Emine",
+        "Miao, Zhichao",
+        "Moult, John",
+        "Munley, Christian",
+        "Reade, Walter",
+        "Viel, Theo",
+        "Westhof, Eric",
+        "Zhang, Sicheng",
+        "Das, Rhiju"
+      ],
+      "short_names": [
+        "Lee Y",
+        "He S",
+        "Kretsch RC",
+        "Oda T",
+        "Rao GJ",
+        "Kim Y",
+        "Kim R",
+        "Kim H",
+        "Heng CK",
+        "Kowerko D",
+        "Li H",
+        "Nguyen H",
+        "Sampathkumar A",
+        "Gomez RE",
+        "Chen M",
+        "Yoshizawa A",
+        "Kuraishi S",
+        "Ogawa K",
+        "Zou S",
+        "Paullier A",
+        "Zhao B",
+        "Chen HL",
+        "Hsu TA",
+        "Hirano T",
+        "Chiu W",
+        "Gezelle JG",
+        "Haack D",
+        "Hong Y",
+        "Jadhav S",
+        "Koirala D",
+        "Lewicka A",
+        "Li S",
+        "Marcia M",
+        "Piccirilli J",
+        "Rudolfs B",
+        "Srivastava Y",
+        "Steckelberg AL",
+        "Su Z",
+        "Toor N",
+        "Wang L",
+        "Yang Z",
+        "Zhang K",
+        "Zou J",
+        "Baker D",
+        "Chen SJ",
+        "Demkin M",
+        "Favor A",
+        "Hummer AM",
+        "Joshi CK",
+        "Kryshtafovych A",
+        "Kucukbenli E",
+        "Miao Z",
+        "Moult J",
+        "Munley C",
+        "Reade W",
+        "Viel T",
+        "Westhof E",
+        "Zhang S",
+        "Das R"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-8950-3701",
+        "ORCID: 0000-0003-1010-536X",
+        "ORCID: 0000-0002-6935-518X",
+        "ORCID: 0000-0002-4962-6376",
+        "ORCID: 0009-0003-0028-9991",
+        "ORCID: 0009-0001-6824-7857",
+        "ORCID: 0009-0001-9386-0215",
+        "ORCID: 0000-0001-7007-2841",
+        "ORCID: 0000-0002-4538-7814",
+        "ORCID: 0000-0002-5259-7414",
+        "ORCID: 0000-0002-2654-7050",
+        "ORCID: 0009-0006-5696-2008",
+        "ORCID: 0009-0003-8203-2363",
+        "ORCID: 0009-0007-5808-0145",
+        "ORCID: 0009-0001-1679-0663",
+        "ORCID: 0000-0001-8278-5291",
+        "ORCID: 0009-0006-7540-5506",
+        "ORCID: 0000-0002-8910-3078",
+        "ORCID: 0000-0003-3664-6199",
+        "ORCID: 0000-0002-4926-7772",
+        "ORCID: 0009-0006-2926-7333",
+        "ORCID: 0009-0009-4682-7568",
+        "ORCID: 0000-0001-6424-3173",
+        "ORCID: 0000-0002-9578-2628",
+        "ORCID: 0000-0002-7041-5960",
+        "ORCID: 0000-0003-2430-0713",
+        "ORCID: 0000-0002-0541-6270",
+        "ORCID: 0000-0002-8791-9487",
+        "ORCID: 0000-0001-9091-9851",
+        "ORCID: 0000-0001-7988-9946",
+        "ORCID: 0000-0002-9279-1721",
+        "ORCID: 0000-0002-6134-163X",
+        "ORCID: 0000-0003-1243-9654",
+        "ORCID: 0009-0000-2192-8981",
+        "ORCID: 0000-0003-0414-4776",
+        "ORCID: 0009-0006-0336-8240",
+        "ORCID: 0000-0001-7896-6217",
+        "ORCID: 0000-0002-8093-7244",
+        "ORCID: 0000-0002-9977-2785",
+        "ORCID: 0000-0002-3023-2588",
+        "ORCID: 0000-0003-4722-1815",
+        "ORCID: 0000-0001-5066-7178",
+        "ORCID: 0000-0002-0588-7750",
+        "ORCID: 0000-0002-5777-9815",
+        "ORCID: 0000-0002-3012-2282",
+        "ORCID: 0000-0003-0123-4848",
+        "ORCID: 0000-0002-9215-700X",
+        "ORCID: 0000-0002-8265-8177",
+        "ORCID: 0000-0002-6172-5422",
+        "ORCID: 0009-0009-9851-5451",
+        "ORCID: 0000-0001-7497-0972"
+      ],
+      "affiliations": [
+        "NVIDIA, Santa Clara, CA, USA.",
+        "Texas A&M University, College Station, TX, USA.",
+        "Biophysics Program, Stanford University, Stanford, CA, USA.",
+        "QuettaAI Inc., Tokyo, Japan.",
+        "Independent researcher, Bengaluru, India.",
+        "Eigen Bio, New York, NY, USA.",
+        "Eigen Bio, New York, NY, USA.",
+        "Eigen Bio, New York, NY, USA.",
+        "Independent researcher, Singapore, Singapore.",
+        "Professorship of Media Informatics, Chemnitz University of Technology, Chemnitz, Germany.",
+        "Department of Applied Computer and Biosciences, Mittweida University of Applied Sciences, Mittweida, Germany.",
+        "CZUR Technology Co. Ltd., Dalian, China.",
+        "Imaging and Modeling Unit, Institut Pasteur, Paris, France.",
+        "Professorship of Media Informatics, Chemnitz University of Technology, Chemnitz, Germany.",
+        "Independent researcher, Seville, Spain.",
+        "Sichuan Intelligent Expressway Technology Co. Ltd, Chengdu, China.",
+        "PeptiDream Inc., Kanagawa, Japan.",
+        "Department of Clinical Engineering, University of Toyama Hospital, Toyama, Japan.",
+        "Department of Clinical Engineering, University of Toyama Hospital, Toyama, Japan.",
+        "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates.",
+        "University of Montevideo, Montevideo, Uruguay.",
+        "Zhejiang University-University of Edinburgh Institute, Zhejiang University, Haining, China.",
+        "Anbogen Therapeutics Inc., Taiwan, ROC.",
+        "Anbogen Therapeutics Inc., Taiwan, ROC.",
+        "Independent researcher, Tokyo, Japan.",
+        "Biophysics Program, Stanford University, Stanford, CA, USA.",
+        "Division of CryoEM and Bioimaging, SSRL-SLAC National Accelerator Laboratory, Menlo Park, CA, USA.",
+        "Department of Bioengineering and James Clark Center, Stanford University, Stanford, CA, USA.",
+        "Department of Microbiology and Immunology, Stanford University, Stanford, CA, USA.",
+        "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA.",
+        "Department of Biochemistry and Molecular Biophysics, University of California, San Diego, CA, USA.",
+        "Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China.",
+        "Department of Cell and Molecular Biology, Uppsala University, Uppsala, Sweden.",
+        "European Molecular Biology Laboratory (EMBL), Grenoble, France.",
+        "Department of Chemistry and Biochemistry, University of Maryland, Baltimore County, Baltimore, MD, USA.",
+        "Department of Biochemistry and Molecular Biology, The University of Chicago, Chicago, IL, USA.",
+        "Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China.",
+        "Department of Cell and Molecular Biology, Uppsala University, Uppsala, Sweden.",
+        "European Molecular Biology Laboratory (EMBL), Grenoble, France.",
+        "Istituto Italiano di Tecnologia, Genoa, Italy.",
+        "Science for Life Laboratory, Department of Cell and Molecular Biology, Uppsala University, Uppsala, Sweden.",
+        "Department of Biochemistry and Molecular Biology, The University of Chicago, Chicago, IL, USA.",
+        "Department of Chemistry, The University of Chicago, Chicago, IL, USA.",
+        "Department of Biochemistry and Molecular Biophysics, University of California, San Diego, CA, USA.",
+        "Department of Biochemistry and Molecular Biology, The University of Chicago, Chicago, IL, USA.",
+        "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA.",
+        "State Key Laboratory of Biotherapy and Biosafety Laboratory, Institute of Infection and Infectious Diseases, West China Hospital, Sichuan University, Chengdu, China.",
+        "Department of Biochemistry and Molecular Biophysics, University of California, San Diego, CA, USA.",
+        "The State Key Laboratory of Oral Diseases, National Clinical Research Center for Oral Diseases, National Center for Stomatology, West China Hospital of Stomatology, Sichuan University, Chengdu, China.",
+        "Department of Cariology and Endodontics, West China Hospital of Stomatology, Sichuan University, Chengdu, China.",
+        "Department of Molecular Biophysics and Biochemistry, Yale University, New Haven, CT, USA.",
+        "Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China.",
+        "State Key Laboratory of Biotherapy and Biosafety Laboratory, Institute of Infection and Infectious Diseases, West China Hospital, Sichuan University, Chengdu, China.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA.",
+        "Department of Physics and Astronomy, University of Missouri, Columbia, MO, USA.",
+        "Department of Biochemistry, University of Missouri, Columbia, MO, USA.",
+        "Institute of Data Sciences and Informatics, University of Missouri, Columbia, MO, USA.",
+        "Kaggle, Google, Mountain View, CA, USA.",
+        "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+        "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA.",
+        "Department of Computer Science and Technology, The University of Cambridge, Cambridge, UK.",
+        "University of California, Davis, CA, USA.",
+        "NVIDIA, Santa Clara, CA, USA.",
+        "Guangzhou National Laboratory, Guangzhou International Bio Island, Guangzhou, China.",
+        "Institute for Bioscience and Biotechnology Research, Rockville, MD, USA.",
+        "Department of Cell Biology and Molecular Genetics, University of Maryland, College Park, College Park, MD, USA.",
+        "NVIDIA, Santa Clara, CA, USA.",
+        "Kaggle, Google, Mountain View, CA, USA.",
+        "NVIDIA, Santa Clara, CA, USA.",
+        "Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, China.",
+        "Architecture et Reactivite de l'ARN, Institut de Biologie Moleculaire et Cellulaire du CNRS, Universite de Strasbourg, Strasbourg, France.",
+        "Department of Physics and Astronomy, University of Missouri, Columbia, MO, USA.",
+        "Biophysics Program, Stanford University, Stanford, CA, USA. rhiju@stanford.edu.",
+        "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA. rhiju@stanford.edu.",
+        "Howard Hughes Medical Institute, Stanford, CA, USA. rhiju@stanford.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lee, Youhan",
+        "short_name": "Lee Y",
+        "identifiers": [
+          "0000-0001-8950-3701"
+        ],
+        "affiliations": [
+          "NVIDIA, Santa Clara, CA, USA."
+        ]
+      },
+      {
+        "full_name": "He, Shujun",
+        "short_name": "He S",
+        "identifiers": [
+          "0000-0003-1010-536X"
+        ],
+        "affiliations": [
+          "Texas A&M University, College Station, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Kretsch, Rachael C",
+        "short_name": "Kretsch RC",
+        "identifiers": [
+          "0000-0002-6935-518X"
+        ],
+        "affiliations": [
+          "Biophysics Program, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Oda, Toshiyuki",
+        "short_name": "Oda T",
+        "identifiers": [
+          "0000-0002-4962-6376"
+        ],
+        "affiliations": [
+          "QuettaAI Inc., Tokyo, Japan."
+        ]
+      },
+      {
+        "full_name": "Rao, G John",
+        "short_name": "Rao GJ",
+        "identifiers": [
+          "0009-0003-0028-9991"
+        ],
+        "affiliations": [
+          "Independent researcher, Bengaluru, India."
+        ]
+      },
+      {
+        "full_name": "Kim, Yehyun",
+        "short_name": "Kim Y",
+        "identifiers": [
+          "0009-0001-6824-7857"
+        ],
+        "affiliations": [
+          "Eigen Bio, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Kim, Raehyun",
+        "short_name": "Kim R",
+        "identifiers": [
+          "0009-0001-9386-0215"
+        ],
+        "affiliations": [
+          "Eigen Bio, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Kim, Hyunjin",
+        "short_name": "Kim H",
+        "identifiers": [
+          "0000-0001-7007-2841"
+        ],
+        "affiliations": [
+          "Eigen Bio, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Heng, Cher Keng",
+        "short_name": "Heng CK",
+        "identifiers": [],
+        "affiliations": [
+          "Independent researcher, Singapore, Singapore."
+        ]
+      },
+      {
+        "full_name": "Kowerko, Danny",
+        "short_name": "Kowerko D",
+        "identifiers": [
+          "0000-0002-4538-7814"
+        ],
+        "affiliations": [
+          "Professorship of Media Informatics, Chemnitz University of Technology, Chemnitz, Germany.",
+          "Department of Applied Computer and Biosciences, Mittweida University of Applied Sciences, Mittweida, Germany."
+        ]
+      },
+      {
+        "full_name": "Li, Haowei",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "CZUR Technology Co. Ltd., Dalian, China."
+        ]
+      },
+      {
+        "full_name": "Nguyen, Hoa",
+        "short_name": "Nguyen H",
+        "identifiers": [
+          "0000-0002-5259-7414"
+        ],
+        "affiliations": [
+          "Imaging and Modeling Unit, Institut Pasteur, Paris, France."
+        ]
+      },
+      {
+        "full_name": "Sampathkumar, Arunodhayan",
+        "short_name": "Sampathkumar A",
+        "identifiers": [
+          "0000-0002-2654-7050"
+        ],
+        "affiliations": [
+          "Professorship of Media Informatics, Chemnitz University of Technology, Chemnitz, Germany."
+        ]
+      },
+      {
+        "full_name": "Gómez, Raúl Enrique",
+        "short_name": "Gómez RE",
+        "identifiers": [
+          "0009-0006-5696-2008"
+        ],
+        "affiliations": [
+          "Independent researcher, Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Chen, Meng",
+        "short_name": "Chen M",
+        "identifiers": [],
+        "affiliations": [
+          "Sichuan Intelligent Expressway Technology Co. Ltd, Chengdu, China."
+        ]
+      },
+      {
+        "full_name": "Yoshizawa, Atsushi",
+        "short_name": "Yoshizawa A",
+        "identifiers": [
+          "0009-0003-8203-2363"
+        ],
+        "affiliations": [
+          "PeptiDream Inc., Kanagawa, Japan."
+        ]
+      },
+      {
+        "full_name": "Kuraishi, Shun",
+        "short_name": "Kuraishi S",
+        "identifiers": [
+          "0009-0007-5808-0145"
+        ],
+        "affiliations": [
+          "Department of Clinical Engineering, University of Toyama Hospital, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Ogawa, Kenji",
+        "short_name": "Ogawa K",
+        "identifiers": [
+          "0009-0001-1679-0663"
+        ],
+        "affiliations": [
+          "Department of Clinical Engineering, University of Toyama Hospital, Toyama, Japan."
+        ]
+      },
+      {
+        "full_name": "Zou, Shuxian",
+        "short_name": "Zou S",
+        "identifiers": [
+          "0000-0001-8278-5291"
+        ],
+        "affiliations": [
+          "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates."
+        ]
+      },
+      {
+        "full_name": "Paullier, Alejo",
+        "short_name": "Paullier A",
+        "identifiers": [],
+        "affiliations": [
+          "University of Montevideo, Montevideo, Uruguay."
+        ]
+      },
+      {
+        "full_name": "Zhao, Bingkang",
+        "short_name": "Zhao B",
+        "identifiers": [
+          "0009-0006-7540-5506"
+        ],
+        "affiliations": [
+          "Zhejiang University-University of Edinburgh Institute, Zhejiang University, Haining, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Huey-Long",
+        "short_name": "Chen HL",
+        "identifiers": [],
+        "affiliations": [
+          "Anbogen Therapeutics Inc., Taiwan, ROC."
+        ]
+      },
+      {
+        "full_name": "Hsu, Tsu-An",
+        "short_name": "Hsu TA",
+        "identifiers": [],
+        "affiliations": [
+          "Anbogen Therapeutics Inc., Taiwan, ROC."
+        ]
+      },
+      {
+        "full_name": "Hirano, Tatsuya",
+        "short_name": "Hirano T",
+        "identifiers": [],
+        "affiliations": [
+          "Independent researcher, Tokyo, Japan."
+        ]
+      },
+      {
+        "full_name": "Chiu, Wah",
+        "short_name": "Chiu W",
+        "identifiers": [
+          "0000-0002-8910-3078"
+        ],
+        "affiliations": [
+          "Biophysics Program, Stanford University, Stanford, CA, USA.",
+          "Division of CryoEM and Bioimaging, SSRL-SLAC National Accelerator Laboratory, Menlo Park, CA, USA.",
+          "Department of Bioengineering and James Clark Center, Stanford University, Stanford, CA, USA.",
+          "Department of Microbiology and Immunology, Stanford University, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Gezelle, Jeanine G",
+        "short_name": "Gezelle JG",
+        "identifiers": [
+          "0000-0003-3664-6199"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Haack, Daniel",
+        "short_name": "Haack D",
+        "identifiers": [
+          "0000-0002-4926-7772"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, University of California, San Diego, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Hong, Yibao",
+        "short_name": "Hong Y",
+        "identifiers": [
+          "0009-0006-2926-7333"
+        ],
+        "affiliations": [
+          "Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Jadhav, Shekhar",
+        "short_name": "Jadhav S",
+        "identifiers": [
+          "0009-0009-4682-7568"
+        ],
+        "affiliations": [
+          "Department of Cell and Molecular Biology, Uppsala University, Uppsala, Sweden.",
+          "European Molecular Biology Laboratory (EMBL), Grenoble, France."
+        ]
+      },
+      {
+        "full_name": "Koirala, Deepak",
+        "short_name": "Koirala D",
+        "identifiers": [
+          "0000-0001-6424-3173"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of Maryland, Baltimore County, Baltimore, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Lewicka, Anna",
+        "short_name": "Lewicka A",
+        "identifiers": [
+          "0000-0002-9578-2628"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, The University of Chicago, Chicago, IL, USA."
+        ]
+      },
+      {
+        "full_name": "Li, Shanshan",
+        "short_name": "Li S",
+        "identifiers": [
+          "0000-0002-7041-5960"
+        ],
+        "affiliations": [
+          "Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Marcia, Marco",
+        "short_name": "Marcia M",
+        "identifiers": [
+          "0000-0003-2430-0713"
+        ],
+        "affiliations": [
+          "Department of Cell and Molecular Biology, Uppsala University, Uppsala, Sweden.",
+          "European Molecular Biology Laboratory (EMBL), Grenoble, France.",
+          "Istituto Italiano di Tecnologia, Genoa, Italy.",
+          "Science for Life Laboratory, Department of Cell and Molecular Biology, Uppsala University, Uppsala, Sweden."
+        ]
+      },
+      {
+        "full_name": "Piccirilli, Joseph",
+        "short_name": "Piccirilli J",
+        "identifiers": [
+          "0000-0002-0541-6270"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, The University of Chicago, Chicago, IL, USA.",
+          "Department of Chemistry, The University of Chicago, Chicago, IL, USA."
+        ]
+      },
+      {
+        "full_name": "Rudolfs, Boris",
+        "short_name": "Rudolfs B",
+        "identifiers": [
+          "0000-0002-8791-9487"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, University of California, San Diego, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Srivastava, Yoshita",
+        "short_name": "Srivastava Y",
+        "identifiers": [
+          "0000-0001-9091-9851"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, The University of Chicago, Chicago, IL, USA."
+        ]
+      },
+      {
+        "full_name": "Steckelberg, Anna-Lena",
+        "short_name": "Steckelberg AL",
+        "identifiers": [
+          "0000-0001-7988-9946"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, Columbia University, New York, NY, USA."
+        ]
+      },
+      {
+        "full_name": "Su, Zhaoming",
+        "short_name": "Su Z",
+        "identifiers": [
+          "0000-0002-9279-1721"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Biotherapy and Biosafety Laboratory, Institute of Infection and Infectious Diseases, West China Hospital, Sichuan University, Chengdu, China."
+        ]
+      },
+      {
+        "full_name": "Toor, Navtej",
+        "short_name": "Toor N",
+        "identifiers": [
+          "0000-0002-6134-163X"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biophysics, University of California, San Diego, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Wang, Liu",
+        "short_name": "Wang L",
+        "identifiers": [
+          "0000-0003-1243-9654"
+        ],
+        "affiliations": [
+          "The State Key Laboratory of Oral Diseases, National Clinical Research Center for Oral Diseases, National Center for Stomatology, West China Hospital of Stomatology, Sichuan University, Chengdu, China.",
+          "Department of Cariology and Endodontics, West China Hospital of Stomatology, Sichuan University, Chengdu, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Zi",
+        "short_name": "Yang Z",
+        "identifiers": [
+          "0009-0000-2192-8981"
+        ],
+        "affiliations": [
+          "Department of Molecular Biophysics and Biochemistry, Yale University, New Haven, CT, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Kaiming",
+        "short_name": "Zhang K",
+        "identifiers": [
+          "0000-0003-0414-4776"
+        ],
+        "affiliations": [
+          "Division of Life Sciences and Medicine, University of Science and Technology of China, Hefei, China."
+        ]
+      },
+      {
+        "full_name": "Zou, Jian",
+        "short_name": "Zou J",
+        "identifiers": [
+          "0009-0006-0336-8240"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Biotherapy and Biosafety Laboratory, Institute of Infection and Infectious Diseases, West China Hospital, Sichuan University, Chengdu, China."
+        ]
+      },
+      {
+        "full_name": "Baker, David",
+        "short_name": "Baker D",
+        "identifiers": [
+          "0000-0001-7896-6217"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+          "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Chen, Shi-Jie",
+        "short_name": "Chen SJ",
+        "identifiers": [
+          "0000-0002-8093-7244"
+        ],
+        "affiliations": [
+          "Department of Physics and Astronomy, University of Missouri, Columbia, MO, USA.",
+          "Department of Biochemistry, University of Missouri, Columbia, MO, USA.",
+          "Institute of Data Sciences and Informatics, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Demkin, Maggie",
+        "short_name": "Demkin M",
+        "identifiers": [],
+        "affiliations": [
+          "Kaggle, Google, Mountain View, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Favor, Andrew",
+        "short_name": "Favor A",
+        "identifiers": [
+          "0000-0002-9977-2785"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Hummer, Alissa M",
+        "short_name": "Hummer AM",
+        "identifiers": [
+          "0000-0002-3023-2588"
+        ],
+        "affiliations": [
+          "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Joshi, Chaitanya K",
+        "short_name": "Joshi CK",
+        "identifiers": [
+          "0000-0003-4722-1815"
+        ],
+        "affiliations": [
+          "Department of Computer Science and Technology, The University of Cambridge, Cambridge, UK."
+        ]
+      },
+      {
+        "full_name": "Kryshtafovych, Andriy",
+        "short_name": "Kryshtafovych A",
+        "identifiers": [
+          "0000-0001-5066-7178"
+        ],
+        "affiliations": [
+          "University of California, Davis, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Küçükbenli, Emine",
+        "short_name": "Küçükbenli E",
+        "identifiers": [
+          "0000-0002-0588-7750"
+        ],
+        "affiliations": [
+          "NVIDIA, Santa Clara, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Miao, Zhichao",
+        "short_name": "Miao Z",
+        "identifiers": [
+          "0000-0002-5777-9815"
+        ],
+        "affiliations": [
+          "Guangzhou National Laboratory, Guangzhou International Bio Island, Guangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Moult, John",
+        "short_name": "Moult J",
+        "identifiers": [
+          "0000-0002-3012-2282"
+        ],
+        "affiliations": [
+          "Institute for Bioscience and Biotechnology Research, Rockville, MD, USA.",
+          "Department of Cell Biology and Molecular Genetics, University of Maryland, College Park, College Park, MD, USA."
+        ]
+      },
+      {
+        "full_name": "Munley, Christian",
+        "short_name": "Munley C",
+        "identifiers": [
+          "0000-0003-0123-4848"
+        ],
+        "affiliations": [
+          "NVIDIA, Santa Clara, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Reade, Walter",
+        "short_name": "Reade W",
+        "identifiers": [
+          "0000-0002-9215-700X"
+        ],
+        "affiliations": [
+          "Kaggle, Google, Mountain View, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Viel, Theo",
+        "short_name": "Viel T",
+        "identifiers": [
+          "0000-0002-8265-8177"
+        ],
+        "affiliations": [
+          "NVIDIA, Santa Clara, CA, USA."
+        ]
+      },
+      {
+        "full_name": "Westhof, Eric",
+        "short_name": "Westhof E",
+        "identifiers": [
+          "0000-0002-6172-5422"
+        ],
+        "affiliations": [
+          "Wenzhou Institute, University of Chinese Academy of Sciences, Wenzhou, China.",
+          "Architecture et Réactivité de l'ARN, Institut de Biologie Moléculaire et Cellulaire du CNRS, Université de Strasbourg, Strasbourg, France."
+        ]
+      },
+      {
+        "full_name": "Zhang, Sicheng",
+        "short_name": "Zhang S",
+        "identifiers": [
+          "0009-0009-9851-5451"
+        ],
+        "affiliations": [
+          "Department of Physics and Astronomy, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Das, Rhiju",
+        "short_name": "Das R",
+        "identifiers": [
+          "0000-0001-7497-0972"
+        ],
+        "affiliations": [
+          "Biophysics Program, Stanford University, Stanford, CA, USA. rhiju@stanford.edu.",
+          "Department of Biochemistry, Stanford University School of Medicine, Stanford, CA, USA. rhiju@stanford.edu.",
+          "Howard Hughes Medical Institute, Stanford, CA, USA. rhiju@stanford.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature methods"
+    ],
+    "journal_abbrev": [
+      "Nat Methods"
+    ],
+    "pub_date": "2026 Dec 21",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/22 05:33",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43224073",
+      "41509375",
+      "40488225",
+      "42475469",
+      "41165252",
+      "41170922",
+      "40501681",
+      "40820259",
+      "40778521",
+      "34162922",
+      "30985027",
+      "40502139",
+      "27665602",
+      "40655015",
+      "34291486",
+      "41565789",
+      "40452318",
+      "40195868",
+      "43183047",
+      "41147497",
+      "37876231",
+      "35420129",
+      "37945552",
+      "26496371",
+      "39090739",
+      "39572716",
+      "38986287",
+      "28056090",
+      "41310253",
+      "34086269",
+      "40762404",
+      "40161604",
+      "29081613",
+      "41014267",
+      "40661500",
+      "41249430",
+      "16187350",
+      "19183478",
+      "40585263",
+      "40950168",
+      "22809379",
+      "34119522",
+      "42745539",
+      "37162955",
+      "27081927",
+      "38398585",
+      "40751131",
+      "35879651",
+      "39125995",
+      "15706497",
+      "41652158",
+      "26343917",
+      "35073170",
+      "22105797",
+      "41279467",
+      "41942113",
+      "40641120",
+      "19639635",
+      "34671698",
+      "37672551",
+      "39975926",
+      "39868088",
+      "31471916",
+      "38552946",
+      "34995648",
+      "32621217",
+      "31640563",
+      "31571280",
+      "42185919",
+      "19722267",
+      "35751593",
+      "31239046",
+      "16751606",
+      "31436360",
+      "26369671",
+      "38177395",
+      "38464325",
+      "41701781",
+      "31173857",
+      "41047853",
+      "42680564",
+      "27562963",
+      "35536281",
+      "26329522",
+      "14579325",
+      "39717221",
+      "39868559",
+      "37485822",
+      "29806027",
+      "38250147",
+      "42225255",
+      "24639169",
+      "40844273",
+      "22574904",
+      "18366648",
+      "22488760",
+      "34337786",
+      "28986779",
+      "28845596",
+      "36801945"
+    ],
+    "review": [
+      "43224073",
+      "39090739",
+      "38986287",
+      "34119522",
+      "38398585",
+      "39125995",
+      "41652158"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41592-026-03293-6",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

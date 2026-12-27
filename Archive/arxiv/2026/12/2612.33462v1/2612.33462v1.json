@@ -1,0 +1,33 @@
+{
+  "source": "arxiv",
+  "source_id": "2612.33462v1",
+  "title": "Structure as Code: Discovering Structural Design Strategies with Large Language Models",
+  "doi": "",
+  "abstract": "Designing safe, serviceable structures that use materials efficiently involves repeated modeling and design checks that are time-consuming to perform manually. Existing methods for generating and optimizing structures have different strengths. Engineers often need to tailor their strategies to the structural system, objectives, and constraints of each task. We present StructCraft, a framework for skeletal structures based on the idea of \"structure as code.\" An execution harness enables a large language model (LLM) to write design programs autonomously and refine its strategies using engineering feedback. To make local changes easier when structural design operations are interdependent, we introduce an executable design graph that organizes composable code blocks by their data dependencies. To identify effective combinations of changes within a limited structural analysis budget, we introduce a branching exploration mechanism guided by engineering feedback. It compares and recombines local improvements across branches, then checks the complete structure. StructCraft found high-quality designs, outperforming the published winners on problems from six editions of the International Student Competition in Structural Optimization (ISCSO) and reducing mass by 2.2% to 59.9% relative to the lightest designs reported in the literature on 14 benchmarks. Ablation studies showed that both mechanisms improved solution quality, and case studies illustrated how StructCraft autonomously developed novel structural configurations.",
+  "authors": [
+    "Zhengjie Liu",
+    "Zhiyuan Liu",
+    "Ruifeng Luo",
+    "Xianzhong Zhao"
+  ],
+  "published_date": "2026-12-20T16:36:18Z",
+  "updated_date": "2026-12-20T16:36:18Z",
+  "journal": "",
+  "category": "cs.CE",
+  "landing_url": "https://arxiv.org/abs/2612.33462v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.33462v1",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(all:\"protein structure\" OR all:\"structure prediction\" OR all:\"protein design\" OR all:\"protein folding\" OR all:\"inverse folding\" OR all:\"protein domain\" OR all:\"backbone design\" OR all:\"sequence design\" OR all:\"structure design\" OR all:\"conformational ensemble\" OR all:\"protein conformation\") AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\" OR all:\"graph neural network\" OR all:\"language model\" OR all:transformer OR all:\"diffusion model\" OR all:generative OR all:\"foundation model\" OR all:\"flow matching\" OR all:\"molecular dynamics\" OR all:simulation OR all:docking OR all:alphafold OR all:esmfold OR all:rosetta)\n",
+  "version": "1",
+  "keywords": [
+    "cs.CE"
+  ],
+  "extra": {
+    "entry_id": "http://arxiv.org/abs/2612.33462v1",
+    "raw_categories": [
+      "cs.CE"
+    ],
+    "journal_ref": ""
+  }
+}

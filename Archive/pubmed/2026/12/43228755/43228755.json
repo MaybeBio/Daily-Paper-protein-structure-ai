@@ -1,0 +1,245 @@
+{
+  "identity": {
+    "pmid": "43228755",
+    "doi": "10.1021/acs.jctc.6c02546",
+    "title": "BackMapNet: A Lightweight Non-Equivariant Framework for Generalized Protein Backmapping."
+  },
+  "content": {
+    "abstract": "Coarse-grained (CG) molecular dynamics enables simulations of large biomolecular systems over extended time scales, but reconstructing atomistic detail remains challenging. Here, we present BackMapNet, a lightweight, nonequivariant protein backmapping framework that uses a two-stage backbone CNN and side-chain MLP, with geometric constraints and Ramachandran-guided backbone refinement. Trained on 12 structurally diverse proteins, BackMapNet achieved sub-A mean whole-protein RMSDs on three unseen test proteins without retraining, although side-chain reconstruction remained less accurate than backbone reconstruction. An additional bead-center-of-mass adjustment and stereochemical correction reduced mean whole-protein RMSDs to 0.471, 0.487, and 0.497 A for DENV capsid, IgE and SARS-CoV-2 Spike, respectively. Following correction, no handedness-screen outliers remained across 5,602 evaluated test frames under the defined stereochemical criteria. Further evaluations using the PDB29K data set and PED00003 beta-synuclein ensemble supported generalization beyond the three test proteins. These results demonstrate that a lightweight, staged architecture combined with geometric corrections can achieve low reconstruction errors across different protein structures and conformations.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hareed, Ayub",
+        "Samsudin, Firdaus",
+        "Palur, Venkata Raghuvamsi",
+        "Bond, Peter J",
+        "Hay, Sam"
+      ],
+      "short_names": [
+        "Hareed A",
+        "Samsudin F",
+        "Palur VR",
+        "Bond PJ",
+        "Hay S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0897-6935",
+        "ORCID: 0000-0003-2900-098X",
+        "ORCID: 0000-0003-3274-0938"
+      ],
+      "affiliations": [
+        "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore.",
+        "Manchester Institute of Biotechnology and Department of Chemistry, The University of Manchester, ManchesterM1 7DN, U.K.",
+        "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore.",
+        "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore.",
+        "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore.",
+        "Department of Biological Sciences, National University of Singapore, Singapore117543, Singapore.",
+        "Manchester Institute of Biotechnology and Department of Chemistry, The University of Manchester, ManchesterM1 7DN, U.K."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hareed, Ayub",
+        "short_name": "Hareed A",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore.",
+          "Manchester Institute of Biotechnology and Department of Chemistry, The University of Manchester, ManchesterM1 7DN, U.K."
+        ]
+      },
+      {
+        "full_name": "Samsudin, Firdaus",
+        "short_name": "Samsudin F",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore."
+        ]
+      },
+      {
+        "full_name": "Palur, Venkata Raghuvamsi",
+        "short_name": "Palur VR",
+        "identifiers": [
+          "0000-0002-0897-6935"
+        ],
+        "affiliations": [
+          "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore."
+        ]
+      },
+      {
+        "full_name": "Bond, Peter J",
+        "short_name": "Bond PJ",
+        "identifiers": [
+          "0000-0003-2900-098X"
+        ],
+        "affiliations": [
+          "Bioinformatics Institute (BII), Agency for Science, Technology and Research (A*STAR) , 30 Biopolis Street, #07-01 Matrix, Singapore138671, Republic of Singapore.",
+          "Department of Biological Sciences, National University of Singapore, Singapore117543, Singapore."
+        ]
+      },
+      {
+        "full_name": "Hay, Sam",
+        "short_name": "Hay S",
+        "identifiers": [
+          "0000-0003-3274-0938"
+        ],
+        "affiliations": [
+          "Manchester Institute of Biotechnology and Department of Chemistry, The University of Manchester, ManchesterM1 7DN, U.K."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Dec 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 05:32",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43228755",
+      "40962313",
+      "41454855",
+      "42670842",
+      "40827669",
+      "37906711",
+      "41847030",
+      "42202161",
+      "43124687",
+      "42475469",
+      "40184371",
+      "36417670",
+      "42466811",
+      "38542881",
+      "43124669",
+      "41210784",
+      "40452189",
+      "42742459",
+      "36321557",
+      "29397721",
+      "39772562",
+      "23912807",
+      "26580045",
+      "30240202",
+      "30908042",
+      "31965325",
+      "42917450",
+      "34651150",
+      "23406326",
+      "22742737",
+      "31370551",
+      "26677962",
+      "30589846",
+      "24273465",
+      "27782390",
+      "35163572",
+      "35352898",
+      "20825228",
+      "38314956",
+      "26613306",
+      "24354725",
+      "40544328",
+      "41088757",
+      "43139801",
+      "26575522",
+      "38000367",
+      "42327097",
+      "42949277",
+      "27599733",
+      "17975838",
+      "41325725",
+      "34048074",
+      "41114531",
+      "28244513",
+      "19280009",
+      "31969975",
+      "26617092",
+      "18469078",
+      "20621565",
+      "41851975",
+      "41833980",
+      "39692154",
+      "32752654",
+      "23070940",
+      "40339149",
+      "32385270",
+      "15048827",
+      "20017540",
+      "21494747",
+      "38394363",
+      "33244830",
+      "9485491",
+      "23824634",
+      "23203075",
+      "26615701",
+      "30916957",
+      "10686106",
+      "30978222",
+      "38427962",
+      "36379782",
+      "42024022",
+      "42845545",
+      "26613320",
+      "42937644",
+      "17949219",
+      "42047323",
+      "32687361",
+      "43226581",
+      "26339692",
+      "1920431",
+      "24327406",
+      "41712661",
+      "33333836",
+      "42286058",
+      "43111866",
+      "26606363",
+      "36774359",
+      "19843465",
+      "25387958",
+      "28201893"
+    ],
+    "review": [
+      "43228755",
+      "36321557",
+      "40544328",
+      "26575522"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/CPTAC-438",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c02546",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "identity": {
+    "pmid": "43222349",
+    "doi": "10.1371/journal.pone.0362673",
+    "title": "Computational characterization of WASP WH1 domain missense mutations reveals potential disruptors of the WASP-WIP interaction."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Wiskott-Aldrich syndrome (WAS) is a rare inborn error of immunity (IEI) caused by pathogenic variants in the WAS gene. Many of these variants cluster within the N-terminal WH1 domain of WASP, a critical region for interaction with WASP-interacting protein (WIP). WIP stabilizes WASP and preserves its cellular function, and disruption of this protein-protein interaction may contribute directly to disease pathogenesis. In the present study, we used an integrated computational workflow to investigate the effect of WH1-domain missense variants on the WASP-WIP interaction. METHODS: Missense variants were identified from ClinVar and published reports and selected according to pathogenic classification, recurrence, and available clinical or functional evidence. Their functional and pathogenic effects were evaluated using multiple prediction tools, while structural impacts and evolutionary conservation were assessed with Project HOPE and ConSurf. Structural models of the WASP WH1 and WIP C-terminal domains were generated, refined, and validated before protein-protein docking. Based on the integrated screening results, five variants were selected for molecular dynamics (MD) simulation, followed by MM-PBSA binding free energy calculations. RESULTS: 28 WH1 domain missense mutations were selected, many of which were consistently predicted to be deleterious or disease-associated. ConSurf showed that 25 of the 28 variants occurred at highly conserved residues, with scores ranging from 7 to 9, supporting their functional or structural relevance. Compared to the wild-type complex, PRODIGY predicted less favorable binding affinities for C43Y, L46P, C73Y, and Y107C, while A56V showed a slightly more favorable value. MD simulations and MM-PBSA energy calculations revealed distinct structural and energetic profiles among the simulated complexes. C43Y showed the largest deviations in RMSD, SASA, and Rg and the lowest hydrogen bond count among the simulated complexes. L46P, C73Y, and Y107C presented distinct conformational profiles, whereas A56V remained close to the wild-type profile. CONCLUSION: Our findings provide mechanistic insight into how WH1 domain mutations may affect the WASP-WIP interaction, support prioritization of variants for functional validation, and highlight this interface as a potential target for therapeutic strategies.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Mutation, Missense",
+      "Humans",
+      "*Wiskott-Aldrich Syndrome Protein/genetics/chemistry/metabolism",
+      "Protein Domains",
+      "Protein Binding",
+      "*Cytoskeletal Proteins/metabolism/chemistry/genetics",
+      "*Intracellular Signaling Peptides and Proteins/metabolism/chemistry/genetics",
+      "Amino Acid Sequence",
+      "Computational Biology",
+      "Molecular Docking Simulation",
+      "Molecular Dynamics Simulation",
+      "Models, Molecular"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Makhloufi, Farah",
+        "Hachlaf, Ouissal",
+        "Essaadi, Hafs",
+        "Abidou, Aya",
+        "Chourir, Abdelfateh",
+        "Lafi, Zineb",
+        "Elgharbaoui, Boutaina",
+        "Eljaoudi, Rachid",
+        "Hakmi, Mohammed",
+        "El Hafidi, Naima"
+      ],
+      "short_names": [
+        "Makhloufi F",
+        "Hachlaf O",
+        "Essaadi H",
+        "Abidou A",
+        "Chourir A",
+        "Lafi Z",
+        "Elgharbaoui B",
+        "Eljaoudi R",
+        "Hakmi M",
+        "El Hafidi N"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-0384-0513",
+        "ORCID: 0000-0002-8427-8805"
+      ],
+      "affiliations": [
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Mohammed VI Center for Research and Innovation (CM6RI), Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Mohammed VI Center for Research and Innovation (CM6RI), Rabat, Morocco.",
+        "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+        "Mohammed VI Center for Research and Innovation (CM6RI), Rabat, Morocco.",
+        "Division of Pediatric immunoallergology and Infectious Diseases, Children University Hospital, Ibn Sina University Hospital, Rabat, Morocco."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Makhloufi, Farah",
+        "short_name": "Makhloufi F",
+        "identifiers": [
+          "0009-0000-0384-0513"
+        ],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Hachlaf, Ouissal",
+        "short_name": "Hachlaf O",
+        "identifiers": [],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Essaadi, Hafs",
+        "short_name": "Essaadi H",
+        "identifiers": [],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Abidou, Aya",
+        "short_name": "Abidou A",
+        "identifiers": [],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Chourir, Abdelfateh",
+        "short_name": "Chourir A",
+        "identifiers": [],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Lafi, Zineb",
+        "short_name": "Lafi Z",
+        "identifiers": [],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Elgharbaoui, Boutaina",
+        "short_name": "Elgharbaoui B",
+        "identifiers": [],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Mohammed VI Center for Research and Innovation (CM6RI), Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Eljaoudi, Rachid",
+        "short_name": "Eljaoudi R",
+        "identifiers": [],
+        "affiliations": [
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "Hakmi, Mohammed",
+        "short_name": "Hakmi M",
+        "identifiers": [],
+        "affiliations": [
+          "Mohammed VI Center for Research and Innovation (CM6RI), Rabat, Morocco."
+        ]
+      },
+      {
+        "full_name": "El Hafidi, Naima",
+        "short_name": "El Hafidi N",
+        "identifiers": [
+          "0000-0002-8427-8805"
+        ],
+        "affiliations": [
+          "Pediatric Translational Clinical Research Unit, Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Biotechnology lab (MedBiotech) Bioinova Research Center, Medical and Pharmacy School, Mohammed V University in Rabat, Rabat, Morocco.",
+          "Mohammed VI Center for Research and Innovation (CM6RI), Rabat, Morocco.",
+          "Division of Pediatric immunoallergology and Infectious Diseases, Children University Hospital, Ibn Sina University Hospital, Rabat, Morocco."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PloS one"
+    ],
+    "journal_abbrev": [
+      "PLoS One"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/21 17:38",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43222349",
+      "19817875",
+      "24962707",
+      "29215267",
+      "12372256",
+      "21376381",
+      "42586282",
+      "15469902",
+      "17949983",
+      "42657169",
+      "19018480",
+      "17229736",
+      "10202051",
+      "11140379",
+      "17213309",
+      "23160469",
+      "22837718",
+      "23870269",
+      "25200405",
+      "33717090",
+      "25495558",
+      "25210148",
+      "17711847",
+      "32708183",
+      "16488394",
+      "24440360",
+      "17890224",
+      "17205972",
+      "25413351",
+      "42196261",
+      "17312144",
+      "10878810",
+      "25246631",
+      "10706671",
+      "12591280",
+      "41307241",
+      "10358064",
+      "16002738",
+      "17141616",
+      "22231303",
+      "12437929",
+      "27844185",
+      "39914658",
+      "9488710",
+      "12213210",
+      "9405671",
+      "26331277",
+      "27881679",
+      "22372637",
+      "17207458",
+      "11432863",
+      "11687573",
+      "40892789",
+      "30510251",
+      "24578721",
+      "42477528",
+      "26457828",
+      "35728285",
+      "12147689",
+      "42555301",
+      "25797047",
+      "30104412",
+      "41277739",
+      "37288801",
+      "41192394",
+      "40513331",
+      "41035657",
+      "43128922",
+      "16511828",
+      "25169059",
+      "40389825",
+      "41547173",
+      "41028104",
+      "16606694",
+      "18923421",
+      "33255942",
+      "42791474",
+      "16275905",
+      "29633905",
+      "36863659",
+      "23707428",
+      "36321557",
+      "40375073",
+      "20071330",
+      "42676364",
+      "41120341",
+      "23684068",
+      "31514372",
+      "20546529",
+      "42941742",
+      "41355503",
+      "12029088",
+      "19272406",
+      "42694451",
+      "43056942",
+      "41616039",
+      "12023040",
+      "15265696",
+      "18650809",
+      "24402308"
+    ],
+    "review": [
+      "43222349",
+      "17949983",
+      "19018480",
+      "22837718",
+      "25210148",
+      "32708183",
+      "26331277",
+      "33255942"
+    ],
+    "pmc": [
+      "13893103"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pone.0362673",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43222349/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

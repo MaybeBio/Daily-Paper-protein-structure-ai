@@ -1,0 +1,248 @@
+{
+  "identity": {
+    "pmid": "43226673",
+    "doi": "10.1021/acs.jpcb.6c07644",
+    "title": "3DRISM Solvation for Accurate and Large-Scale Protein Hydration Prediction and Mechanistic Interpretation."
+  },
+  "content": {
+    "abstract": "Solvation plays essential roles in protein stability, molecular recognition, and enzyme catalysis. The three-dimensional reference interaction site model (3DRISM), an integral equation theory of molecular solvation, provides an attractive balance between computational efficiency and predictive accuracy by explicitly predicting 3-dimensional hydration structures while avoiding the costly sampling required by explicit-solvent molecular dynamics (MD) simulations. However, its performance for protein-wide hydration prediction has not been systematically evaluated across a large and diverse set of protein structures, particularly in comparison with recent machine learning (ML) approaches. Here, we systematically benchmark 3DRISM against the state-of-the-art ML model, SuperWater, across its Train and Test data sets and an independently constructed Query data set of 3,139 protein structures outside its training domain. Across these data sets, 3DRISM achieves hydration-site prediction accuracy comparable to SuperWater. 3DRISM calculations performed with our EPISOL software package remain computationally efficient for large-scale applications. Comparison with explicit-solvent MD simulations of 20 randomly selected proteins further demonstrates that 3DRISM accurately reproduces equilibrium solvent density distributions across diverse local protein environments. Finally, using the periplasmic binding protein SiaP as a case study, we show that the solvent density predicted by 3DRISM directly captures mutation-induced solvent depletion within a buried ligand-binding pocket and accurately reconstructs the corresponding water positions involved in the hydrogen-bond network. By directly computing the equilibrium solvent distribution, 3DRISM provides mechanistic insight into water-mediated ligand recognition by revealing hydration changes that are difficult to capture using conventional explicit-solvent MD simulations, potentially due to the slow water exchange in the buried binding pocket. Our results establish 3DRISM as an accurate, computationally efficient, and mechanistically informative framework for large-scale protein hydration prediction and for understanding the roles of hydration in protein function.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Swanson, Peter C",
+        "Cao, Siqin",
+        "Liu, Zige",
+        "Srivastava, Vratin",
+        "Dong, Chengwei",
+        "Huang, Xuhui"
+      ],
+      "short_names": [
+        "Swanson PC",
+        "Cao S",
+        "Liu Z",
+        "Srivastava V",
+        "Dong C",
+        "Huang X"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5682-2172",
+        "ORCID: 0000-0001-9341-2570",
+        "ORCID: 0009-0000-6903-6421",
+        "ORCID: 0000-0002-7119-9358"
+      ],
+      "affiliations": [
+        "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+        "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+        "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+        "Biophysics Graduate Program, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+        "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+        "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+        "Biophysics Graduate Program, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Swanson, Peter C",
+        "short_name": "Swanson PC",
+        "identifiers": [],
+        "affiliations": [
+          "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+        ]
+      },
+      {
+        "full_name": "Cao, Siqin",
+        "short_name": "Cao S",
+        "identifiers": [
+          "0000-0002-5682-2172"
+        ],
+        "affiliations": [
+          "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+        ]
+      },
+      {
+        "full_name": "Liu, Zige",
+        "short_name": "Liu Z",
+        "identifiers": [],
+        "affiliations": [
+          "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+        ]
+      },
+      {
+        "full_name": "Srivastava, Vratin",
+        "short_name": "Srivastava V",
+        "identifiers": [
+          "0000-0001-9341-2570"
+        ],
+        "affiliations": [
+          "Biophysics Graduate Program, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+        ]
+      },
+      {
+        "full_name": "Dong, Chengwei",
+        "short_name": "Dong C",
+        "identifiers": [
+          "0009-0000-6903-6421"
+        ],
+        "affiliations": [
+          "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+        ]
+      },
+      {
+        "full_name": "Huang, Xuhui",
+        "short_name": "Huang X",
+        "identifiers": [
+          "0000-0002-7119-9358"
+        ],
+        "affiliations": [
+          "Theoretical Chemistry Institute, Department of Chemistry, University of Wisconsin-Madison, Madison, Wisconsin53706, United States.",
+          "Biophysics Graduate Program, University of Wisconsin-Madison, Madison, Wisconsin53706, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "The journal of physical chemistry. B"
+    ],
+    "journal_abbrev": [
+      "J Phys Chem B"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/22 11:31",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43226673",
+      "36282904",
+      "26593838",
+      "41186380",
+      "28064081",
+      "42475469",
+      "25261777",
+      "34064655",
+      "20816074",
+      "36856731",
+      "39605426",
+      "42912948",
+      "41427731",
+      "43010092",
+      "23912807",
+      "22497310",
+      "41413259",
+      "30811210",
+      "24803860",
+      "17397537",
+      "43063774",
+      "29544055",
+      "28966016",
+      "24387356",
+      "28127402",
+      "26615695",
+      "22183548",
+      "21728337",
+      "41574593",
+      "26609601",
+      "30865440",
+      "39027274",
+      "12889983",
+      "41312842",
+      "22004761",
+      "41845179",
+      "31025866",
+      "41329059",
+      "26642995",
+      "20552986",
+      "33938216",
+      "32401510",
+      "33119305",
+      "30057902",
+      "23505345",
+      "26236174",
+      "27995260",
+      "35637786",
+      "36703428",
+      "18366628",
+      "43056942",
+      "19222271",
+      "42793074",
+      "28565907",
+      "26980273",
+      "27312562",
+      "11948578",
+      "17683370",
+      "38430110",
+      "38579126",
+      "22852591",
+      "31922753",
+      "43204530",
+      "39679504",
+      "8159663",
+      "29308882",
+      "24622881",
+      "39582894",
+      "36324248",
+      "24748852",
+      "30289252",
+      "42720373",
+      "39998168",
+      "25260065",
+      "42015301",
+      "42503776",
+      "32666522",
+      "15959866",
+      "22397751",
+      "29726604",
+      "19754142",
+      "23763625",
+      "21174421",
+      "42043606",
+      "35593869",
+      "42476971",
+      "38236500",
+      "26574393",
+      "40143108",
+      "42915327",
+      "34170125",
+      "40211304",
+      "30640456",
+      "31291328",
+      "43125356",
+      "20377884",
+      "30199638",
+      "24320250",
+      "38147689",
+      "41977286"
+    ],
+    "review": [
+      "43226673",
+      "34064655"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jpcbfk/article-lookup/doi/10.1021/acs.jpcb.6c07644",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

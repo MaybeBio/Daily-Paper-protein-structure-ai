@@ -1,0 +1,306 @@
+{
+  "identity": {
+    "pmid": "43219884",
+    "doi": "10.1002/cbic.70628",
+    "title": "Exploration of De Novo Protein Properties and Identification of Similar Natural Proteins."
+  },
+  "content": {
+    "abstract": "De novo proteins designed by computational algorithms and artificial intelligence often exhibit high expression yields and thermal resistance while displaying structurally rigid and idealized folds. While these designed structures indeed often fold accurately, we hypothesize that these idealized properties limit specialized function, as this requires both structure and dynamics. In this study, a classifier was trained on structure-derived features to differentiate de novo and natural protein domains. Utilizing this model to search the AlphaFold database, we identified natural proteins that mirror the \"idealized\" characteristics of de novo designs. Interestingly, we observed that especially archaea that are not just phylogenetically very distant to humans but also thrive in many different extremes that require higher overall robustness, possess enriched number of those proteins. Furthermore, experimental characterization of eight structurally de novo classified natural proteins from different species revealed that these proteins also possess similar properties. This finding supports the idea that de novo proteins represent only a small proportion of protein space and protein design yet has to uncover more complex topologies and functions.",
+    "keywords": [
+      "de novo proteins",
+      "protein design",
+      "protein properties",
+      "protein structures",
+      "structural classification"
+    ],
+    "mesh_terms": [
+      "*Proteins/chemistry",
+      "Databases, Protein",
+      "Humans",
+      "Algorithms",
+      "Protein Folding",
+      "Protein Conformation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Klier, Johannes",
+        "Rieger, Dominic",
+        "Ertelt, Moritz",
+        "Fiedler, Erik",
+        "Haupts, Ulrich",
+        "Meiler, Jens",
+        "Schoeder, Clara T"
+      ],
+      "short_names": [
+        "Klier J",
+        "Rieger D",
+        "Ertelt M",
+        "Fiedler E",
+        "Haupts U",
+        "Meiler J",
+        "Schoeder CT"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-7186-992X",
+        "ORCID: 0000-0002-4664-961X"
+      ],
+      "affiliations": [
+        "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+        "School of Embedded Composite Artificial Intelligence, SECAI, Dresden/Leipzig, Germany.",
+        "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+        "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+        "Center for Scalable Data Analytics and Artificial Intelligence ScaDS.AI, Dresden/Leipzig, Germany.",
+        "Navigo Proteins GmbH, Halle (Saale), Germany.",
+        "Navigo Proteins GmbH, Halle (Saale), Germany.",
+        "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+        "School of Embedded Composite Artificial Intelligence, SECAI, Dresden/Leipzig, Germany.",
+        "Center for Scalable Data Analytics and Artificial Intelligence ScaDS.AI, Dresden/Leipzig, Germany.",
+        "Department of Chemistry, Department of Pharmacology, Center for Structural Biology, Institute of Chemical Biology, Center for Applied Artificial Intelligence in Protein Dynamics, Vanderbilt University, Nashville, Tennessee, USA.",
+        "Faculty of Mathematics and Informatics, Institute for Computer Science, University Leipzig, Leipzig, Germany.",
+        "Faculty of Chemistry and Mineralogy, Wilhelm Ostwald Institute for Physical and Theoretical Chemistry, University Leipzig, Leipzig, Germany.",
+        "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+        "School of Embedded Composite Artificial Intelligence, SECAI, Dresden/Leipzig, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Klier, Johannes",
+        "short_name": "Klier J",
+        "identifiers": [
+          "0009-0009-7186-992X"
+        ],
+        "affiliations": [
+          "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+          "School of Embedded Composite Artificial Intelligence, SECAI, Dresden/Leipzig, Germany."
+        ]
+      },
+      {
+        "full_name": "Rieger, Dominic",
+        "short_name": "Rieger D",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany."
+        ]
+      },
+      {
+        "full_name": "Ertelt, Moritz",
+        "short_name": "Ertelt M",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+          "Center for Scalable Data Analytics and Artificial Intelligence ScaDS.AI, Dresden/Leipzig, Germany."
+        ]
+      },
+      {
+        "full_name": "Fiedler, Erik",
+        "short_name": "Fiedler E",
+        "identifiers": [],
+        "affiliations": [
+          "Navigo Proteins GmbH, Halle (Saale), Germany."
+        ]
+      },
+      {
+        "full_name": "Haupts, Ulrich",
+        "short_name": "Haupts U",
+        "identifiers": [],
+        "affiliations": [
+          "Navigo Proteins GmbH, Halle (Saale), Germany."
+        ]
+      },
+      {
+        "full_name": "Meiler, Jens",
+        "short_name": "Meiler J",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+          "School of Embedded Composite Artificial Intelligence, SECAI, Dresden/Leipzig, Germany.",
+          "Center for Scalable Data Analytics and Artificial Intelligence ScaDS.AI, Dresden/Leipzig, Germany.",
+          "Department of Chemistry, Department of Pharmacology, Center for Structural Biology, Institute of Chemical Biology, Center for Applied Artificial Intelligence in Protein Dynamics, Vanderbilt University, Nashville, Tennessee, USA.",
+          "Faculty of Mathematics and Informatics, Institute for Computer Science, University Leipzig, Leipzig, Germany.",
+          "Faculty of Chemistry and Mineralogy, Wilhelm Ostwald Institute for Physical and Theoretical Chemistry, University Leipzig, Leipzig, Germany."
+        ]
+      },
+      {
+        "full_name": "Schoeder, Clara T",
+        "short_name": "Schoeder CT",
+        "identifiers": [
+          "0000-0002-4664-961X"
+        ],
+        "affiliations": [
+          "Faculty of Medicine, Institute for Drug Discovery, Leipzig University, Leipzig, Germany.",
+          "School of Embedded Composite Artificial Intelligence, SECAI, Dresden/Leipzig, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Chembiochem : a European journal of chemical biology"
+    ],
+    "journal_abbrev": [
+      "Chembiochem"
+    ],
+    "pub_date": "2026 Dec 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/21 11:44",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43219884",
+      "43062557",
+      "38226524",
+      "36656852",
+      "36252041",
+      "37165539",
+      "23912807",
+      "27914055",
+      "8229093",
+      "39383860",
+      "33229587",
+      "32041676",
+      "18075169",
+      "37875492",
+      "38380781",
+      "39212966",
+      "38723111",
+      "11583155",
+      "15609306",
+      "42915624",
+      "36897987",
+      "28706065",
+      "31107659",
+      "19240216",
+      "32324903",
+      "38306980",
+      "36418330",
+      "20017215",
+      "42072649",
+      "33398169",
+      "36275629",
+      "26498191",
+      "34298061",
+      "12473459",
+      "34807909",
+      "33744284",
+      "41556605",
+      "30458007",
+      "39635823",
+      "37707513",
+      "26595462",
+      "30452434",
+      "27911735",
+      "28056090",
+      "38501461",
+      "40527958",
+      "37113259",
+      "33957009",
+      "41201924",
+      "32188784",
+      "21079678",
+      "38898281",
+      "25677872",
+      "25436908",
+      "39591473",
+      "37400653",
+      "9636274",
+      "35762713",
+      "20329752",
+      "19171972",
+      "7654350",
+      "42028635",
+      "25581562",
+      "33320432",
+      "29389072",
+      "39384986",
+      "19646450",
+      "23173050",
+      "35896542",
+      "15162481",
+      "14512345",
+      "38864690",
+      "41007412",
+      "40852847",
+      "38177681",
+      "40502157",
+      "18294960",
+      "41284920",
+      "33964630",
+      "39584325",
+      "34865275",
+      "26707197",
+      "38496615",
+      "10651035",
+      "12088285",
+      "24564500",
+      "27128902",
+      "38663170",
+      "9649370",
+      "23108912",
+      "39197652",
+      "33723882",
+      "37024625",
+      "34271011",
+      "36321557",
+      "38597156",
+      "41325379",
+      "7649401",
+      "31336332",
+      "33249652"
+    ],
+    "review": [
+      "43219884",
+      "8229093",
+      "32041676",
+      "32324903",
+      "38306980",
+      "34298061",
+      "33744284",
+      "39635823",
+      "27911735",
+      "7654350",
+      "29389072",
+      "15162481",
+      "41007412",
+      "33964630",
+      "39584325",
+      "12088285",
+      "38663170",
+      "36321557",
+      "7649401"
+    ],
+    "pmc": [
+      "13890440"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43219884/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1002/cbic.70628",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

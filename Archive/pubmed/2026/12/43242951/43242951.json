@@ -1,0 +1,165 @@
+{
+  "identity": {
+    "pmid": "43242951",
+    "doi": "10.1016/j.bioorg.2026.110964",
+    "title": "STD NMR-validated modelling of protein-glycan complexes from AlphaFold2 structures."
+  },
+  "content": {
+    "abstract": "Protein-glycan interactions play a crucial role in essential biological processes and host-pathogen recognition. Understanding these interactions at the atomic level is fundamental to develop increasingly effective drugs. With the advent of AlphaFold and alike AI-based methods for protein structure prediction, we can now access structures of the vast majority of protein receptors that are otherwise absent in the PDB database. However, although AlphaFold models generally represent the overall fold of the protein with good accuracy, the architectures of the binding sites are commonly ill-defined, particularly regarding side chain orientations. Further, while Deep-Learning-based co-folding models such as Boltz-2 have recently revolutionized the area of 3D structure prediction of protein-ligand complexes, they suffer from important flaws regarding the correct prediction of binding poses for protein-glycan complexes. Here, we have developed a new protocol, combining standard molecular modelling approaches with quantitative STD NMR binding mode validation, for the generation of experimentally-validated 3D models of protein-glycomimetic complexes starting from AlphaFold2 protein structures. To validate our approach, we have studied the interactions of alpha-glucosidase with two different sp(2)-iminosugar derivatives, a class of molecules with remarkable inhibitory activity against various glycosidases. Notably, the active site identified by our protocol corresponds to the catalytic site reported for proteins of the same family. On the contrary, neither ligand docking on the intact AlphaFold2 structure nor the Boltz-2 predictions yielded poses compatible with the experimental STD NMR epitope maps. Our approach allows the generation of experimentally-validated 3D models of protein-glycomimetic binding modes in the absence of crystallographic structures and where co-folding prediction models perform poorly.",
+    "keywords": [
+      "AlphaFold2",
+      "Binding mode 3D model validation",
+      "Boltz-2",
+      "Ligand epitope mapping",
+      "Protein-glycan complexes",
+      "STD NMR"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Betances-Mora, Adelyn M",
+        "Rocha, Gabriel",
+        "Padilla-Perez, M Carmen",
+        "Medina Galera, Angela",
+        "Sanchez-Fernandez, Elena M",
+        "Ortiz Mellet, Carmen",
+        "Valverde, Pablo",
+        "Angulo, Jesus",
+        "Munoz-Garcia, Juan C"
+      ],
+      "short_names": [
+        "Betances-Mora AM",
+        "Rocha G",
+        "Padilla-Perez MC",
+        "Medina Galera A",
+        "Sanchez-Fernandez EM",
+        "Ortiz Mellet C",
+        "Valverde P",
+        "Angulo J",
+        "Munoz-Garcia JC"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Americo Vespucio St, 41092 Seville, Spain.",
+        "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Americo Vespucio St, 41092 Seville, Spain.",
+        "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. Garcia Gonzalez St, 41012 Seville, Spain.",
+        "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. Garcia Gonzalez St, 41012 Seville, Spain.",
+        "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. Garcia Gonzalez St, 41012 Seville, Spain.",
+        "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. Garcia Gonzalez St, 41012 Seville, Spain.",
+        "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Americo Vespucio St, 41092 Seville, Spain.",
+        "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Americo Vespucio St, 41092 Seville, Spain.",
+        "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Americo Vespucio St, 41092 Seville, Spain. Electronic address: juan.munioz@iiq.csic.es."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Betances-Mora, Adelyn M",
+        "short_name": "Betances-Mora AM",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Américo Vespucio St, 41092 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Rocha, Gabriel",
+        "short_name": "Rocha G",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Américo Vespucio St, 41092 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Padilla-Pérez, M Carmen",
+        "short_name": "Padilla-Pérez MC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. García González St, 41012 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Medina Galera, Ángela",
+        "short_name": "Medina Galera Á",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. García González St, 41012 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Sánchez-Fernández, Elena M",
+        "short_name": "Sánchez-Fernández EM",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. García González St, 41012 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Ortiz Mellet, Carmen",
+        "short_name": "Ortiz Mellet C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Organic Chemistry, Faculty of Chemistry, University of Seville, 1 Prof. García González St, 41012 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Valverde, Pablo",
+        "short_name": "Valverde P",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Américo Vespucio St, 41092 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Angulo, Jesús",
+        "short_name": "Angulo J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Américo Vespucio St, 41092 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Muñoz-García, Juan C",
+        "short_name": "Muñoz-García JC",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Chemical Research (IIQ), CSIC-University of Seville, 49 Américo Vespucio St, 41092 Seville, Spain. Electronic address: juan.munioz@iiq.csic.es."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioorganic chemistry"
+    ],
+    "journal_abbrev": [
+      "Bioorg Chem"
+    ],
+    "pub_date": "2026 Dec 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/26 23:30",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43242951"
+    ],
+    "review": [
+      "43242951"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

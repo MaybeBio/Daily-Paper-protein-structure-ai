@@ -1,0 +1,262 @@
+{
+  "identity": {
+    "pmid": "43239851",
+    "doi": "10.1002/minf.70072",
+    "title": "MAAMUT: A Structure-Based Deep Learning Model to Predict Amino Acid Mutations Affecting Protein Stability."
+  },
+  "content": {
+    "abstract": "Amino acid mutations can have profound implications for drug discovery, from modifying binding cavity interactions to affecting protein stability. Modern deep learning models based on thousands of protein structures offer new ways to identify amino acid positions most susceptible to affecting protein stability upon mutation. Using local microenvironments surrounding amino acid positions in protein structures, we constructed a three-dimensional convolutional neural network (3D-CNN) model of amino acid mutations (MAAMUT) to identify residues likely leading to protein destabilization upon mutation. MAAMUT was trained on enzyme structures and tested on all available structures for G protein-coupled receptors and nuclear receptors. The use of MAAMUT to detect amino acid positions likely affecting protein stability was further validated against data from two large mutational databases (FireProtDB and ThermoMutDB) and deep mutational scanning experiments on the KRAS oncogene. When benchmarked against other methods (FoldX and ThermoMPNN), MAAMUT's performance on the identification of amino acid destabilizing positions was comparable, at low computational cost.",
+    "keywords": [
+      "KRAS",
+      "amino acid",
+      "computational biology",
+      "convolutional neural network",
+      "deep learning",
+      "drug discovery",
+      "mutation",
+      "nuclear receptor",
+      "protein structure"
+    ],
+    "mesh_terms": [
+      "*Deep Learning",
+      "Protein Stability",
+      "*Mutation",
+      "*Amino Acids/genetics/chemistry",
+      "Humans",
+      "Proto-Oncogene Proteins p21(ras)/genetics/chemistry",
+      "Convolutional Neural Networks",
+      "Models, Molecular",
+      "Protein Conformation",
+      "Receptors, G-Protein-Coupled/chemistry/genetics",
+      "Computational Biology/methods",
+      "*Proteins/chemistry/genetics"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Busoms, Jordi",
+        "Fortuny, Laia",
+        "Jalencas, Xavier",
+        "Mestres, Jordi"
+      ],
+      "short_names": [
+        "Busoms J",
+        "Fortuny L",
+        "Jalencas X",
+        "Mestres J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5518-7250",
+        "ORCID: 0009-0006-0412-6358",
+        "ORCID: 0000-0003-3818-0855",
+        "ORCID: 0000-0002-5202-4501"
+      ],
+      "affiliations": [
+        "Institut de Quimica Computacional i Catalisi, Facultat de Ciencies, Universitat de Girona, Girona, Catalonia, Spain.",
+        "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain.",
+        "Institut de Quimica Computacional i Catalisi, Facultat de Ciencies, Universitat de Girona, Girona, Catalonia, Spain.",
+        "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain.",
+        "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain.",
+        "Institut de Quimica Computacional i Catalisi, Facultat de Ciencies, Universitat de Girona, Girona, Catalonia, Spain.",
+        "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Busoms, Jordi",
+        "short_name": "Busoms J",
+        "identifiers": [
+          "0000-0002-5518-7250"
+        ],
+        "affiliations": [
+          "Institut de Quimica Computacional i Catalisi, Facultat de Ciencies, Universitat de Girona, Girona, Catalonia, Spain.",
+          "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Fortuny, Laia",
+        "short_name": "Fortuny L",
+        "identifiers": [
+          "0009-0006-0412-6358"
+        ],
+        "affiliations": [
+          "Institut de Quimica Computacional i Catalisi, Facultat de Ciencies, Universitat de Girona, Girona, Catalonia, Spain.",
+          "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Jalencas, Xavier",
+        "short_name": "Jalencas X",
+        "identifiers": [
+          "0000-0003-3818-0855"
+        ],
+        "affiliations": [
+          "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain."
+        ]
+      },
+      {
+        "full_name": "Mestres, Jordi",
+        "short_name": "Mestres J",
+        "identifiers": [
+          "0000-0002-5202-4501"
+        ],
+        "affiliations": [
+          "Institut de Quimica Computacional i Catalisi, Facultat de Ciencies, Universitat de Girona, Girona, Catalonia, Spain.",
+          "Chemotargets SL, Parc Cientific de Barcelona, Barcelona, Catalonia, Spain."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular informatics"
+    ],
+    "journal_abbrev": [
+      "Mol Inform"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/24 17:36",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43239851",
+      "34058752",
+      "40662839",
+      "38501649",
+      "40375059",
+      "37356902",
+      "31693276",
+      "41880461",
+      "35061689",
+      "39576667",
+      "42962663",
+      "33064458",
+      "14635123",
+      "38285937",
+      "38300863",
+      "28615003",
+      "40054795",
+      "30419785",
+      "33253214",
+      "30808287",
+      "39198740",
+      "41021316",
+      "38084744",
+      "40174317",
+      "32517697",
+      "31021322",
+      "31906171",
+      "33378330",
+      "37243972",
+      "35073170",
+      "28950905",
+      "24623120",
+      "42412831",
+      "43125356",
+      "38084013",
+      "40418077",
+      "33106425",
+      "30909106",
+      "19432540",
+      "19054789",
+      "39543031",
+      "31208331",
+      "31199797",
+      "42721445",
+      "39457474",
+      "28248518",
+      "40715235",
+      "28644022",
+      "1637501",
+      "40811092",
+      "39637461",
+      "30939415",
+      "40448386",
+      "40314227",
+      "25941399",
+      "29382060",
+      "36576775",
+      "30117637",
+      "41795206",
+      "41422228",
+      "34751854",
+      "28403668",
+      "8832375",
+      "40689530",
+      "38830995",
+      "2694933",
+      "40565067",
+      "40569048",
+      "27914049",
+      "33513018",
+      "30419784",
+      "41383018",
+      "21524307",
+      "33993559",
+      "37184062",
+      "39710177",
+      "28368587",
+      "42350672",
+      "41290782",
+      "22847407",
+      "39223474",
+      "27315797",
+      "28056090",
+      "30409826",
+      "28710274",
+      "31388850",
+      "42192491",
+      "39386633",
+      "30298389",
+      "41634166",
+      "34815338",
+      "10873472",
+      "20949088",
+      "34445537",
+      "29492997",
+      "39318275",
+      "41759455",
+      "30620738",
+      "17483510",
+      "39115336"
+    ],
+    "review": [
+      "43239851",
+      "24623120",
+      "30909106",
+      "39637461"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/minf.70072",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1550",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

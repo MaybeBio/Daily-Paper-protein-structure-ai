@@ -1,0 +1,556 @@
+{
+  "identity": {
+    "pmid": "43214617",
+    "doi": "10.1016/j.isci.2026.118438",
+    "title": "Functional and structural characterization of a combination of pan-sarbecovirus antibodies with potent antiviral activity."
+  },
+  "content": {
+    "abstract": "Sarbecoviruses, a subgenus of coronaviruses, include strains with zoonotic spillover risk as exemplified by recent outbreaks (SARS-CoV-1, SARS-CoV-2). Monoclonal antibodies targeting conserved spike protein regions (receptor-binding domain [RBD] class 4, S2 fusion machinery) exhibit broad sarbecovirus neutralization, but their utility has been impacted by immune selection leading to escape and suboptimal neutralization. Using structure-conditioned machine learning protein design we optimized two broadly neutralizing sarbecovirus antibodies to rescue the activity of a class 4 anti-RBD antibody against Omicron variants and improve the neutralization profile of an anti-S2 stem antibody, resulting in the identification of lead candidates PRO-37587 and GB-0669. Both antibodies displayed remarkable resilience to SARS-CoV-2 evolution. Structural analyses elucidated the mechanistic basis of their broad neutralization profiles. In combination, these antibodies exhibited improved SARS-CoV-2 neutralization in vitro and in vivo and a higher barrier to resistance. These findings support further evaluation of such antibody combination as countermeasure against current and emerging sarbecoviruses.",
+    "keywords": [
+      "COVID-19",
+      "S2 stem",
+      "SARS-CoV-2",
+      "broadly neutralizing antibody",
+      "coronavirus",
+      "cryo-EM",
+      "cryptic epitope",
+      "sarbecovirus",
+      "spike",
+      "viral escape"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Marden, Grace C",
+        "Schmitt, Kimberly P",
+        "Zimmerman, Maxwell I",
+        "Ramos, Alex H",
+        "Menzenski, Monica Z",
+        "Sharma, Geetika",
+        "Li, Hongru",
+        "Carlin, Eric",
+        "Jecrois, Anne",
+        "Morales-Perez, Claudio L",
+        "Palovcak, Eugene",
+        "Garlick, Joseph D",
+        "Hannigan, Brett",
+        "Russell, Pamela",
+        "Federman, Ross S",
+        "Leung, Alan",
+        "Leon Vargas, Nicole",
+        "Shaban, Nadine M",
+        "Vaidya, Vishvesha",
+        "Towler, Hannah",
+        "Joh, Nathan H",
+        "Lord, Dana M",
+        "Tao, Jenhan",
+        "Costello, Zak",
+        "Frappier, Vincent",
+        "Hopson, Kristen",
+        "Pegu, Amarendra",
+        "Koh, Gavin C K W",
+        "Van Epps, Heather",
+        "Root, Adam",
+        "Grigoryan, Gevorg",
+        "Hazuda, Daria",
+        "Borriello, Francesco"
+      ],
+      "short_names": [
+        "Marden GC",
+        "Schmitt KP",
+        "Zimmerman MI",
+        "Ramos AH",
+        "Menzenski MZ",
+        "Sharma G",
+        "Li H",
+        "Carlin E",
+        "Jecrois A",
+        "Morales-Perez CL",
+        "Palovcak E",
+        "Garlick JD",
+        "Hannigan B",
+        "Russell P",
+        "Federman RS",
+        "Leung A",
+        "Leon Vargas N",
+        "Shaban NM",
+        "Vaidya V",
+        "Towler H",
+        "Joh NH",
+        "Lord DM",
+        "Tao J",
+        "Costello Z",
+        "Frappier V",
+        "Hopson K",
+        "Pegu A",
+        "Koh GCKW",
+        "Van Epps H",
+        "Root A",
+        "Grigoryan G",
+        "Hazuda D",
+        "Borriello F"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA.",
+        "Generate:Biomedicines, Somerville, MA 02143, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Marden, Grace C",
+        "short_name": "Marden GC",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Schmitt, Kimberly P",
+        "short_name": "Schmitt KP",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Zimmerman, Maxwell I",
+        "short_name": "Zimmerman MI",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Ramos, Alex H",
+        "short_name": "Ramos AH",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Menzenski, Monica Z",
+        "short_name": "Menzenski MZ",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Sharma, Geetika",
+        "short_name": "Sharma G",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Li, Hongru",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Carlin, Eric",
+        "short_name": "Carlin E",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Jecrois, Anne",
+        "short_name": "Jecrois A",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Morales-Perez, Claudio L",
+        "short_name": "Morales-Perez CL",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Palovcak, Eugene",
+        "short_name": "Palovcak E",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Garlick, Joseph D",
+        "short_name": "Garlick JD",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Hannigan, Brett",
+        "short_name": "Hannigan B",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Russell, Pamela",
+        "short_name": "Russell P",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Federman, Ross S",
+        "short_name": "Federman RS",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Leung, Alan",
+        "short_name": "Leung A",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Leon Vargas, Nicole",
+        "short_name": "Leon Vargas N",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Shaban, Nadine M",
+        "short_name": "Shaban NM",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Vaidya, Vishvesha",
+        "short_name": "Vaidya V",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Towler, Hannah",
+        "short_name": "Towler H",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Joh, Nathan H",
+        "short_name": "Joh NH",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Lord, Dana M",
+        "short_name": "Lord DM",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Tao, Jenhan",
+        "short_name": "Tao J",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Costello, Zak",
+        "short_name": "Costello Z",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Frappier, Vincent",
+        "short_name": "Frappier V",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Hopson, Kristen",
+        "short_name": "Hopson K",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Pegu, Amarendra",
+        "short_name": "Pegu A",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Koh, Gavin C K W",
+        "short_name": "Koh GCKW",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Van Epps, Heather",
+        "short_name": "Van Epps H",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Root, Adam",
+        "short_name": "Root A",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Grigoryan, Gevorg",
+        "short_name": "Grigoryan G",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Hazuda, Daria",
+        "short_name": "Hazuda D",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      },
+      {
+        "full_name": "Borriello, Francesco",
+        "short_name": "Borriello F",
+        "identifiers": [],
+        "affiliations": [
+          "Generate:Biomedicines, Somerville, MA 02143, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "iScience"
+    ],
+    "journal_abbrev": [
+      "iScience"
+    ],
+    "pub_date": "2026 Dec 22",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/20 01:16",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43214617",
+      "37367229",
+      "40742150",
+      "37395646",
+      "34534459",
+      "37578234",
+      "38175758",
+      "41222229",
+      "34033342",
+      "39466880",
+      "25231316",
+      "36370711",
+      "38712126",
+      "35916510",
+      "39189731",
+      "39772622",
+      "40215243",
+      "34836485",
+      "42084370",
+      "40059135",
+      "41008647",
+      "39494911",
+      "38109549",
+      "33851169",
+      "43021362",
+      "41738780",
+      "43112379",
+      "42327030",
+      "39438493",
+      "34671769",
+      "34607456",
+      "41157557",
+      "35924918",
+      "39985112",
+      "34261126",
+      "40135898",
+      "35293796",
+      "40402246",
+      "40317517",
+      "36573441",
+      "36889306",
+      "36897979",
+      "36414178",
+      "34781736",
+      "34788600",
+      "35443747",
+      "42186224",
+      "34726473",
+      "35972290",
+      "36711543",
+      "34971573",
+      "39093891",
+      "35438546",
+      "41910260",
+      "39470577",
+      "35654851",
+      "40498855",
+      "35016195",
+      "37494438",
+      "27795425",
+      "33836142",
+      "36575191",
+      "37131698",
+      "40627497",
+      "42258728",
+      "38415660",
+      "36004719",
+      "36493787",
+      "42530330",
+      "33948592",
+      "34643438",
+      "35738279",
+      "35411021",
+      "34280951",
+      "34987630",
+      "39955548",
+      "42554515",
+      "35583124",
+      "39165108",
+      "40573332",
+      "40376091",
+      "40872744",
+      "34313527",
+      "36550570",
+      "40001552",
+      "34373853",
+      "40901470",
+      "38879565",
+      "36302375",
+      "42123600",
+      "38143750",
+      "42827976",
+      "39339934",
+      "38019013",
+      "42446369",
+      "33758839",
+      "36618428",
+      "35030983",
+      "38077368",
+      "35080430"
+    ],
+    "review": [
+      "43214617"
+    ],
+    "pmc": [
+      "13883561"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2589-0042(26)03821-6",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43214617/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-438",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

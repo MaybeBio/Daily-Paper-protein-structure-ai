@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "pmid": "43228745",
+    "doi": "10.1021/acs.jctc.6c01682",
+    "title": "Edge-Aware Graph Attention Networks for Interpreting Biophysical Mechanisms from Molecular Dynamics Simulations."
+  },
+  "content": {
+    "abstract": "Graph attention networks (GATs) are emerging as powerful tools for learning biomolecular dynamics, yet extracting mechanistic insight from learned attention remains challenging. Here, we present an interpretable AI approach that combines molecular dynamics (MD) prediction with mechanistic interpretation through attention-derived communication networks. We develop three edge-aware GAT models horizontal line edge-conditioned, edge-injected, and edge-gated horizontal line that differ in how edge information is incorporated during message passing. Our edge-aware GAT models enable accurate prediction of MD trajectories while recovering complementary aspects of residue communication. Application to Chignolin and HIV-1 protease demonstrates their ability to characterize communication networks underlying protein folding, allostery, and mutation-induced functional remodeling. Analysis of the communication networks using graph-based descriptors of communication throughput, intensity, and relay revealed that the edge-conditioned model preferentially emphasizes communication hubs characterized by high communication throughput and intensity; the edge-injected model preferentially highlights high-intensity communication within functionally important regions; and the edge-gated model most clearly resolves long-range communication relay. This complementarity can guide the selection of edge-aware architectures according to the biological question under investigation. Overall, this approach provides an interpretable AI strategy for uncovering the communication mechanisms that underlie folding, allostery, and long-range signal propagation in molecular machines, while also supporting AI-guided modulation of biomolecular function and rational protein engineering.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ahsan, Mohd",
+        "Pindi, Chinmai",
+        "Rodriguez, Larry",
+        "Shah, Paaras",
+        "Palermo, Giulia"
+      ],
+      "short_names": [
+        "Ahsan M",
+        "Pindi C",
+        "Rodriguez L",
+        "Shah P",
+        "Palermo G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2527-7204",
+        "ORCID: 0000-0003-1404-8737"
+      ],
+      "affiliations": [
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States.",
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States.",
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States.",
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States.",
+        "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ahsan, Mohd",
+        "short_name": "Ahsan M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States."
+        ]
+      },
+      {
+        "full_name": "Pindi, Chinmai",
+        "short_name": "Pindi C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States."
+        ]
+      },
+      {
+        "full_name": "Rodriguez, Larry",
+        "short_name": "Rodriguez L",
+        "identifiers": [
+          "0000-0002-2527-7204"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States."
+        ]
+      },
+      {
+        "full_name": "Shah, Paaras",
+        "short_name": "Shah P",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States."
+        ]
+      },
+      {
+        "full_name": "Palermo, Giulia",
+        "short_name": "Palermo G",
+        "identifiers": [
+          "0000-0003-1404-8737"
+        ],
+        "affiliations": [
+          "Department of Chemistry and Biochemistry, University of California Los Angeles, 607 Charles E Young Dr E, Los Angeles, California90095, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of chemical theory and computation"
+    ],
+    "journal_abbrev": [
+      "J Chem Theory Comput"
+    ],
+    "pub_date": "2026 Dec 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 05:32",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43228745",
+      "42999075",
+      "42475469",
+      "43010092",
+      "23912807",
+      "41537309",
+      "42579672",
+      "41986548",
+      "40421418",
+      "34294047",
+      "40602636",
+      "42766171",
+      "41441912",
+      "37807013",
+      "42766632",
+      "40799569",
+      "41747416",
+      "41249334",
+      "41945943",
+      "42642697",
+      "42854309",
+      "43185987",
+      "42083374",
+      "42923537",
+      "42495185",
+      "43146303",
+      "39582056",
+      "43155501",
+      "42297851",
+      "42104818",
+      "42362709",
+      "42723829",
+      "42955685",
+      "37686486",
+      "43029725",
+      "41570305",
+      "42368064",
+      "43159666",
+      "42439998",
+      "42974613",
+      "42567082",
+      "43062557",
+      "41231702",
+      "37497802",
+      "38952819",
+      "42701218",
+      "35351887",
+      "35568532",
+      "42169426",
+      "42691127",
+      "42114554",
+      "42339397",
+      "42541540",
+      "41509447",
+      "43093726",
+      "42719132",
+      "41589955",
+      "41461853",
+      "42574814",
+      "40666904",
+      "41436386",
+      "42956631",
+      "40279083",
+      "42450193",
+      "41280230",
+      "35286265",
+      "43151279",
+      "41750401",
+      "39655478",
+      "41993534",
+      "40641005",
+      "40528360",
+      "41214806",
+      "42074175",
+      "42040620",
+      "43041415",
+      "42029797",
+      "33951729",
+      "42429765",
+      "40742756",
+      "37018297",
+      "33706810",
+      "31559017",
+      "42590744",
+      "42833168",
+      "40898595",
+      "41855083",
+      "40826117",
+      "33430988",
+      "41886916",
+      "41505730",
+      "42893649",
+      "42832525",
+      "40997769",
+      "19300478",
+      "42770003",
+      "34845619",
+      "42386878",
+      "42994031",
+      "42402162"
+    ],
+    "review": [
+      "43228745",
+      "41747416",
+      "42495185",
+      "43029725",
+      "41589955",
+      "41750401"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pubs.acs.org/jctcce/article-lookup/doi/10.1021/acs.jctc.6c01682",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

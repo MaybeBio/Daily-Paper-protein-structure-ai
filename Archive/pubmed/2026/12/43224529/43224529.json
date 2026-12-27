@@ -1,0 +1,238 @@
+{
+  "identity": {
+    "pmid": "43224529",
+    "doi": "10.1186/s13321-026-01285-4",
+    "title": "Analysis of structural errors in the AlphaFold DB v4 and v6﻿."
+  },
+  "content": {
+    "abstract": "3D protein structures predicted using machine-learning techniques have become routinely used in research. One of the major sources of the predicted structures is the AlphaFold DB, providing predictions for over 240 million proteins. For a proper interpretation of predicted protein structures, it is crucial to consider the prediction confidence. Regions with the highest confidence in predicted structures are expected to be modelled with high accuracy and should be suitable for any application that benefits from high accuracy (e.g. characterizing binding sites). Recently (October 2025), a new version of predictions in the AlphaFold DB was released (v6). In this paper, we analyse the number of structural errors in the newest version of predictions (v6) for Swiss-Prot sequences and compare the results with the last major prediction version (v4). In the analysis, we understand structural error as any inconsistency between the set of expected bonds according to the Chemical Component Dictionary (CCD) and the set of bonds actually estimated by the RDKit tool. Thus, we checked both for clashes (cases where atoms which should not be bonded are too close and so a bond between them is estimated) and for broken bonds (cases where atoms which should be bonded are too distant and so no bond between them is estimated). The results show a notable decrease in the number of structural errors, especially in the highest-confidence regions. Within v4, we detected 17﻿ 498 structural errors, including 6﻿ 385 in the highest-confidence regions. Meanwhile, we found 3﻿ 932 in v6, of which 259 were in the regions with the highest confidence. However, the decrease in the number of structural errors in v6 originates in the complete absence of two specific error patterns affecting histidine. In fact, this pair of patterns constituted the majority of structural errors in v4 predictions. At the same time, the number of other structural errors remains essentially the same. Despite the remarkable decline in the number of structural errors, the highest-confidence regions still contain some. Thus, before conducting accuracy-sensitive research, an inspection for structural errors is necessary. In addition, we show that most of the structural errors affecting residue side chains in both prediction versions can be corrected by removing the erroneous atoms and applying the missing-atom reconstruction technique implemented in PDB2PQR, commonly used in the post-processing of experimentally determined protein structures. The best success rates in correcting side-chain structural errors were attained in the highest-confidence regions, amounting to 99.64% for v4 and 87.29% for v6. The overall success rate across all confidence regions for v4 and v6 was 94.90% and 69.01%, respectively.",
+    "keywords": [
+      "Alphafold DB",
+      "Bond estimation",
+      "PDB2PQR",
+      "Protein",
+      "RDKit",
+      "Structural error"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Bohus, Lukas",
+        "Svoboda, Tomas",
+        "Schindler, Ondrej"
+      ],
+      "short_names": [
+        "Bohus L",
+        "Svoboda T",
+        "Schindler O"
+      ],
+      "auids": [],
+      "affiliations": [
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+        "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz.",
+        "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Bohuš, Lukáš",
+        "short_name": "Bohuš L",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Svoboda, Tomáš",
+        "short_name": "Svoboda T",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic.",
+          "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic."
+        ]
+      },
+      {
+        "full_name": "Schindler, Ondřej",
+        "short_name": "Schindler O",
+        "identifiers": [],
+        "affiliations": [
+          "National Centre for Biomolecular Research, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz.",
+          "CEITEC - Central European Institute of Technology, Masaryk University, Kamenice 753/5, 625 00, Brno, Czech Republic. ondrej.schindler@mail.muni.cz."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of cheminformatics"
+    ],
+    "journal_abbrev": [
+      "J Cheminform"
+    ],
+    "pub_date": "2026 Sep 18",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/22 05:33",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43224529",
+      "36321557",
+      "43079968",
+      "42475469",
+      "23912807",
+      "41310253",
+      "37933859",
+      "38309959",
+      "15478601",
+      "43145909",
+      "34904892",
+      "35593869",
+      "37851522",
+      "34791371",
+      "36322415",
+      "30726003",
+      "39108640",
+      "40976968",
+      "41142756",
+      "17206849",
+      "30212088",
+      "24710207",
+      "33036834",
+      "36539305",
+      "42906387",
+      "8811732",
+      "40166350",
+      "38791287",
+      "33620822",
+      "42972226",
+      "37140053",
+      "11045621",
+      "43176825",
+      "37961476",
+      "37484534",
+      "41797598",
+      "17437643",
+      "22848404",
+      "40476317",
+      "26042329",
+      "9917407",
+      "43056942",
+      "28361672",
+      "33085409",
+      "42376644",
+      "26269925",
+      "10810153",
+      "35412635",
+      "43056392",
+      "39990457",
+      "35900023",
+      "43018145",
+      "15937899",
+      "23074518",
+      "38545599",
+      "36224709",
+      "24564934",
+      "41882507",
+      "21123107",
+      "42732698",
+      "43144860",
+      "37131395",
+      "40501571",
+      "40937679",
+      "36574484",
+      "35883541",
+      "17993219",
+      "37546760",
+      "41911251",
+      "43069579",
+      "34418423",
+      "40496892",
+      "41509633",
+      "40610378",
+      "9917408",
+      "40815964",
+      "30299652",
+      "43162181",
+      "39990437",
+      "42093884",
+      "35296230",
+      "37144951",
+      "37253357",
+      "38005184",
+      "33128263",
+      "9797259",
+      "39941016",
+      "39446390",
+      "36223444",
+      "27092185",
+      "15608380",
+      "38809680",
+      "39911842",
+      "33001599",
+      "42313147",
+      "38036854",
+      "38131311",
+      "40146993",
+      "43060432",
+      "38747341"
+    ],
+    "review": [
+      "43224529",
+      "36321557",
+      "30212088",
+      "42906387",
+      "41797598",
+      "26042329",
+      "26269925",
+      "43144860",
+      "36574484",
+      "34418423",
+      "30299652",
+      "36223444",
+      "33001599"
+    ],
+    "pmc": [
+      "13894616"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43224529/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://dx.doi.org/10.1186/s13321-026-01285-4",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-4044",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "identity": {
+    "pmid": "43224500",
+    "doi": "10.1186/s13321-026-01320-4",
+    "title": "AMIA: an automated workflow for analysing the structural and dynamic effects of protein variants."
+  },
+  "content": {
+    "abstract": "The effective prioritization of protein variants affecting protein folding and interactions is critical for accurately identifying significant mutations and guiding targeted experimental validation. However, current approaches involve time-consuming manual analyses, with inconsistencies in reproducibility and limited integration of various structural datasets. This highlights the need for an automated, scalable workflow capable of efficiently analysing mutations/variants and their potential effects on protein structure and interactions. To address this, a modular bioinformatics workflow, called Automated Mutation Introduction and Analysis (AMIA), is introduced, integrating various structural analysis tools into a simplified workflow. The pipeline is organized into discrete stages as follows: mutation introduction into protein structures, polar interaction changes, protein fold energy analyses, as well as downstream molecular dynamics simulation analysis, reducing the need for constant user input and output management. In addition, allosteric site determination and small-molecule docking are also optionally available but not part of the standard workflow. Furthermore, performance bottlenecks in large protein datasets are addressed by automating data transformations and parallelizing computations, while workflow consistency and reproducibility are maintained through standardized input/output formats and automated logging. This open-source pipeline automates the visualization of mutation effects on protein structure and dynamic states, aiding in prioritizing variants for experimental validation. It allows researchers to efficiently prioritize specific mutations of mutated systems for experimental validation, reducing the need for manual input and thereby delivering reproducible and scalable insights into the impact of mutations on biological systems. AMIA framework and scripts are freely available at: https://github.com/kbrown3687524/amia for download and installation on Linux and Windows operating system.Scientific contributionThe pipeline scientifically contributes to research by integrating static and dynamic structural analyses and provides a comprehensive assessment of mutation effects. It also addresses limitations in manual and fragmented workflows, delivering a reproducible and scalable framework for analysing the structural and dynamic effects of protein variants, with downstream applications in areas such as drug resistance.",
+    "keywords": [
+      "AMIA",
+      "Automated workflow",
+      "Molecular functional impact",
+      "Mutation analysis",
+      "Protein mutation",
+      "Variant prioritization"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Brown, Keaghan",
+        "Cloete, Ruben"
+      ],
+      "short_names": [
+        "Brown K",
+        "Cloete R"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0479-7614"
+      ],
+      "affiliations": [
+        "South African National Bioinformatics Institute, University of the Western Cape, Bellville, South Africa.",
+        "South African National Bioinformatics Institute, University of the Western Cape, Bellville, South Africa. recloete@uwc.ac.za."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Brown, Keaghan",
+        "short_name": "Brown K",
+        "identifiers": [
+          "0000-0002-0479-7614"
+        ],
+        "affiliations": [
+          "South African National Bioinformatics Institute, University of the Western Cape, Bellville, South Africa."
+        ]
+      },
+      {
+        "full_name": "Cloete, Ruben",
+        "short_name": "Cloete R",
+        "identifiers": [],
+        "affiliations": [
+          "South African National Bioinformatics Institute, University of the Western Cape, Bellville, South Africa. recloete@uwc.ac.za."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of cheminformatics"
+    ],
+    "journal_abbrev": [
+      "J Cheminform"
+    ],
+    "pub_date": "2026 Oct 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/22 05:33",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43224500",
+      "42475469",
+      "30943891",
+      "23912807",
+      "42304195",
+      "40738203",
+      "43010092",
+      "42637907",
+      "41143077",
+      "42881420",
+      "37940870",
+      "42657169",
+      "39573833",
+      "38308972",
+      "31192347",
+      "37464277",
+      "42162957",
+      "42413816",
+      "36321557",
+      "42241776",
+      "41869086",
+      "39413799",
+      "42477528",
+      "41486076",
+      "40406670",
+      "40268243",
+      "42848382",
+      "43120989",
+      "42113694",
+      "34900230",
+      "41507775",
+      "40585005",
+      "35441669",
+      "22788675",
+      "41486154",
+      "41798472",
+      "25547515",
+      "40661544",
+      "42557568",
+      "41959061",
+      "41726963",
+      "31285647",
+      "26797105",
+      "40976584",
+      "36699358",
+      "34132193",
+      "42864608",
+      "34055480",
+      "41418394",
+      "37020193",
+      "33036834",
+      "42213317",
+      "38717471",
+      "42460321",
+      "30535405",
+      "41904781",
+      "22493575",
+      "32269765",
+      "37079775",
+      "32556167",
+      "41938911",
+      "42826751",
+      "40029615",
+      "38236904",
+      "37296383",
+      "39150724",
+      "24503186",
+      "42914776",
+      "40894551",
+      "43225576",
+      "42912463",
+      "39669685",
+      "41918630",
+      "42185947",
+      "42316814",
+      "42463133",
+      "41685638",
+      "27680298",
+      "39386633",
+      "29534677",
+      "40580451",
+      "37896786",
+      "42785137",
+      "40791469",
+      "40423839",
+      "29299051",
+      "39700857",
+      "42115933",
+      "38507648",
+      "43118369",
+      "38378618",
+      "38798429",
+      "35654936",
+      "37851409",
+      "41394085",
+      "42643400",
+      "41926483",
+      "34370400",
+      "31208323",
+      "38093207"
+    ],
+    "review": [
+      "43224500",
+      "36321557",
+      "39150724"
+    ],
+    "pmc": [
+      "13894460"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43224500/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://dx.doi.org/10.1186/s13321-026-01320-4",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

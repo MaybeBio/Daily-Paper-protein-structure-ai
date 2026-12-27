@@ -1,0 +1,276 @@
+{
+  "identity": {
+    "pmid": "43229580",
+    "doi": "10.1002/pro.70889",
+    "title": "Tyrosine phosphorylation and the inhibitory C-terminal sterile alpha motif domain regulate the EphA2 intracellular fragment in solution: A combined experimental and molecular modeling study."
+  },
+  "content": {
+    "abstract": "Eph receptors, the largest family of receptor tyrosine kinases (RTKs), orchestrate diverse developmental processes, including axon guidance, tissue patterning, and cell positioning, while also contributing to adult functions such as synaptogenesis and tissue homeostasis. Proteolytic cleavage of Eph receptors by neurodegeneration-associated proteases generates a membrane-detached intracellular region (ICR) fragment whose structural organization and signaling remain poorly understood. Here, we characterize a model for such a fragment from EphA2 and discover that the juxtamembrane region, the kinase domain, and the C-terminally linked sterile alpha motif (SAM) domain comprise a configurational ensemble of domain contacts and orientations which inhibit the intermolecular interactions and tyrosine cross-phosphorylation. Recombinant EphA2 ICR expressed in Escherichia coli retains catalytic activity and undergoes autophosphorylation at multiple tyrosine residues which have previously been identified in eukaryotic systems. Phosphorylation weakens intramolecular interactions, as measured by microscale thermophoresis, indicating a phosphorylation-dependent remodeling of the ICR. While AlphaFold2-Multimer (AF2M) and Alphafold3 (AF3) predictions as well as available crystal structures provide only limited insight into these configurational states, coarse-grained molecular dynamics simulations using the Martini 3 force field reveal highly dynamic and predominantly transient interactions between the kinase and SAM domains that cluster at two discrete regions on the kinase surface. NMR spectroscopy of isotopically labeled EphA2 SAM suggests non-canonical intramolecular contacts that preserve the canonical SAM interaction interface for binding of partner proteins. Addition of the SHIP2 SAM domain promotes formation of the canonical EphA2-SHIP2 SAM complex while also revealing previously unrecognized interactions of the kinase domain on the SHIP2 SAM domain. Collectively, these findings establish the EphA2 ICR as a dynamic, phosphorylation-responsive signaling module in which transient intramolecular interactions regulate accessibility of several interfaces for binding. Thus, the proteolytically released EphA2 intracellular fragment is likely to have distinct characteristics in cancer and neurodegenerative disease, compared to the membrane bound form in the full receptor.",
+    "keywords": [
+      "NMR spectroscopy",
+      "SAM domain",
+      "SHIP2",
+      "coarse grain simulation",
+      "intracellular region (ICR)",
+      "kinase activity",
+      "non-canonical signaling",
+      "protein-protein interaction",
+      "receptor tyrosine kinase (RTK)"
+    ],
+    "mesh_terms": [
+      "Phosphorylation",
+      "*Sterile Alpha Motif",
+      "*Receptor, EphA2/chemistry/metabolism/genetics",
+      "*Tyrosine/chemistry/metabolism",
+      "Humans",
+      "Models, Molecular",
+      "Molecular Dynamics Simulation",
+      "Protein Domains",
+      "Escherichia coli/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Shrestha, Pravesh",
+        "Sahoo, Amita Rani",
+        "Iannucci, Maria",
+        "Willard, Belinda",
+        "Buck, Matthias"
+      ],
+      "short_names": [
+        "Shrestha P",
+        "Sahoo AR",
+        "Iannucci M",
+        "Willard B",
+        "Buck M"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7982-5085",
+        "ORCID: 0000-0002-2190-9518",
+        "ORCID: 0009-0006-3117-7097",
+        "ORCID: 0000-0001-6884-6369",
+        "ORCID: 0000-0002-2958-0403"
+      ],
+      "affiliations": [
+        "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Proteomics Center, Cleveland Clinic Foundation, Cleveland, Ohio, USA.",
+        "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Department of Neurosciences, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Department of Pharmacology, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Case Cancer Comprehensive Center, Case Western Reserve University, Cleveland, Ohio, USA.",
+        "Center for Artificial Intelligence in Drug Discovery, Case Western Reserve University, Cleveland, Ohio, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Shrestha, Pravesh",
+        "short_name": "Shrestha P",
+        "identifiers": [
+          "0000-0002-7982-5085"
+        ],
+        "affiliations": [
+          "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA."
+        ]
+      },
+      {
+        "full_name": "Sahoo, Amita Rani",
+        "short_name": "Sahoo AR",
+        "identifiers": [
+          "0000-0002-2190-9518"
+        ],
+        "affiliations": [
+          "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA."
+        ]
+      },
+      {
+        "full_name": "Iannucci, Maria",
+        "short_name": "Iannucci M",
+        "identifiers": [
+          "0009-0006-3117-7097"
+        ],
+        "affiliations": [
+          "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA."
+        ]
+      },
+      {
+        "full_name": "Willard, Belinda",
+        "short_name": "Willard B",
+        "identifiers": [
+          "0000-0001-6884-6369"
+        ],
+        "affiliations": [
+          "Proteomics Center, Cleveland Clinic Foundation, Cleveland, Ohio, USA."
+        ]
+      },
+      {
+        "full_name": "Buck, Matthias",
+        "short_name": "Buck M",
+        "identifiers": [
+          "0000-0002-2958-0403"
+        ],
+        "affiliations": [
+          "Department of Physiology & Biophysics, Case Western Reserve University, Cleveland, Ohio, USA.",
+          "Department of Neurosciences, Case Western Reserve University, Cleveland, Ohio, USA.",
+          "Department of Pharmacology, Case Western Reserve University, Cleveland, Ohio, USA.",
+          "Case Cancer Comprehensive Center, Case Western Reserve University, Cleveland, Ohio, USA.",
+          "Center for Artificial Intelligence in Drug Discovery, Case Western Reserve University, Cleveland, Ohio, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Protein science : a publication of the Protein Society"
+    ],
+    "journal_abbrev": [
+      "Protein Sci"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/23 05:32",
+    "fetched_at": "2026-12-27 08:11:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43229580",
+      "41256613",
+      "34857764",
+      "27776928",
+      "28602916",
+      "29234063",
+      "43176786",
+      "39408946",
+      "39942820",
+      "42906021",
+      "29749928",
+      "24825902",
+      "30036816",
+      "27804871",
+      "32413552",
+      "28338017",
+      "24889333",
+      "30576907",
+      "18991394",
+      "22332920",
+      "38474536",
+      "39259672",
+      "27763725",
+      "10548040",
+      "17135240",
+      "22244754",
+      "16426859",
+      "22570727",
+      "29887500",
+      "18387945",
+      "31538690",
+      "28188290",
+      "35248981",
+      "40280119",
+      "40310271",
+      "24733396",
+      "19765305",
+      "27385333",
+      "25478832",
+      "27086853",
+      "31015204",
+      "37619706",
+      "36142306",
+      "34431498",
+      "29432127",
+      "41509472",
+      "26120079",
+      "20837138",
+      "39706267",
+      "25281742",
+      "24036371",
+      "37059179",
+      "41814365",
+      "10629055",
+      "12400011",
+      "8622893",
+      "27685543",
+      "26363067",
+      "34139238",
+      "38838777",
+      "40320752",
+      "28821615",
+      "42491429",
+      "40411427",
+      "21503961",
+      "26628682",
+      "31241940",
+      "35685361",
+      "34229012",
+      "28966234",
+      "9886291",
+      "11751920",
+      "37972196",
+      "23239578",
+      "32762307",
+      "20197042",
+      "12834342",
+      "9933164",
+      "41383124",
+      "40049409",
+      "41187859",
+      "10848605",
+      "21737611",
+      "26910424",
+      "20979614",
+      "18728010",
+      "32753469",
+      "24453959",
+      "23219468",
+      "21538645",
+      "29503074",
+      "26724997",
+      "18198190",
+      "15123609",
+      "12351647",
+      "34070875",
+      "15923611",
+      "16051609",
+      "33277361",
+      "29884774"
+    ],
+    "review": [
+      "43229580",
+      "27804871",
+      "40310271",
+      "36142306",
+      "21503961"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1002/pro.70889",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-2782",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
